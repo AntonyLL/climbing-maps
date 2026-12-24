@@ -1,0 +1,211 @@
+{
+  "crags": {
+    "kings-hand": {
+      "sun": {
+        "zh": "来的人比 Wall Street 少。",
+        "en": "Fewer climbers come here than to Wall Street."
+      },
+      "warn": {
+        "zh": "上岩台需要手脚并用。塔上曾有大块岩石脱落，两条主线共用的首段几乎没有可靠保护。斜板上浮砂多，岩片松。",
+        "en": "The bench requires scrambling. Large blocks have come off the tower, and the shared first pitch of the two main lines has little reliable protection. The slabs are sandy and the flakes are loose."
+      }
+    },
+    "day-right": {
+      "walk": {
+        "zh": "10–25 分钟",
+        "en": "10–25 min"
+      }
+    },
+    "boulder-house": {
+      "sun": {
+        "zh": "几块巨石靠在一起，里面的砂岩屋檐背阴。",
+        "en": "Leaning blocks shade the sandstone roof inside."
+      },
+      "warn": {
+        "zh": "停车位置未核实。翻顶的地方岩质偏软。",
+        "en": "Parking location not checked. The rock is soft at the lip."
+      }
+    },
+    "boognish-tower": {
+      "sun": {
+        "zh": "小塔右侧的烟囱背阴。",
+        "en": "The chimney on the right stays shaded."
+      },
+      "warn": {
+        "zh": "停车位置未核实。烟囱外面有松石。",
+        "en": "Parking location not checked. Loose rock lies outside the chimney."
+      }
+    }
+  },
+  "routes": {
+    "106120323": {
+      "descent": {
+        "zh": "用两条 60 米绳绳降两次。2006 年有人这样下来，说保护站很牢，没出问题，现在什么样还没核实，每到一站先检查。标的全长约 122 米，比两降加起来的 120 米还多一点，中间停在哪一站也没有写明，先核实，绳尾打结。",
+        "en": "Two rappels with two 60 m ropes. A party that came down this way in 2006 reported solid anchors and no trouble. Their present condition is unknown, so inspect each one. The listed length, 122 m (400 ft), is slightly more than the 120 m (394 ft) those two rappels can cover, and the stop between them is not given. Check first and knot the ends."
+      },
+      "warn": {
+        "zh": "第 1 段和 King's Hand Left 共用，那条线标的是 X，约 18 米高处的岩钉还在不在说法不一。第 2 段最后约 9 米是光板，没有保护，有人在这一段撤了。岩面多沙，手点会断，已经掉过好几个。第 3、4 段也有些软岩。",
+        "en": "King’s Hand Left rates the shared slab X, and reports disagree about a pin 18 m (60 ft) up. Pitch 2 ends with a 9 m (30 ft) runout on blank slab, and one party bailed on this pitch. The rock is sandy and several holds have broken off. Pitches 3 and 4 have some soft rock too."
+      }
+    },
+    "105938664": {
+      "descent": {
+        "zh": "用两条绳沿原线绳降两次，中间停在哪一站没有写明，先核实。2006 年有人爬完 King's Hand Right，用两条 60 米绳这样下来，说保护站很牢，没出问题。现在什么样还没核实，每到一站先检查。",
+        "en": "Two double-rope rappels down the route. The stop between them is not given, so check first. In 2006 a party coming off King’s Hand Right did this with two 60 m ropes and found the anchors solid. Their present condition is unknown, so inspect each one."
+      },
+      "pitches": [
+        {},
+        {},
+        {
+          "t": {
+            "zh": "两种走法：从两根岩指中间往上爬，或者往左绕过去，爬塔和崖壁之间的烟囱。走烟囱绳阻非常大。离塔顶最后 3 到 5 米，最早是有人把绳子甩过塔顶才上去的。",
+            "en": "Climb between two fingers or circle left into the chimney behind the tower, with severe drag on the latter. The final 3–5 m (10–15 ft) was first done by tossing a rope over the top."
+          }
+        }
+      ]
+    },
+    "200517505": {
+      "descent": {
+        "zh": "分三次绳降，每一站都要停。跳过烟囱顶上那个半悬空的站，绳子会在岩石上磨出沟。每一降多长没有写明，下面的米数是按各段的长度估的。\n① 从柱顶降到烟囱顶的半悬空站，估计约 9 米。这一降绳子别多放，免得磨坏柱顶。\n② 沿烟囱降到底，估计约 30 米，再走约 30 米，回到第 1 段的站。\n③ 沿第 1 段降到地，估计约 15 米。\n要多长的绳也没有写明。照估的数算，60 米绳对折只有 30 米，第二降没有余量，先核实，绳尾打结。",
+        "en": "Make three rappels and stop at every station. Skipping the semi-hanging anchor at the top of the chimney wears grooves in the rock. Nobody gives the rappel lengths, so the figures below are estimates based on the pitch lengths.\n① From the summit to the semi-hanging anchor, an estimated 9 m (30 ft). Leave no spare rope running over the top.\n② Down the chimney, an estimated 30 m (100 ft), then walk about 30 m (100 ft) back to the first anchor.\n③ Down pitch 1 to the ground, an estimated 15 m (50 ft).\nNo rope length is given either. Going by these estimates, a doubled 60 m rope covers only 30 m (98 ft) and leaves nothing to spare on the second rappel. Check first and knot the ends."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "往烟囱里走约 30 米，找最深处那一排挂片，沿 9 枚挂片爬到半悬空站，很费大腿。挂片间距算中等，有人会嫌密，有人会嫌远。约三分之二高的地方有个小檐，那里岩石差一些。",
+            "en": "Walk 30 m (100 ft) into the slot and follow the deepest line of 9 bolts to a semi-hanging belay. It burns the quads. Bolt spacing is about average, though some will find it close and others far apart. The rock is worse at a small lip about two thirds of the way up."
+          }
+        }
+      ]
+    },
+    "200520112": {
+      "warn": {
+        "zh": "这条线是 PG13。第 2 段那块大岩片只在底部放保护，再往上别放，剩下那截要在没有保护的情况下爬过去。过了细缝，到下一枚挂片约 9 米也没有保护。最后的烟囱里像是有条出路，别往那边走。第 1 段左边的裂缝岩石松，有人评 5.8，也有人评 5.8+。",
+        "en": "Rated PG13. On pitch 2, place gear only at the bottom of the big flake, never higher on it, and run it out past the rest. From the thin crack to the next bolt is another 9 m (30 ft) or so without gear. Ignore the apparent way out of the final chimney. The left fork on pitch 1 is loose and is given both 5.8 and 5.8+."
+      },
+      "descent": {
+        "zh": "别沿这条线绳降。走过石桥，到 Chimneys Are Beautiful 的顶站，从那里分三次降。每一降多长没有写明，下面的米数是按那条线各段的长度估的。\n① 降到烟囱顶的悬空站，估计约 9 米。千万别跳过它，不然绳子会在岩石上磨出沟。\n② 沿烟囱降到底，估计约 30 米，走回第 1 段的站。\n③ 再降到地，估计约 15 米。\n标的全长约 84 米，一定要分站降。要多长的绳也没有写明。照估的数算，60 米绳对折只有 30 米，第二降没有余量，先核实，绳尾打结。",
+        "en": "Do not rappel this line. Cross the bridge to the top of Chimneys Are Beautiful and make three rappels from there. Nobody gives the rappel lengths, so the figures below are estimates based on that route's pitch lengths.\n① To the hanging station at the chimney top, an estimated 9 m (30 ft). Never skip it, or the rope will groove the rock.\n② Down the chimney, an estimated 30 m (100 ft), then walk back to the first anchor.\n③ To the ground, an estimated 15 m (50 ft).\nThe route is listed at 84 m (275 ft) in all, so come down station by station. No rope length is given either. Going by these estimates, a doubled 60 m rope covers only 30 m (98 ft) and leaves nothing to spare on the second rappel. Check first and knot the ends."
+      }
+    },
+    "200806640": {
+      "gear": {
+        "zh": "挂片大约 9 枚，这个数不敢保证。最后一截好爬，挂片也少。另带两条扁带，挂第 1 枚和第 5 枚，第 5 枚那条提前拿在手边。从 Chimneys Are Beautiful 第 1 段上来的话，还要带那一段用的塞子。",
+        "en": "About 9 bolts, though nobody is sure of the count. The easy finish has little to clip. Take 2 slings, one for the first bolt and one for the fifth, and have that second one ready to grab. If you come up pitch 1 of Chimneys Are Beautiful, bring the gear for that pitch too."
+      }
+    },
+    "113623959": {
+      "warn": {
+        "zh": "第 4 段是 R。鼓包下面的沙缝只放得下小塞子，人一掉很可能把它们拔出来，最后一截千万别掉。第 2 段开头那步难点离保护站远，中间没有别的保护，岩塞又难够，个子矮的更吃亏。旧指南书把它评成 5.12 C2，这里写的是自由攀的难度。地图上没有画怎么过河。",
+        "en": "Pitch 4 is R. The tiny gear in the sandy crack under the bulge could rip, so do not fall near the top. The hard move early on pitch 2 is well away from the belay, with nothing in between and nut placements that are hard to reach, more so if you are short. An older guide gives 5.12 C2, while the grades here follow the free ascent. The map omits the river crossing."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "开头就有难点，要伸长手才够得到那个指锁，有人是跳上去抓住的。放 7 号岩塞的地方很高，够不到的话，在下面一点的内角里放两三个 2 号、3 号小岩塞。后半段两脚撑在两边，从一道槽的上方爬过去，槽里只放得下最小的机械塞，就是 C3 的 000 号。",
+            "en": "Early in the pitch, reach or jump for a finger lock. The #7 nut is a long reach, so if you cannot get it, slot two or three #2 and #3 nuts lower in the corner. Higher up, stem above a slot that takes only a #000 C3."
+          }
+        }
+      ]
+    },
+    "115328232": {
+      "descent": {
+        "zh": "有人说爬完三段要走下来：从岩台背面沿着台地，往 Corona Arch Trail 的方向走。后来有一队到顶后没走这条路，是退回第 2 站绳降的，所以能不能走通，先核实。\n从第 2 站绳降也要小心。那队人把两条 70 米绳接起来一次降到地，结果绳子卡在上面一道石槽里，没能抽下来。",
+        "en": "One account says to walk off after pitch 3: go off the back and follow the bench toward the Corona Arch Trail. A later party did not take it. They went back down to pitch 2 and rappelled, so check the walk-off first.\nBe wary of that rappel too. The party reached the ground on two 70 m ropes, but the ropes jammed in a rock groove and stayed there."
+      }
+    },
+    "110119236": {
+      "warn": {
+        "zh": "原线的翻顶很高，要在圆滑的点上做动态，先把点刷干净。下面原来有棵树，现在落地的地方什么样还没核实，先去看清楚。垫子和保护的人都要多。",
+        "en": "The original finish involves dynamic moves on slopers high off the ground, so brush the holds first. A tree used to stand below, and nobody has checked what the landing is like now. Look it over and bring plenty of pads and spotters."
+      }
+    },
+    "108907261": {
+      "warn": {
+        "zh": "起步和 Skinwalker 共用，那截岩石又松又碎，有两枚挂片。顶站也共用，有人从那里下来，60 米绳到不了地。",
+        "en": "The start is shared with Skinwalker and is loose and crumbly, with two bolts. The anchor is shared too, and a 60 m rope has come up short of the ground from there."
+      }
+    },
+    "105718459": {
+      "sum": {
+        "zh": "起步抓着岩洞往上，这截岩石碎。进了裂缝先是指锁，撑开几步再接窄手缝，左边岩面上也有点可以借。半高处有个叶子形的凹洞，能像爬烟囱那样撑着歇一歇，出洞以后是手缝。",
+        "en": "Face moves on huecos lead to finger locks, stems and thin hands, with face holds to the left. Chimney-rest in the leaf-shaped pod before the final hand jams."
+      }
+    },
+    "204076394": {
+      "sum": {
+        "zh": "过了 Handyman Splits 的顶站继续往上，进到一道方烟囱里，两脚撑在两边过四枚挂片。挂片涂了伪装色，留心找。裂缝变宽以后，又得自己放塞子。",
+        "en": "Stem past four camouflaged bolts in a box chimney before the crack opens for gear again."
+      },
+      "descent": {
+        "zh": "怎么下来没有写明。标的约 37 米，一条 70 米绳对折只有 35 米，不够。能不能在 Handyman Splits 的站停一下、分两次降，先核实。",
+        "en": "The descent is not given. At a listed 37 m (120 ft), one 70 m rope doubled covers only 35 m (115 ft) and falls short. Check whether you can stop at the Handyman Splits anchor and come down in two rappels."
+      }
+    },
+    "106970898": {
+      "descent": {
+        "zh": "怎么下来没有写明，先核实。标的约 67 米，一条 70 米绳对折只有 35 米，两条 60 米绳接起来也不够，两条 70 米绳接起来才够，也只多出约 3 米。这里原来分两段爬，中间那个站还在不在、能不能用，没人说过。",
+        "en": "The descent is not given, so check first. At a listed 67 m (220 ft), a doubled 70 m rope covers only 35 m (115 ft), and even two 60 m ropes fall short. Two 70 m ropes leave about 3 m (10 ft) to spare. This used to be climbed in two pitches, but nobody says whether the middle anchor is still there or usable."
+      }
+    },
+    "118096764": {
+      "loc": {
+        "zh": "沿沟走约 15 分钟，在正对 Boognish Tower 的地方上旧车道。看见石堆就沿一道浅沟往右上到墙脚，别踩生物结皮。要是又走回大沟，就过头了。从 Alba's Half Price Hand Jams 往左绕过墙角，爬一段松坡，宽缝右边那道指缝就是。",
+        "en": "About 15 min in, join the doubletrack opposite Boognish. At a cairn turn up right along a faint drainage to the wall, keeping off the crypto soil. If you are back in the main wash, you have gone too far. From Alba’s, round the corner left and climb a loose slope to the finger crack right of the offwidth."
+      }
+    },
+    "108839185": {
+      "loc": {
+        "zh": "从 Thicker Than Water (pitch 1) 顶上的平台起步，要先爬完那条 5.10+ 才上得来。这里说的只是上面这一段。",
+        "en": "Start on the ledge on top of Thicker Than Water (pitch 1), the 5.10+ that you climb first. Only the upper pitch is covered here."
+      }
+    },
+    "201066040": {
+      "warn": {
+        "zh": "前半截和 String Theory 共用。屋檐那道手缝的岩石是空的，绳子也容易在那里磨，右边三枚挂片都要挂上。",
+        "en": "The lower part is shared with String Theory. The rock at the roof crack is hollow and the rope can rub there, so clip all three bolts out right."
+      }
+    },
+    "125582493": {
+      "descent": {
+        "zh": "有人爬完第 2 段，从顶站直接放到地面。要多长的绳没有写明，标的约 40 米，一条 70 米绳对折只有 35 米，不够；80 米绳对折也只有 40 米，没有余量。先核实，绳尾打结。放下来之前，一定要挂上屋檐上方那枚挂片。",
+        "en": "One climber was lowered from the upper anchor all the way to the ground. No rope length is given. At a listed 40 m (130 ft), one 70 m rope doubled covers only 35 m (115 ft) and falls short, and an 80 m rope covers just 40 m (131 ft), with nothing to spare. Check first and knot the end. Clip the bolt above the roof before you are lowered."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "沿手缝翻过几个小檐，再爬约 3 米，缝一下子张到约 15 到 20 厘米宽（约 6 到 7 号），还拐着弯。檐上那枚挂片不好挂，有人先跳过它，撑着没掉，挂上顶站后再放下来一点补挂。这个人也说，换一种爬法，边爬边挂可能更容易。",
+            "en": "Jam the roofs and climb another 3 m (10 ft) to the 15–20 cm (6–8 in) curved slot. The bolt above the roof is awkward to clip. One climber went past it determined not to fall, clipped the anchor, then came back down a little to clip it, but thought that other beta might make it easier to clip on the way up."
+          }
+        }
+      ]
+    },
+    "106610447": {
+      "loc": {
+        "zh": "在 Andrea's Waffle Splitter（多半就是左边那条 Android Waffle Hot Line）和 Brush Painted Datsun 之间，一道笔直显眼的指缝。",
+        "en": "Straight finger crack between Andrea’s Waffle Splitter, most likely the Android Waffle Hot Line on its left, and Brush Painted Datsun."
+      }
+    },
+    "105718138": {
+      "descent": {
+        "zh": "有人用一条 60 米绳从链条站下来，说刚刚够，还说不用管指南书怎么写，听起来书上要的绳更长。没把握就带长一点的绳，绳尾一定打结。",
+        "en": "One climber got down from the chains on a single 60 m rope, called it just enough and said to ignore the guidebook, which presumably asks for more. If in doubt bring a longer rope, and knot the ends."
+      }
+    },
+    "127224852": {
+      "descent": {
+        "zh": "从崖顶绳降：\n① 从这条线的顶站沿原线降，跳过第 3 站。也可以往南走约 8 米，从 Exit Wound 的站开始降。跳过第 3 站，就等于一口气降过第 4、第 3 两段，一条绳很可能不够。\n② 到了第 1 站，改用左边专门的下降站，别从平台上方那个没有降环的保护站降。\n每一降多长、总共降几次、要几条绳都没有写明。标的全长约 107 米，绳子按长的准备，先核实。",
+        "en": "Rappel from the rim.\n① Rap the line from its own top anchor, skipping the third belay, or start from the Exit Wound anchor about 8 m (25 ft) south. Skipping that belay means covering pitches 4 and 3 in one go, so a single rope may well be too short.\n② At the first belay use the separate rappel station on the left, not the ringless anchor above the ledge.\nThe length of each rappel, how many there are and how many ropes they take are not given. With 107 m (350 ft) listed in all, bring plenty of rope and check first."
+      }
+    },
+    "127376906": {
+      "descent": {
+        "zh": "崖顶有这条线自己的站，爬 Day Canyon Daydream 的人也说可以从这里绳降。往下的步骤看那条线的下撤，到了第 1 站要改用左边专门的下降站，别用没有降环的那个。要降几次、绳子多长都没有写明，底下还有三段，绳子按长的准备，先核实。",
+        "en": "There is an anchor on the rim, and the Day Canyon Daydream party suggests it for rappelling. For the steps below, see that route's descent, and at its first belay use the separate rappel station on the left, not the ringless one. The number of drops and the rope length are not given. Three more pitches lie below, so bring plenty of rope and check first."
+      }
+    }
+  }
+}

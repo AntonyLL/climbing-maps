@@ -1,0 +1,135 @@
+{
+  "crags": {
+    "isolated-climbs": {
+      "warn": {
+        "zh": "停车位置未核实。这是几条分散线路的合组，图钉和步道都不能通用，不要照地图直线走。去 Bounce Test 的话，有人说最先看到的碎石停车场可能是私人地，看清标牌再停。去 The Kind 的冲沟有水时可能要涉水。",
+        "en": "Parking location unverified. These scattered routes share neither a trail nor a pin, so do not follow the straight line on the map. For Bounce Test, one climber believes the first gravel lot may be private land, so read the signs before you park. The wash leading to The Kind may need wading when it holds water."
+      }
+    }
+  },
+  "routes": {
+    "107509741": {
+      "loc": {
+        "zh": "从公路上就能看见一道往右上斜的大坡板，到顶的地方在巨檐左侧。小路把你带到坡板的右边，再往左上走到一块平地，从那里起步。",
+        "en": "A large right-leaning ramp, visible from the road, tops out left of the roofs. The trail ends just right of it. Step up left to a flat belay."
+      },
+      "descent": {
+        "zh": "用一条 70 米绳沿原路绳降，有人说分 3 次，每次停在哪里没有写明，先核实。从上往下有这几个绳降站：\n① 顶沿下面一点。\n② 第 2 站。\n③ 第 1 段快到站的地方，比第 1 站低。\n每段标约 33.5 米，70 米绳对折 35 米，只多出约 1.5 米，未必够。从第 2 站降到第 1 段那个绳降站，比降到第 1 站还要长。绳尾一定打结。",
+        "en": "Rappel the route with one 70 m rope, in three rappels by one account. Which stations to stop at isn’t stated, so check first. From the top down, the rappel stations are:\n① Just below the rim.\n② The pitch 2 belay.\n③ Near the end of pitch 1, lower than the first belay.\nEach pitch is listed at 33.5 m (110 ft) and half of a 70 m rope is 35 m, only about 1.5 m to spare, so it may not reach. The drop from the pitch 2 belay to the station on pitch 1 is longer than the drop to the first belay. Knot the ends."
+      },
+      "pitches": [
+        {},
+        {},
+        {
+          "t": {
+            "zh": "沿裂缝往上。有人第一枚保护放的是 0.75 到 1 号，说再往上约一人高有个很小的洞，塞得进 000 号 C3 或灰色 TCU，爬到一枚挂片以后就好放了。往左切进内角到顶。顶上有棵树和一枚挂片，绳降站在顶沿下面。",
+            "en": "Follow the crack. One climber’s first piece was a #0.75–1, with a tiny pod about a body length higher that takes a #000 C3 or grey TCU, and good gear after the bolt. Cut left into a corner. A tree and 1 bolt mark the top above the rap station."
+          }
+        }
+      ]
+    },
+    "112254706": {
+      "descent": {
+        "zh": "① 从崖顶原路倒攀第 5 段，回到第 4 站。\n② 用两条 60 米绳沿线路绳降，分 2 次到地。每一降多长没有写明，全线标约 122 米，余量可能不大，先核实，绳尾打结。\n有人只用一条 60 米绳，分 4 次降下来。可是对折只有 30 米，4 次最多 120 米，余量一样不大，中间那些站怎么样也没核实，保守起见带两条绳。",
+        "en": "① Downclimb pitch 5 back to the fourth belay.\n② Rappel the route in 2 drops with two 60 m ropes. The length of each drop isn’t stated and the route is listed at 122 m (400 ft), so there may be little to spare. Check first and knot the ends.\nOne climber got down in 4 rappels on a single 60 m rope. At 30 m a time that is 120 m at most, so it leaves just as little to spare, and those stations are unverified. Two ropes are the safer choice."
+      }
+    },
+    "120893250": {
+      "warn": {
+        "zh": "这座塔怎么下来没人说过，塔顶有没有固定的保护站、要多长的绳，也都没有写明。上去之前先问清楚。",
+        "en": "Nobody says how to get off this tower. Whether there is a summit anchor, and how much rope you need, isn’t stated either. Find out before you start."
+      },
+      "descent": {
+        "zh": "标的约 30.5 米，60 米绳对折只有 30 米，按这个算一次降不到地，70 米绳对折 35 米才够。塔顶有没有固定的保护站、怎么下来，都没有写明，先核实。",
+        "en": "The tower is listed at 30.5 m (100 ft). Half of a 60 m rope is only 30 m, too short to reach the ground in one rappel, while half of a 70 m rope is 35 m, enough by that figure. Neither a summit anchor nor the way down is described, so check first."
+      }
+    },
+    "106341840": {
+      "descent": {
+        "zh": "① 从顶上的挂片站绳降到第 2 站，这一降要一次下第 3、4 两段。\n② 从第 2 站接着沿线路往下降，直到落地。\n有人说全程一共 3 降。绳子要多长没有写明：全线标约 122 米，平均一次约 41 米，80 米绳对折才 40 米，而第 1 降跨了两段，可能比平均长不少。按这个算要带两条绳，先核实，绳尾打结。",
+        "en": "① Rappel from the summit bolts to the pitch 2 belay, covering pitches 3 and 4 in one drop.\n② Keep rappelling the route to the ground.\nIt is said to take 3 rappels in all. Rope length isn’t stated. The route is listed at 122 m (400 ft), so each drop averages about 41 m (133 ft), and half of an 80 m rope is only 40 m. The first drop spans two pitches and may run well past the average. Plan on two ropes, check first and knot the ends."
+      }
+    },
+    "106341873": {
+      "warn": {
+        "zh": "标的是传统攀，其实第 4 段有两步器械动作。最后那道内角石头松，头盔一定要戴。这条线顶上没有保护站，得走到 The Fuzzy Bunny Crack 才能绳降，按标的长度算要带两条绳。",
+        "en": "Listed as trad, but pitch 4 has two aid moves. The final corner is loose, so wear a helmet. This line has no fixed anchor on top. You have to reach The Fuzzy Bunny Crack to rappel, and by the listed length you need two ropes."
+      },
+      "descent": {
+        "zh": "只爬前两段的话，从第 2 站绳降到地，这一降多长没有写明。\n爬到了顶，要换到左边那条线下来：\n① 往左走到 The Fuzzy Bunny Crack 的顶站，左右按面对着墙算。\n② 绳降到它的第 2 站，这一降要一次下两段。\n③ 再沿它的线路一直降到地。\n有人说左边那条一共 3 降。绳子要多长没有写明：全线标约 122 米，平均一次约 41 米，80 米绳对折才 40 米，第 2 步那一降可能还要长不少。按这个算要带两条绳，先核实，绳尾打结。",
+        "en": "If you stop after pitch 2, rappel from there to the ground. The length of that drop isn’t stated.\nFrom the top you go down the line to the left:\n① Move left, as seen facing the wall, to the summit anchor of The Fuzzy Bunny Crack.\n② Rappel to the top of its pitch 2, two pitches in one drop.\n③ Keep rappelling that route to the ground.\nThe line to the left is said to take 3 rappels. Rope length isn’t stated. At a listed 122 m (400 ft), each averages about 41 m (133 ft), half of an 80 m rope is only 40 m, and step 2 may run well past the average. Plan on two ropes, check first and knot the ends."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "先直着往上，挤一截别扭的宽缝，进黑色内角。内角到头后往左横移约 6 米到站。也可以离站就往左绕过鼓包，爬旁边 5.9 的内角，进内角那一下有点悬。两种走法到同一个站。",
+            "en": "Awkward wide moves lead straight up into the dark corner. Where it ends, traverse left about 6 m (20 ft). Alternatively start left around the bulge to a 5.9 corner with a committing entry. Both end at the same station."
+          }
+        },
+        {},
+        {
+          "t": {
+            "zh": "先做两步器械动作，再把脚抬得很高，翻过碎石头。后面的横移很容易，到最后那道内角底下为止。",
+            "en": "Make two aid moves and a high step past the choss, then take the easy traverse to the last corner."
+          }
+        }
+      ]
+    },
+    "106341805": {
+      "warn": {
+        "zh": "第 3 段要经过几块松动的大石头，千万别碰下去，同伴就在下面。下来要绳降 3 次，按标的长度算，一条 60 米绳不够，80 米的也不够，要带两条绳。出发前核实绳长。",
+        "en": "Large loose blocks sit above your partner on pitch 3, so don’t knock them off. Getting down takes 3 rappels. By the listed length a single 60 m or even 80 m rope is too short, so plan on two ropes. Check rope length before you start."
+      },
+      "descent": {
+        "zh": "有两种下法，都要绳降 3 次才到地。\n不去真正的峰顶：从这条线的顶上沿原路降 3 次。顶上是什么样的站没有写明。\n要去真正的峰顶：\n① 倒攀一段短烟囱。\n② 横移到 The Fuzzy Bunny Crack，爬到峰顶。\n③ 从朝河的那一面，沿那条线降 3 次，第 1 降要一次下两段。\n绳子要多长没有写明。全线标约 122 米，平均一次约 41 米，80 米绳对折才 40 米。这条线第 1 段只标约 30 米，上面两段平均就约 46 米，有的降还会更长。按这个算要带两条绳，先核实，绳尾打结。",
+        "en": "There are two ways down, each with 3 rappels to the ground.\nTo skip the true summit, rappel this route from its top. The anchor there isn’t described.\nTo reach the true summit:\n① Downclimb a short chimney.\n② Traverse into The Fuzzy Bunny Crack and climb to the summit.\n③ Rappel that route on the river side. The first drop covers two pitches.\nRope length isn’t stated. At a listed 122 m (400 ft), each rappel averages about 41 m (133 ft), and half of an 80 m rope is only 40 m. Pitch 1 here is listed at only 30 m (100 ft), so the two above average about 46 m (150 ft) and some drops will be longer. Plan on two ropes, check first and knot the ends."
+      }
+    },
+    "105717799": {
+      "descent": {
+        "zh": "有人用一条 60 米绳沿原路下来过，但一点余量都没有：\n① 从顶上鞍部的挂片站，降到第 4 站。这一降多长没有写明。站旁那片大岩片别碰。\n② 从第 4 站再降约 30.5 米，比 60 米绳对折的 30 米还长，要伸长手臂才够得到下一站。\n③ 最后降约 30 米，落在一根岩柱上，剩下的要倒攀到地。\n稳妥的话带 70 米绳或者两条绳，先核实，绳尾打结。",
+        "en": "Climbers have got down on a single 60 m rope, but with nothing to spare:\n① Rappel from the bolts in the notch to the fourth belay. The length isn’t stated. Keep off the big flake beside the station.\n② Rappel about 30.5 m (100 ft), longer than the 30 m you get from half of a 60 m rope, and stretch for the next station.\n③ A last rappel of about 30 m (98 ft) ends on a pillar, and you downclimb from there.\nBring a 70 m rope or two ropes to be safe, check first and knot the ends."
+      }
+    },
+    "120475403": {
+      "descent": {
+        "zh": "最好是走下来，从顶上跟着小路走。也可以绳降，站在哪里、绳子要多长都没有写明，先核实。同一条裂缝的 Playing Hooky，有人说从顶上下来的第 1 降绳子很涩，容易卡。",
+        "en": "Best is to walk down the trail from the top. You can also rappel, but stations and rope lengths aren’t stated, so check first. On Playing Hooky, the same crack, one climber found the ropes very sticky on the first rappel from the top."
+      }
+    },
+    "105873622": {
+      "warn": {
+        "zh": "标的是 R。第 4 段烟囱爬到第一枚岩钉之前，有人评 5.9 R/X，掉下去会很严重。第 2 段过岩钉那截岩面，有人觉得有 5.11，比标的 5.10 难。这条线爬的人少，有几处松石，第 3 段最要当心。",
+        "en": "Rated R. One climber calls the chimney 5.9 R/X up to the first pin, so a fall there would be serious, and found the face past the pins on pitch 2 closer to 5.11 than the stated 5.10. The route sees little traffic. Expect loose rock in places, above all on pitch 3."
+      },
+      "gear": {
+        "zh": "第 2 段要小号保护，路上有两枚岩钉。第 4 段只有开头能放几枚小号的，一说放到 15 至 18 米高，一说只到约 12 米。再往上全靠岩钉，隔约 3 到 6 米一枚，有人说共 5 枚，扁带要带够。有人带了大号塞子，一枚都没放成。",
+        "en": "Small gear and two pins on pitch 2. On pitch 4 a few small pieces go in low down, for the first 15–18 m (50–60 ft) by one account but only 12 m (40 ft) by another. Above that it is drilled angles about 3–6 m (10–20 ft) apart, 5 by one count, so bring slings for them. One climber carried big cams and placed none."
+      },
+      "descent": {
+        "zh": "用两条绳绳降 3 次，每一降都很长。绳子要多长没有写明：全线标约 183 米，平均一次约 61 米，光是第 4、5 段加起来就有这么长。按这个算，两条 60 米绳还差一点，先核实，绳尾打结。有人最后是从第 1 段那块鼓包的左边降下来的。",
+        "en": "Make 3 long rappels on two ropes. Rope length isn’t stated. The route is listed at 183 m (600 ft), so each averages about 61 m (200 ft), and pitches 4 and 5 alone add up to that. By this count two 60 m ropes come up just short. Check first and knot the ends. One party came down the left side of the bulge on pitch 1."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "沿一道朝左的内角往上，里面是指缝，越往上越浅。到缝没了的地方往右跨到岩面上，再爬一截岩面到站。",
+            "en": "Follow fingers up the left-facing corner until the crack fades, then step right and climb the face to the belay."
+          }
+        }
+      ]
+    },
+    "105717556": {
+      "warn": {
+        "zh": "石头软，抓点会断：第 1 段快到站处有人扯下过石头，第 3 段有人踩断脚下的大边摔过。中间几段保护稀。绳降时会掉石头，上面还有别的队伍就更要当心。墙上的旧扁带晒得很快就脆。下过雨岩脊很滑。",
+        "en": "The rock is soft and holds break. One climber pulled rock off near the end of pitch 1, and another fell when a big foothold snapped on pitch 3. Gear is sparse in the middle. Rocks come down on the rappels, so take extra care with another party above. Old webbing rots fast in the sun. The fin is slick after rain."
+      },
+      "descent": {
+        "zh": "从第 5 站或第 6 站下来都是绳降 3 次，要两条绳。有人说这几降都又长又陡，头两降多长没有写明，先核实。\n① 第 1 降，从第 5 站走的话，要往左摆到旁边那个站。\n② 有人记得大概是第 2 降，要拉紧绳子往右靠，才够得到下一站。\n③ 第 3 降直接翻过崖沿，约 53 到 55 米，落到冲沟里。按这个算，两条 50 米绳不够，要带两条 60 米的。\n④ 接着倒攀下沟，面朝山下靠左走，陡的地方留意扁带，有人在这里又短短绳降了一次。从墙脚看，沟是从岩脊左边的峡谷下来的。\n有人说倒攀这截是整条线最难的部分，也有人说白天走不难，总之要赶在天黑前走完。",
+        "en": "From the top of pitch 5 or 6 it is 3 rappels on two ropes. One climber calls them very long and steep. How long the first two are isn’t stated, so check first.\n① On the first, if you start from pitch 5, swing left to the nearby station.\n② One climber recalls having to tension right to reach the next anchor, probably on the second.\n③ The third drops straight over the lip, about 53–55 m (174–180 ft), into the gully. Two 50 m ropes would be too short, so bring two 60 m ropes.\n④ Downclimb the gully, keeping left as you face downhill and looking for webbing on steep steps. One party added a very short rappel here. Seen from the base, the gully comes out of the canyon left of the fin.\nSome call this downclimb the hardest part of the route, others found it simple in daylight. Either way, finish before dark."
+      }
+    }
+  }
+}

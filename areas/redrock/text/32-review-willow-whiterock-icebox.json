@@ -1,0 +1,298 @@
+{
+  "crags": {
+    "willow-midway": {
+      "warn": {
+        "zh": "地图末段 943 米直线只示方向。进山要攀瀑布并绳降，峡谷有水时更难通行。环线冬季 17:00、感恩节和圣诞节 12:00 关门，长多段或关门后离场要提前办晚归许可。",
+        "en": "The final 943 m (3,094 ft) on the map show direction only. Expect waterfall climbs and rappels, with harder travel in wet conditions. The loop closes at 17:00 in winter and 12:00 on Thanksgiving and Christmas; get a Late Exit Pass in advance for long multipitch climbs or exiting after closing."
+      }
+    },
+    "higher-learning-wall-goodman-peak": {
+      "warn": {
+        "zh": "地图线误往 Lost Creek 尽头，末段 636 米直线只示方向。进山累计爬升约 427 米。环线冬季 17:00、感恩节和圣诞节 12:00 关门，长多段或关门后离场要提前办晚归许可。",
+        "en": "The map line leads too far up Lost Creek, and its final 636 m (2,087 ft) show direction only. Expect about 427 m (1,400 ft) of elevation gain. The loop closes at 17:00 in winter and 12:00 on Thanksgiving and Christmas; get a Late Exit Pass in advance for long multipitch climbs or exiting after closing."
+      }
+    },
+    "lost-creek-canyon": {
+      "warn": {
+        "zh": "地图只到下层附近。Black Track 右侧捷径的旧绳梯已烂，末尾约 6 米是暴露的 5.7 攀爬。环线冬季 17:00、感恩节和圣诞节 12:00 关门，长多段或关门后离场要提前办晚归许可。",
+        "en": "The map only leads near the lower tier. The rope ladder on the shortcut right of Black Track has rotted away, leaving about 6 m (20 ft) of exposed 5.7 climbing. The loop closes at 17:00 in winter and 12:00 on Thanksgiving and Christmas; get a Late Exit Pass in advance for long multipitch climbs or exiting after closing."
+      }
+    },
+    "seraphim-wall": {
+      "warn": {
+        "zh": "地图末段 554 米直线只示方向，接近墙脚要四级攀爬。有人在 Turiel 用缩水的 70 米绳绳降才勉强够长，出发前先核对实际绳长。环线冬季 17:00、感恩节和圣诞节 12:00 关门，长多段或关门后离场要提前办晚归许可。",
+        "en": "The final 554 m (1,818 ft) on the map show direction only, with class 4 scrambling near the base. A shrunken 70 m rope barely reached the ground on Turiel, so check your actual rope length. The loop closes at 17:00 in winter and 12:00 on Thanksgiving and Christmas; get a Late Exit Pass in advance for long multipitch climbs or exiting after closing."
+      }
+    }
+  },
+  "routes": {
+    "105732437": {
+      "sum": {
+        "zh": "下段卡手配合撑开到第一站，上段裂缝越变越宽，最宽处可移到右壁。",
+        "en": "Jam and stem below the anchor, then follow a widening crack until the right face offers an escape from the widest section."
+      },
+      "gear": {
+        "zh": "常规一套，加 3、4、5 号机械塞各一（原文含旧款 3.5、4.5 半号）。第一站双挂片，顶站按自建准备。",
+        "en": "Standard rack plus one each of #3, #3.5, #4, #4.5 and #5 Camalots (including older half sizes). Two bolts at the first stance. Plan a gear belay on top."
+      },
+      "descent": {
+        "zh": "只爬首段可从挂片站绳降。出顶后正文说右转向北走下，评论说向西，下撤方向未核实。",
+        "en": "Rap from the bolts after one pitch. For the full walk-off the description says right to the north while a report says west; confirm the exit."
+      }
+    },
+    "105732461": {
+      "gear": {
+        "zh": "从小岩塞到 4 号（约 10 厘米）机械塞，全程无固定保护。带替换扁带和降环。",
+        "en": "Small wires through 10 cm (4 in, #4) cams, with no fixed pro. Carry replacement slings and rings."
+      }
+    },
+    "105732509": {
+      "warn": {
+        "zh": "起步常排队，第二段岔口取左以免偏线。第五段隧道保护很少，评论仅提到后壁有两三处可用。环线冬季 17:00、感恩节和圣诞节 12:00 关门，长多段或关门后离场要提前办晚归许可。",
+        "en": "Expect queues, and favor the left chimney at the start of pitch two to stay on route. Gear is scarce in the pitch-five tunnel, with one report noting only two or three placements on the back wall. The loop closes at 17:00 in winter and 12:00 on Thanksgiving and Christmas; get a Late Exit Pass in advance for long multipitch climbs or exiting after closing."
+      }
+    },
+    "105732632": {
+      "gear": {
+        "zh": "几个中大号岩塞，一套机械塞到 4 号（约 10 厘米），顶站为挂片站。",
+        "en": "Several medium to large nuts and cams to 10 cm (4 in, #4). Bolted anchor."
+      }
+    },
+    "105732863": {
+      "gear": {
+        "zh": "一套岩塞，机械塞到 3 号（约 8 厘米）。第三站双挂片，顶站用巨石上的固定点。",
+        "en": "Set of nuts and cams to 8 cm (3 in, #3). Two bolts at pitch three and fixed gear in the summit block."
+      },
+      "warn": {
+        "zh": "R 级，首尾段保护间距大，第二段跟攀有摆荡风险。直接横切正文评 5.11+，评论评 5.11a。多处固定点状况受质疑，使用前仔细检查。",
+        "en": "Rated R, with runouts on the first and last pitches and swing potential for the second on pitch two. The direct traverse is graded 5.11+ in the description and 5.11a in reports. Several pieces of fixed gear are suspect; inspect them carefully."
+      }
+    },
+    "105732935": {
+      "descent": {
+        "zh": "出顶往右到 Sleeper 松树，用双绳或单根 70 米绳绳降。只爬首段可从第一站降环下撤，未注明绳长。",
+        "en": "From the summit go right to the Sleeper pine and rappel with two ropes or one 70 m rope. After pitch one alone you can rappel from the anchor rings, though rope length is unspecified."
+      },
+      "warn": {
+        "zh": "第二段虽缓但岩质软、保护稀，指南评 R，正文评 PG。整线标 5.7+，正文首段写 5.7。Sleeper 绳降对绳长说法不一，有人用 70 米绳只够到低台，保守做法带双绳。",
+        "en": "Pitch two has soft rock and sparse gear, rated R in guidebooks and PG in the description. The route is listed at 5.7+ while pitch one is described as 5.7. Reports differ on the Sleeper rappel length, with a 70 m rope reaching only a low ledge for some; bring two ropes to be safe."
+      }
+    },
+    "105811808": {
+      "gear": {
+        "zh": "轻装一套到 3 号（约 8 厘米），第一处保护要 2–3 号（约 5–6 厘米）机械塞，第三道屋檐用 0.5–0.75 号。",
+        "en": "Light rack to 8 cm (3 in, #3). Use a 5–6 cm (2–2.5 in, #2–#3) cam low down and #0.5–0.75 at the third roof."
+      }
+    },
+    "105821892": {
+      "gear": {
+        "zh": "至少 60 米绳，常规一套到 3 号（约 8 厘米）。第四段宽缝入口找小横缝，可用小机械塞或中号滑动岩塞。",
+        "en": "At least a 60 m rope and a standard rack to 8 cm (3 in, #3). Look for a small horizontal taking a small cam or medium slider nut at the wide start on pitch four."
+      },
+      "warn": {
+        "zh": "第四段保护有分歧，漏掉入口小横缝可能很久放不上塞。第三段起不宜原路撤退。环线冬季 17:00、感恩节和圣诞节 12:00 关门，长多段或关门后离场要提前办晚归许可。",
+        "en": "Reports differ on pitch-four protection, and missing the small horizontal can lead to a long runout. Retreating from pitch three or higher is not advisable. The loop closes at 17:00 in winter and 12:00 on Thanksgiving and Christmas; get a Late Exit Pass in advance for long multipitch climbs or exiting after closing."
+      }
+    },
+    "106133493": {
+      "descent": {
+        "zh": "正文写从左边小石块下的站用 70 米绳勉强降到底；也有评论说向右找 Tonto 下撤，未核实。",
+        "en": "The description says a 70 m rope barely reaches the ground from below a small block on the left; reports also mention heading right to the Tonto rappel, unverified."
+      },
+      "warn": {
+        "zh": "评论称原固定绳降站已不存在，且 70 米绳本就勉强够长，爬前先核实下撤方式。",
+        "en": "Reports say the described fixed anchor is gone and a 70 m rope barely reached anyway; verify the descent before committing."
+      }
+    },
+    "106196669": {
+      "gear": {
+        "zh": "机械塞带到 3 号（约 8 厘米），留 1–3 号建站。正文写两枚挂片、自建站，评论对挂片数说法不一并提到链站。",
+        "en": "Gear to 8 cm (3 in, #3), saving #1–3 for a belay. The description lists two bolts and a gear anchor, while reports differ on hangers and mention chains."
+      }
+    },
+    "106245133": {
+      "warn": {
+        "zh": "评论提到岩面有不少松石和可疑岩片，曾有脚点断落，使用岩面岩点前先试稳。向左走下的下撤路也被评难走。",
+        "en": "Reports warn of loose rock and suspect flakes on the face, including a broken foothold; test face holds before weighting them. The walk-off left is also described as difficult."
+      }
+    },
+    "106310071": {
+      "gear": {
+        "zh": "岩塞和机械塞带到 3 号（约 8 厘米），1、2 号各三个，0.5、0.75 号可双份。评论有人建议 2 号带四五个。",
+        "en": "Wires and cams through 8 cm (3 in, #3), with triples in #1–2 and optional doubles in #0.5 and 0.75. One report suggests four or five #2s."
+      },
+      "descent": {
+        "zh": "正文从单挂片加穿洞扁带站用双绳绳降。也有评论提到可用新站单根 70 米绳降，未核实。",
+        "en": "The description calls for a two-rope rappel from a bolt and slung thread. Reports also mention a single 70 m rappel from a new anchor, unverified."
+      },
+      "warn": {
+        "zh": "绳降站和绳长说法不一，核实新站前保守按双绳准备。",
+        "en": "Reports conflict on the rappel anchor and rope length; plan on two ropes until the new anchor is verified."
+      }
+    },
+    "106731023": {
+      "gear": {
+        "zh": "一套到 3 号（约 8 厘米），小到 00 号的微型机械塞有用，顶站自建。",
+        "en": "Single rack to 8 cm (3 in, #3), with micro cams down to 00 useful. Gear anchor."
+      },
+      "descent": {
+        "zh": "往左向南跨过烟囱，过岩洞下到松树旁带石堆的岩架，往北绕大石再往西回本线起点。下层可从 N'Plus Ultra 南侧走下，也可从 Sleeper 绳降。",
+        "en": "Step left across the chimney to the south, scramble past a hole to a cairned pine ledge, then circle north around a boulder and west back to the start. From the lower tier walk off south of N'Plus Ultra, or rappel from Sleeper."
+      },
+      "warn": {
+        "zh": "若选 Sleeper 绳降，资料对绳长说法不一，单根 70 米绳可能只够到低台，保守做法带双绳。",
+        "en": "Reports differ on the Sleeper rappel length: a single 70 m rope may reach only a low ledge, so bring two ropes if you plan to rappel there."
+      }
+    },
+    "108141213": {
+      "warn": {
+        "zh": "段长据评论估算，第三段有约 30 和 35 米两说；第二、五、六段评论评 5.4、5.6、5.7，下表按正文。第一站曾仅剩一挂，第四段建议跳过中间挂片站到隧道平台自建站以减绳阻。环线冬季 17:00、感恩节和圣诞节 12:00 关门，长多段或关门后离场要提前办晚归许可。",
+        "en": "Pitch lengths are reported estimates, with pitch three listed at 30 or 35 m (100 or 115 ft); one report grades pitches two, five and six 5.4, 5.6 and 5.7, while grades below follow the description. The first belay has been reported down to one bolt, and on pitch four reports recommend skipping a bolted belay to build a gear anchor on the tunnel ledge to reduce drag. The loop closes at 17:00 in winter and 12:00 on Thanksgiving and Christmas; get a Late Exit Pass in advance for long multipitch climbs or exiting after closing."
+      },
+      "descent": {
+        "zh": "本线未写下撤。按共用终点的 Tunnel Vision，向西南翻过岩脊，沿左侧三级沟下，可能需单绳短降，绳长未注明。",
+        "en": "Not listed on this route; from the shared Tunnel Vision finish, cross the rib southwest and descend the class 3 gully left, with a possible short single-rope rappel (length unspecified)."
+      }
+    },
+    "108955810": {
+      "gear": {
+        "zh": "双套到 4 号（约 10 厘米），起步加一枚 5 号（约 13 厘米）或 6 号（约 15 厘米）大塞，顶站自建。",
+        "en": "Doubles to 10 cm (4 in, #4), plus a 13 or 15 cm (5 or 6 in, #5 or #6) cam for the start. Gear anchor."
+      }
+    },
+    "108955848": {
+      "gear": {
+        "zh": "双套到 4 号（约 10 厘米），起步可加大塞，顶站自建。",
+        "en": "Doubles to 10 cm (4 in, #4), with an optional larger piece low down. Gear anchor."
+      }
+    },
+    "108955974": {
+      "gear": {
+        "zh": "一套到 4 号（约 10 厘米），自建顶站。",
+        "en": "Single rack to 10 cm (4 in, #4). Gear anchor."
+      }
+    },
+    "111304885": {
+      "warn": {
+        "zh": "R 级，没超大号保护时第二段烟囱会有很长一段无保护。第四段右绕有摆荡风险，末段外侧也没保护。第二段有人评 5.10b/c 或拆成两段，末段正文约 18 米、评论报约 43 米。",
+        "en": "Rated R, with a long runout in the pitch-two chimney without oversized gear. The right variation on pitch four has swing potential, and the outside of the last pitch takes no gear. Some grade pitch two 5.10b/c or split it, and the last pitch is listed at 18 m (60 ft) but reported as 43 m (140 ft)."
+      }
+    },
+    "113478032": {
+      "gear": {
+        "zh": "单套到约 8–9 厘米（3 号或 4 号），60 米绳。",
+        "en": "Single rack to 8–9 cm (3–3.5 in, #3 or #4) and a 60 m rope."
+      }
+    },
+    "115967301": {
+      "gear": {
+        "zh": "常规一套到 3–4 号（约 8–10 厘米），第一站可套矮橡树上方岩块。",
+        "en": "Standard rack to 8–10 cm (3–4 in, #3–#4). Sling the block above the scrub oak for the first belay."
+      }
+    },
+    "118881597": {
+      "pitches": [
+        {
+          "t": {
+            "zh": "到屋檐下再左移，过鼓包后在窄台脚边裂缝建站。过早左转岩石松碎且没有保护。",
+            "en": "Wait until the roof to move left, then belay in cracks at your feet above the bulge. Turning left too early puts you on loose, unprotected rock."
+          }
+        },
+        {}
+      ]
+    },
+    "119778003": {
+      "gear": {
+        "zh": "常规一套到 3 号（约 8 厘米），主要靠横缝，第一站自建。",
+        "en": "Standard rack to 8 cm (3 in, #3), mostly for horizontals. Build the first belay."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "从小内角转上岩面，在右邻保护站略高处的大平台建站。",
+            "en": "Leave the small corner for the face and belay on a broad ledge just above the neighboring stance on the right."
+          }
+        },
+        {}
+      ]
+    },
+    "119779801": {
+      "gear": {
+        "zh": "岩塞和机械塞到 3 号（约 8 厘米），起步要小塞。第一站自建，出顶后约 12 米有树。",
+        "en": "Nuts and cams to 8 cm (3 in, #3), with small gear for the start. Build the first belay; a tree sits 12 m (40 ft) back from the rim."
+      }
+    },
+    "122498529": {
+      "gear": {
+        "zh": "常规一套到 3 号（约 8 厘米），可加一枚 4 号（约 10 厘米），中号建议双份。第一站自建，第二站有挂片。",
+        "en": "Standard rack to 8 cm (3 in, #3), with an optional 10 cm (4 in, #4) cam and doubles in the middle sizes. Gear belay on pitch one; bolts on top."
+      },
+      "descent": {
+        "zh": "用两根 70 米绳可一次降到底。分两次单绳降更好抽绳，但原文未写中间绳降站位置和单绳所需长度。",
+        "en": "Two 70 m ropes reach the ground in one rappel. Two single-rope rappels pull much more easily, though the description does not specify the intermediate anchor or minimum single-rope length."
+      }
+    },
+    "122986269": {
+      "gear": {
+        "zh": "常规一套到 4 号（约 10 厘米），0.3–2 号（约 1.3–5 厘米）机械塞双份，可多带一枚 3 号（约 8 厘米）。两站都有挂片。",
+        "en": "Standard rack to 10 cm (4 in, #4), with doubles from 1.3 to 5 cm (0.5–2 in, #0.3–#2) and an optional extra 8 cm (3 in, #3) cam. Both belays are bolted."
+      }
+    },
+    "122999933": {
+      "gear": {
+        "zh": "机械塞双份到 2 号（约 5 厘米），可加一枚 3 号（约 8 厘米）。出缝正上方可自建站，也可往左约 3 米到穿绳站，带备用扁带或辅绳。",
+        "en": "Double cams to 5 cm (2 in, #2) with an optional 8 cm (3 in, #3) cam. Build a gear anchor directly above the crack or go 3 m (10 ft) left to a threaded anchor; bring spare webbing or cord."
+      },
+      "descent": {
+        "zh": "从左侧约 3 米处的穿绳站绳降，最低绳长未核实。",
+        "en": "Rappel from the threaded anchor 3 m (10 ft) to the left; minimum rope length is unconfirmed."
+      },
+      "warn": {
+        "zh": "有人用缩水的 70 米绳从穿绳站绳降才勉强落地，出发前核对实际绳长并检查绳端。穿绳站辅绳易日晒老化，带备用扁带或辅绳检查补强。",
+        "en": "A shrunken 70 m rope barely reached the ground from the threaded rappel anchor, so check your actual rope length and rope ends. The threaded cord suffers sun damage; inspect it and carry spare webbing or cord."
+      }
+    },
+    "123004807": {
+      "gear": {
+        "zh": "机械塞双份到 2 号（约 5 厘米）。第三站早期有人只见一枚挂片，后来有人报两枚，先检查。",
+        "en": "Double cams to 5 cm (2 in, #2). Early reports describe one bolt at the third belay and later reports two; inspect it before use."
+      }
+    },
+    "126214444": {
+      "gear": {
+        "zh": "机械塞和岩塞到 3 号（约 8 厘米），第一站大松树，第四站用裂缝。",
+        "en": "Cams and nuts to 8 cm (3 in, #3). Belay at a large pine on pitch one and in cracks on pitch four."
+      }
+    },
+    "126244705": {
+      "gear": {
+        "zh": "机械塞到 4 号（约 10 厘米）。末站在 Speakeasy Face 右上大屋檐下方约 6 米，有挂片。",
+        "en": "Cams to 10 cm (4 in, #4). The final bolts sit about 6 m (20 ft) below the big roof high on the right of Speakeasy Face."
+      }
+    },
+    "127222819": {
+      "gear": {
+        "zh": "常规一套到 3 号（约 8 厘米），可加一枚 5 号机械塞。",
+        "en": "Standard rack to 8 cm (3 in, #3), with an optional #5 cam."
+      }
+    },
+    "201411801": {
+      "gear": {
+        "zh": "常规一套到 3 号（约 8 厘米）。",
+        "en": "Standard rack to 8 cm (3 in, #3)."
+      }
+    },
+    "202457516": {
+      "gear": {
+        "zh": "常规一套到 4 号（约 10 厘米），未列各站配置。",
+        "en": "Standard rack to 10 cm (4 in, #4). Belay hardware unspecified."
+      }
+    },
+    "204077429": {
+      "gear": {
+        "zh": "单套到 4 号（约 10 厘米），并段要加塞；Cold Case 单独建议到 5 号。备树站替换材料。",
+        "en": "Single rack to 10 cm (4 in, #4), with more gear for linking; Cold Case separately suggests up to #5. Bring backup material for a tree anchor."
+      }
+    }
+  }
+}

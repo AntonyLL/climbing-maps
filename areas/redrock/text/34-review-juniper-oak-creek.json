@@ -1,0 +1,419 @@
+{
+  "crags": {
+    "solar-slab-lower-tier": {
+      "warn": {
+        "zh": "下雨时沟里会集中排水，绳降危险。也可从环线出口以南约 800 米的 159 号公路旁穿小门向西走，路更长，车停环线外不受关门时间限制。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "Rain funnels into the gully and can cut off the rappels. For a longer walk without the loop deadline, start on SR 159 about 800 m (0.5 mi) south of the exit and hike west through the pedestrian gate. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "rainbow-mountain-east-face": {
+      "warn": {
+        "zh": "地图末段只示方向，石堆指往不同方向，上层通道和固定绳状况均未核实。也可从环线出口以南约 800 米的 159 号公路旁穿小门向西走，路更长但不受关门时间限制。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "The final map segment shows direction only; cairns diverge and upper access and fixed-rope condition are uncertain. For a longer walk without the loop deadline, start on SR 159 about 800 m (0.5 mi) south of the exit and hike west through the pedestrian gate. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "league-of-notions-area": {
+      "warn": {
+        "zh": "地图末段只示方向，过溪点未核实。也可从环线出口以南约 800 米的 159 号公路旁穿小门向西走，路更长但不受关门时间限制。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "The final map segment shows direction only and the exact wash crossing is uncertain. For a longer walk without the loop deadline, start on SR 159 about 800 m (0.5 mi) south of the exit and hike west through the pedestrian gate. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "solar-slab-upper-tier": {
+      "warn": {
+        "zh": "步行时间只到下层；走 Painted Bowl 仍要绳降和横切暴露斜板，天黑难找路。也可从环线出口以南约 800 米的 159 号公路旁穿小门向西走，路更长但不受关门时间限制。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "The hike ends at the lower wall, and Painted Bowl still involves rappels and exposed slab traverses that are hard to follow in darkness. For a longer walk without the loop deadline, start on SR 159 about 800 m (0.5 mi) south of the exit and hike west through the pedestrian gate. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "eagle-wall": {
+      "warn": {
+        "zh": "地图末段只示方向，若台阶陡到要用绳先退回核对。也可从环线出口以南约 800 米的 159 号公路旁穿小门向西走，路更长但不受关门时间限制。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "The final map segment shows direction only; if the ramps feel technical, backtrack and recheck. For a longer walk without the loop deadline, start on SR 159 about 800 m (0.5 mi) south of the exit and hike west through the pedestrian gate. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "rose-tower": {
+      "way": {
+        "zh": "从 Pine Creek 停车场向西走，在旧屋地基附近左转向南，过溪后沿长折返上坡。沿 Knoll Trail 朝 Juniper Canyon 走，认准 Magic Mountain 破碎岩群以南第一座塔。走过塔下再向右折西上坡，进塔南侧的窄沟。贴右墙翻过乱石，右上方是 Olive Oil 所在的东南壁。",
+        "en": "Walk west from Pine Creek parking, turn left (south) at the old house foundations, cross the creek and follow the long switchback uphill. Follow Knoll Trail toward Juniper Canyon and identify the first tower south of the broken cliffs of Magic Mountain. Pass below it before turning right uphill to the west into the narrow ravine south of the tower. Scramble over blocks along the right wall; up and right is the southeast face holding Olive Oil."
+      },
+      "warn": {
+        "zh": "地图末段只示方向，40 分钟是熟路到 Olive Oil 的时间。北沟下撤不回起点，须随身带齐东西。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "The final map segment shows direction only, and 40 minutes assumes you know the Olive Oil approach. Carry everything over since the north gully bypasses the start. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "luxor-wall": {
+      "warn": {
+        "zh": "地图步行距离容易低估，最后横移有坠落风险。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "The map understates the approach, and a fall on the final traverse would be serious. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "jungle-wall": {
+      "way": {
+        "zh": "从 Pine Creek 停车场向西走，在旧屋地基附近左转向南，过溪后沿长折返上坡。沿 Knoll Trail 过 Rose Tower 下方后向西进塔南侧窄沟，贴右墙翻石到 Olive Oil。过起点石凳进灌木凹槽，遇挡路巨石设法回到沟右侧。沿右壁上到沟的上三分之一，在悬挑巨石下横切向左，找深色整片岩壁。",
+        "en": "Walk west from Pine Creek parking, turn left (south) at the old house foundations, cross the creek and follow the long switchback uphill. Follow Knoll Trail past Rose Tower, then head west into the ravine south of the tower. Scramble up the right side to Olive Oil and pass the stone bench into a brushy alcove. Regain the right side at a blocking boulder and follow it into the upper third of the gully. Cross left under an overhanging boulder to the dark wall."
+      },
+      "warn": {
+        "zh": "地图末段只示方向。有人用时超过 90 分钟，灌木间要多次找路。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "The final map segment shows direction only. Some parties took over 90 minutes navigating the brush. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "jackrabbit-buttress": {
+      "way": {
+        "zh": "从 Pine Creek 停车场向西走，在旧屋地基附近左转向南，过溪后沿长折返上坡。沿 Knoll Trail 到 Juniper Canyon 口，别向右进 Olive Oil 的沟，也别向左过沟去 Cloud Tower。直向谷口北侧、正对 Crimson Chrysalis 的大岩堡走。面向墙，左边是 Myster Z 一带，中间灌木沟右边是 Geronimo。",
+        "en": "Walk west from Pine Creek parking, turn left (south) at the old house foundations, cross the creek and follow the long switchback uphill. Take Knoll Trail to Juniper Canyon, staying between the Olive Oil ravine on the right and the Cloud Tower crossing on the left. Aim for the north buttress opposite Crimson Chrysalis. Facing in, look for Myster Z to the left and Geronimo right of the brushy gully."
+      },
+      "warn": {
+        "zh": "不同线路相隔较远，北侧 Aquarium Wall 另列。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "Starts are widely separated, and Aquarium Wall on the north side is a separate area. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "cloud-tower": {
+      "way": {
+        "zh": "从 Pine Creek 停车场向西走，在旧屋地基附近左转向南，过溪后沿长折返上坡。沿 Knoll Trail 到 Juniper Canyon 溪床附近，主路往左下时找向右上坡的支路。过溪床向南陡上，最后约 1.2 公里以大白石为目标，循石堆穿过白石间隙。向右找 Crimson Chrysalis 的长裂缝，左边三角壁是 Ginger Buttress。",
+        "en": "Walk west from Pine Creek parking, turn left (south) at the old house foundations, cross the creek and follow the long switchback uphill. Follow Knoll Trail to the Juniper Canyon wash and take the uphill right fork where the trail dips left. Cross the wash and climb steeply south, aiming for the white boulder over the last 1.2 km (0.75 mi). Follow cairns through the gap to the long crack of Crimson Chrysalis on the right, with triangular Ginger Buttress to the left."
+      },
+      "warn": {
+        "zh": "溪床两侧都有岔路，别照地图距离估算陡坡用时。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "Branches leave on both banks, and the map distance disguises the steep finish. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    }
+  },
+  "routes": {
+    "105732227": {
+      "descent": {
+        "zh": "线路页写 5 次绳降加下攀，未列逐降米数。评论记录可用 70 米单绳从 Terrace 靠 Johnny Vegas 巨石的大环站入沟 5 降落地：一降至左下胶栓站，二降至宽台后下攀找沟内站，三降短降至树旁第一段顶站，四降直降至稍偏左站，五降落地，均未核实。",
+        "en": "The route page describes five rappels plus downclimbing without individual lengths. An unconfirmed comment uses a single 70 m for five drops from the large ring by the Johnny Vegas boulder on the Terrace: down left to glue-ins, to a broad ledge and downclimb to the gully anchor, a short drop to the first belay by the tree, straight down to a station slightly left, and to the ground."
+      },
+      "warn": {
+        "zh": "线路标 5.4、正文最难 5.3 且分段灵活；上攀时记清站位，部分站贴近才看得见，且有过挂片松动报告。下雨时沟内会汇水，绳降危险。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "Listed as 5.4 (described to 5.3) with flexible belays; note anchors on the way up since some are hidden until close and loose bolts have been reported. Rain funnels into the gully and endangers rappels. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "105732251": {
+      "descent": {
+        "zh": "双绳可从第三站原线绳降（绳长和降次未载）；单绳须上 Terrace 走 Solar Slab Gully 下撤。评论称可用 70 米单绳从 Terrace 靠 Johnny Vegas 巨石的大环站入沟 5 降落地（经左下胶栓站、宽台下攀至沟内站、树旁首段顶站和偏左站），逐降米数未核实。",
+        "en": "Rappel from belay three with two ropes (lengths and count unspecified), or climb to the Terrace on a single rope to descend Solar Slab Gully. An unconfirmed comment uses a single 70 m for five drops from the large ring by the Johnny Vegas boulder on the Terrace (via glue-ins down left, a ledge downclimb to the gully anchor, the tree belay and a station slightly left)."
+      },
+      "warn": {
+        "zh": "前几段岩点易碎，第三段过棱别爬过绳降站，右内角挂片属 5.9 变线。线路标 5.7、正文前三段各写 5.6；另据 Solar Slab 页面提示，原线降易卡绳。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "Watch for brittle holds on the lower pitches; on pitch three avoid overshooting the anchor around the arête, and note the bolt in the right-facing corner marks a 5.9 variation. Listed as 5.7 though described at 5.6, and Solar Slab’s page warns that rappelling Johnny Vegas is prone to rope snags. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "105732257": {
+      "gear": {
+        "zh": "0.3–3 号机械塞各两枚，至少 8 把长扁带快挂，岩塞可选。前六段有固定站，备自建站器材和头灯。下层另核器材。",
+        "en": "Double cams #0.3–3, at least eight alpine draws and optional nuts. Fixed anchors reach pitch six; bring gear for upper belays and a headlamp. Check the lower route separately."
+      },
+      "descent": {
+        "zh": "登顶后从第九段右侧三级石板下攀，横回黑内角下，再下攀第八段与第七段上部到站；也可从第六段折返。线路页用 70 米单绳 7–9 降回 Terrace（高站首降与第五降接近绳限，两端打结）：一降从第六段柱顶或高站至第六段起点；二降至第五段中部偏右站；三降至第五段起点大台；四降至第三段右侧站；五降至第二段胶栓上方的 Arch Enemy 悬空站；六降右下至第一段顶；随后经首段右下胶栓站两降（或直降后下攀石板）到 Terrace。到 Terrace 后走 Solar Slab Gully 5 降落地（勿降 Johnny Vegas，逐降米数未核实）。也可从第一处大岩肩向西，按区域页用 70 米单绳两短一长降入 Painted Bowl 后横切出溪床，未核实。另有从第七段站首降 35 米、第四降 30 米的不同分段记录（勿混用）和背面步行下撤，均未核实。",
+        "en": "From the summit, downclimb third-class slabs right of pitch nine, traverse back below the black corner, and reverse eight and upper seven to the anchor, or bail from six. The route page uses a single 70 m for 7–9 rappels to the Terrace (tight on rap one from the higher anchor and rap five; knot both ends): rap 1 from the pitch-six pillar or higher gully anchor to the base of six; rap 2 to the anchor right of mid-five; rap 3 to the big ledge below five; rap 4 to the station right of three; rap 5 to the hanging Arch Enemy anchor above mid-two’s glue-ins; rap 6 down right to the top of one; then two drops via the low right glue-ins on one (or one drop plus downclimbing) to the Terrace. From the Terrace, make 5 rappels down Solar Slab Gully (avoid Johnny Vegas; individual lengths unconfirmed). Alternatively, go west from the first broad shoulder and follow the area guide’s two short and one long 70 m rappels into Painted Bowl before traversing out to the wash (unconfirmed). Separate accounts also list a different pitch-seven sequence starting with 35 m (115 ft) down right and 30 m (98 ft) on rap four (do not mix), plus a difficult back walk-off (both unconfirmed)."
+      },
+      "warn": {
+        "zh": "区域页写原线绳降需双绳，线路页写 70 米单绳即可；保守做法是带双绳，若用 70 米单绳须确认足长、两端打结并逐站核对。别跳过偏离攀爬线的站，把绳挂身上边降边放以防卡绳，热门日队多会堵。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "The area guide calls for two ropes on the route rappels while the route page uses a single 70 m; conservatively bring two ropes, or verify a full 70 m with knotted ends at every station. Do not skip off-route stations, saddlebag the rope to avoid snags, and expect queues on busy days. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "105732260": {
+      "warn": {
+        "zh": "第五段有人因断点长坠。第七段曲折、难放保护且容易产生绳阻。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "Broken holds have caused long falls on five. The zigzag seventh pitch is hard to protect and prone to rope drag. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "105732278": {
+      "warn": {
+        "zh": "有人报告单绳 60 米倒数第二降够不到站。登顶末两段有沙，挂片状况说法不一。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "A single 60 m reportedly falls short on the penultimate rappel. Upper pitches are sandy with conflicting bolt reports. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "105732281": {
+      "sum": {
+        "zh": "下半沿长内角卡手、钻烟囱，上半爬红色陡面。第三、五段最费力，第四站有平台，其余多悬空。",
+        "en": "Follow a long corner and chimney onto a steep red face, with cruxes on pitches three and five. Most belays are hanging apart from the ledge on four."
+      },
+      "gear": {
+        "zh": "机械塞单套至 3 号（约 7.6 厘米，首段用得上 3 号），小号可带双。带 12–15 把快挂，连段多带。全程挂片站，另有独立绳降站。",
+        "en": "Single rack to #3 (7.6 cm / 3 in, needed on pitch one) with optional doubles in small sizes. Bring 12–15 draws, more if linking pitches. Bolted belays and separate rappel stations."
+      },
+      "descent": {
+        "zh": "足长 70 米单绳降 8–9 次，多数约 30–34 米。从顶站往攀爬者左下越过第八站 6–9 米到大台内角站，后续站多在线左 5–8 米。第五降偏右 20–25 米到横排带环双挂片，再直降约 35 米回有链双挂片站，勿用孤立钛胶栓。底部白三角台可作末降，或往左走高地面省去一降。",
+        "en": "Use a full 70 m single rope for 8–9 rappels, mostly 30–34 m (98–112 ft). From the top anchor, go down climber’s left 6–9 m (20–30 ft) past belay eight to a corner on a large ledge; subsequent stations lie 5–8 m (15–25 ft) left of the climb. Rappel five goes slightly right 20–25 m (65–82 ft) to horizontal bolts with rings, then drop straight 35 m (115 ft) back to chained bolts; skip lone titanium glue-ins. Make a final drop from the white triangular ledge, or bypass left to higher ground."
+      },
+      "warn": {
+        "zh": "常排长队且难超越，务必早出发并带头灯。几段绳降接近 70 米绳限且抽绳易卡，须确认绳未截短、两端打结并防卡绳。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "Expect long queues with little room to pass, so start early and carry headlamps. Several rappels barely reach on a full 70 m and ropes snag often; verify actual rope length and knot both ends. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "105732368": {
+      "warn": {
+        "zh": "约五段后可偏左，也可右横进朝左大内角，是否原线有争议。末段左上原线 5.5 X，失足可能致命，直上有挂片的约 5.7。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "After about five pitches angle left or traverse right to the disputed left-facing corner variation. The original left finish is 5.5 X with fatal fall exposure, while bolts go straight up at about 5.7. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "105732377": {
+      "warn": {
+        "zh": "第一台桌面大的石块会动，第三站有弹性岩片，别用来建站。岩角和烟囱极易卡绳（有队伍被迫割绳），建议带双绳备用。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "Avoid the rocking table-sized block at the first terrace and flexing flake at the third belay. Horns and chimneys frequently trap ropes (parties have had to cut ropes), so carrying a second rope is wise. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "105732386": {
+      "warn": {
+        "zh": "清单列七段，正文合并开头按六段写且前两段均超 60 米（延长线另计）。旧器材栏建议双绳，更新说明称可用 70 米单绳；保守做法是带双绳或确认足长 70 米绳。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "Listed as seven pitches but described in six with both opening leads over 60 m (extensions excluded). Older gear notes call for two ropes while the updated descent uses a single 70 m; conservatively bring two ropes or verify a full 70 m. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "105732395": {
+      "gear": {
+        "zh": "常规至 3 号、长扁带、单绳。第三段约 13–15 厘米宽缝建议带 5 号（或 3 号 Big Bro），4 号能否用上说法不一。站型未注明。",
+        "en": "Rack to #3, long slings and one rope. Pitch three’s 13–15 cm (5–6 in) crack calls for a #5 (or #3 Big Bro), with conflicting reports on whether a #4 fits. Belay type unspecified."
+      },
+      "warn": {
+        "zh": "第二段檐上有保护空档，第三段没合适大塞至少约 6 米没保护。后两段只有合并描述。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "Expect a gap above the roof on two and at least 6 m (20 ft) without gear on three if large pieces don’t fit. The last two pitches are described together. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "105732413": {
+      "descent": {
+        "zh": "从 Terrace 走 Solar Slab Gully 绳降，或继续接 Solar Slab。线路页未列具体降法；评论称可用 70 米单绳从 Terrace 靠 Johnny Vegas 巨石的大环站入沟 5 降落地（经左下胶栓站、宽台下攀至沟内站、树旁首段顶站和偏左站），逐降米数未核实。",
+        "en": "Rappel Solar Slab Gully from the Terrace or continue onto Solar Slab. The route page omits rappel specifics; an unconfirmed comment uses a single 70 m for five drops from the large ring by the Johnny Vegas boulder (via glue-ins down left, a ledge downclimb to the gully anchor, the tree belay and a station slightly left)."
+      },
+      "warn": {
+        "zh": "第三段挂片上方约 9–12 米横移无保护，注意跟攀摆荡。正文说这段用足 60 米，分段长度之和与标注总长不符。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "Expect 9–12 m (30–40 ft) without gear above the third-pitch bolt and swing potential for the second. Pitch three reportedly uses a full 60 m, and pitch lengths do not match the listed total. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "105732431": {
+      "gear": {
+        "zh": "15 把快挂，少量岩塞和至 2 号（约 5 厘米）的机械塞，挂片站。连二、三段共 16 挂，需多带快挂。",
+        "en": "15 draws, a few nuts and cams to #2 (5 cm / 2 in), with bolted belays. Bring extra draws for the 16 bolts on a two–three link."
+      },
+      "descent": {
+        "zh": "原线绳降就在第六站停。登顶后评论称可从小峰经平台分两降、或从缺口一降入碗形谷（未核实）；到上缘即收绳，别下谷底。沿石堆穿矮橡树到崖边双环站，循 All You Can Eat 用 60 米单绳再降 5–6 次，留意下方队伍。",
+        "en": "Stop at six to rappel the route. From the top, unconfirmed reports describe two drops via a ledge from the small summit or one from the notch into the bowl; coil at the upper rim and stay high. Follow cairns through scrub oak to rings at the edge and rappel All You Can Eat in 5–6 drops on a single 60 m, watching for parties below."
+      }
+    },
+    "105732494": {
+      "gear": {
+        "zh": "岩塞，0.3 或 0.4 到 3 号各两枚，可加一枚 4 号。按自建站准备，带小塞。70 米绳便于末段登顶，60 米可能须右上挪站。",
+        "en": "Nuts and doubles from #0.3 or #0.4 through #3, optional #4. Plan on gear anchors with small pieces. A 70 m reaches the top on the last pitch, whereas a 60 m may require moving the belay up right."
+      },
+      "warn": {
+        "zh": "正文按五段写，二、三段合计约 61 米，没给中间站，评论分段不同。第四段错过右横直上会进入 5.10 或更难地形，别跟着裂缝一直上。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "Described in five pitches with two and three combined for about 61 m (200 ft) and no intermediate stance specified, though comments split them differently. Missing the right traverse on four can lead onto 5.10 or harder terrain. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "105732791": {
+      "gear": {
+        "zh": "常规器材至 3 号（约 7.6 厘米），可加 4 号（约 10 厘米）。第二站有人只见一挂加固定岩塞。",
+        "en": "Standard rack to #3 (7.6 cm / 3 in), optional #4 (10 cm / 4 in). One party saw only one bolt and a fixed nut at belay two."
+      }
+    },
+    "105733172": {
+      "gear": {
+        "zh": "常规器材覆盖至 3 号（约 7.6 厘米），多带岩塞建站。",
+        "en": "Standard rack to #3 (7.6 cm / 3 in), extra nuts for belays."
+      }
+    },
+    "105795247": {
+      "sum": {
+        "zh": "红色宽壁上的长缝，第二段从檐最右端向左横回主缝，顶部几个檐反而好过。",
+        "en": "A long crack splits a broad red face, with a leftward traverse from the right lip of the roof on pitch two. The upper roofs are easier than they look."
+      },
+      "warn": {
+        "zh": "第二段高挂片偏离较易横移线。清单六段，后四段未分述。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "The high bolt on two is off the easier traverse. Six pitches are listed without individual notes for the last four. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "105809181": {
+      "warn": {
+        "zh": "首段正文五挂，Sweet Thin 记六挂；第二段正文 5.9，清单总级 5.9−。评论称若原线绳降撤退需双绳，未核实。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "Pitch one has five bolts here versus six in Sweet Thin’s account, and pitch two is described as 5.9 despite the 5.9− listing. An unconfirmed comment notes two ropes are needed to rappel the route. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "指缝约 8–9 米后换右缝，上沙板到朝左大角底，别进大角，跨右找岩面挂片。",
+            "en": "After 8–9 m (25–30 ft) of fingers switch to the right crack. Cross sandy slab to a left-facing corner, skip the corner and step right to a face bolt."
+          }
+        },
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "105832541": {
+      "sum": {
+        "zh": "远看像指缝，实际宽到约 10 厘米（4 号宽），绕灌木后直上黑色塔尖。",
+        "en": "What looks like fingers widens to about 10 cm (4 in, #4 size). Pass a bush and climb straight to the black apex."
+      },
+      "gear": {
+        "zh": "岩塞和机械塞至 3 号（约 7.6 厘米），可加三角塞。正文器材栏未列 4 号，但裂缝宽达约 10 厘米，可酌情增带。",
+        "en": "Nuts and cams to #3 (7.6 cm / 3 in) with optional tricams. The listed rack stops at #3 even though the crack widens to 10 cm (4 in), so consider adding a #4."
+      }
+    },
+    "105920684": {
+      "warn": {
+        "zh": "第五站旧记录为细挂片加绳套和岩塞，更新只确认有降环，务必现场检查。再往上岩松难保护。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "Older notes cite small bolts with cord and nuts at belay five while the update confirms only rings, so inspect the station carefully. Rock above is loose and hard to protect. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "105920932": {
+      "descent": {
+        "zh": "正文列用 70 米单绳沿 Time’s Up 原线降，但未写次数。另有经 The Nightcrawler 下撤的说法（器材栏要求双 60 米、邻线更新称单 70 米），转接点未核实。",
+        "en": "The description lists rappelling Time’s Up on a single 70 m without a drop count. Descending via The Nightcrawler is also noted (two 60 m ropes in gear notes vs a single 70 m on that route’s page), with the transfer unconfirmed."
+      },
+      "warn": {
+        "zh": "按站分六段（旧指南少列下部一段），第四站狭窄，保护挂片有老旧报告且第五段岩碎。原线降次未载且转接邻线绳长说法不一，保守做法是带双绳。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "Six pitches by stations (an older guide omits a lower pitch), with a cramped fourth belay, old lead bolt reports and rotten rock on five. Drop count is missing and rope advice via the neighbor conflicts, so conservatively bring two ropes. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "106021911": {
+      "gear": {
+        "zh": "正文建议带足至 4 号（约 10 厘米），可加 5 号（约 13 厘米）。评论建议蓝 Alien 至 5 号（0.75–3 号带双）和岩塞，全程自建站。",
+        "en": "Rack to #4 (10 cm / 4 in) with optional #5 (13 cm / 5 in). Reports suggest blue Alien to #5 (doubles #0.75–3) and nuts; build all belays."
+      },
+      "warn": {
+        "zh": "清单八段、评论约六段，正文止于红色 Mushroom 台，评论继续登顶。首段沟槽保护差。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "Listed as eight pitches and reported in roughly six, with the description stopping at the red Mushroom ledge while reports top out. Gear is poor in the first groove. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "106022190": {
+      "gear": {
+        "zh": "双套至 4 号（约 10 厘米），可加 5 号（约 13 厘米），独立段站型不明。",
+        "en": "Doubles to #4 (10 cm / 4 in), optional #5 (13 cm / 5 in). Independent belays undocumented."
+      },
+      "warn": {
+        "zh": "R 级，评论称难点上方有一段 5.9 保护间距大，具体段落未核实。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "Rated R; a report notes runout 5.9 above the crux, exact pitch unconfirmed. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "106134494": {
+      "warn": {
+        "zh": "站带曾严重老化，现场须核查。下撤绳长说法不一（本线要求双绳、共用站的 Tan Clam 评论称 80 米单绳），保守做法是带双绳。",
+        "en": "Severely weathered anchor webbing has been reported, so inspect the station. Rope advice conflicts (two ropes here vs a single 80 m comment on Tan Clam); conservatively bring two ropes."
+      }
+    },
+    "106194021": {
+      "gear": {
+        "zh": "全套塞子至 6 号（约 15 厘米），上部外张处可用偏心机械塞。站型未写。",
+        "en": "Full rack to #6 (15 cm / 6 in), offset cam for the upper flare. Belay type unspecified."
+      }
+    },
+    "106413414": {
+      "gear": {
+        "zh": "小号至 0.5 号各两枚，再单套到 4 号（约 10 厘米），带几根长扁带，可选 6 号（约 15 厘米）。站为双挂片或岩钉加挂片。",
+        "en": "Doubles through #0.5, singles to #4 (10 cm / 4 in), runners and an optional #6 (15 cm / 6 in). Belays are two bolts or a pin and bolt."
+      }
+    },
+    "106961976": {
+      "gear": {
+        "zh": "固定站，挂片多，带足快挂和长扁带。器材建议差异大：指南列至 6 号、中大号加倍，作者带至 5 号，认为第六段尤其值得多带一枚 3 号。",
+        "en": "Fixed belays and plenty of bolts; bring extra draws and long slings. Rack advice varies: the guide lists up to #6 with doubles in medium and large sizes, while the author carried to #5 and favors a second #3 for pitch six."
+      },
+      "warn": {
+        "zh": "第五段薄片会晃，主要靠挂片保护；共用首段挂片数有五、六之差，连三四段绳阻大。冬季进山石板可能结冰。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "The flake on pitch five flexes so rely on bolts; bolt counts on the shared start differ (five vs six) and linking three and four creates heavy drag. Approach slabs can ice up in winter. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "107435458": {
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "过三挂右移入缝休息，宽处可放 5 或 6 号，最后走右内角或直上。",
+            "en": "Pass three bolts and step right to a rest in the crack, where a #5 or #6 protects the wide exit. Finish in the right corner or straight up."
+          }
+        }
+      ]
+    },
+    "108054319": {
+      "gear": {
+        "zh": "一套机械塞至 4 号（约 10 厘米），0.3–2 号（1.3–5 厘米）双份，首段可加 5 号。全程自建站。",
+        "en": "Rack to #4 (10 cm / 4 in), doubles #0.3–2 (1.3–5 cm / 0.5–2 in), optional #5 for pitch one. Gear belays."
+      }
+    },
+    "108464592": {
+      "gear": {
+        "zh": "单套到 1 号（约 4 厘米），独立段四挂，终点大台挂片站。",
+        "en": "Singles to #1 (4 cm / 1.5 in), four bolts on the independent section and a bolted ledge anchor."
+      },
+      "descent": {
+        "zh": "正文说 80 米单绳可降回 Party Ledge，但末段标长约 46 米且未说明直降距离，务必核实绳尾。评论称往下从第二站略向右降，末尾需下攀，未核实。",
+        "en": "The description gives a single 80 m back to Party Ledge but lists a 46 m (150 ft) pitch without a vertical drop, so check rope ends carefully. An unconfirmed report describes rappelling slightly right from belay two below and downclimbing at the bottom."
+      }
+    },
+    "109952099": {
+      "pitches": [
+        {},
+        {},
+        {},
+        {},
+        {
+          "t": {
+            "zh": "第五至七段约各 60 米。宽过 4 号的内角渐窄，沿左斜坡向右换角，末尾左接 Rose Hips，出三级、四级石板。",
+            "en": "Pitches five through seven run about 60 m (197 ft) each. The corner narrows from wider than #4; follow a left ramp, change corners right and join Rose Hips left to third- and fourth-class slabs."
+          }
+        }
+      ]
+    },
+    "113240561": {
+      "gear": {
+        "zh": "按缝宽带两套覆盖 1.9–12.7 厘米（约 0.5–5 号）的保护，另带一枚覆盖约 18 厘米（6 号）的大号机械塞。",
+        "en": "Double coverage for 1.9–12.7 cm (0.75–5 in, about #0.5–5) cracks and one piece for about 18 cm (7 in, #6)."
+      }
+    },
+    "117996443": {
+      "status": "unverified"
+    },
+    "120072050": {
+      "descent": {
+        "zh": "共用 The Black Pearl 站，按邻线说明需双绳绳降（绳长未载）。评论称 80 米单绳可降，落点未核实。",
+        "en": "Shares The Black Pearl anchor, where the neighboring route calls for two ropes (lengths unspecified). A comment suggests a single 80 m, landing unconfirmed."
+      },
+      "warn": {
+        "zh": "表层容易剥落，保护员避开落石。下撤绳长说法不一（本线评论称 80 米单绳、邻线要求双绳），保守做法是带双绳。",
+        "en": "Surface flakes peel off, so shelter the belayer. Rope advice conflicts (single 80 m comment here vs two ropes on The Black Pearl); conservatively bring two ropes."
+      }
+    },
+    "120220768": {
+      "warn": {
+        "zh": "有人报告整根岩柱受力时晃动，首两段也有空鼓、碎岩报告，具体位置未核实。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "A leader reported an entire pillar shifting under load, and others found hollow, crumbling rock on the first two pitches (exact locations unconfirmed). The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "121535061": {
+      "warn": {
+        "zh": "标 C2，正文第三段 C2+，作者对评级不确定。别当作普通 5.8 多段。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "Listed C2 but described as C2+ on three, with grading uncertainty. Serious aid climbing beyond the 5.8 free grade. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "125563335": {
+      "gear": {
+        "zh": "黑 Alien 到红 Camalot（1 号），蓝至红 Alien 带双，宜用窄头。铜和铝偏心岩塞各一套，铜 5、6 号可加倍。",
+        "en": "Black Alien to red Camalot (#1), doubles blue to red Alien (narrow heads help). Full brass and aluminum offsets, optional duplicate #5 and #6 brass."
+      }
+    },
+    "127339118": {
+      "gear": {
+        "zh": "10 或 11 挂，下部可加紫色 Camalot（0.5 号）。延长段需铜、铝偏心岩塞和微小机械塞。",
+        "en": "Ten or eleven bolts, optional purple Camalot (#0.5) down low. Add brass and aluminum offsets and tiny to small cams for the extension."
+      },
+      "descent": {
+        "zh": "约 38 米处有下降站，核对回到大台的绳长。再上约 5 米的站要分两次放下或下攀。大台以下未说明。",
+        "en": "Lower from 38 m (125 ft), checking rope reach to the ledge. The anchor 5 m (16 ft) higher requires two lowers or downclimbing. Descent below the ledge unspecified."
+      }
+    },
+    "127339238": {
+      "gear": {
+        "zh": "建站用 0.5–3 号，线上蓝 Alien 至黄 Camalot（2 号）一套，14–15 把快挂，岩面十挂。",
+        "en": "Use #0.5–3 for the belay. Singles blue Alien to yellow Camalot (#2) and 14–15 draws for the pitch, including ten bolts."
+      }
+    },
+    "201181427": {
+      "descent": {
+        "zh": "下攀短烟囱，到面向岩壁右侧松树。两根 60 米绳分两降，经大树平台回地面。第二降单绳能否到未核实。",
+        "en": "Downclimb a short chimney to a pine on climber’s right. Two rappels with two 60 m ropes via a large tree on a ledge. Single-rope reach on the second is unconfirmed."
+      }
+    }
+  }
+}

@@ -1,0 +1,1671 @@
+{
+  "crags": {
+    "tiger-stripe-wall": {
+      "warn": {
+        "zh": "有几条线偏长，50 米绳在其中至少两条上很可能放不到地。单绳绳降或放人之前，先算清绳长。",
+        "en": "Several routes are long, and a 50 m rope probably will not lower you to the ground on at least two of them. Work out your rope length before lowering or rappelling on a single rope."
+      }
+    },
+    "chuck-wall": {
+      "warn": {
+        "zh": "右端几条线的起步岩台下面，是一小段又软又碎的岩石，手脚并用时要小心；也可以从右侧沿岩台走上去绕开。",
+        "en": "The ledge below the right-hand routes is reached by a short scramble on soft, chossy rock. Take care, or avoid it by walking up the ledge from the right."
+      }
+    },
+    "fixx-cliff": {
+      "warn": {
+        "zh": "这面墙的塞子普遍难放，挂片只是偶尔有，多数线路顶上要自己建站。下来从崖顶往北手脚并用，路不难，很快回到墙脚。",
+        "en": "Gear placements are tricky here, bolts are occasional, and most routes need a gear anchor on top. To get down, scramble north off the top, which is easy and quick."
+      }
+    }
+  },
+  "sectors": {},
+  "routes": {
+    "105811838": {
+      "sum": {
+        "zh": "先爬到一处斜台，再往右上走，斜面点越来越小。最难的几步从挂片左侧上去，之后稍往右，难度就降到 5.8 左右。",
+        "en": "Moderate climbing gains a sloping ledge, then shrinking slopers lead up right. The crux passes left of a bolt, drifts slightly right and eases to about 5.8."
+      },
+      "loc": {
+        "zh": "岩壁最左端，离大拱还有一段距离，挂片线在一道裂缝左边几米处。",
+        "en": "Far left end of the wall, well short of the arch. The bolts run up the face a few meters to the left of a crack."
+      },
+      "gear": {
+        "zh": "4 个挂片到保护站，2019 年春天补打之后才全程有挂片。",
+        "en": "Four bolts to an anchor. It has been fully bolted since spring 2019."
+      },
+      "warn": {
+        "zh": "上半段岩质一般，自己加塞子也放不牢。难度标 5.10b，也有人觉得只到 5.10-。",
+        "en": "The upper rock is so-so and any extra gear there is poor. Listed at 5.10b, though it has also been called 5.10-."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105811838/human-cannonball"
+      ],
+      "status": "unverified"
+    },
+    "105813511": {
+      "sum": {
+        "zh": "裂缝中间有一截又斜又敞，正是难点，塞子也不好放。过了它就轻松上到小平台，最后还有个约 5.9- 的鼓包。",
+        "en": "The crux is a sloping, flared bit of crack where gear is fiddly. Easier climbing then reaches a ledge, with a bulge of about 5.9- to finish."
+      },
+      "loc": {
+        "zh": "左起第一道裂缝，在大拱屋檐左边约 15 米；Human Cannonball 的挂片在它左边约 2 米。",
+        "en": "The first crack from the left, about 15 m (50 ft) left of the big arched roof. The bolts of Human Cannonball are 2 m (7 ft) farther left."
+      },
+      "gear": {
+        "zh": "轻量常规一套，加几枚小铜塞（约 BD 2 号岩塞大小），难点靠 1 号 HB。顶站用 2.5–4 厘米的塞子，在崖顶往后几米的石头背后自建。",
+        "en": "Light standard rack plus a few flat brass nuts, roughly BD #2 Stopper size. A #1 HB is the piece nearest the crux. Build the belay from 2.5–4 cm (1–1.5 in) gear, down behind a rock set back several meters from the edge."
+      },
+      "warn": {
+        "zh": "PG13。从起步到难点，保护都又小又难放，领攀有一定危险，别大意。",
+        "en": "PG13. From the start through the crux, protection is small and awkward to place, so the lead carries some danger."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105813511/high-wire"
+      ],
+      "status": "unverified"
+    },
+    "107304681": {
+      "sum": {
+        "zh": "只有 9 米的短线，正对着墙根那棵小树往上爬，难点在哪没有记录。",
+        "en": "A short 9 m (30 ft) face climb that starts right at a small tree against the base. No crux details are recorded."
+      },
+      "loc": {
+        "zh": "左起第三条，在水痕左边约 3 米。",
+        "en": "Third from the left, about 3 m (10 ft) left of the water streak."
+      },
+      "gear": {
+        "zh": "4 个挂片到保护站，挂片和站都是 2019 年春天补上的。",
+        "en": "Four bolts to an anchor, retrobolted in spring 2019."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107304681/careful-of-clowns"
+      ],
+      "status": "unverified"
+    },
+    "122011823": {
+      "sum": {
+        "zh": "岩面上有个大洞，爬到洞里以后往右跨出去，就能够到保护站。",
+        "en": "Climb the face to a large hole, then step out of it on the right to reach the anchor."
+      },
+      "loc": {
+        "zh": "在岩壁左侧，紧贴着水痕的左边起步。",
+        "en": "Left side of the wall, starting immediately to the left of the water streak."
+      },
+      "gear": {
+        "zh": "挂片到固定保护站。数目说法不一，指南记 3 个，也有人数到 4 个。",
+        "en": "Bolts to a fixed anchor. The guidebook counts three, but another climber counted four."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/122011823/clown-face"
+      ],
+      "status": "unverified"
+    },
+    "107304717": {
+      "sum": {
+        "zh": "沿内角爬到裂缝断掉、拱石和下面的岩面连成一片的地方，从那里翻过拱边，再顺一道竖直细缝到顶。",
+        "en": "Follow the corner until its crack breaks up and the arch blends into the wall below. Pull over there and take a vertical seam to the top."
+      },
+      "loc": {
+        "zh": "左起第五条，从大拱左缘那个右开口内角起步。",
+        "en": "Fifth from the left. Start in the right-facing corner at the arch's left edge."
+      },
+      "gear": {
+        "zh": "4 个挂片到双挂片站，站上有环。挂片是 2019 年春天补打的。",
+        "en": "Four bolts, added in spring 2019, to a two-bolt anchor with rings."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107304717/lion-tamer"
+      ],
+      "status": "unverified"
+    },
+    "126000721": {
+      "sum": {
+        "zh": "这条线是横着走的，顺着大拱的弧线爬 33 米，从左往右、从右往左都行，最难的在中段。",
+        "en": "A 33 m (110 ft) traverse along the big arch, climbable in either direction, with the crux in the middle."
+      },
+      "loc": {
+        "zh": "从左往右爬的话，在 Lion Tamer 左边起步，到 Elephant Man 之前结束。",
+        "en": "Going left to right, start left of Lion Tamer and stop short of Elephant Man."
+      },
+      "gear": {
+        "zh": "从左往右共 4 个挂片：拱左端之前 1 个，中段难点之前 2 个（设站用），右下拱附近 1 个。其余自己放塞子，中段难点用到的尺寸跨度很大。",
+        "en": "Four bolts from left to right: one before the left end of the arch, a pair of anchor bolts before the middle crux, and one near the lower right arch. The rest is trad, and the middle crux calls for a very wide range of sizes."
+      },
+      "warn": {
+        "zh": "PG13。塞子大小只写着 0.7 到 8，另一处又写 0.07 到 8，都没说是什么单位，配器材前先核实。",
+        "en": "PG13. Gear sizes are recorded only as 0.70 to 8, and elsewhere as .07 to 8, with no units. Confirm before racking up."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/126000721/rainbow-road"
+      ],
+      "status": "unverified"
+    },
+    "107304734": {
+      "sum": {
+        "zh": "先爬岩面到大拱最高点的左缘，再正面翻过屋檐。",
+        "en": "Climb the face to the left side of the arch's highest point, then go straight through the roof."
+      },
+      "loc": {
+        "zh": "大拱左侧，从 Lion Tamer 右边约 1.5 米的岩面起步。",
+        "en": "Left side of the arch, starting on the face about 1.5 m (5 ft) right of Lion Tamer."
+      },
+      "gear": {
+        "zh": "4 个挂片到链条站。",
+        "en": "Four bolts to a chain anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107304734/circus-boy"
+      ],
+      "status": "unverified"
+    },
+    "107304763": {
+      "sum": {
+        "zh": "起步是大拱正下方的缓石板，接着硬翻屋檐，过了檐口顺着一个个槽口爬到顶。",
+        "en": "Slab beneath the center of the arch leads to the roof. Pull it, then follow slots to the top."
+      },
+      "loc": {
+        "zh": "从大拱屋檐正中央穿过去的那条，檐上有 1 个挂片。",
+        "en": "The line through the very middle of the roof, with one bolt above it."
+      },
+      "gear": {
+        "zh": "屋檐上方的大槽口可放 4 号 Friend，檐上还有 1 个挂片（已生锈），顶上是链条站。别处的保护没有写明。",
+        "en": "The big slot above the roof takes a #4 Friend, and there is one bolt up there, now rusted. Chains on top. No other gear is described."
+      },
+      "warn": {
+        "zh": "全线唯一的挂片已经生锈，别把它当可靠保护。",
+        "en": "The only bolt on the route is rusty. Do not rely on it."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107304763/main-attraction"
+      ],
+      "status": "unverified"
+    },
+    "106668438": {
+      "sum": {
+        "zh": "轻松爬到屋檐右缘，抓着好点往右荡出陡处，再沿鼓起的细缝右侧连过 3 个挂片，动作像抱石，之后坡度才缓下来。",
+        "en": "Easy climbing leads to the right end of the roof. Swing out right on good holds, then boulder past three bolts on the right side of a bulging seam until the angle eases."
+      },
+      "loc": {
+        "zh": "紧挨 Main Attraction 右边，就在屋檐右缘。",
+        "en": "Directly right of Main Attraction, at the right end of the roof."
+      },
+      "gear": {
+        "zh": "6 个挂片到链条站。",
+        "en": "Six bolts to a chain anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106668438/sideshow"
+      ],
+      "status": "unverified"
+    },
+    "118202020": {
+      "sum": {
+        "zh": "直直穿过一处形状少见的岩洞，越往上抓点越小，收尾要多抠小边。",
+        "en": "Straight up through an unusual hueco feature, with more and smaller crimps toward the finish."
+      },
+      "loc": {
+        "zh": "大拱右边的第一条线。",
+        "en": "The first line right of the big arch."
+      },
+      "gear": {
+        "zh": "6 个挂片到链条站。",
+        "en": "Six bolts to a chain anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118202020/crowd-teaser"
+      ],
+      "status": "unverified"
+    },
+    "107304773": {
+      "sum": {
+        "zh": "顺着一道向左斜的裂缝爬，开头和结尾各借一条运动线的挂片，中间自己放塞子，到大石块下面收尾。",
+        "en": "A left-leaning crack that borrows bolts from one sport route at the bottom and another at the top, with trad gear between. It ends below a big boulder."
+      },
+      "loc": {
+        "zh": "大拱拱脚右边一点，和 Tight Rope Walker、Elephant Man 同一处起步。",
+        "en": "Slightly right of the foot of the big arch, sharing a start with Tight Rope Walker and Elephant Man."
+      },
+      "gear": {
+        "zh": "先挂 Tight Rope Walker 的 2–3 个挂片，斜缝里自己放塞子，再挂 Crowd Teaser 的 3 个挂片到站。尺寸没有写明。",
+        "en": "Clip 2–3 bolts on Tight Rope Walker, protect the diagonal crack with gear, then use three more bolts on Crowd Teaser to its anchor. No sizes are given."
+      },
+      "warn": {
+        "zh": "斜缝那段不放塞子，也许能直接够到 Crowd Teaser 的挂片，但会跑得很远。",
+        "en": "You might reach the Crowd Teaser bolt without placing anything in the diagonal, but that is a real runout."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107304773/crowd-pleaser"
+      ],
+      "status": "unverified"
+    },
+    "118201974": {
+      "sum": {
+        "zh": "开头借 Crowd Pleaser 的起步，随后离开裂缝，直冲上面的陡壁，越到末尾越费力。",
+        "en": "Begin on Crowd Pleaser, then leave it and head directly up the steep headwall, where the finish is strenuous."
+      },
+      "loc": {
+        "zh": "大拱拱脚右边，和 Crowd Pleaser、Elephant Man 同一处起步，认准直上的那排挂片。",
+        "en": "Same start as Crowd Pleaser and Elephant Man, just right of the arch. Take the bolts that go straight up."
+      },
+      "gear": {
+        "zh": "10 个挂片到链条站，这个站与 Elephant Man 共用。",
+        "en": "Ten bolts to a chain anchor shared with Elephant Man."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118201974/tight-rope-walker"
+      ],
+      "status": "unverified"
+    },
+    "107304781": {
+      "sum": {
+        "zh": "开头虽陡但抓点大，过裂缝后能歇一下，接着是全靠小边的陡壁；大约过两个挂片会略缓一会儿，站前还有个小鼓包。",
+        "en": "Steep but juggy at first, through a crack to a rest. The headwall is crimpy, relents briefly about two bolts later, then adds a last short bulge before the anchor."
+      },
+      "loc": {
+        "zh": "与 Crowd Pleaser、Tight Rope Walker 同一处起步，跟最右边那排挂片走，最后向左拐回共用的站。",
+        "en": "Same start as Crowd Pleaser and Tight Rope Walker. Stay with the rightmost bolts until they swing back left to the shared anchor."
+      },
+      "gear": {
+        "zh": "8 个挂片到下降站，与 Tight Rope Walker 共用。",
+        "en": "Eight bolts to the lower-off anchor shared with Tight Rope Walker."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107304781/elephant-man"
+      ],
+      "status": "unverified"
+    },
+    "107304785": {
+      "sum": {
+        "zh": "难的是下面那道裂缝，转上石板以后就轻松多了。",
+        "en": "The crack at the bottom is the hard part. Once you reach the slab, the climbing gets easier."
+      },
+      "loc": {
+        "zh": "岩壁最右边的挂片线，从小拱屋檐的中央略偏右处起步。",
+        "en": "The rightmost bolted line on the wall. Start at the roof of the small arch, slightly right of center."
+      },
+      "gear": {
+        "zh": "5 个挂片，有自己单独的下降站。",
+        "en": "Five bolts to its own lower-off anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107304785/big-top"
+      ],
+      "status": "unverified"
+    },
+    "123512034": {
+      "sum": {
+        "zh": "大岩片起步很轻松，往上接一道岩质可疑的细缝。走过来没几步路，适合架顶绳带孩子和新手爬。",
+        "en": "An easy big flake leads into a seam of doubtful rock. The short approach makes it a good top-rope for kids and beginners."
+      },
+      "loc": {
+        "zh": "从主墙再往右走约 30–60 米。",
+        "en": "About 30–60 m (100–200 ft) right of the main wall."
+      },
+      "gear": {
+        "zh": "一套约 0.8–5 厘米的塞子，留 3 枚建站。站到斜台上以后，齐脸高的岩带里能放指缝到手缝大小的塞子。",
+        "en": "One set covering 0.8–5 cm (0.3–2 in), keeping three pieces for the anchor. From the slabby ledge, the band at face height takes finger- to hand-size gear."
+      },
+      "descent": {
+        "zh": "从线路左侧紧挨着的地方手脚并用下来；上去架顶绳也走这里。",
+        "en": "Scramble down right beside the route, on its left. The same way leads up to rig a top-rope."
+      },
+      "warn": {
+        "zh": "R。细缝里保护很差，有人塞过两枚指缝大小的机械塞。上面三分之一的岩石也不好，不建议新手领攀。",
+        "en": "R. The seam protects poorly, with a couple of finger-size cams reported, and the rock in the upper third is bad. Not recommended as a beginner's lead."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/123512034/steep-hills"
+      ],
+      "status": "unverified"
+    },
+    "107584976": {
+      "sum": {
+        "zh": "沿内角连上五级左右的陡台阶，台阶之间是石板。最后一级最难，过后钻一小段烟囱穿出小屋檐。",
+        "en": "About five steep steps linked by slabs. The last one is the hardest, then a short chimney leads out through a small roof."
+      },
+      "loc": {
+        "zh": "走近 Dog Wall 时遇到的第一个内角，在 Doggy Style 左边约 3 米。",
+        "en": "The first corner you reach on the approach, about 3 m (10 ft) left of Doggy Style."
+      },
+      "gear": {
+        "zh": "带几枚中小号塞子，约 1.3–5 厘米。顶站没有写明。",
+        "en": "A few small and medium pieces, 1.3–5 cm (½–2 in). The top anchor is not described."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107584976/unknown-dihedral"
+      ],
+      "status": "unverified"
+    },
+    "107404708": {
+      "sum": {
+        "zh": "顺着岩片和斜坡道往上，再进一个浅浅的左开口内角，一直爬到顶。",
+        "en": "A flake and ramp lead into a shallow left-facing corner that goes to the top."
+      },
+      "loc": {
+        "zh": "Walk the Dog 左边第一个浅内角，再往左就是 Unknown Dihedral。",
+        "en": "The first shallow corner left of Walk the Dog. Unknown Dihedral is the next line farther left."
+      },
+      "gear": {
+        "zh": "常规一套，具体尺寸和顶站没有写明。",
+        "en": "Standard rack. Sizes and top anchor are not described."
+      },
+      "descent": {
+        "zh": "爬到顶后向左走下来。",
+        "en": "Walk off to the left."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107404708/doggy-style"
+      ],
+      "status": "unverified"
+    },
+    "107404729": {
+      "sum": {
+        "zh": "跟着一条向右斜上去的坡道爬，除此之外没有更多细节。",
+        "en": "Climb a ramp that leans right. No further detail is recorded."
+      },
+      "loc": {
+        "zh": "紧挨着 Doggy Style，在它右边。",
+        "en": "Immediately right of Doggy Style."
+      },
+      "gear": {
+        "zh": "常规一套，尺寸和顶站都没有写明。",
+        "en": "Standard rack, with no sizes or anchor specified."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107404729/walk-the-dog"
+      ],
+      "status": "unverified"
+    },
+    "105880631": {
+      "sum": {
+        "zh": "从斜坡道左端起步，随后是整面垂直的岩壁，靠 Red Rock 常见的那种岩边一路爬到崖顶。",
+        "en": "Leave the left end of the ramp and climb the vertical face on typical Red Rock edges to the top of the cliff."
+      },
+      "loc": {
+        "zh": "墙上最靠左的挂片线，在 Pleasure Dog 左边。",
+        "en": "The leftmost bolted line on the wall, just left of Pleasure Dog."
+      },
+      "gear": {
+        "zh": "4 个挂片到崖顶保护站。",
+        "en": "Four bolts to an anchor at the top of the cliff."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105880631/cat-walk"
+      ],
+      "status": "unverified"
+    },
+    "105880562": {
+      "sum": {
+        "zh": "先走 Cat Walk 的起步，再沿斜坡道往右上够到首挂。上面是垂直岩面，岩边都很好抓。",
+        "en": "Start on Cat Walk, then follow the ramp up right to the first bolt. The vertical face above has good edges all the way to the lip."
+      },
+      "loc": {
+        "zh": "紧挨 Cat Walk 右边，是左起第二条挂片线。有的指南叫它 It's a Bitch。",
+        "en": "Beside Cat Walk on its right, the second bolt line from the left. Some guidebooks list it as It's a Bitch."
+      },
+      "gear": {
+        "zh": "共 5 个挂片，早年直上起步用的那个也算在内。崖边有挂片保护站。",
+        "en": "Five bolts, counting the one on the original direct start, to a bolted anchor at the lip."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105880562/pleasure-dog"
+      ],
+      "status": "unverified"
+    },
+    "107404740": {
+      "sum": {
+        "zh": "一直沿着向右斜的坡道走，经过 Cat Walk 和 Pleasure Dog 的起步，最后转上一片缺保护的岩面。",
+        "en": "Stay on the right-leaning ramp past the starts of Cat Walk and Pleasure Dog, then finish up a face with little protection."
+      },
+      "gear": {
+        "zh": "常规一套，尺寸没有写明。顶上可用 Dog Logic 的保护站。",
+        "en": "Standard rack, sizes unspecified. The Dog Logic anchor can be used at the top."
+      },
+      "descent": {
+        "zh": "可以用 Dog Logic 的站下来，也可以到顶后向左走下。",
+        "en": "Come down from the Dog Logic anchor, or top out and walk off left."
+      },
+      "warn": {
+        "zh": "R。离开坡道以后的收尾岩面跑得很远。",
+        "en": "R. The finishing face beyond the ramp is runout."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107404740/mans-best-friend"
+      ],
+      "status": "unverified"
+    },
+    "105880567": {
+      "sum": {
+        "zh": "墙面从垂直慢慢变成微仰，好在岩边都抓得实，一路能爬到崖口。",
+        "en": "Good edges on a wall that goes from vertical to slightly overhanging, right up to the lip."
+      },
+      "loc": {
+        "zh": "墙的正中，左起第三条挂片线。有的指南叫它 Here Kitty, Kitty。",
+        "en": "Center of the wall, third bolt line from the left. Some guidebooks list it as Here Kitty, Kitty."
+      },
+      "gear": {
+        "zh": "4 个挂片到崖口的保护站，第 2 挂建议预挂。",
+        "en": "Four bolts to an anchor at the lip. Stick-clipping the second one is a good idea."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105880567/dog-logic"
+      ],
+      "status": "unverified"
+    },
+    "105880571": {
+      "sum": {
+        "zh": "从低处那块大石的右侧上去，接着在微仰的岩面上一路发力，抓点大多不错。",
+        "en": "Pass the block near the ground on its right, then power through slightly overhanging rock on mostly good holds."
+      },
+      "loc": {
+        "zh": "墙的正中，紧挨 Dog Logic 右边。有的指南叫它 K-9。",
+        "en": "Center of the wall, immediately right of Dog Logic. Some guidebooks call it K-9."
+      },
+      "gear": {
+        "zh": "5 个挂片到保护站。",
+        "en": "Five bolts to an anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105880571/no-dogs-allowed"
+      ],
+      "status": "unverified"
+    },
+    "105905259": {
+      "sum": {
+        "zh": "几乎全靠抠小边，过第 2 挂那几步最难。右侧藏着一个抓点，要留意找，收尾时前臂会很胀。",
+        "en": "Very crimpy, with the crux just past the second bolt. Keep an eye out right for a hidden hold, and save something for the pumpy finish."
+      },
+      "loc": {
+        "zh": "从右边数第二条。",
+        "en": "Second route from the right."
+      },
+      "gear": {
+        "zh": "至少 4 个挂片，准确数目没有写明，顶上有保护站。",
+        "en": "At least four bolts to an anchor. The exact number is not given."
+      },
+      "warn": {
+        "zh": "第 4 挂很难挂。",
+        "en": "The fourth clip is a hard one."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105905259/cujo"
+      ],
+      "status": "unverified"
+    },
+    "106347324": {
+      "sum": {
+        "zh": "沿一片向右斜的岩片轻松上到首挂，之后的难点很短，但动作硬得像抱石。",
+        "en": "An easy flake leaning right leads to the first bolt. After that comes a short, bouldery crux."
+      },
+      "loc": {
+        "zh": "整面墙最右边的一条。",
+        "en": "The last line at the far right of the wall."
+      },
+      "gear": {
+        "zh": "4 个挂片，首挂约在 5 米高。保护站没有写明。",
+        "en": "Four bolts, with the first about 5 m (15 ft) up. No anchor is described."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106347324/poodle-chainsaw-massacre"
+      ],
+      "status": "unverified"
+    },
+    "105926132": {
+      "sum": {
+        "zh": "墙背面的一道小棱，看上去什么样，爬起来就什么样，质量不高。",
+        "en": "A small arête on the back of the wall that climbs about as it looks. Quality is low."
+      },
+      "loc": {
+        "zh": "从 Bengal 往右，朝 Fixx Cliff 的方向走，在 Tiger Stripe Wall 背面。",
+        "en": "On the back side of the wall. Walk right from Bengal in the direction of Fixx Cliff."
+      },
+      "gear": {
+        "zh": "挂片很糟，此外几乎没有别的保护，顶站也得在松碎的岩石里自己塞。",
+        "en": "Very bad bolting and almost nothing else. The top anchor is gear in chossy rock."
+      },
+      "warn": {
+        "zh": "R。挂片信不过，只建议架顶绳，别领攀。",
+        "en": "R. Do not trust the bolts. Top-rope it only, do not lead."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105926132/unknown"
+      ],
+      "status": "unverified"
+    },
+    "105926137": {
+      "sum": {
+        "zh": "爬一面带粉色斑点的白色岩面，岩石偏软，品质一般。",
+        "en": "A white face speckled with pink, on fairly soft rock of middling quality."
+      },
+      "loc": {
+        "zh": "墙的最左端，从一道背阴的窄槽里起步。",
+        "en": "Far left end of the wall, starting from a shady slot."
+      },
+      "gear": {
+        "zh": "4 个挂片到 cold shut 挂环站。中间想补塞子也可以，但不太可靠。",
+        "en": "Four bolts to cold shuts. You can add gear between them, but it is dubious."
+      },
+      "warn": {
+        "zh": "PG13。24 米只有 4 个挂片，间距大，岩石又软。",
+        "en": "PG13. Four bolts in 24 m (80 ft) means long gaps, and the rock is soft."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105926137/white-tigers"
+      ],
+      "status": "unverified"
+    },
+    "107020606": {
+      "sum": {
+        "zh": "起步像抱石，够到唯一的挂片后往右横移到细缝，再顺着细缝爬到站。",
+        "en": "A bouldery start reaches the only bolt. Traverse right to a seam and stay with it to the anchor."
+      },
+      "loc": {
+        "zh": "左起第二条，在沟里那丛矮橡树的左边起步。",
+        "en": "Second route from the left, starting in the gully on the left side of a scrub oak."
+      },
+      "gear": {
+        "zh": "1 个挂片，其余靠塞子，最大带到 2 号 Camalot，小号要多带。顶上有挂片保护站。",
+        "en": "One bolt, then gear to a #2 Camalot with plenty of small sizes. Bolted anchor on top."
+      },
+      "warn": {
+        "zh": "PG13。除了唯一的挂片，主要靠小号塞子保护。",
+        "en": "PG13. Beyond the single bolt, protection is mostly small gear."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107020606/action-by-the-fraction"
+      ],
+      "status": "unverified"
+    },
+    "105732635": {
+      "sum": {
+        "zh": "一上来就是难点陡壁，接着是虎纹石板，翻过一道不太难的黑色屋檐，最后沿好爬的岩漆面到站。",
+        "en": "The crux headwall comes right away. Striped slab follows, then a moderate black roof and easy varnish to the anchor."
+      },
+      "loc": {
+        "zh": "在墙朝公路的一面，靠右侧，那道宽缝左边约 8 米。",
+        "en": "Road side of the wall, toward its right end, about 8 m (25 ft) left of the wide crack."
+      },
+      "gear": {
+        "zh": "8 个挂片到保护站。",
+        "en": "Eight bolts to an anchor."
+      },
+      "descent": {
+        "zh": "用两根绳子绳降。",
+        "en": "Two-rope rappel."
+      },
+      "warn": {
+        "zh": "难的地方挂片足，容易的地方却跑得很远，屋檐以上尤其如此。下来要用双绳。",
+        "en": "Bolts protect the hard climbing well, but the easy sections are runout, especially above the roof. You need two ropes to get down."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732635/a-fraction-of-the-action"
+      ],
+      "status": "unverified"
+    },
+    "106619121": {
+      "sum": {
+        "zh": "主要就是爬宽缝。缝下面有个岩台，可以先爬一道细缝上去，也可以从右边手脚并用绕上去。",
+        "en": "An offwidth climbed from a ledge at its base. Gain the ledge by the seam below or scramble in from the right."
+      },
+      "loc": {
+        "zh": "墙的右侧，找那道宽缝。",
+        "en": "Right side of the wall. Look for the wide crack."
+      },
+      "gear": {
+        "zh": "4–6 号 Camalot。缝口再放一枚橙色 Metolius，绳子就不会卡进缝里。顶站是一枚旧挂片加手缝大小的机械塞。",
+        "en": "#4–6 Camalots. Place an orange Metolius high up so the rope stays out of the crack. The anchor is an old bolt plus hand-size cams."
+      },
+      "descent": {
+        "zh": "到顶后往西走下来。",
+        "en": "Walk off toward the west."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106619121/bengal"
+      ],
+      "status": "unverified"
+    },
+    "203637019": {
+      "sum": {
+        "zh": "坡度很缓的内角裂缝，最难不过低五级，有的地方只能算四级。各种塞子都放得进，很适合练传统攀。",
+        "en": "A very gentle corner crack, low fifth class or even fourth, that takes plenty of gear. Good for practicing trad."
+      },
+      "loc": {
+        "zh": "岩壁左上方，稍微绕过一个转角。",
+        "en": "Upper left side of the crag, slightly around the corner."
+      },
+      "gear": {
+        "zh": "常规一套，各种尺寸都用得上，大的要到 6 号甚至更大。顶上的宽平台有绳降站。",
+        "en": "Standard rack with a wide range of sizes, to #6 or larger. Rappel anchor on the big ledge on top."
+      },
+      "descent": {
+        "zh": "从顶上宽平台的绳降站下来。",
+        "en": "Rappel from the anchor on the large top ledge."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/203637019/liberty-walk"
+      ],
+      "status": "unverified"
+    },
+    "203640937": {
+      "sum": {
+        "zh": "下半段抓斜岩片和小边，翻上半高处的大岩台，再沿左边那排挂片爬黑色岩漆面。两截都是垂直的好岩面，可惜中间被岩台断开。",
+        "en": "Slanting flakes and crimps lead to a mantel onto a big midway ledge, then the left-hand bolts climb black varnish. Both halves are good vertical climbing, split by the ledge."
+      },
+      "loc": {
+        "zh": "岩壁左上端并排三条挂片线，这是最左边那条。",
+        "en": "The left-hand one of three bolted lines at the upper left end."
+      },
+      "gear": {
+        "zh": "6 个挂片到下降站。",
+        "en": "Six bolts to a lower-off anchor."
+      },
+      "warn": {
+        "zh": "半高处的岩台石质偏软，翻上去和经过时都要小心。",
+        "en": "The midway ledge is soft rock. Take care moving over it."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/203640937/strident"
+      ],
+      "status": "unverified"
+    },
+    "203640946": {
+      "sum": {
+        "zh": "先抠小边爬完下半段，翻上大岩台，再沿中间那排挂片走黑色岩漆面，比左右两条都略难。",
+        "en": "Crimp up the lower face, mantel onto the big ledge, then follow the middle bolts up black varnish. Slightly harder than the lines on either side."
+      },
+      "loc": {
+        "zh": "左上端三条挂片线的中间一条，从那组斜岩片的右侧起步。",
+        "en": "The middle one of the three bolted lines at the upper left end. Start at the right edge of the slanting flakes."
+      },
+      "gear": {
+        "zh": "8 个挂片到下降站。",
+        "en": "Eight bolts to a lower-off anchor."
+      },
+      "warn": {
+        "zh": "翻上岩台那里岩石偏软，虽然仔细清理过，还会继续掉，上攀和下放经过时都要轻手轻脚。",
+        "en": "The rock at the ledge is soft. It has been cleaned but is still shedding, so move gently there both climbing and lowering."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/203640946/brie"
+      ],
+      "status": "unverified"
+    },
+    "203640969": {
+      "sum": {
+        "zh": "起步抠小边，翻上半高处的大岩台后改走右边那排挂片，上面是陡直的黑色岩漆面。",
+        "en": "Small crimps lead to a mantel onto the midway ledge. From there the right-hand bolts climb a vertical face of black varnish."
+      },
+      "loc": {
+        "zh": "左上端三条挂片线里最靠右的一条。",
+        "en": "The right-hand one of the three bolted lines at the upper left end."
+      },
+      "gear": {
+        "zh": "7 个挂片到下降站。",
+        "en": "Seven bolts to a lower-off anchor."
+      },
+      "warn": {
+        "zh": "岩台边缘的石头偏软，清理过仍会掉碎块，爬上去和被放下来时都要留神。",
+        "en": "Soft rock at the lip of the ledge still sheds after cleaning. Be careful on the way up and again while lowering."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/203640969/oreo"
+      ],
+      "status": "unverified"
+    },
+    "122638255": {
+      "sum": {
+        "zh": "下半段挂片和裂缝轮着用，上到半高处的大岩台，再爬一截岩面，进裂缝内角到站。",
+        "en": "Bolts and a crack share protection duty up to a big midway ledge. A bit of face then leads into a crack and corner to the anchor."
+      },
+      "loc": {
+        "zh": "墙左侧布满右开口岩片。从墙脚那棵约 30 厘米高的红桶仙人掌往左约 3 米、挂片正下方起步，约 5–6 米高处有条短裂缝通进内角。",
+        "en": "Left side of the wall, among right-facing flakes. Start under a bolt about 3 m (10 ft) left of the red barrel cactus, which is 30 cm (1 ft) tall. A short crack enters a corner 5–6 m (15–20 ft) up."
+      },
+      "gear": {
+        "zh": "5 个挂片，加岩塞和 5 厘米以内的塞子。顶上是螺旋下降钩。",
+        "en": "Five bolts, plus nuts and gear to 5 cm (2 in). Pigtail lower-offs."
+      },
+      "descent": {
+        "zh": "从顶上的螺旋下降钩放下来。",
+        "en": "Lower from the pigtails."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/122638255/better-with-cheddar"
+      ],
+      "status": "unverified"
+    },
+    "203637359": {
+      "sum": {
+        "zh": "跟着挂片先到半墙高处横贯墙面的大岩台，再从黑色岩漆面的中间偏左往上爬到站。",
+        "en": "Bolts lead to the large ledge that crosses the wall at mid-height, then up the left-center of the black varnish."
+      },
+      "loc": {
+        "zh": "墙的中段。爬过约 2 米高的小缺口，越过平顶矮石和红桶仙人掌，紧挨仙人掌左边起步。",
+        "en": "Mid-wall. Scramble up the 2 m (6 ft) notch, pass the low flat boulder and the red barrel cactus, and start immediately left of the cactus."
+      },
+      "gear": {
+        "zh": "8 个挂片到下降站。",
+        "en": "Eight bolts to a lower-off anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/203637359/lubed-and-forked"
+      ],
+      "status": "unverified"
+    },
+    "122638309": {
+      "sum": {
+        "zh": "跟着挂片上到半高处的大岩台，然后从深色岩漆面的正中央一直往上。",
+        "en": "Follow bolts to the big midway ledge, then keep to the center of the dark varnish above."
+      },
+      "loc": {
+        "zh": "紧挨红桶仙人掌的右边起步，再往右约 3 米就是 Chuck 的裂缝。",
+        "en": "Start right beside the red barrel cactus, on its right. The Chuck crack is about 3 m (10 ft) farther right."
+      },
+      "gear": {
+        "zh": "8 个挂片到螺旋下降钩。",
+        "en": "Eight bolts to pigtail lower-offs."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/122638309/lacertine"
+      ],
+      "status": "unverified"
+    },
+    "203637337": {
+      "sum": {
+        "zh": "下面的岩面很容易，到横贯墙面的岩台后，沿最右边那排挂片爬黑色岩漆面，难的都在上半段。",
+        "en": "Easy face climbing reaches the ledge that splits the wall. The harder climbing is on the black varnish above, following the rightmost bolts."
+      },
+      "loc": {
+        "zh": "红桶仙人掌和 Chuck 裂缝之间有块茶几大小的石头，就从石头上起步。",
+        "en": "Step off a boulder the size of a coffee table, between the barrel cactus and the Chuck crack."
+      },
+      "gear": {
+        "zh": "9 个挂片到下降站。",
+        "en": "Nine bolts to a lower-off anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/203637337/antinomy"
+      ],
+      "status": "unverified"
+    },
+    "122638356": {
+      "sum": {
+        "zh": "一道又直又缓的裂缝，一直通到大岩台，岩台左边是陡壁。",
+        "en": "A straight, gently angled crack that runs all the way to a big ledge below a headwall on the left."
+      },
+      "loc": {
+        "zh": "墙中间偏左，灌木丛上方有块又大又平的石头，从石头右边的裂缝起步。",
+        "en": "Left of center. Above some bushes lies a large flat rock, and the crack starts at its right side."
+      },
+      "gear": {
+        "zh": "岩塞加 2.5 厘米以内的塞子，顶上是绳降环。",
+        "en": "Nuts and gear to 2.5 cm (1 in). Rappel rings on top."
+      },
+      "descent": {
+        "zh": "从顶上的绳降环绳降。",
+        "en": "Rappel from the rings at the top."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/122638356/chuck"
+      ],
+      "status": "unverified"
+    },
+    "122638622": {
+      "sum": {
+        "zh": "离地一段很轻松，到浅色岩石处短短陡一下，之后沿缓坡往右上爬到站。",
+        "en": "Easy off the ground, briefly steeper through a patch of pale rock, then low-angle climbing up right to the anchor."
+      },
+      "loc": {
+        "zh": "墙正中，在 Chuck 裂缝右边约 2.5 米、位置稍低处起步，右边是 Life's Wreckage 的斜缝。",
+        "en": "Center of the wall, starting about 2.5 m (8 ft) right of the Chuck crack and slightly lower. The diagonal cracks to the right are Life's Wreckage."
+      },
+      "gear": {
+        "zh": "6 个挂片到螺旋下降钩。",
+        "en": "Six bolts to pigtail lower-offs."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/122638622/intergalactic-slacks"
+      ],
+      "status": "unverified"
+    },
+    "122638668": {
+      "sum": {
+        "zh": "沿往右斜的裂缝爬约 3 米，再往左上换到另一道斜缝，跟着它上到一处斜台。",
+        "en": "Follow the right-slanting crack for about 3 m (10 ft), step up left to a second diagonal and ride it to a sloping ledge."
+      },
+      "loc": {
+        "zh": "墙正中的右斜裂缝，就在 Intergalactic Slacks 右边。",
+        "en": "Center of the wall, the right-slanting crack immediately right of Intergalactic Slacks."
+      },
+      "gear": {
+        "zh": "0.5–2.5 厘米的小号塞子。斜台上有螺旋下降钩。",
+        "en": "Small gear, 0.5–2.5 cm (0.2–1 in). Pigtail lower-offs at the sloping ledge."
+      },
+      "descent": {
+        "zh": "从斜台上的螺旋下降钩放下来。",
+        "en": "Lower from the pigtails at the sloping ledge."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/122638668/lifes-wreckage"
+      ],
+      "status": "unverified"
+    },
+    "203637329": {
+      "sum": {
+        "zh": "起步几步很冲，约 6 米高处上到斜贯墙面的岩台，沿着它手脚并用到黑色陡壁下。再抠小边往上，过一道短直缝翻上去，后面就容易了。",
+        "en": "A punchy start gains the slanting ledge about 6 m (20 ft) up. Scramble along it to the black headwall, crimp to a short vertical crack, mantel, and the rest is easy."
+      },
+      "loc": {
+        "zh": "墙中间偏右，在茶几大小的石头旁边，左边约 3 米就是通往中段和左段的小缺口。",
+        "en": "Right of center, beside a coffee-table-size boulder. The notch leading to the middle and left of the crag is about 3 m (10 ft) to the left."
+      },
+      "gear": {
+        "zh": "8 个挂片到下降站。",
+        "en": "Eight bolts to a lower-off anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/203637329/asking-for-a-friend"
+      ],
+      "status": "unverified"
+    },
+    "122638724": {
+      "sum": {
+        "zh": "从岩片右侧上去就是连续的陡面小边，很看顺序，找错动作会觉得像 5.11。",
+        "en": "Steep, sustained crimping starts up and right of the flake. It is all about sequence, and with the wrong one it can feel like 5.11."
+      },
+      "loc": {
+        "zh": "墙的右侧。从灌木右边往左上手脚并用，到约 3–4.5 米高的结实岩台，台上有片约 2.5 米高的右开口大岩片。",
+        "en": "Right side of the wall. From right of the bushes, scramble up left to a solid ledge 3–4.5 m (10–15 ft) up, which holds a right-facing flake 2.5 m (8 ft) tall."
+      },
+      "gear": {
+        "zh": "5 个挂片到快挂式下降钩。",
+        "en": "Five bolts to quick-clip lower-offs."
+      },
+      "warn": {
+        "zh": "上岩台前要爬一段又松又碎的岩石，当心；也可从右侧沿岩台走上去绕开。",
+        "en": "The scramble to the ledge is on loose, rotten rock. Take care, or avoid it by walking up the ledge from the right."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/122638724/crimpflation"
+      ],
+      "status": "unverified"
+    },
+    "122638908": {
+      "sum": {
+        "zh": "从头到尾抠小边。过一处微微的鼓起后会松一点，但整条还是很紧凑，动作顺序和左边的 Crimpflation 一样要琢磨。",
+        "en": "Crimps throughout. It eases a little above a slight bulge but stays fairly sustained, and sequence matters as much as on Crimpflation to the left."
+      },
+      "loc": {
+        "zh": "墙右端陡黑岩面的中间一条，在右开口大岩片右边约 2.5 米，再往右是 Fade Out 的裂缝。",
+        "en": "The middle line on the steep dark face at the right end, about 2.5 m (8 ft) right of the large right-facing flake and left of the Fade Out crack."
+      },
+      "gear": {
+        "zh": "5 个挂片到螺旋下降钩。",
+        "en": "Five bolts to pigtail lower-offs."
+      },
+      "warn": {
+        "zh": "起步岩台约在 3 米高，爬上去那段岩石松碎，要小心；也可从右侧沿岩台走上去。",
+        "en": "The start ledge is about 3 m (10 ft) up chossy rock, so scramble with care or walk up the ledge from the right."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/122638908/middle-child"
+      ],
+      "status": "unverified"
+    },
+    "122638962": {
+      "sum": {
+        "zh": "从黑色裂缝右边起步，往左上横过裂缝，之后跟着挂片一路到站。",
+        "en": "Start to the right of the dark crack, climb back left across it, then follow the bolts to the anchor."
+      },
+      "loc": {
+        "zh": "墙右端最靠右的挂片线。找约 3 米高的岩台，台上有一道约 6 米长的黑色裂缝。",
+        "en": "The rightmost bolted line on the wall. Above a ledge about 3 m (10 ft) up, look for a dark crack 6 m (20 ft) long."
+      },
+      "gear": {
+        "zh": "5 个挂片到快挂式下降钩。",
+        "en": "Five bolts to quick-clip lower-offs."
+      },
+      "warn": {
+        "zh": "爬上起步岩台的那段岩石松碎，要当心；也可从右侧沿岩台走上去。",
+        "en": "Take care on the chossy scramble to the start ledge, or walk up the ledge from the right instead."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/122638962/fade-out"
+      ],
+      "status": "unverified"
+    },
+    "203637033": {
+      "sum": {
+        "zh": "最难的是离开岩台、把身子拉上墙的那一步。之后石板很缓，多半像手脚并用，横缝里能放五六枚机械塞。",
+        "en": "Pulling off the ledge onto the wall is the crux. Above it is mostly fifth-class scrambling on a low-angle slab, with horizontals for five or six cams."
+      },
+      "loc": {
+        "zh": "墙右端坡度放缓的尽头，短短手脚并用一段，上到一片黑色岩漆旁的起步岩台。",
+        "en": "At the low-angle right end of the crag. A short scramble reaches the start ledge beside a patch of black varnish."
+      },
+      "gear": {
+        "zh": "常规一套到 2 号。快到顶的平台有挂片绳降站，旁边的横缝可用指缝大小的塞子练习建站。",
+        "en": "Standard rack to #2. A bolted rappel anchor sits on a ledge near the top, and the horizontal crack beside it takes finger-size gear for anchor practice."
+      },
+      "descent": {
+        "zh": "从平台上的挂片绳降站下来。",
+        "en": "Rappel from the bolted anchor on the upper ledge."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/203637033/the-other-side-of-fear"
+      ],
+      "status": "unverified"
+    },
+    "203637292": {
+      "sum": {
+        "zh": "要把几道互不相连的裂缝串起来爬，走向略往右斜，最后到一处舒服的平台。",
+        "en": "Link a series of separate cracks that trend slightly right and end at a comfortable belay ledge."
+      },
+      "loc": {
+        "zh": "Chuck Wall 右端前下方的短崖。从 Cactus Massacre 过来，快要在 Meat Puppets Wall 下方右转进窄沟时，它就在正前方约 6 米。",
+        "en": "On a small cliff just below the right end of Chuck Wall. Coming from Cactus Massacre, the climb is 6 m (20 ft) straight ahead just before the approach turns right into the gully under Meat Puppets Wall."
+      },
+      "gear": {
+        "zh": "常规一套。爬完的平台上有挂片保护站。",
+        "en": "Standard rack. Bolted anchor on the finishing ledge."
+      },
+      "descent": {
+        "zh": "从顶上手脚并用翻过去，就能走到 Chuck Wall。",
+        "en": "From the top, scramble up and across to Chuck Wall."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/203637292/amity"
+      ],
+      "status": "unverified"
+    },
+    "203637308": {
+      "sum": {
+        "zh": "沿一道圆钝的棱连带旁边的岩面往上，爬到有下降站的平台。",
+        "en": "A blunt arête and its face, ending at a ledge where lower-offs are fixed."
+      },
+      "loc": {
+        "zh": "和 Amity 隔着一条沟。从 Cactus Massacre 过来，在 Meat Puppets Wall 下方右转之前，正前方还有一条沟，线路在沟左边的钝棱上。",
+        "en": "Across the gully from Amity. Coming from Cactus Massacre, look for a second gully straight ahead just before the right turn below Meat Puppets Wall. The route takes the rounded arête on its left side."
+      },
+      "gear": {
+        "zh": "小号机械塞，平台上有下降站。",
+        "en": "Small cams. Lower-offs on the ledge."
+      },
+      "descent": {
+        "zh": "可以从平台上的下降站放下来，也可以直接走下来。想继续就往上手脚并用，到 Chuck Wall 左端。",
+        "en": "Lower from the ledge anchor or walk off. To carry on, hike and scramble up to the left end of Chuck Wall."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/203637308/viral-hit"
+      ],
+      "status": "unverified"
+    },
+    "107404751": {
+      "sum": {
+        "zh": "开头只是一道细缝，往上才变成手缝和指缝。",
+        "en": "A thin seam that opens into a hand and finger crack."
+      },
+      "loc": {
+        "zh": "岩壁左缘的第一条，从大岩洞里起步，Pied Piper 也从这里上。",
+        "en": "First route at the cliff's left edge, starting in the big hueco it shares with Pied Piper."
+      },
+      "gear": {
+        "zh": "靠自己放塞子，尺寸没有写明。这面墙的顶站多半要自建。",
+        "en": "Trad gear, with no sizes given. Most anchors on this cliff are gear, so expect to build one."
+      },
+      "descent": {
+        "zh": "从崖顶往北手脚并用下来，路不难，很快就回到墙脚。",
+        "en": "Scramble north off the top. It is easy and soon brings you back to the base."
+      },
+      "warn": {
+        "zh": "保护很难放，领攀前先掂量。",
+        "en": "Hard to protect. Weigh that before you lead it."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107404751/the-whiff"
+      ],
+      "status": "unverified"
+    },
+    "200714074": {
+      "sum": {
+        "zh": "在大岩洞里挂上首挂，先往上，再向右移出岩洞，之后都在岩面上爬。",
+        "en": "Clip the first bolt from the big hueco, move up, then step out right and climb the face."
+      },
+      "loc": {
+        "zh": "岩壁左端，和 The Whiff 同一个起步。",
+        "en": "Left end of the cliff, with the same start as The Whiff."
+      },
+      "gear": {
+        "zh": "5 个胶栓，打得很牢，到 Mussy 钩。",
+        "en": "Five solid glue-in bolts to Mussy hooks."
+      },
+      "warn": {
+        "zh": "岩石还有些脆，难度也没定准，爬的人多了以后可能再变。",
+        "en": "The rock is still a bit brittle and the grade is not settled. Expect both to change with traffic."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/200714074/pied-piper"
+      ],
+      "status": "unverified"
+    },
+    "107404759": {
+      "sum": {
+        "zh": "借一串岩洞往左上，接一道左斜的细缝，再进到一个往左斜的凹槽，那里都是大抓点。",
+        "en": "Huecos lead up left to a left-leaning seam. Above it, a scoop angling left offers big holds."
+      },
+      "loc": {
+        "zh": "左起第三条，在布满岩洞的那面，从小屋檐下、右开口岩片的左边起步。",
+        "en": "Third from the left, on the face full of huecos. Start beneath a small roof, immediately left of a right-facing flake."
+      },
+      "gear": {
+        "zh": "挂片到下降站，数目没有写明。早年只有一枚，后来补打过。",
+        "en": "Bolts to lower-offs, number not stated. It began with a single bolt and more have been added."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107404759/snow-blind"
+      ],
+      "status": "unverified"
+    },
+    "105915432": {
+      "sum": {
+        "zh": "踩着满是岩洞的岩面上到挂片，刚过挂片那几步最难。之后沿裂缝到凹室，顶上是一段石板。",
+        "en": "A huecoed face leads to the bolt and the crux just past it. A crack then reaches an alcove, with slab to finish."
+      },
+      "loc": {
+        "zh": "紧挨 Crack 左边，是另一组裂缝。",
+        "en": "The separate crack system immediately left of Crack."
+      },
+      "gear": {
+        "zh": "约 5 米高的横缝放 1 号和 2 号 Camalot，过挂片后的裂缝用小号机械塞。顶站自建，约 2.5–7.5 厘米。",
+        "en": "#1 and #2 Camalots go in a horizontal about 5 m (15 ft) up. Small cams protect the crack past the bolt. Build the anchor with 2.5–7.5 cm (1–3 in) cams."
+      },
+      "descent": {
+        "zh": "从崖顶往北手脚并用下来，路不难，很快就回到墙脚。",
+        "en": "Scramble north off the top. It is easy and soon brings you back to the base."
+      },
+      "warn": {
+        "zh": "从横缝到挂片之间跑得很远，在这里脱落很可能落地，保护员也难拉住。顶部石板有松石。",
+        "en": "The runout from the horizontal to the bolt is serious. A fall there may well hit the ground, whatever the belayer does. Loose rock on the top slab."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105915432/stand-or-fall"
+      ],
+      "status": "unverified"
+    },
+    "105912629": {
+      "sum": {
+        "zh": "难的只有开头约 5 米：指锁、一个斜面点，加一个好抓的内扣点。单步比 Saved by Zero 还难，好在短，过了就松下来。",
+        "en": "The hard part is the first 5 m (15 ft): finger locks, one sloper and a positive incut. The moves are harder than anything on Saved by Zero, but the section is short and the rest is easier."
+      },
+      "loc": {
+        "zh": "Saved by Zero 左边那道干净的指缝，离地约 5 米处坡度变缓。",
+        "en": "The clean finger crack to the left of Saved by Zero, which kicks back after about 5 m (15 ft)."
+      },
+      "gear": {
+        "zh": "小号岩塞、TCU、0.4 和 0.75 号 Camalot，另留两枚左右手缝大小的塞子，在顶上自建站。",
+        "en": "Small nuts, TCUs, #0.4 and #0.75 Camalots, plus a couple of hand-size pieces to build the top anchor."
+      },
+      "descent": {
+        "zh": "从崖顶往北手脚并用下来，路不难，很快就回到墙脚。",
+        "en": "Scramble north off the top. It is easy and soon brings you back to the base."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105912629/crack"
+      ],
+      "status": "unverified"
+    },
+    "107404767": {
+      "sum": {
+        "zh": "沿着细缝和一级级小岩台往左上爬。",
+        "en": "A seam and a string of ledges take you up and left."
+      },
+      "loc": {
+        "zh": "Crack 右边约 3 米，从一丛矮橡树上方起步。",
+        "en": "About 3 m (10 ft) right of Crack, starting above a scrub oak."
+      },
+      "gear": {
+        "zh": "4 个挂片到下降站。低处后来补了一个，起步裂缝不必再自己放塞子。",
+        "en": "Four bolts to lower-offs. The lowest was added later, so the opening crack no longer needs gear."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107404767/free-base"
+      ],
+      "status": "unverified"
+    },
+    "105912624": {
+      "descent": {
+        "zh": "顶上有挂片站。也可以从崖顶往北手脚并用下来，路不难，很快就回到墙脚。",
+        "en": "There is a bolted anchor on top. You can also scramble north off the top, an easy and quick way back to the base."
+      }
+    },
+    "105915441": {
+      "sum": {
+        "zh": "下半段动作细、难度不断，保护又差。够到首挂后才踏实，再往上是一路胀手的仰面，直到顶。",
+        "en": "Delicate, sustained moves on poor gear lead to the first bolt. From there a pumpy overhanging face continues to the top."
+      },
+      "loc": {
+        "zh": "紧挨 Saved by Zero 右边。",
+        "en": "Next line to the right of Saved by Zero."
+      },
+      "gear": {
+        "zh": "1 号 HB 铜塞、0.5 号 Camalot、3 个挂片，上部石板可再带几枚小机械塞。建站用 0.5、2 号加 0.2 或 0.3 号，也可借 Saved by Zero 的挂片站。",
+        "en": "#1 HB nut, #0.5 Camalot and three bolts, perhaps a few small cams for the upper slab. Anchor with #0.5, #2 and a #0.2 or #0.3, or use the bolted anchor of Saved by Zero."
+      },
+      "descent": {
+        "zh": "从崖顶往北手脚并用下来，路不难，很快就回到墙脚。",
+        "en": "Scramble north off the top. It is easy and soon brings you back to the base."
+      },
+      "warn": {
+        "zh": "PG13，也许该算 R。首挂约在 9 米高，在那之前只有两枚塞子，都放在又浅又敞的裂缝里，未必兜得住坠落。",
+        "en": "PG13, arguably R. The first bolt is about 9 m (30 ft) up. The only two placements below it are in a shallow flare and may not hold a fall."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105915441/red-skies"
+      ],
+      "status": "unverified"
+    },
+    "107404778": {
+      "sum": {
+        "zh": "顺着光滑的岩面爬到一枚钻孔岩钉，再接一道细缝继续往上。",
+        "en": "Climb a smooth face to a drilled piton, then keep going up a thin seam."
+      },
+      "loc": {
+        "zh": "Red Skies 右边的下一条，再往右约 3 米是 Cocaine Hotline。",
+        "en": "The next line right of Red Skies, about 3 m (10 ft) left of Cocaine Hotline."
+      },
+      "gear": {
+        "zh": "4、5、6 号 RP 小铜塞各两枚。顶站没有写明，这面墙多半要自建。",
+        "en": "Two each of #4, #5 and #6 RPs. The anchor is not described, and most on this cliff are gear."
+      },
+      "descent": {
+        "zh": "从崖顶往北手脚并用下来，路不难，很快就回到墙脚。",
+        "en": "Scramble north off the top. It is easy and soon brings you back to the base."
+      },
+      "warn": {
+        "zh": "R。已知的固定保护只有那枚钻孔岩钉，其余都靠很小的铜塞。",
+        "en": "R. The drilled piton is the only fixed gear on record. Everything else is tiny brass."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107404778/the-geezer"
+      ],
+      "status": "unverified"
+    },
+    "107404786": {
+      "sum": {
+        "zh": "先是粉色条纹的岩面，接一道细缝到挂片，然后右移到另一道细缝。上面坡度缓下来，踩着岩漆边到顶。",
+        "en": "A pink-striped face and a seam lead to a bolt. Move right to a second seam, then climb varnished edges on easier-angled rock to the top."
+      },
+      "loc": {
+        "zh": "The Geezer 右边约 3 米，从一丛猫爪灌木（cat's claw）上方起步。",
+        "en": "Start above the cat's-claw bush about 3 m (10 ft) right of The Geezer."
+      },
+      "gear": {
+        "zh": "常规一套，中途有 1 个挂片。这面墙的顶站多半要自建。",
+        "en": "Standard rack, plus one bolt on the route. Most anchors on this cliff are gear, so expect to build one."
+      },
+      "descent": {
+        "zh": "从崖顶往北手脚并用下来，路不难，很快就回到墙脚。",
+        "en": "Scramble north off the top. It is easy and soon brings you back to the base."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107404786/cocaine-hotline"
+      ],
+      "status": "unverified"
+    },
+    "107404794": {
+      "sum": {
+        "zh": "沿细缝到挂片，稍微往左横移接另一道细缝，到横缝后再往右，进缓坡岩漆面上的裂缝。",
+        "en": "Take a seam to the bolt, shift slightly left to another seam and climb to a horizontal. Then go right to a crack in lower-angle varnish."
+      },
+      "loc": {
+        "zh": "Cocaine Hotline 右边约 3 米，在一处小小的岩漆凹面左边起步。",
+        "en": "About 3 m (10 ft) right of Cocaine Hotline. Start to the left of a small varnished dish."
+      },
+      "gear": {
+        "zh": "常规一套，加 1 个挂片。这面墙的顶站多半要自建。",
+        "en": "Standard rack and one bolt. Expect to build a gear anchor, as on most routes here."
+      },
+      "descent": {
+        "zh": "从崖顶往北手脚并用下来，路不难，很快就回到墙脚。",
+        "en": "Scramble north off the top. It is easy and soon brings you back to the base."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107404794/reach-the-beach"
+      ],
+      "status": "unverified"
+    },
+    "107404803": {
+      "sum": {
+        "zh": "从岩面爬到细缝，再进一个带挂片的右开口浅内角，然后左移换一道细缝，从岩漆面上顶。",
+        "en": "Face climbing to a thin seam, then a shallow right-facing corner with a bolt. Step left to a seam that leads to the varnished face on top."
+      },
+      "loc": {
+        "zh": "夹在 Reach the Beach 和 One Thing Leads to Another 之间。",
+        "en": "Between Reach the Beach and One Thing Leads to Another."
+      },
+      "gear": {
+        "zh": "两套小铜塞，加 0 号和 1.5 号 Friend，内角里有 1 个挂片。这面墙的顶站多半要自建。",
+        "en": "Two sets of brass wires plus #0 and #1.5 Friends. There is one bolt in the corner. Expect to build a gear anchor, as on most routes here."
+      },
+      "descent": {
+        "zh": "从崖顶往北手脚并用下来，路不难，很快就回到墙脚。",
+        "en": "Scramble north off the top. It is easy and soon brings you back to the base."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107404803/eight-ball"
+      ],
+      "status": "unverified"
+    },
+    "107404809": {
+      "sum": {
+        "zh": "从岩面爬进一道带岩漆的细缝，快到顶时坡度才缓下来。",
+        "en": "Face climbing leads into a thin varnished seam, with the angle easing near the top."
+      },
+      "loc": {
+        "zh": "Eight Ball 右边约 3 米起步。",
+        "en": "Starts about 3 m (10 ft) right of Eight Ball."
+      },
+      "gear": {
+        "zh": "常规一套，没有写明尺寸。这面墙的顶站多半要自建。",
+        "en": "Standard rack, sizes not specified. Expect to build a gear anchor, as on most routes here."
+      },
+      "descent": {
+        "zh": "从崖顶往北手脚并用下来，路不难，很快就回到墙脚。",
+        "en": "Scramble north off the top. It is easy and soon brings you back to the base."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107404809/one-thing-leads-to-another"
+      ],
+      "status": "unverified"
+    },
+    "107404818": {
+      "sum": {
+        "zh": "一道短细缝，越往上坡度越缓，缝也越宽。",
+        "en": "A short seam that starts thin and gets wider as the angle eases."
+      },
+      "loc": {
+        "zh": "One Thing Leads to Another 右边约 5 米起步。",
+        "en": "Starts about 5 m (15 ft) right of One Thing Leads to Another."
+      },
+      "gear": {
+        "zh": "常规一套，尺寸没有写明。这面墙的顶站多半要自建。",
+        "en": "Standard rack. No sizes given. Expect to build a gear anchor, as on most routes here."
+      },
+      "descent": {
+        "zh": "从崖顶往北手脚并用下来，路不难，很快就回到墙脚。",
+        "en": "Scramble north off the top. It is easy and soon brings you back to the base."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107404818/the-skag"
+      ],
+      "status": "unverified"
+    },
+    "107404825": {
+      "sum": {
+        "zh": "开头是一道细缝，往上接进裂缝，其余没有记录。",
+        "en": "A seam that leads into a crack. Nothing else is recorded."
+      },
+      "loc": {
+        "zh": "在一块凸出的岩漆鼓包左边起步，是 The Skag 右边的下一条。",
+        "en": "Start left of a varnished bulge. It is the next route right of The Skag."
+      },
+      "gear": {
+        "zh": "常规一套，其他没有写明。这面墙的顶站多半要自建。",
+        "en": "Standard rack, nothing more specific. Expect to build a gear anchor, as on most routes here."
+      },
+      "descent": {
+        "zh": "从崖顶往北手脚并用下来，路不难，很快就回到墙脚。",
+        "en": "Scramble north off the top. It is easy and soon brings you back to the base."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107404825/running"
+      ],
+      "status": "unverified"
+    },
+    "105926198": {
+      "sum": {
+        "zh": "沿细缝和岩边爬上石板，比右边的 The Bindle 稍难、稍长。",
+        "en": "A seam and edges lead to slab. Slightly harder and longer than The Bindle to its right."
+      },
+      "loc": {
+        "zh": "岩壁右起第二条，就在 The Bindle 左边。",
+        "en": "Second from the right end of the cliff, left of The Bindle."
+      },
+      "gear": {
+        "zh": "中小号塞子，顶站自己建。",
+        "en": "Small to medium pieces. The anchor is gear too."
+      },
+      "descent": {
+        "zh": "到顶后向右走下来。",
+        "en": "Walk off to the right."
+      },
+      "warn": {
+        "zh": "低处的塞子更多是心理安慰，快到顶沿之前，找人在下面护着可能更实在。",
+        "en": "Low placements offer more comfort than protection. A spotter may be the realistic option until you are near the lip."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105926198/outside-the-envelope"
+      ],
+      "status": "unverified"
+    },
+    "105926183": {
+      "sum": {
+        "zh": "短短一条，细缝接大把手，再上石板。",
+        "en": "A short climb from a seam to jugs and then slab."
+      },
+      "loc": {
+        "zh": "岩壁的最右边。",
+        "en": "Far right end of the cliff."
+      },
+      "gear": {
+        "zh": "能放的保护很少，费劲塞上也不划算。这面墙的顶站多半要自建。",
+        "en": "Very little protection, and what there is takes more effort than it repays. Expect to build a gear anchor, as on most routes here."
+      },
+      "descent": {
+        "zh": "从崖顶往北手脚并用下来，路不难，很快就回到墙脚。",
+        "en": "Scramble north off the top. It is easy and soon brings you back to the base."
+      },
+      "warn": {
+        "zh": "保护太少，更像一道要绷紧神经的抱石题，能稳爬这面墙上其他线路再来。",
+        "en": "With so little gear, treat it as a heads-up boulder problem, and only if you are solid on the other routes here."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105926183/the-bindle"
+      ],
+      "status": "unverified"
+    },
+    "106300541": {
+      "sum": {
+        "zh": "先是约 6 米近乎垂直的 5.7，后面约 18 米只有四级到 5.0。真正难的是敢不敢信这石头。",
+        "en": "About 6 m (20 ft) of near-vertical 5.7, then 18 m (60 ft) of fourth class and 5.0. The real difficulty is trusting the rock."
+      },
+      "loc": {
+        "zh": "在 Dog Wall 上方、Fixx Cliff 右边，找一道大裂缝，它左边约 5 米的细缝就是。",
+        "en": "Above Dog Wall and right of Fixx Cliff. Look for the thin seam about 5 m (15 ft) left of a large crack."
+      },
+      "gear": {
+        "zh": "1.3 厘米以内的小机械塞和岩塞，只有低处能勉强放一点。建站可选带一枚 2 号 BD 机械塞。",
+        "en": "Small cams and nuts to 1.3 cm (½ in), with only marginal placements low on the seam. An optional #2 BD cam helps with the belay."
+      },
+      "warn": {
+        "zh": "X。岩石很脆，首攀时掰掉约 10 个抓点，其中在约 1.5 米高处连断 3 个，人直接落地。",
+        "en": "X. The rock breaks easily. About 10 holds came off on the first ascent, and three snapping about 1.5 m (5 ft) up caused a ground fall."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106300541/quails-gamble"
+      ],
+      "status": "unverified"
+    },
+    "109881948": {
+      "sum": {
+        "zh": "独立大石上的短岩面，手抠小边、脚点不错，讲究技术。换着走法爬，难度在 5.6–5.8 之间。",
+        "en": "A short, technical face on a detached boulder, with crimps for hands and good feet. Variations range from 5.6 to 5.8."
+      },
+      "loc": {
+        "zh": "Dolphin Safe 左边约 9 米的矮石塔。",
+        "en": "On the short tower about 9 m (30 ft) left of Dolphin Safe."
+      },
+      "gear": {
+        "zh": "从左边岩墩手脚并用就能上到双挂片站，地面看得见。先用扁带在挂片上打牛结（girth hitch）再建站。领攀的话塞位偏少。",
+        "en": "Scramble up the buttress from the left to a two-bolt anchor, visible from the ground. Girth-hitch slings to the bolts to build it. It has been led, but gear is thin."
+      },
+      "warn": {
+        "zh": "两个挂片紧贴边沿，铁锁直接挂上去会悬在边外，不安全。",
+        "en": "The two bolts sit right at the edge. Carabiners clipped directly to them would hang over it, which is not safe."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/109881948/the-minnow"
+      ],
+      "status": "unverified"
+    },
+    "107015275": {
+      "sum": {
+        "zh": "33 米长的线只有 5 个挂片，首挂之前虽好爬，位置却很高。",
+        "en": "Only five bolts on a 33 m (110 ft) line. The ground before the first bolt is easy, but that bolt is high."
+      },
+      "loc": {
+        "zh": "主墙左端第一条。",
+        "en": "The first route at the left end of the wall."
+      },
+      "gear": {
+        "zh": "5 个挂片到链条站。首挂很高，前面容易的地段可以先放几枚塞子。",
+        "en": "Five bolts to a chain anchor. You can place gear on the easy climbing below the high first bolt."
+      },
+      "descent": {
+        "zh": "有人用 60 米单绳安全降下来过，两边绳尾一定要对齐。",
+        "en": "It has been rappelled safely on a single 60 m rope, but the ends must be even."
+      },
+      "warn": {
+        "zh": "R。线长标 33 米，比 60 米绳的一半还长，绳降没有余量，先核实绳长、看清两边绳尾。",
+        "en": "R. The listed 33 m (110 ft) is more than half of a 60 m rope, so the rappel has no margin. Check your rope and both ends first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107015275/dolphin-safe"
+      ],
+      "status": "unverified"
+    },
+    "105732302": {
+      "gear": {
+        "zh": "几把快挂和一套轻量传统装备。中途站在上部石板的指缝里自建，半悬空；有人说中号机械塞和岩塞就行，有人说要很多小号。顶站若要延到边沿，可能需要长辅绳或扁带。",
+        "en": "A few draws and a light rack. Build the intermediate belay in the finger crack on the upper slab. The stance is semi-hanging, and reports differ on whether medium cams and nuts are enough or lots of small gear is needed. A long cordelette or webbing may be needed to extend the top belay to the lip."
+      }
+    },
+    "107015300": {
+      "sum": {
+        "zh": "从岩柱脚下爬起的 30 米长线，挂片很稀，动作上没有更多记录。",
+        "en": "A 30 m (100 ft) line from the foot of a pillar with very few bolts. No details on the moves are recorded."
+      },
+      "loc": {
+        "zh": "Chips and Salsa 左边那根岩柱的柱脚。",
+        "en": "Start at the foot of the pillar left of Chips and Salsa."
+      },
+      "gear": {
+        "zh": "4 个挂片到链条站。",
+        "en": "Four bolts to a chain anchor."
+      },
+      "warn": {
+        "zh": "R。30 米只有 4 个挂片，中间会跑得很远。",
+        "en": "R. Four bolts in 30 m (100 ft) means long runouts."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107015300/albacore-man"
+      ],
+      "status": "unverified"
+    },
+    "202867214": {
+      "sum": {
+        "zh": "沿 4 个挂片一路直上，最后一段没有挂片，要稳着爬到共用的保护站。",
+        "en": "Straight up past four bolts, with an unbolted finish to a shared anchor."
+      },
+      "loc": {
+        "zh": "挤在 Chips and Salsa 的大裂缝和 Water Streak 的水沟之间，紧挨裂缝右边起步。",
+        "en": "Squeezed between the big Chips and Salsa crack and the Water Streak drainage. Start just right of the crack."
+      },
+      "gear": {
+        "zh": "4 个挂片到 Water Streak 的保护站。另带一把可延长快挂，或几枚指缝大小的塞子。",
+        "en": "Four bolts to the Water Streak anchor. Bring an extra extendable draw or a few finger-size pieces."
+      },
+      "warn": {
+        "zh": "第 4 挂以后约 8 米没有挂片。要缩短这段，可用长快挂借 Water Streak 的第 4 挂，或往左在 Chips and Salsa 裂缝里放塞子。",
+        "en": "The last 8 m (25 ft) to the anchor has no bolts. Shorten the runout with a long draw on Water Streak's fourth bolt or gear in the Chips and Salsa crack to the left."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/202867214/unknown"
+      ],
+      "status": "unverified"
+    },
+    "105732308": {
+      "sum": {
+        "zh": "水磨过的岩面偏滑，得左右找抓点，不然会觉得比标的难。越往上越容易，一直爬到墙顶。",
+        "en": "Water-polished rock that feels sandbagged unless you wander to find holds. It eases with height on the way to the top."
+      },
+      "loc": {
+        "zh": "墙正中有座小石塔，走到它右侧，找那道颜色更深的圆滑凹槽。",
+        "en": "Walk up the right side of the small tower in the middle of the wall to a darker, rounded chute."
+      },
+      "gear": {
+        "zh": "几把快挂和一套轻量常规装备。石塔顶上有固定站，想分段就在那里停。",
+        "en": "A few draws and a light rack. There is a fixed anchor at the top of the pillar if you want to split the climb."
+      },
+      "descent": {
+        "zh": "从顶上往后走，再向右，手脚并用下攀约 5.0 的一段。",
+        "en": "From the top, walk back and then right, and scramble down (about 5.0)."
+      },
+      "warn": {
+        "zh": "R。挂片隔得远，中间的动作不好找也不踏实，顶部虽容易同样跑得远。一段到顶要用尽 70 米绳，指南分成两段。",
+        "en": "R. The bolts are far apart with insecure, hard-to-read moves between them, and the easy top is runout too. Climbing it in one pitch uses all of a 70 m rope. The guidebook makes it two."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732308/water-streak"
+      ],
+      "status": "unverified"
+    },
+    "116486433": {
+      "sum": {
+        "zh": "结实的岩漆面上都是大抓点，动作不难，只是挂片少。",
+        "en": "Big holds on solid varnish make for friendly climbing, but the bolts are few."
+      },
+      "loc": {
+        "zh": "在 Water Streak 和 Tuna Cookies 之间。",
+        "en": "Between Water Streak and Tuna Cookies."
+      },
+      "gear": {
+        "zh": "3 个挂片到链条站。",
+        "en": "Three bolts to a chain anchor."
+      },
+      "warn": {
+        "zh": "R。首挂约在 8 米高，再往上约 15 米只有 2 个挂片。",
+        "en": "R. The first bolt is about 8 m (25 ft) up, and the next 15 m (50 ft) has only two bolts."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116486433/mac-and-tuna"
+      ],
+      "status": "unverified"
+    },
+    "106336750": {
+      "sum": {
+        "zh": "36 米长的 5.5 传统线，怎么爬、难在哪都没有记录。",
+        "en": "A 36 m (120 ft) 5.5 trad line. Neither the climbing nor the crux is described."
+      },
+      "loc": {
+        "zh": "从整面墙的右端起步，在 Chips Ahoy 右边。",
+        "en": "At the wall's right end, just right of Chips Ahoy."
+      },
+      "gear": {
+        "zh": "器材尺寸没有写明。保护站有两种说法：正上方有自己的站，或用左边 Chips Ahoy 的站，先在地面认清。",
+        "en": "No rack sizes given. The route is said to have its own anchor directly above it, but also to use the Chips Ahoy anchor just left. Identify it from the ground first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106336750/fishbreath"
+      ],
+      "status": "unverified"
+    },
+    "111762546": {
+      "sum": {
+        "zh": "最难的多半是开头那道斜烟囱，爬到长树的岩台后，再过一段松碎的岩石就到站。",
+        "en": "The slanted chimney on the way in is probably the crux. Past the ledge with the tree, chossy climbing leads to the anchor."
+      },
+      "loc": {
+        "zh": "先钻斜烟囱上到一个岩台，台上的树沾满树脂。线路从树的左上方开始，通往 The Oasis。",
+        "en": "Climb the slanted chimney to a ledge whose tree is covered in sap. The route starts just above and left of it and heads for The Oasis."
+      },
+      "gear": {
+        "zh": "常规一套到 5 厘米。顶上可用 Serious Libation 的挂片站。",
+        "en": "Standard rack to 5 cm (2 in). The Serious Libation belay bolts can serve as the anchor."
+      },
+      "warn": {
+        "zh": "上半段岩石松碎。只是想去 The Oasis 的话，靠走廊右壁有更好走的路。",
+        "en": "The upper part is chossy. If you only want to reach The Oasis, an easier way runs nearer the right wall of the corridor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/111762546/unknown"
+      ],
+      "status": "unverified"
+    },
+    "202869430": {
+      "sum": {
+        "zh": "前 8 米很容易，之后明显变陡。小鼓包上方有好抓点，但要花时间找，找对了才是 5.9，最后约 6 米是轻松的石板。",
+        "en": "After 8 m (25 ft) of easy climbing the wall steepens. Good holds hide above a slight bulge, and finding the best of them keeps it at 5.9. The last 6 m (20 ft) is easy slab."
+      },
+      "loc": {
+        "zh": "从 Reverse Osmosis 挂片线左边约 2.5 米处起步。",
+        "en": "Start about 2.5 m (8 ft) left of the Reverse Osmosis bolts."
+      },
+      "gear": {
+        "zh": "只能顶绳。先爬右边的 Reverse Osmosis 到站，绳降途中用一把快挂作方向保护，把绳子一端挂到本线的站上。这个站比它低约 5 米、偏左约 2.5 米。",
+        "en": "Top-rope only. First climb Reverse Osmosis, the next route right. On the rappel, clip a directional draw and one end of the rope to a bolt on this route's anchor, which is about 5 m (15 ft) lower and 2.5 m (8 ft) left."
+      },
+      "descent": {
+        "zh": "本线的站不能下放也不能绳降，要再往上爬约 5 米，到 Reverse Osmosis 的站绳降。最后一个人先把那把快挂收走。",
+        "en": "Do not come down from this anchor. Climb another 5 m (15 ft) to the Reverse Osmosis anchor and rappel from there. The last climber cleans the directional draw first."
+      },
+      "warn": {
+        "zh": "保护站没有下放和绳降用的装置，别从这里下来。",
+        "en": "The anchor is not equipped for lowering or rappelling."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/202869430/safe-drinking-water"
+      ],
+      "status": "unverified"
+    },
+    "116238844": {
+      "sum": {
+        "zh": "挂片打得密的一条 21 米线路，动作细节没有记录。",
+        "en": "A closely bolted 21 m (70 ft) route. No details on the moves are recorded."
+      },
+      "loc": {
+        "zh": "从主墙右侧沿沟往上约 14 米有另一片墙，这条在它的左侧。",
+        "en": "Walk about 14 m (45 ft) up the gully beyond the right side of the main wall to a separate section. This is its left-hand line."
+      },
+      "gear": {
+        "zh": "10 个挂片，顶站可以绳降。",
+        "en": "Ten bolts to an anchor you can rappel from."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116238844/reverse-osmosis"
+      ],
+      "status": "unverified"
+    },
+    "202869487": {
+      "sum": {
+        "zh": "一路直上到站，没有哪一步特别难，可能比右边的 No Hay Sequia 还容易。",
+        "en": "Straight up to the anchor with no single hard move. It may be even easier than No Hay Sequia on the right."
+      },
+      "loc": {
+        "zh": "从 No Hay Sequia 首挂左边约 1 米处起步。",
+        "en": "Start about 1 m (4 ft) left of the first bolt on No Hay Sequia."
+      },
+      "gear": {
+        "zh": "只能顶绳。要先爬右边的 No Hay Sequia 才能够到站，本线的站比它的站低约 8 米、偏左约 4 米。",
+        "en": "Top-rope only. First climb No Hay Sequia, the next route right, to reach the anchor. It sits about 8 m (25 ft) below and 4 m (12 ft) left of that route's anchor."
+      },
+      "descent": {
+        "zh": "本线的站可以绳降。",
+        "en": "This route's anchor is equipped for rappelling."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/202869487/lake-mead-funk"
+      ],
+      "status": "unverified"
+    },
+    "116238857": {
+      "sum": {
+        "zh": "从带岩漆的石板下面起步，跟着长长一排挂片往上，具体动作没有记录。",
+        "en": "Start beneath a varnished slab and follow a long line of bolts. The moves are not described."
+      },
+      "loc": {
+        "zh": "Reverse Osmosis 右边约 5 米，在这片墙的右侧。",
+        "en": "On the right side of this section, about 5 m (15 ft) right of Reverse Osmosis."
+      },
+      "gear": {
+        "zh": "10 个挂片到保护站。",
+        "en": "Ten bolts to an anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116238857/no-hay-sequia"
+      ],
+      "status": "unverified"
+    }
+  }
+}

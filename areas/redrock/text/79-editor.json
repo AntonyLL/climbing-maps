@@ -1,0 +1,770 @@
+{
+  "crags": {
+    "willow-midway": {
+      "way": {
+        "zh": "① 从 Willow Spring 野餐区往南过冲沟到 Ragged Edges，绕过岩壁右端上到高处的大岩架，先往南、再往西横切，走到 Hidden Falls 上方。\n② 沿 Lost Creek Canyon 往西走。到第一道瀑布，从它右边约 15 米处爬上去，顶上有一棵小树做的下降站，记住位置，回来要用。\n③ 过了大约六道瀑布，峡谷折向南，要钻灌木。有块巨石堵住路，下面有个洞可以钻过去。\n④ 峡谷再折向西南，沿磨得很光滑的岩面走到岔口，走右边那条，往西北去。\n⑤ 穿过树林，能看见右上方高处的大斜板。顺峡谷左转往西南，再走 10 到 15 分钟，到岩壁正下方。\n⑥ 沿一道灌木很密、碎石松动的斜坡往右上爬，就到斜板右边那个朝左的大内角。"
+      }
+    },
+    "flight-path-area": {
+      "warn": {
+        "zh": "地图末段 429 米直线只示方向，45 分钟只到下层。经 Idaho 各线上方的冲沟去上层，要过碎石烟囱，还有一步脚下很空的 5 级跨步，需按攀爬准备。环线 11 月至次年 2 月 17:00 关门（感恩节和圣诞节 12:00），长多段或预计晚归提前在 Recreation.gov 办 Backcountry Late Exit Pass。"
+      }
+    },
+    "luxor-wall": {
+      "way": {
+        "zh": "从 Pine Creek 停车场向西走，在旧屋地基附近左转向南，过溪后沿长折返上坡。沿 Knoll Trail 进 Juniper Canyon，过右侧 Rose Tower 和 Jackrabbit Buttress 后顺沟上行。主沟左弯处向右上乱石坡，沿 Brownstone Wall 下方石板过 Armatron，登上宽白岩肩。向东北沿脚下很空的四级岩台横移到斜台，上方就是黑色三角壁。"
+      }
+    },
+    "the-friar-and-byrd-pinnacle": {
+      "warn": {
+        "zh": "2019 年有人看到，Byrd Pinnacle 顶上的保护站只有一个挂片，加一个留在缝里的岩塞，绳降前先检查。Byrd Pinnacle 最左边离地约 18 米的岩台上有块大石，2008 年有人说一靠就晃，别在下面停留。也可从环线出口以南约 800 米的 159 号公路旁穿小门向西走，路更长，车停环线外不受关门时间限制。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "In 2019 one climber found only a single bolt and a fixed nut at the anchor on top of Byrd Pinnacle, so inspect it before you rappel. In 2008 another reported a big boulder on a ledge about 18 m (60 ft) up the far left side of Byrd Pinnacle that swayed when leaned on. Do not linger below it. For a longer walk without the loop deadline, start on SR 159 about 800 m (0.5 mi) south of the exit and hike west through the pedestrian gate. The loop normally closes at 17:00 in winter. Arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "the-monument": {
+      "warn": {
+        "zh": "停车位置未核实；从 160 号公路经 Late Night 转土路（建议高底盘车，干燥时普通车慢行通常可过，雨后别进），两处步道口均禁止露营。地图末段约 301 米只是直线，过沟细节来自攀登者记录。下降站状况不一，许多线路需要双绳。"
+      }
+    }
+  },
+  "routes": {
+    "123004807": {
+      "descent": {
+        "zh": "从第 3 站接 Fools Rush In 的绳降线下来。一条绳就行，至于要多长没人说过，按长的准备。\n① 从第 3 站降到 Fools Rush In 第 2 段下方的树。早先有人在这一站只见到一个挂片，后来有人说已经是两个，还连着扁带和快接环，用之前看清楚。\n② 从树往东斜着降，落到 Foolish Other 起步的沟里。"
+      }
+    },
+    "124485227": {
+      "descent": {
+        "zh": "走路下来，不过刚进沟那一截可能要倒攀几步，或者用一条绳短降一次。绳要多长没有写明，先核实。\n① 到顶后往左、再往后走一小段，接上 Angel Food Wall 常用的下撤沟。\n② 顺着沟往东南下。\n③ 快到墙脚时往左转出沟。"
+      }
+    },
+    "111304885": {
+      "gear": {
+        "zh": "0.5 到 6 号机械塞带两套。最好再带 3、4、5 号 Big Bro 宽缝撑杆，或者超大号的 Valley Giant。有一队还带了一个 7 号机械塞，他们在第 2 段中途见到一个挂片站，站下面的宽缝旁还有一个单独的挂片。"
+      },
+      "descent": {
+        "zh": "走 Angel Food Wall 常用的下撤沟。刚进沟那一截可能要倒攀几步，或者用一条绳短降一次，绳要多长没有写明，先核实。\n① 到顶后往西南翻过岩脊。\n② 左转进沟，顺着沟往东南下。\n③ 快到墙脚时往左转出沟。\n想从第 3 站撤下来的话，有人觉得塔另一侧那块大卡石也许能穿绳，要用两条绳降，再倒攀第 1 段。这只是一个人的看法，没有试过。"
+      }
+    },
+    "105800843": {
+      "sum": {
+        "zh": "窄烟囱、宽缝，再从屋檐里钻出来，三样都挤在第 2 段，全线最费劲的就是这里。"
+      },
+      "gear": {
+        "zh": "常规一套之外，再加 4 号、旧款 4.5 号和 5 号机械塞，或者带 Big Bro 宽缝撑杆。"
+      }
+    },
+    "105732461": {
+      "gear": {
+        "zh": "从小号岩塞到 4 号（约 10 厘米）机械塞都要带，全程没有固定保护。下降站的扁带很旧，最好带上替换的扁带和降环。"
+      }
+    },
+    "118881597": {
+      "gear": {
+        "zh": "机械塞一套，到 3 号或 4 号。1 号最好带三个，开头的裂缝和第 1 站都要用。下降站的旧扁带可能晒坏或者不见了，带上扁带和快接环，或者几把舍得留下的锁扣。"
+      },
+      "descent": {
+        "zh": "先倒攀，再绳降三次，落在 Nadia's Nine 脚下。没有写明要多长的绳，按长的准备。\n① 从出顶处往左一点，沿一块斜的大石头下到一个大坑里。\n② 到石头底下继续往下，略往右，沿 4 级斜坡手脚并用，直到非绳降不可的地方。\n③ 那里有棵树或灌木，上面有下降站，不难找。从这里降到一棵矮橡树，树上有扁带，周围灌木很密，这时已经在 Nadia's Nine 第 2 段的半中间。\n④ 从矮橡树沿 Nadia's Nine 再降两次到地面。确定自己到了 Nadia's Nine 第 1 站的话，最后一次也可以改成面朝墙往左倒攀下去。\n落地的地方在起点左边，要转过一个墙角才回得来，背包别留在起点。下降站的状况用之前先看。"
+      }
+    },
+    "108955810": {
+      "descent": {
+        "zh": "走路下来，走法有两种说法，先核实。一种是往东走，绕回墙脚。另一种是面朝墙往左，挑最好走的地方一路下到 Sleeper 顶上那棵绳降用的松树，这么走过的人说不难。从 Sleeper 降要带两条绳，有人用一条 70 米绳只到了一个低岩架。"
+      }
+    },
+    "108955848": {
+      "descent": {
+        "zh": "从顶上往东走，绕回墙脚。那里还在高处，要回到地面，还得从 N'Plus Ultra 南侧走下去，或从 Sleeper 用两条绳降，中间怎么接没有写明。爬旁边 Above, Above and Beyond 的一队，是从顶上面朝墙往左，挑最好走的地方一路下到 Sleeper 顶上那棵绳降用的松树。这条线能不能照走，先核实。"
+      }
+    },
+    "127257189": {
+      "descent": {
+        "zh": "绳降：有一队从第 2 站用一条 70 米绳降两次下来。他们说第 2 站有挂片，第 1 站那丛结实的灌木上也有下降站，两处都先检查再用。第 1 段标约 30.5 米，60 米绳对折只有 30 米，不够。\n走路：没人说能走到地面。从烟囱最里面手脚并用往右下走，接上的是 Men In Black 的第 3、4 段，还要继续往上爬。爬完那两段，照 Men In Back 的下法，往右约 6 米到 Basket Case 上方的挂片站，用 70 米绳降三次。"
+      }
+    },
+    "127222819": {
+      "descent": {
+        "zh": "从顶上面朝墙往右走约 6 米，到 Basket Case 上方的挂片站，用 70 米绳降三次，落在 Basket Case 的起点。每一降有多长没人说过。四段标的长度加起来约 104 米，70 米绳降三次最多 105 米，几乎没有余量，先核实，降的时候盯住绳尾。从旁边 Cold Case 下来的一队，在这一带降了四次。"
+      }
+    },
+    "204077429": {
+      "descent": {
+        "zh": "怎么下都要用 70 米绳。想回到 The Case Face 脚下，这样走：\n① 沿 CU on Top 的最后一段降两次，半路有下降站。\n② 收好绳子，面朝墙往左走约 61 米，到 The Prisoner 第 1 段顶上的那棵树，从树上降一次。\n③ 面朝山下往右手脚并用下去，到 Basket Case 上方的挂片站。面朝墙看，它在 Cold Case 顶的左边约 30 米。\n④ 沿 Basket Case 降三次，落在 The Case Face 脚下。\n不打算回 The Case Face，也可以沿 CU on Top 一路降到底，落在 Mossy Ledges 一带。中间还有不少地方要倒攀，出山走的也是另一条路。"
+      }
+    },
+    "202457516": {
+      "descent": {
+        "zh": "从峰顶下来有几条路，都不轻松，也没有写清楚，要自己判断。一种办法是沿原路倒攀一截，回到下面第 2 步说的那片斜板。\n不上峰顶、提前下来的话，这样走：\n① 第 7 段之后沿山脊左侧往上，先遇到一片往左下的斜板，别走，继续往上再穿过几条通道。\n② 找到一片更大、更明显、上面有石堆的斜板，沿它往左下，进到大沟里。\n③ 顺着沟一路往下，跟着石堆走，有些地方不好下。The Ledger 会在你左边，Sheep Skull 的岩壁在右边。\n④ 遇到挂着固定绳的通道别进去。改走沟的右侧（面朝山下）高处，贴着崖脚，从 Sheep Skull 岩壁正下方过去，再接回进来时的路。这一路也有几处惊险的地方。\n只爬了 The Ledger 就想下来，可以沿它分三次短绳降，绳子要多长没有写明。",
+        "en": "There are several ways off the summit. None is easy or clearly described, so use your own judgment. One is to downclimb part of the route back to the slab in step 2.\nTo skip the summit and come down early:\n① After pitch seven keep left as you scramble up the ridge. Pass the first slab leading down left and go on through more corridors.\n② Take the larger, more obvious slab with cairns down left into the main gully.\n③ Follow the cairns down the gully, which is tricky in places. The Ledger is on your left and Sheep Skull on your right.\n④ Stay out of the corridor with the fixed ropes. Go high on skier's right along the foot of the cliffs, directly beneath Sheep Skull, to regain the trail. This stretch has a few exciting spots too.\nIf you only climb The Ledger, you can come down it in three short rappels. Nobody gives the rope length."
+      }
+    },
+    "115967301": {
+      "sum": {
+        "zh": "第 1 段沿裂缝爬，最难的是翻上岩架前那几步。第 2 段在宽缝和窄烟囱里撑着走。第 3 段是一面满是凹坑和岩洞的陡岩面，脚下很空，岩石很好。"
+      },
+      "warn": {
+        "zh": "第 1 段爬到顶别往右走。那边看着好走，但岩石很脆，还会偏离路线。第 3 段又陡，脚下又空，保护有点稀疏。"
+      },
+      "descent": {
+        "zh": "只爬第 1 段：从 Hundred-Foot Stick Clip 的站绳降，绳长没有写明。共用这个站的 Secret Ingredient 标长约 43 米，按它算，70 米绳对折只有 35 米，不够，先核实。\n爬完三段：从这条线的终点怎么下，没有人说过。这面墙上层一般这样下：\n① 手脚并用走到 CU on Top 那片黑色石板的顶上，找到挂片站。\n② 降这片石板。用一条 70 米绳，末尾要倒攀一小段；也有人用两条绳降。\n③ 沿 3 级岩坡往下，到 CU on Top 第 1 段那个内角的顶上。\n④ 面朝山下先往右、再往左绕，回到墙脚。\nCAPITAL Adventure 那边说沿 CU on Top 要降三次，中间有不少倒攀。次数对不上，绳子别提前收好。",
+        "en": "After pitch 1, rappel from the Hundred-Foot Stick Clip anchor. Rope length isn't given. Secret Ingredient shares that anchor and is listed at 43 m (140 ft). By that figure a doubled 70 m rope falls short at 35 m, so check first.\nAfter pitch 3, nobody has said how to get down from this finish. The usual way off the upper level is:\n① Scramble to the bolted station at the top of the black slab on CU on Top.\n② Rappel the slab. One 70 m rope leaves a short downclimb at the end. Others have used two ropes here.\n③ Follow third-class rock to the top of the corner on pitch 1 of CU on Top.\n④ Facing out, go right and then back left to the base.\nThe CAPITAL Adventure notes count three rappels down CU on Top, with plenty of downclimbing. The counts don't agree, so keep the rope handy."
+      }
+    },
+    "204121940": {
+      "descent": {
+        "zh": "① 从顶上那棵树绳降到 The Oubliette 的起点。两条绳一次降 45 米，或者分两次，每次 25 米。\n② 面朝岩壁往右走约 60 米，再钻灌木往下，到 CU on Top 那片黑色石板的上方。\n③ 接下来二选一，都要一条 70 米绳，或者两条绳。\n一是沿 CU on Top 降三次，中间有不少倒攀，落到 Mossy Ledges。先降的就是这片石板，用一条 70 米绳，末尾要倒攀一小段。\n二是面朝山下往右偏，找到 Basket Case 上方的挂片站，降三次到 The Case Face 墙脚。",
+        "en": "① Rappel from the tree to the start of The Oubliette, either 45 m (148 ft) in one go on two ropes or 25 m (82 ft) twice.\n② Facing the wall, walk right for about 60 m (200 ft), then push down through brush to the top of the black slab on CU on Top.\n③ Pick one. Either way you need a 70 m rope or two ropes.\nMake three rappels down CU on Top, with plenty of downclimbing, to Mossy Ledges. The slab comes first, and a single 70 m rope leaves a short downclimb at its foot.\nOr, facing out, angle right to the bolted anchors above Basket Case and make three rappels to the foot of The Case Face."
+      },
+      "pitches": [
+        {},
+        {},
+        {
+          "t": {
+            "zh": "往右上爬到一道岩架，从下面看不太可靠，上去才知道还不错。往右挪一点，再沿石板往上，到沟底那棵树，树上有下降站。"
+          }
+        }
+      ]
+    },
+    "201944620": {
+      "descent": {
+        "zh": "顶上的树和 CAPITAL Adventure 共用，下法照那条线来：\n① 从树上绳降回本线起点。两条绳一次降 45 米，或者分两次，每次 25 米。\n② 面朝岩壁往右走约 60 米，再钻灌木往下，到 CU on Top 那片黑色石板的上方。\n③ 接下来二选一，都要一条 70 米绳，或者两条绳。\n一是沿 CU on Top 降三次，中间有不少倒攀，落到 Mossy Ledges。先降的就是这片石板，用一条 70 米绳，末尾要倒攀一小段。\n二是面朝山下往右偏，找到 Basket Case 上方的挂片站，降三次到 The Case Face 墙脚。",
+        "en": "This shares its tree with CAPITAL Adventure, so follow that descent.\n① Rappel to the start of this climb, either 45 m (148 ft) in one go on two ropes or 25 m (82 ft) twice.\n② Facing the wall, walk right for about 60 m (200 ft), then push down through brush to the top of the black slab on CU on Top.\n③ Pick one. Either way you need a 70 m rope or two ropes.\nMake three rappels down CU on Top, with plenty of downclimbing, to Mossy Ledges. The slab comes first, and a single 70 m rope leaves a short downclimb at its foot.\nOr, facing out, angle right to the bolted anchors above Basket Case and make three rappels to the foot of The Case Face."
+      }
+    },
+    "106245133": {
+      "descent": {
+        "zh": "出顶往左走下去，有人说这条路很难走。顶上还有一个双挂片的下降站，绳要多长、降到哪里都没有写明，先核实。\n这条线在第三层崖上，从顶上下来以后离地面还远。这面墙上层一般这样下：\n① 手脚并用走到 CU on Top 那片黑色石板的顶上，找到挂片站。\n② 降这片石板。用一条 70 米绳，末尾要倒攀一小段；也有人用两条绳降。\n③ 沿 3 级岩坡往下，到 CU on Top 第 1 段那个内角的顶上。\n④ 面朝山下先往右、再往左绕，回到墙脚。\nCAPITAL Adventure 那边说沿 CU on Top 要降三次，中间有不少倒攀。次数对不上，绳子别提前收好。",
+        "en": "Walk off left, though one climber found it a rough descent. There is also a two-bolt rappel anchor on top. Rope length and landing aren't given, so check first.\nThe climb sits on the third tier, so you still have to get down to the ground. The usual way off the upper level is:\n① Scramble to the bolted station at the top of the black slab on CU on Top.\n② Rappel the slab. One 70 m rope leaves a short downclimb at the end. Others have used two ropes here.\n③ Follow third-class rock to the top of the corner on pitch 1 of CU on Top.\n④ Facing out, go right and then back left to the base.\nThe CAPITAL Adventure notes count three rappels down CU on Top, with plenty of downclimbing. The counts don't agree, so keep the rope handy."
+      }
+    },
+    "106133493": {
+      "warn": {
+        "zh": "原来顶上左边有个下降站，有两个人说已经没有了，别指望它。上去之前先想好从哪里下。"
+      }
+    },
+    "105732836": {
+      "descent": {
+        "zh": "往西走下来，或者到 Tonto 的站绳降。有人说那里用一条 60 米绳就行，先核实。",
+        "en": "Walk off west, or use the Tonto rappel. One account says a single 60 m rope is enough there, but check first."
+      }
+    },
+    "105732602": {
+      "descent": {
+        "zh": "从链条站绳降，要带两条绳。标长约 37 米，70 米绳对折只有 35 米，一条不够。\n想接着爬第 2 段（约 5.7）登顶的话，下来的路不简单：\n① 从顶上往东，沿左侧背后那条脚下很空的沟倒攀下去，找到挂片站。也有人是从沟里的树上绳降的。\n② 从挂片站分两次降到墙脚最左边。用 60 米绳第一降非常勉强，绳尾一定要打结。有人建议带 70 米绳。"
+      }
+    },
+    "106415185": {
+      "descent": {
+        "zh": "有人在顶上加过一枚挂片，好从 Spring Break 的顶站给这条线架顶绳。架的时候挂自己的快挂，别让绳子直接在下降钩上磨。先锋爬完怎么下来没有写明，Spring Break 的顶站倒是可以用一条绳绳降。用这个站的三条线，标长从约 21 米到约 27 米都有，按长的准备，先核实。",
+        "en": "A bolt was added near the top so you can top-rope this from the Spring Break anchor. Hang your own quickdraws there instead of running the rope through the hooks. How to get down after leading it isn't stated, but the Spring Break anchor takes a one-rope rappel. The three routes that use that anchor are listed from 21 m (70 ft) to 27 m (90 ft), so plan for the longer figure and check first."
+      }
+    },
+    "105732887": {
+      "descent": {
+        "zh": "从顶站绳降，用一条绳，也可以直接放下来。绳要多长没有写明：这条标约 21 米，从同一个站下来的 Gotham City 却标约 27 米。按长的算，60 米绳对折只多出不到 3 米，未必够，先核实。顶站换过新的不锈钢挂片，带下降钩，旧的大铁链还留着。想架顶绳就挂自己的快挂，别让绳子直接在下降钩上磨：墙脚是沙地，绳子带着沙，磨得很快。",
+        "en": "Rap from the top anchor with one rope, or lower off its hooks. The rope length isn't given. This is listed at 21 m (70 ft), but Gotham City comes down from the same anchor and is listed at 27 m (90 ft). By the longer figure a doubled 60 m rope has less than 3 m (10 ft) to spare, so check first. The bolts were replaced with stainless ones, and the big old chain is still there. To top-rope, hang your own quickdraws instead of running the rope through the hooks. The ground is sandy, and a gritty rope wears metal fast."
+      }
+    },
+    "105957082": {
+      "descent": {
+        "zh": "从 Spring Break 的顶站用一条绳绳降。绳要多长没有写明：Spring Break 标约 21 米，这条却标约 27 米。按长的算，60 米绳对折只多出不到 3 米，未必够，先核实。",
+        "en": "Rappel from the Spring Break anchor on one rope. The length isn't given. Spring Break is listed at 21 m (70 ft) and this at 27 m (90 ft). By the longer figure a doubled 60 m rope has less than 3 m (10 ft) to spare, so check first."
+      }
+    },
+    "105732746": {
+      "descent": {
+        "zh": "顶站和左边的 Hot August Night 共用，可以从那里放下来。绳要多长没有写明。这条标长约 18 米，从同一个站下来的 Hot August Night 却标约 27 米。按长的算，60 米绳对折只多出不到 3 米，未必够，先核实。\n有人往上又爬了一段，那里没有固定站，下来要往左、往峡谷里走很远才找到下降站，还得用两条绳。"
+      }
+    },
+    "118800619": {
+      "warn": {
+        "zh": "第 1 段有道裂缝会夹绳。塔顶和最后一降的站都是旧绳套，2023 年有人看到塔顶的已经晒脆，还有几处磨到绳芯。最后一降就是 Commuted Sentence 的顶站，2022 年 1 月换过一次绳套。每次降之前先检查，自己带几条绳套去换。有些薄岩片容易断。",
+        "en": "A crack on pitch 1 can pinch the rope. The summit and final rappel anchors are old cord, and in 2023 one party found the summit cord sun-baked with core shots. The final one is the Commuted Sentence anchor, whose cord was last replaced in January 2022. Inspect every station and carry cord to replace it. Some thin flakes break easily."
+      },
+      "descent": {
+        "zh": "有人说一条 70 米绳就够，分三次降，不过第二降未必够长。左右都按面朝岩壁算。\n① 从建站处爬过长长的塔顶岩块（3 级），到另一头跨过一道缺口，找到下降站，降 21 米到 Eagle Ledge。\n② 沿 Eagle Ledge 往左走约 30 米，到第 2 段顶上的挂片站，降到 Falcon Ledge。这一降有人说约 34 米，但 F-15 标长约 37 米，70 米绳对折只有 35 米，未必够，先核实。\n③ 往右下方走约 30 米，到 Commuted Sentence 的顶站，再降到地。这一降有人说约 24 米，但 Commuted Sentence 标长约 30 米，按长的准备。\n有两条绳的话，第二降可以改用 Eagle Ledge 最右端 F-117 的站，沿烟囱直接降到 Commuted Sentence 的顶站。"
+      }
+    },
+    "118806365": {
+      "descent": {
+        "zh": "① 从顶站降到 Falcon Ledge。这一降有人说约 34 米，但 F-15 标长约 37 米，70 米绳对折只有 35 米，未必够，先核实。\n② 面朝岩壁往右下方走约 30 米，到 Commuted Sentence 的顶站，再降到地。这一降有人说约 24 米，但 Commuted Sentence 标长约 30 米，按长的准备。那个站是套在大石头上的绳套，降之前先检查。",
+        "en": "① Rap from the anchor to Falcon Ledge. One account puts that drop at 34 m (110 ft), but F-15 is listed at 37 m (120 ft). A doubled 70 m rope covers only 35 m, so it may not reach. Check first.\n② Facing the wall, scramble down right about 30 m (100 ft) to the Commuted Sentence anchor and rap to the ground. One account puts that drop at 24 m (80 ft), but Commuted Sentence is listed at 30 m (100 ft), so plan for the longer one. That anchor is cord around a block, so inspect it first."
+      }
+    },
+    "118806399": {
+      "descent": {
+        "zh": "① 从和 F-15 共用的站降到 Falcon Ledge。这一降有人说约 34 米，但 F-15 标长约 37 米，70 米绳对折只有 35 米，未必够，先核实。\n② 面朝岩壁往右下方走约 30 米，到 Commuted Sentence 的顶站，再降到地。这一降有人说约 24 米，但 Commuted Sentence 标长约 30 米，按长的准备。那个站是套在大石头上的绳套，降之前先检查。",
+        "en": "① Rap from the anchor shared with F-15 to Falcon Ledge. One account puts that drop at 34 m (110 ft), but F-15 is listed at 37 m (120 ft). A doubled 70 m rope covers only 35 m, so it may not reach. Check first.\n② Facing the wall, scramble down right about 30 m (100 ft) to the Commuted Sentence anchor and rap to the ground. One account puts that drop at 24 m (80 ft), but Commuted Sentence is listed at 30 m (100 ft), so plan for the longer one. That anchor is cord around a block, so inspect it first."
+      }
+    },
+    "118806414": {
+      "descent": {
+        "zh": "有两条绳：沿烟囱降到 Commuted Sentence 的顶站。有人每次来都带两条绳。\n只有一条 70 米绳：别直接沿烟囱降。标长约 46 米，对折只有 35 米，不够，有人说末尾可能得倒攀。改走 F-15 的站：\n① 沿 Eagle Ledge 往左走约 30 米到 F-15 的站，降到 Falcon Ledge。这一降有人说约 34 米，但 F-15 标长约 37 米，70 米绳对折只有 35 米，也未必够，先核实。\n② 面朝岩壁往右下方走约 30 米，也到 Commuted Sentence 的顶站。\n两种走法最后都要从 Commuted Sentence 的站降到地。这一降有人说约 24 米，但 Commuted Sentence 标长约 30 米，按长的准备，一条 60 米绳对折未必够。那个站是套在大石头上的绳套，降之前先检查。",
+        "en": "With two ropes, rap the chimney to the Commuted Sentence anchor. One party always brings two.\nWith a single 70 m rope, don't rap the chimney. It's listed at 46 m (150 ft), more than the 35 m a doubled rope covers, and you might have to downclimb the end. Use the F-15 anchor instead.\n① Walk about 30 m (100 ft) left on Eagle Ledge to the F-15 anchor and rap to Falcon Ledge. One account puts that drop at 34 m (110 ft), but F-15 is listed at 37 m (120 ft). A doubled 70 m rope covers only 35 m, so this may not reach either. Check first.\n② Facing the wall, scramble down right about 30 m (100 ft) to the same Commuted Sentence anchor.\nEither way, finish with a rap from Commuted Sentence to the ground. One account puts that drop at 24 m (80 ft), but Commuted Sentence is listed at 30 m (100 ft), so plan for the longer one. A doubled 60 m rope may not reach. That anchor is cord around a block, so inspect it first."
+      }
+    },
+    "106419142": {
+      "descent": {
+        "zh": "从石块上的绳套和降环沿线绳降到地。这一降一说约 24 米，一说约 30.5 米。按后一个算，60 米绳对折只有 30 米，不够，绳子按长的准备。绳套和降环 2022 年 1 月换过，可是 2023 年又有人说上面是一堆旧绳套，降之前先检查，带几条绳套去换。站缩在台边里面，抽绳很费力。",
+        "en": "Rap the line from the cord and rings on the block. The drop is given as 24 m (80 ft) in one place and 30.5 m (100 ft) in another. By the longer figure a doubled 60 m rope falls short at 30 m, so plan for that one. Cord and rings were replaced in January 2022, but a party in 2023 described messy old cord there again, so inspect it and carry some to replace it. The anchor sits back from the edge, which makes the rope hard to pull."
+      }
+    },
+    "118806429": {
+      "descent": {
+        "zh": "① 到顶的地方是塔北边稍低的小顶。往左横爬过一片 4 级岩面，到 Eagle Ledge。\n② 有两条 60 米绳：从 Eagle Ledge 最右端 F-117 的站，沿烟囱降到 Commuted Sentence 的顶站。\n只有一条 70 米绳：沿 Eagle Ledge 再往左走到 F-15 的站，降到 Falcon Ledge。这一降有人说约 34 米，但 F-15 标长约 37 米，70 米绳对折只有 35 米，未必够，先核实。然后面朝岩壁往右下方走约 30 米，也到 Commuted Sentence 的顶站。\n③ 从那里降到地。这一降有人说约 24 米，但 Commuted Sentence 标长约 30 米，按长的准备，一条 60 米绳对折未必够。那个站是套在大石头上的绳套，降之前先检查。",
+        "en": "① You finish on the lower summit north of the main tower. Scramble left across a fourth-class face to Eagle Ledge.\n② With two 60 m ropes, rap the F-117 chimney from the far right end of Eagle Ledge to the Commuted Sentence anchor.\nWith one 70 m rope, keep left along Eagle Ledge to the F-15 anchor and rap to Falcon Ledge. One account puts that drop at 34 m (110 ft), but F-15 is listed at 37 m (120 ft). A doubled 70 m rope covers only 35 m, so it may not reach. Check first. Then, facing the wall, scramble down right about 30 m (100 ft) to the same Commuted Sentence anchor.\n③ Rap to the ground from there. One account puts that drop at 24 m (80 ft), but Commuted Sentence is listed at 30 m (100 ft), so plan for the longer one. A doubled 60 m rope may not reach. That anchor is cord around a block, so inspect it first."
+      }
+    },
+    "105789872": {
+      "sum": {
+        "zh": "从石柱爬起，过一截碎石头进到凹槽里，再翻一道不难的屋檐。往上沿裂缝和带岩漆的薄岩片爬到站。"
+      }
+    },
+    "123795082": {
+      "sum": {
+        "zh": "内角里的裂缝往右弯，开头很看身高：个子高的能从岩面上起步，够不着的就得从宽缝里爬。中间有一两处要动点脑筋。"
+      },
+      "descent": {
+        "zh": "能走下来，但路不好找，有人没找到，最后改成绳降。从哪里降、绳要多长都没有写明。隔壁 Bridge of Sighs 上方有个下降站，也没写绳长，上去之前先打听清楚。"
+      }
+    },
+    "108092745": {
+      "descent": {
+        "zh": "要两条绳，每条要多长没有写明，先核实。\n① 从第 3 段顶上用两条绳降到一个有两棵树的大平台，绳子几乎用完。\n② 面朝山下往左倒攀，那里留着一些扁带，再跟着零零散散的石堆往下走。\n③ 往西南进 Gemstone Gully 正沟，到一处很高的断崖，从套着扁带的树上绳降。这处断崖应该就是沟中间的大干瀑，Fear and Loathing 那边说，树在面朝山下的右侧，降约 35 米到一个平台。\n④ 沿最好走的地方继续下，再从树上绳降两次，就到地面。Fear and Loathing 那边数的是大干瀑往下还有三次短降，按多的准备。\n这两条沟很容易弄混。有人指出，首攀的人上山走的其实是支沟，下来走的才是正沟。",
+        "en": "You need two ropes. How long is not given, so check first.\n① From the top of pitch 3, rappel on two ropes to a big ledge with two trees. It takes nearly all of the rope.\n② Downclimb to the skier’s left, where there is some webbing, and follow cairns down.\n③ Head southwest into the main Gemstone Gully. At the top of a very high cliff, rappel off a slung tree. This should be the big dryfall in the middle of the gully. The Fear and Loathing notes put the tree on the right as you face downhill and the drop at about 35 m (115 ft) to a ledge.\n④ Keep to the easiest ground and make two more tree rappels to the base. The Fear and Loathing notes count three short ones below the dryfall, so be ready for the extra one.\nThe two gullies are easy to mix up. One climber points out that the first party went up the side gully and came down the main one."
+      }
+    },
+    "105732959": {
+      "descent": {
+        "zh": "有几种下法，都要仔细找路。先从上层洞左边的窗口出去，爬 4 级石板到顶。\n最常用的一种，是从它和 Magic Triangle 之间的沟下：\n① 找碎岩间的一棵松树，有的说在西边，有的说在南边，先核实。从树上用一条绳降一次，多长没有写明，沟里石头很松，动作要轻。\n② 倒攀到和 Magic Triangle 之间的小鞍部。\n③ 从北边的沟再降几次，每次约 30 米。有人说一条 70 米绳就能降完，也有人用一条 60 米绳降下来过，但 60 米绳对折正好 30 米，没有余量。沟里有四个站，有人说状况不错，也有人说沟顶的站可能要自己加固，每站先检查。\n带了两条 60 米绳，也可以借 Chocolate Flakes 的站下：\n① 同样先从那棵松树往西降一次，再往北走到一棵显眼的大松树，从树上往北降到长满灌木的平台。这两次都只用一条绳。\n② 绕着灌木往右（面朝山下）走几米，再往东翻过岩台，别顺着沟下去。顶站在一块斜平台边缘下方约 2 米，下去那步脚下全空，很多人先在上面做个临时站保护。\n③ 用两条绳降三次到地。前两次各约 55 到 60 米，绳子几乎用完，绳尾要打结。第二次就是 Chocolate Flakes 的第 2 段，那边标约 61 米，照这个数两条 60 米绳还差约 1 米，先核实。约 30 米处另有挂片站，不过是悬空的，第二次那个在面朝岩壁的右边，被灌木挡着。有人见过下面两个站锈得厉害，每站先检查。\n往南走 Crabby Appleton 那条沟也能下，要短降几次，路很难找。",
+        "en": "There are several ways down and all need careful route-finding. First leave the upper cave by the window on its left and scramble fourth-class slabs to the top.\nThe usual way is down the gully between this formation and Magic Triangle:\n① Find a pine among broken rock. Some say it is to the west, others to the south, so check. Rappel off it on one rope. The length is not given. Go gently, as the gully is very loose.\n② Downclimb to the small saddle next to Magic Triangle.\n③ Rappel the north gully in a few drops of about 30 m (98 ft) each. A single 70 m rope is said to work. One party managed on a single 60 m, but doubled that is exactly 30 m, with no margin. They found all four stations in good shape, while another account says the top anchors may need backup, so inspect each one.\nWith two 60 m ropes you can use the Chocolate Flakes anchors instead:\n① Rappel west off the same pine, then go north to a large pine and rappel north to a bushy ledge. Each of these takes only one rope.\n② Skirt the bushes for a few meters to the skier’s right, then scramble east over ledges. Do not go down the gully. The anchor is about 2 m (6 ft) below the edge of a sloping ledge with nothing but air underneath, so many climbers build a temporary anchor above it first.\n③ Make three two-rope rappels to the ground. The first two are about 55–60 m (180–197 ft) each and use nearly all of the rope, so knot the ends. The second is pitch 2 of Chocolate Flakes, listed there at about 61 m (200 ft). By that figure two 60 m ropes come up about 1 m (3 ft) short, so check first. There are more bolts about 30 m (100 ft) down, but they are hanging stations, and the one on the second rappel hides behind a bush on climber’s right. One climber found the lower two stations badly rusted, so inspect each one.\nYou can also go south and down the Crabby Appleton gully with a few short rappels, but that way is tricky to find."
+      }
+    },
+    "107114058": {
+      "sum": {
+        "zh": "和 Cartwright Corner 共用前两段。第 3 段先在陡壁上抓大点，再进内角爬裂缝。最后一段先在脚下很空的地方反拉，再进宽缝。"
+      },
+      "warn": {
+        "zh": "有人见过第 1、2 站锈得厉害，第 2 站只有两个自制挂片，靠一个岩塞加固。Community Pillar 那边又说这条线上有新的下降站，每到一站先检查。第 1 段保护放得稀。第 2 段标的是约 61 米，比 60 米绳还长，别指望绳子拉长来够到站。"
+      },
+      "descent": {
+        "zh": "沿线一站一站绳降。有一队是带两条 60 米绳这样下来的：\n① 上面两段各用一条绳降一次，到第 2 站。\n② 第 2 段用两条绳降到第 1 站。这一段标的是约 61 米，照这个数，两条 60 米绳还差约 1 米，先核实，绳尾一定打结。\n③ 第 1 段约 30 米，他们也用了两条绳，怕一条不够。\n第 2 段途中约 30 米处另有挂片站，不过是悬空的，在面朝岩壁的右边，被灌木挡着，很容易错过。2026 年有人借它，只用一条 70 米绳降了下来。没借它的话，有人用 70 米绳降这一段，末尾还得倒攀一截 5 级地形，觉得 80 米绳更稳妥。",
+        "en": "Rappel the route station by station. One party did it with two 60 m ropes:\n① Rappel the upper two pitches one at a time on one rope, to station 2.\n② Use both ropes for pitch 2, down to station 1. It is listed at about 61 m (200 ft), so by that figure two 60 m ropes come up about 1 m (3 ft) short. Check first and knot the ends.\n③ Pitch 1 is about 30 m (100 ft). They used both ropes here too, in case one was too short.\nThere is another bolted station about 30 m (100 ft) down pitch 2. It is a hanging one on climber’s right, hidden behind a bush and easy to miss. In 2026 climbers used it to get down on a single 70 m rope. Without it, one party on a 70 m had to downclimb some fifth-class rock at the end of that pitch and thought an 80 m would be safer."
+      }
+    },
+    "106756692": {
+      "descent": {
+        "zh": "往上再往左有一个挂片下降站。从那里要降几次、绳子要多长没人说过，先核实。这一段标的是约 45.7 米，70 米绳对折不够，而且下面还有 Cartwright Corner 的两段要降。Chocolate Flakes 也走那两段，有人见过那边的第 1、2 站锈得厉害，用之前先检查。"
+      }
+    },
+    "107889066": {
+      "sum": {
+        "zh": "这条宽缝很费力，有些地方要整个人挤进去。保护主要靠 Big Bro 宽缝撑杆。最后一截变容易，但岩石是松的。"
+      }
+    },
+    "109971768": {
+      "warn": {
+        "zh": "保护评级 R。两处难点都有挂片，但过了第 1 个挂片，有很长一段 5.7 几乎放不了保护。有人建议先爬 Black Hole 第 1 段（5.8），放下来时把第 1 把快挂挂好，或者用预挂杆挂。"
+      }
+    },
+    "112499569": {
+      "sum": {
+        "zh": "细内角爬完，接一截窄手缝。转到左边岩面后，有一小段没有保护。最后是一道朝左的内角，动作别扭，很费力气。"
+      }
+    },
+    "125550812": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "123996626": {
+      "descent": {
+        "zh": "第 4 段顶上还不是山顶，往上有两种走法，多数人会想留着绳子。\n一种是往左上再爬一段，大多是 4 级，到登顶烟囱底下的平台。\n另一种是径直往右横切，接到 Cat in the Hat 上方那片 4 级地形的中间。想绳降的话这样更直接，但有人不推荐。\n两种走法都能接着登顶 Mescalito，也能攀下去找下降站。接上以后可以看 Cat in the Hat 的下撤，那边要两条绳。具体从哪里接上不清楚，先核实。"
+      }
+    },
+    "105732419": {
+      "descent": {
+        "zh": "从第 6 站用两条绳降四次。下面说的左右，都按面朝山下算。每到一站先检查扁带，绳尾打结，确认两头都到了下一站再降。\n① 降 40 米，到第 4 站的圆石。右下方约 37 米处也有挂片，别去那里，至少有两队去过，抽绳费劲得多。这一降本来就难抽，绳子还容易卡在凸点上，两条绳对接别打 8 字结，有人推荐用欧洲死亡结（EDK，两根绳并着打的单结）。也可以借 5.10d 变线的站，拆成 15 米和 24 米两次。\n② 降 43 米，到第 3 站的树。也可以略往左短降到 Lunch Ledge，再顺时针爬过一段脚下很空的岩石，下到那棵树。\n③ 降 21 米，到岩台上。从这里倒攀，踩过垫脚石下到大平台，最后一步可以加保护。然后往右走，找一块巨石，第 2 站在它靠峡谷上游的那一侧。往左走也有一组挂片，但两条绳从那里够不够到地，没人确认过。要是用了左边那组，可以先往右降约 15 米到一个好平台，再往右走进凹处，接上第 4 步的中间站。\n④ 降 46 米到地，可能要略往右偏才够得到地面。这一降抽绳也费劲。也可以先降 15 米，到略偏左的凹处站，再降到地。从凹处站往下约 30.5 米，有人说一条 70 米绳够到地；60 米绳对折只有 30 米，照这个数还差一点，先核实。",
+        "en": "From station 6, make four rappels on two ropes. Left and right here are facing downhill. At every station, inspect the slings, knot the ends, and check that both reach the next one.\n① Rappel 40 m (130 ft) to the station 4 block. Stay away from the bolts about 37 m (120 ft) down to the right: at least two parties went there and could hardly pull their ropes. This pull is hard anyway, and knobs snag the rope. Do not join the ropes with a figure-8; one climber recommends a flat overhand (EDK). You can also split it at the 5.10d anchor into 15 m (50 ft) and 24 m (80 ft).\n② Rappel 43 m (140 ft) to the station 3 tree. Or make a shorter rappel slightly left to Lunch Ledge, then scramble clockwise over exposed rock and down to the tree.\n③ Rappel 21 m (70 ft) to ledges. Downclimb past the stepping block to the broad terrace, and consider belaying the last step. Go right to a huge detached block. Station 2 is on the side facing up the canyon. There are also bolts to the left, but nobody has confirmed that two ropes reach the ground from there. If you use them, rappel about 15 m (50 ft) to the right to a good ledge, then walk right into the alcove to the bolts in step 4.\n④ Rappel 46 m (150 ft) to the ground. You may have to angle slightly right to reach it, and the pull is hard again. You can also stop after 15 m (50 ft) at bolts in an alcove slightly left. From there it is about 30.5 m (100 ft) to the ground. A single 70 m rope is said to reach. A doubled 60 m is 30 m, slightly short by that figure, so check first."
+      }
+    },
+    "105732794": {
+      "descent": {
+        "zh": "从顶上的大平台往西，沿 3 级地形手脚并用下到 Cat in the Hat 的下降站，再沿那条线绳降。从它的第几站接上、要几条绳都没有写明，按两条绳准备，先核实。"
+      }
+    },
+    "105732773": {
+      "warn": {
+        "zh": "比 Cat in the Hat 难约一级，全程自己搭站，每段多长没有固定分法。有一队分两段连到 Cat 上段，两次都把 60 米绳用到头，别硬连。到 Lunch Ledge 后要绕过一截脚下很空的岩面，再和 Cat 的队伍共用下降站，容易排队。"
+      },
+      "descent": {
+        "zh": "爬完到 Lunch Ledge 后，借 Cat in the Hat 的站绳降，两条绳降两次，单条 70 米绳降三次。下面的左右都按面朝山下算。\n① 顺时针绕过一截脚下很空的岩面，下到 Cat 第 3 站的那棵树。\n② 从树上降约 21 米到岩台，倒攀踩过垫脚石，下到大平台。往右走找一块巨石，第 2 站在它靠峡谷上游的那一侧。\n③ 从第 2 站到地约 46 米。两条绳可以一次降完，可能要略往右偏才够得到地面，抽绳很费劲。只有一条 70 米绳时千万别直降，先降约 15 米，到略偏左的凹处挂片站，再从那里降到地。从凹处站往下约 30.5 米，有人说一条 70 米绳够到地；60 米绳对折只有 30 米，照这个数还差一点，先核实，绳尾打结。",
+        "en": "From Lunch Ledge, use the Cat in the Hat stations: two rappels on two ropes or three on a single 70 m. Left and right here are facing out.\n① Scramble clockwise over exposed rock down to the tree at Cat’s third belay.\n② Rappel 21 m (70 ft) to tiered ledges and downclimb past the stepping block to the broad terrace. Go right to station 2, on the up-canyon side of a detached block.\n③ Station 2 is 46 m (150 ft) above the ground. Two ropes do it in one drop, though you may have to angle slightly right to reach, and the pull is hard. Never go straight down on a single 70 m. Stop at bolts in an alcove 15 m (50 ft) down and slightly left, then rappel to the ground. From the alcove it is about 30.5 m (100 ft). A single 70 m rope is said to reach. A doubled 60 m is 30 m, slightly short by that figure, so check first and knot the ends."
+      }
+    },
+    "105959443": {
+      "sum": {
+        "zh": "沿光滑内角直着上是 5.12，难点就在第 2 段这里。也可以踩着横缝往右绕，再沿上面一道横缝切回内角，难度降到 5.11 左右，有人觉得只有 5.10b。"
+      }
+    },
+    "105732287": {
+      "sum": {
+        "zh": "一上来就要翻一道屋檐，好在那里有挂片，保护很好。往右横切之后，最后一段沿内角往上，裂缝越来越细，快到站时几乎没了，很难再放塞子。"
+      }
+    },
+    "105732698": {
+      "sum": {
+        "zh": "难处都在第 2 段：一长片深褐色岩面，难度一直不松，塞子都小，挂片也隔得远。第 1 段很短。"
+      }
+    },
+    "111051688": {
+      "sum": {
+        "zh": "重头戏是第 2 段：在大烟囱里往上挤，缝口合拢后翻出来，换成指缝和手缝，再往上又钻回窄烟囱。"
+      }
+    },
+    "105732380": {
+      "descent": {
+        "zh": "带两条 60 米绳最稳，从第 4 段顶、巨大屋檐下的站降两次到地。有人说只带一条 60 米绳也行，但要降四次，中途必须换到邻线的站，找不准那个站就别这么下。每次都要绳尾打结，确认两头到站再降。上半截当心绳子卡进裂缝。\n两条绳：\n① 一次降过第 4、3 段，到第 2 站，还能避开最容易卡绳的那截裂缝。第 4 段多长没有写明，绳子别比 60 米短。\n② 再一次降过第 2、1 段到地，约 52 米。收好绳尾，别掉进水潭。\n只有一条绳，60 米或 70 米都照这样走，50 米的不行：\n第 3 段约 37 米，60 米绳对折只有 30 米，不能照着上来的站直降，要借 Chasing Shadows 和 Edge Dressing 共用的站。那两条线的第 3 段在你爬的主裂缝右边，顶上有个双挂片下降站，应该就是它，上去时先认准。从那里往下，应该是经第 2 站、第 1 站到地。每一降多长、第 1 段单独多长都没有写明，最后一降看清绳尾到地了再走。"
+      }
+    },
+    "109607912": {
+      "descent": {
+        "zh": "到了第 10 段的大平台还没登顶，先往上爬完再下山，别沿原线绳降。\n① 从大平台往上、略往左，找一道朝左的内角，里面是手缝，再爬约 61 到 91 米容易的 5 级地形，到 Mescalito 山顶。有人在这里照样结绳、放几个保护。\n② 从山顶往西南，跟着一路的石堆进沟。\n③ 沿沟往下，有几截短的倒攀，4 级到低 5 级。有人在其中一处借小树降了一小段。\n④ 快到沟底时，从链条站降两次，约 10 米和 22 米，到 Pine Creek 南岔。这里在 Cat in the Hat 往上游约 200 到 300 米，不是起点。\n也有人走这条沟一共降了 5 次，觉得站大多还行，就是绳子容易卡。还有人用单条 60 米绳，其中一降差了 2 米多没到地，说的应该就是这条沟，先核实。站的现状也没有核实，每次绳尾打结，带上备用扁带。\n还有人走过另一条路两次：从山顶沿山脊往西北走，到鞍部再从东侧下到一片白色的大凹地，跟着石堆走，路会来回折几次，避开比 3 级难的地方，降一两次落到北岔的溪床，就是起步的那条溪。这样回到起步处约 1 到 2 小时。",
+        "en": "The pitch 10 ledge is not the top. Climb to the summit, then hike down rather than rappelling the route.\n① Go up and slightly left to a left-facing hand crack and climb another 61–91 m (200–300 ft) of easy fifth class to the summit of Mescalito. Some still rope up here and place a few pieces.\n② Follow the cairns southwest into a gully.\n③ Go down it, with short downclimbs of fourth to low fifth class. One party rappelled one of them from a small tree.\n④ Near the bottom, make two rappels from chains, about 10 m (33 ft) and 22 m (72 ft), to the south fork of Pine Creek. You come out 200–300 m (660–980 ft) upstream of Cat in the Hat, not at the start.\nAnother party made 5 rappels in this gully and found most stations sound but the ropes prone to snagging. One party’s single 60 m rope came up over 2 m (7–8 ft) short on one rappel. That should be this same gully, but check first. Nobody has confirmed the anchors’ present condition either, so knot the ends and carry spare webbing.\nOne climber has twice gone another way. Follow the ridge northwest from the summit to a saddle and drop east into a large white bowl. The cairned path doubles back a few times. Stay off anything harder than third class, and make one or two rappels into the bed of the north fork, the creek where the route starts. That way took about 1–2 h back to the base."
+      }
+    },
+    "108883218": {
+      "loc": {
+        "zh": "在 The Black Pearl、Swine Tasting 和 Saddle Up 上方的凹谷正中，沿那面不往外仰的黑色岩壁的左边缘爬。从 Saddle Up 第 3 段往左斜就能进凹谷，从 The Black Pearl 上来要再爬 Swine Tasting 第 2 段。"
+      }
+    },
+    "106134494": {
+      "warn": {
+        "zh": "顶站的扁带老化得很快，有人上去时看到的旧绳轻轻一弯就断了。到站先检查，不行就换。绳降按两条绳准备，按标的长度算，一条 80 米绳降不到地。"
+      },
+      "gear": {
+        "zh": "岩塞半套。机械塞从小号到 0.75 号各一个，1 到 4 号各两个，5、6 号可带可不带。顶站通常有条长扁带伸过崖边，绳降才顺。另带一根 6 米以上的扁带，旧的不行了好换。"
+      },
+      "descent": {
+        "zh": "从顶上绳降，要带两条绳。这里原来要靠大号塞子或岩塞自己搭站，听说现在有挂片站了。按标的长度算约 52 米（共用这个站的 Tan Clam 标约 41 米），按长的准备，每条绳都要比 52 米长，绳尾打结。有人说从这个站用一条 80 米绳也能降，可它对折只有 40 米，按哪个数都不够，别指望。",
+        "en": "Rappel from the top with two ropes. Parties used to build a natural anchor there with a large cam or nuts, and bolts have reportedly been added. The pitch is about 52 m (170 ft), while Tan Clam, which shares the anchor, is about 41 m (135 ft). Plan for the longer figure, with each rope longer than that, and knot the ends. One climber says a single 80 m works from this station, but doubled it reaches only 40 m (131 ft), short of either figure."
+      }
+    },
+    "120072050": {
+      "descent": {
+        "zh": "和 The Black Pearl 共用顶站，从那里绳降，带两条绳。这一降多长，两条线标的不一样：The Black Pearl 约 52 米，这条约 41 米，按长的准备。有人说从挂片站用一条 80 米绳就能降，没说落在哪里，可它对折只有 40 米，按哪个数都不够。先核实，绳尾打结。",
+        "en": "Rappel from the anchor shared with The Black Pearl on two ropes. The two routes give different lengths for this drop: about 52 m (170 ft) for The Black Pearl and about 41 m (135 ft) here. Plan for the longer one. One climber says a single 80 m works from the bolts, without saying where it lands, but doubled it reaches only 40 m (131 ft), short of either figure. Check first and knot the ends."
+      }
+    },
+    "109952099": {
+      "warn": {
+        "zh": "第 2 段过屋檐时，绳子特别容易卡进塞子或裂缝里。第 3 段半路有个挂片下降站，要不要在那里设站得想清楚：上面紧接着就是难点，领攀掉下来会直接冲到站上。第 4 段背着包很难过，拖在身下会好些。"
+      }
+    },
+    "105732272": {
+      "gear": {
+        "zh": "机械塞 0.1 到 2 号一套，指缝尺寸多带几个，扁带多带。头两段有些挂片，中间要自己补。第 3 段全靠自己放，5 厘米以内的塞子多留一些。每个站都是两颗挂片的下降站。"
+      }
+    },
+    "120220768": {
+      "descent": {
+        "zh": "① 从岩柱左侧手脚并用往上，到下降站。\n② 降 30 米进碗形谷。60 米绳对折正好 30 米，一点余量都没有，绳尾打结。\n③ 落地后就在碗形谷上缘收好绳子，别往谷底走，那里松石多，很容易踢下去砸到正在爬 Power Failure 的人。沿石堆标记穿过矮橡树，走约 15 秒，到崖边平台上的两颗带环挂片。\n④ 沿 All You Can Eat 直着往下降：一条 70 米绳降四次，一条 60 米绳要降 5 到 6 次，有两条绳可以少几次。留意下面有没有人在爬。",
+        "en": "Scramble up left of the pillar to the station and rappel 30 m (98 ft). A 60 m rope doubled is exactly 30 m, so knot the ends. Coil at the upper edge of the bowl and do not head down it, where loose rock is easily knocked onto Power Failure. Stay high and follow cairns through scrub oak for about 15 seconds to a ledge with two ring bolts. Rappel All You Can Eat straight down in four more drops on a single 70 m, 5–6 on a single 60 m, or fewer on two ropes. Watch for parties below."
+      }
+    },
+    "105732431": {
+      "descent": {
+        "zh": "想沿原线降，爬到第 6 站就停，从那里开始。要几条、多长的绳没有写明，而第 1 段约 40 米，第 2 段约 37 米，60 米和 70 米绳对折都不够，先核实。\n爬到顶的话：\n① 从小塔顶进碗形谷有两种降法。有人说可以先朝碗形谷短降到一个平台上的站，再降第二次。也可以先靠塔顶那颗单独的挂片降到小塔和主墙之间的缺口，再从那里一次降进去。每次多长都没有写明，从缺口那一降，有人用 60 米绳靠拉长才够到，绳尾一定打结。有人在这里卡过绳，只好再爬上去取，抽绳前看好绳子走哪里。\n② 落地后就在碗形谷上缘收好绳子，别往谷底走，那里松石多，很容易踢下去砸到正在爬 Power Failure 的人。沿石堆标记穿过矮橡树，走约 15 秒，到崖边平台上的两颗带环挂片。\n③ 沿 All You Can Eat 直着往下降：一条 70 米绳降四次，一条 60 米绳要降 5 到 6 次，有两条绳可以少几次。留意下面有没有人在爬。",
+        "en": "To rappel the route, stop at belay six. Nobody says how many ropes it takes or how long, and pitch one at about 40 m (130 ft) and pitch two at about 37 m (120 ft) are both too long for a doubled 60 m or 70 m, so check first. From the small summit there are two ways into the bowl. One report gives a short drop to a ledge station, then a second into the bowl. Or rappel off the lone summit bolt to the notch between the tower and the main wall, then make a single drop from there. The lengths are not given, and on the notch drop one party with a 60 m rope needed rope stretch to reach, so knot the ends. Ropes have stuck here, sending climbers back up to free them, so check how yours runs before pulling. Coil at the upper rim and do not head down the bowl, where loose rock is easily knocked onto Power Failure. Follow cairns through scrub oak for about 15 seconds to a ledge with two ring bolts. Rappel All You Can Eat straight down in four drops on a single 70 m, 5–6 on a single 60 m, or fewer on two ropes, watching for parties below."
+      },
+      "pitches": [
+        {},
+        {},
+        {},
+        {
+          "t": {
+            "zh": "沿朝右的内角翻过屋檐。约 12 米高处有个下降站，过了它再往右上，到两颗挂片的保护站。"
+          }
+        }
+      ]
+    },
+    "105732260": {
+      "sum": {
+        "zh": "从一对平行的裂缝起步，穿过一截短烟囱，接上陡裂缝。第 4 段的难点很短，旁边有挂片。第 5 段的横棱看着好抓，其实容易断。"
+      },
+      "descent": {
+        "zh": "想半路撤，最晚在第 4 站决定，再往上就没有挂片站了。要几条绳没有写明，按标的长度算，第 1、2、4 段约 40 到 46 米，60 米和 70 米绳对折都不够。\n爬到顶的话：\n① 从缺口的挂片站直着降进碗形谷。最后一段要是跟着挂片爬到了小塔顶，就先靠塔顶那颗单独的挂片降到缺口。从缺口这一降多长没有写明，有人用一条 60 米绳，靠绳子拉长才够到，绳尾一定打结。这里也容易卡绳。\n② 落地后就在碗形谷上缘收好绳子，别往谷底走，那里松石多，很容易踢下去砸到正在爬 Power Failure 的人。沿石堆标记穿过矮橡树，走约 15 秒，到崖边平台上的两颗带环挂片。\n③ 沿 All You Can Eat 直着往下降：一条 70 米绳降四次，一条 60 米绳要降 5 到 6 次，有两条绳可以少几次。留意下面有没有人在爬。",
+        "en": "To bail, decide by belay four, the last with bolts. No word on how many ropes that takes, but pitches one, two and four measure about 40–46 m (130–150 ft), too long for a doubled 60 m or 70 m. From the top, rappel from the bolts at the notch into the bowl. If you finished on the small tower, first rappel to the notch off its lone bolt. Parties do the notch drop on a single 60 m, but nobody gives the length and one party needed rope stretch to reach, so knot the ends. Ropes also tend to stick here. Coil at its upper edge and do not head down the bowl, where loose rock is easily knocked onto Power Failure. Stay high and follow cairns through scrub oak for about 15 seconds to a ledge with two ring bolts. Rappel All You Can Eat straight down in four more drops on a single 70 m, 5–6 on a single 60 m, or fewer on two ropes. Watch for parties below."
+      }
+    },
+    "113781810": {
+      "sum": {
+        "zh": "手缝动作爬到屋檐下，背靠右壁撑着，换到右边的岩片，翻过屋檐进内角。最后并回 Ginger Cracks 收尾的烟囱，看准地方往左走到岩面上。"
+      },
+      "descent": {
+        "zh": "收尾在一处能捏住的岩角。从那里怎么接到 Ginger Cracks 缺口的下降站没有写明，先核实。有人没在缺口设站，直接爬到了小塔顶，那样要先靠塔顶一颗单独的挂片降回缺口。到了缺口，照 Ginger Cracks 的下撤走。"
+      }
+    },
+    "123740962": {
+      "descent": {
+        "zh": "爬到 Blade Runner 专用的下降站为止，从那里降回缺口。Blade Runner 那边说一条 60 米绳就行，可按标的长度算，这一段约 32 米，60 米绳对折只有 30 米，不够，先核实，绳尾打结。从缺口往下，照 Blade Runner 的下撤走。"
+      }
+    },
+    "111287898": {
+      "descent": {
+        "zh": "用一条 60 米绳。\n① 从顶站直着降到一个专门的下降站。千万别跳过它，绳子会卡住。\n② 降到主墙和 Ginger Cracks 收尾处之间的缺口。这一降和旁边的 Like Tears in Rain 是同一截，那条标的长度约 32 米，60 米绳对折只有 30 米，不一定够到，先核实，绳尾打结。\n③ 从缺口的挂片站降进碗形谷。这一降多长没有写明，2025 年有人用 60 米绳，靠绳子拉长才够到，绳尾一定打结。这里也最容易卡绳。\n④ 落地后就在碗形谷上缘收好绳子，别往谷底走，那里松石多，很容易踢下去砸到正在爬 Power Failure 的人。沿石堆标记穿过矮橡树，走约 15 秒，到崖边平台上的两颗带环挂片。\n⑤ 沿 All You Can Eat 直着往下降：一条 70 米绳降四次，一条 60 米绳要降 5 到 6 次，有两条绳可以少几次。留意下面有没有人在爬。",
+        "en": "Use one 60 m rope. Rappel to the dedicated station and never skip it. The second drop goes to the notch. Like Tears in Rain covers the same ground and measures about 32 m (105 ft), while that rope doubled reaches only 30 m (98 ft), so check first and knot the ends. The third drop, from the bolts at the notch, lands in the upper bowl. Its length is not given. In 2025 a party on a 60 m rope needed rope stretch to reach, so knot the ends there too. It is also the likeliest place to get a rope stuck. Coil at the upper edge and do not head down the bowl, where loose rock is easily knocked onto Power Failure. Stay high and follow cairns through scrub oak for about 15 seconds to a ledge with two ring bolts. Rappel All You Can Eat straight down in 5–6 more drops on a single 60 m, four on a single 70 m, or fewer on two ropes. Watch for parties below."
+      }
+    },
+    "113767581": {
+      "sum": {
+        "zh": "往左横进一道深棕色的错台内角，再翻过鼓包，在大鼓包底下的平台歇口气。再往上先是大把手，后来手点变小也变稀，岩洞和手缝换着用。"
+      }
+    },
+    "106021911": {
+      "descent": {
+        "zh": "下来要借右边 Crimson Chrysalis 的绳降线，带两条绳最稳。那条线自己的说法是，一条没剪短过的 70 米绳也能降完，但有几降只是刚刚够到。\n① 从很窄的鞍部爬一小段 5.2 的石板，上到 Cloud Tower 塔顶。\n② 接上 Crimson Chrysalis 的绳降线，一步步怎么降，看那条线的下撤。\n也有人只爬到红色的 Mushroom 平台，说从那里大概能用两条绳降到 Crimson Chrysalis 上。到底从哪里转过去还没有核实过，先问清楚。",
+        "en": "Get down on the Crimson Chrysalis rappels, just to the right. Two ropes are the safest choice. The notes for that route say one 70 m that has never been cut also works, though a few drops only just reach.\n① From the knife-edge saddle climb a short 5.2 slab to the Cloud Tower summit.\n② Join the Crimson rappel line and follow that route’s descent notes.\nOthers stop at the red Mushroom ledge and reckon two ropes will probably get you over to Crimson from there. The crossing point has not been verified, so ask first."
+      }
+    },
+    "106022190": {
+      "descent": {
+        "zh": "收尾和 The Clod Tower 一样，转到 Crimson Chrysalis 的绳降线上下来，带两条绳最稳。那条线自己的说法是，一条没剪短过的 70 米绳也能降完，但有几降只是刚刚够到。从哪里转过去没有写明，先核实。",
+        "en": "Finish as The Clod Tower does and transfer to the Crimson Chrysalis rappels. Two ropes are the safest choice. The notes for that route say one 70 m that has never been cut also works, though a few drops only just reach. Where you cross over is not stated, so check first."
+      }
+    },
+    "105732395": {
+      "descent": {
+        "zh": "下山往南走到 Gunsight Notch，顺着那条沟（也叫 Gunsight Gully）手脚并用爬回起点，没雪的时候又快又不难。沟里积了雪就危险得多，所以开爬前先看一眼沟里的情况。"
+      }
+    },
+    "125853953": {
+      "sum": {
+        "zh": "深色内角里的撑开和反拉，是第 2 段的主要内容。第 3 段有原线和直上两种走法，直上更难，第 3 到 5 个挂片之间的脚点容易断。"
+      }
+    },
+    "108464592": {
+      "descent": {
+        "zh": "① 从顶站降回 Party Ledge，带两条绳最稳。有人说一条 80 米绳就行，但这一段标长约 46 米，80 米绳对折只有 40 米，按标的长度算不够。共用这个顶站的 Immaculate Conception 标约 40 米，也没有余量。先核实，绳尾打结。\n② 从 Party Ledge 继续往下降。有人说一条 80 米绳能一路降到底：从第 2 站起略往右降，最后还要倒攀一小段容易的地形才到地。",
+        "en": "① Rappel to Party Ledge. Two ropes are the safest choice. A single 80 m rope is said to work, but the pitch is listed at 46 m (150 ft) and half of that rope is only 40 m (131 ft). On paper it is too short. Immaculate Conception shares this anchor and is listed at 40 m (130 ft), which leaves nothing spare either. Check first and knot the ends.\n② Keep rappelling from Party Ledge. One climber says an 80 m rope does it all: from belay two go slightly right, then finish with a short, easy downclimb to the ground."
+      }
+    },
+    "117833494": {
+      "descent": {
+        "zh": "从顶站降回 Party Ledge，带两条绳最稳。有人说一条 80 米绳也行，但标长约 40 米，80 米绳对折也只有 40 米，没有余量；共用这个顶站的 Pro Life 标约 46 米，照它算就不够了。先核实，绳尾一定打结。从 Party Ledge 再往下怎么走，看 Pro Life 的下撤。",
+        "en": "Rappel to Party Ledge. Two ropes are the safest choice. A single 80 m is also said to work, but the pitch is listed at 40 m (130 ft), the same as half of that rope, so there is nothing to spare. Pro Life shares this anchor and is listed at 46 m (150 ft), which would be too far. Check first and knot the ends. For the way down from Party Ledge, see Pro Life."
+      }
+    },
+    "204342816": {
+      "descent": {
+        "zh": "和 Sweet Thin 一样下山。\n① 接回 Sweet Thin，爬完第 7 段到副峰。\n② 沿好走的斜台上到 Juniper Peak 真正的顶峰。没到顶峰别提前往南或西南下，那条明显的路会走到 Pine Creek。\n③ 从顶峰往北（面朝拉斯维加斯的左手边）下，跟着石堆绕回墙脚。有人说先走约 2 分钟到一棵树，从那里有小路往东北下进沟，中间一截窄岩台脚下很空，不过很好走。",
+        "en": "Same way down as Sweet Thin.\n① Rejoin Sweet Thin and climb its seventh pitch to the subsidiary summit.\n② Take easy ramps up to Juniper Peak proper. Don’t turn south or southwest before the true summit; that clear trail drops into Pine Creek.\n③ Go down the north side (left as you face Las Vegas), following cairns around to the base. One climber walks about 2 min to a tree, where a path drops northeast into the descent gully. A narrow ledge on the way is exposed but easy."
+      }
+    },
+    "106961976": {
+      "descent": {
+        "zh": "① 从副峰沿好走的斜台上到 Juniper Peak 真正的顶峰。没到顶峰别提前往南或西南下，那条明显的路会走到 Pine Creek。\n② 从顶峰往北（面朝拉斯维加斯的左手边）下，跟着石堆绕回墙脚。有人说先走约 2 分钟到一棵树，从那里有小路往东北下进沟，中间一截窄岩台脚下很空，不过很好走。有人慢慢走，不到 45 分钟就回到放包的地方。\n爬到第 2 站想撤：有人用一条比 70 米略长的绳降两次下来过，但第 2 段标长约 38 米，按标的长度算，70 米绳对折不够，先核实，绳尾打结。",
+        "en": "① Take easy ramps from the subsidiary summit to Juniper Peak proper. Don’t turn south or southwest before the true summit; that clear trail drops into Pine Creek.\n② Go down the north side (left as you face Las Vegas), following cairns around to the base. One climber walks about 2 min to a tree, where a path drops northeast into the descent gully. A narrow ledge on the way is exposed but easy. One party strolled back to their packs in under 45 minutes.\nTo bail from belay two, one party got down in two rappels on a single rope slightly longer than 70 m. Pitch two is listed at 38 m (125 ft), more than half a 70 m rope, so check first and knot the ends."
+      }
+    },
+    "105809181": {
+      "descent": {
+        "zh": "① 从最后一站往西爬，找一条有石堆标记的沟。这一截脚下很空，有几处千万不能摔。\n② 沿沟上到 Juniper Peak 真正的顶峰，那里有石堆和一个金属箱。\n③ 从顶峰往北（面朝拉斯维加斯的左手边）下，跟着石堆绕回墙脚。有人说先走约 2 分钟到一棵树，从那里有小路往东北下进沟，中间一截窄岩台脚下很空，不过很好走。\n没到真正的顶峰别往下走。往南和西南有条很明显的路，会下到 Pine Creek，回不到这面墙。",
+        "en": "① From the last belay scramble west to a gully marked by cairns. The ground is exposed, with a few spots where you must not fall.\n② Go up the gully to the true summit of Juniper Peak, marked by cairns and a metal box.\n③ Go down the north side (left as you face Las Vegas), following cairns around to the base. One climber walks about 2 min to a tree, where a path drops northeast into the descent gully. A narrow ledge on the way is exposed but easy.\nDon’t start down before the true summit. A clear trail to the south and southwest drops into Pine Creek and won’t bring you back to this wall."
+      }
+    },
+    "105732425": {
+      "gear": {
+        "zh": "从细指缝到手缝的机械塞带两套，宽指缝到窄手缝的尺寸再多带两个，有人建议 0.5 和 0.75 号各带三个。另带中小号岩塞。两段顶上都有下降站。"
+      }
+    },
+    "106388280": {
+      "sum": {
+        "zh": "Red Zinger 的直上收尾：沿一道往外张开的宽缝，从屋檐底下一直爬出去。"
+      }
+    },
+    "125589931": {
+      "gear": {
+        "zh": "带小号到 2 号的机械塞，加岩塞，绳子用单条 70 米的。三段顶上都有下降站。"
+      }
+    },
+    "105732251": {
+      "warn": {
+        "zh": "前三段都有容易碎的点。第 3 段绕过棱以后别爬过头，不然下降站就落在你脚下了。朝右内角里的那个挂片是 5.9 变线的。标的是 5.7，也有人说前三段都是 5.6。环线冬天通常 17:00 关门，估计赶不上，就提前办好晚归许可。"
+      }
+    },
+    "105732227": {
+      "warn": {
+        "zh": "爬上去的时候就把每个下降站的位置记住。2005 年有人发现约一半的挂片松了，有几个还会晃。后来至少有一个站换过，但每个站用之前还是要检查。下雨时水全往沟里汇，绳降很危险。标的是 5.4，也有人说最难只有 5.3，在哪里分段比较随意。环线冬天通常 17:00 关门，估计赶不上，就提前办好晚归许可。"
+      }
+    },
+    "105813007": {
+      "descent": {
+        "zh": "从 Solar Slab 的第 3 站起，沿固定的下降站降回 Terrace。降几次、绳要多长都不清楚，先看 Solar Slab 的下撤，核实了再降。按段长算，从第 3 站直接降到指缝底下的挂片站约 37 米，70 米绳对折只有 35 米，不够。也可以接着爬 Solar Slab 到顶。"
+      }
+    },
+    "105732257": {
+      "warn": {
+        "zh": "沿原线绳降要几条绳，说法对不上：有人说必须两条，也有人说一条 70 米绳就行。带两条最稳。只带一条的话，先确认真有 70 米，绳尾打结，一站一站核对。有的下降站不在攀爬线上，别漏过去。绳子很容易卡，降的时候理好挂在身上，边降边放。人多的日子常常堵。下雨时 Solar Slab Gully 会汇水，很难绳降，变天就早点撤。环线冬天通常 17:00 关门，估计赶不上，就提前办好晚归许可。"
+      },
+      "descent": {
+        "zh": "很多人从第 6 站沿原线绳降。登了顶先回第 7 段上部的站：从第 9 段右边的 3 级石板倒攀，横回黑色内角底下，再倒攀第 8 段和第 7 段上半截。\n带两条绳更稳，单条 70 米绳降 7 到 9 次到 Terrace。绳尾打结。段长不准，别拿来算绳降。左右按面朝岩壁说：\n① 从第 6 段柱顶或沟里更高的站，降到第 6 段起点。从高的降，绳子刚够。\n② 降到第 5 段中间偏右的站。\n③ 短降到第 5 段起点的平台。\n④ 直降约 30 米，到第 3 段右边约 8 米的下降站。\n⑤ 长降到第 2 段胶栓上方 Arch Enemy 的悬空站，绳子快用完。别停在第 3 段起点，往下容易卡绳。\n⑥ 往右下降到第 1 段顶。\n⑦ 降到第 1 段右下方的胶栓站，再短降到 Terrace。也可直降，解绳后倒攀 3 到 4 级石板。\n⑧ 从 Johnny Vegas 顶上大石旁的大环站进 Solar Slab Gully，照它的下撤降五次到地。别沿 Johnny Vegas 降，容易卡绳。\n也有人从更高的站起降，段号和上面不是一套，别混着用。\n也可走 Painted Bowl：从第一处大岩肩往西，沿红色岩台下到挂片站，看绳子：\n两条绳或一条 80 米绳：长降两次，约 12 米处的挂片别停。\n单条 70 米绳：短降两次，长降一次。\n单条 60 米绳：有人直降三次，再倒攀一截 4 级；有人往西换站，最后一降靠绳子拉伸。先核实。\n进去往下，再往西（面朝山下靠右）横过石板到溪床，几处脚下很空，别带新手。水大就从 Plate of Fate 旁绳降出去。\n背面能走下来，又难又慢。东边长沟，有人劝千万别走。",
+        "en": "Many parties rappel the route, and the pitch-six anchor is a good place to start. From the summit, first get back to the anchor on upper pitch seven: downclimb the third-class slabs right of pitch nine, traverse back below the black corner, then reverse pitch eight and the top of seven.\nTwo ropes are safer. A single 70 m takes 7–9 rappels to the Terrace. Knot the ends every time. Pitch lengths are only approximate, so do not plan drops from them. Left and right are as you face the wall:\n① From the pillar anchor on pitch six, or the higher one in the gully, to the ledge at the base of six. From the higher anchor the rope only just reaches.\n② To the anchor partway up pitch five, slightly right.\n③ A short drop to the big ledge at the base of five.\n④ Straight down about 30 m (98 ft) to the station right of pitch three, about 8 m (25 ft) off the climbing line.\n⑤ To the hanging Arch Enemy anchor above the glue-ins on pitch two. This drop is long and uses nearly all the rope. Do not stop at the base of pitch three instead, because ropes snag easily on the drop below it.\n⑥ Down right to the top of pitch one.\n⑦ To the glue-ins low on the right of pitch one, then one more short drop to the Terrace. Or rappel straight down, come off the rope and downclimb third- to fourth-class slab.\n⑧ Go to the boulder at the top of Johnny Vegas. From the large ring beside it, make five rappels down Solar Slab Gully, as described for that route. Do not follow the Johnny Vegas line, which tends to snag ropes.\nOthers start from a higher anchor, but they number the pitches differently, so do not mix the two versions.\nTo avoid the route, descend by Painted Bowl. Go west from the first broad shoulder along ledges in the red rock to a bolted anchor. What comes next depends on your ropes:\nTwo ropes or an 80 m: two long rappels. Do not stop at the bolts about 12 m (40 ft) down.\nA single 70 m: two short rappels, then one long one.\nA single 60 m: accounts differ. One party made three rappels straight down, the last onto fourth-class ground that needs downclimbing. Another version heads west to other anchors and ends on a drop that needs rope stretch. Check first.\nWalk down the bowl, then traverse slabs west, to your right as you face downhill, out to the wash. Parts are very exposed, so do not take beginners. If the creek is high, rappel out from the bolts near Plate of Fate.\nWalking off the back is possible but hard and slow. One climber warns strongly against the long gully to the east."
+      },
+      "pitches": [
+        {},
+        {},
+        {
+          "t": {
+            "zh": "开头约 6 米没有保护，上去以后接指缝。再往右横切进一道内角，爬到半悬空的小站。留意右边的下降站，下来时要用。"
+          }
+        }
+      ]
+    },
+    "107612092": {
+      "warn": {
+        "zh": "难点以上的岩石不太可靠。有人踩碎过一块砖头大的点。快到顶站时，右手边有几块大岩片一拉就晃，别用力拽。保护员要防落石，最好戴头盔。",
+        "en": "The rock above the crux is suspect. One climber had a brick-sized hold explode underfoot and felt big flakes on the right flex near the top, so do not pull hard on them. Belayers should watch for rockfall and wear a helmet."
+      }
+    },
+    "122200368": {
+      "gear": {
+        "zh": "第 1 段 10 个挂片，第 2 段 7 个，设有下降站。"
+      }
+    },
+    "105732482": {
+      "sum": {
+        "zh": "手缝笔直往上，下半截偏窄，往上明显变宽，最后要撑上去才到顶。"
+      }
+    },
+    "124797662": {
+      "descent": {
+        "zh": "走下来，不用绳降，但不轻松：有人觉得比爬还累，不少地方要认真手脚并用，走到没路了还折回来过。\n① 先往爬上来的方向下到一道内角的底下，再面朝山下往右，进一条长满灌木的沟。站在山顶下面的平地上看山顶，这条沟在你左手边。\n② 沿沟往下约 137 米，留意左侧的山肩。山肩有好几个，认准有石堆标记的那个，从那里往东下到上层 Midway 岩架。\n③ 上了岩架右转往南，走约 46 米到 The Kragle。走过方形烟囱 Double Decker Couch，看到有挂片线的朝南岩面，就从那里离开岩架往下。\n④ 手脚并用往下约 91 米，陡壁一直在你右手边，直到 Overlook 墙脚下一个长满灌木的窄口。\n⑤ 穿过窄口，贴着右边的岩壁再下约 21 米，然后急左转，沿灌木沟下到 Ash Canyon 谷底。\n也可以沿爬上来的线绳降回 Midway 岩架，再往南走约 152 米到 The Kragle，接上面第 4 步。但第 7 段约 32 米，50 米和 60 米绳对折都不够。",
+        "en": "Walk off. No rappels are needed, but it is hard work: one party found it more tiring than the climb, with plenty of careful scrambling and some backtracking when the ground ran out.\n① Descend toward the climb to the foot of a corner, then turn skier’s right into a brushy wash. Seen from the flat ground below the summit, facing the summit, this gully is on your left.\n② After about 137 m (450 ft), look left for the shoulder marked by a cairn. There are many shoulders, so make sure you find the cairn. Descend east to the upper Midway ledge.\n③ Turn right (south) along the ledge for about 46 m (150 ft) to The Kragle. Pass the box chimney of Double Decker Couch to the south-facing bolted wall and leave the ledge there.\n④ Scramble down about 91 m (300 ft) with the cliff on your right to the brushy notch below Overlook.\n⑤ Keep right down the notch for another 21 m (70 ft), then turn sharply left down the brushy wash into Ash Canyon.\nYou can also rappel the pitches you climbed back to the Midway ledges, walk south about 152 m (500 ft) to The Kragle and pick up step 4. Pitch 7 is about 32 m (105 ft), though, too long for a doubled 50 m or 60 m rope."
+      }
+    },
+    "105934930": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "107431375": {
+      "sum": {
+        "zh": "沿 Penny Lane 爬到大平台，往右横切到屋檐底下，翻出去后沿一道满是大点的裂缝爬到崖顶。"
+      }
+    },
+    "200740679": {
+      "sum": {
+        "zh": "收尾有两种走法：一种沿斜坡往左出去，再贴着岩架边往右横切回来；另一种爬到黑亮岩面一半时往右跨，沿裂缝够到几个很深、手指扣得进去的洞点。"
+      }
+    },
+    "105732266": {
+      "sum": {
+        "zh": "刚开始领攀的人适合爬第 1 段：一道内角，大点多，可以慢慢放保护。第 2 段要塞手指和手掌，末尾坡度缓下来，保护却隔得很远。"
+      }
+    },
+    "202502329": {
+      "descent": {
+        "zh": "不能沿原路绳降，到顶后有两种下法。\n走下来：往右走，接上 Black Wall 的常规下山路，回到 Guardian Angel Pass。途中有两处短的三级地形。\n绳降：从旁边的 Tres Hombres 降，要带 70 米绳。几个下降站各在哪里、每降多长都没有写明，先核实。有人说那边的站该翻新了。"
+      }
+    },
+    "127266212": {
+      "descent": {
+        "zh": "爬完第 3 段就走下来，约 20 分钟回到墙脚。\n走下来：到顶后往右，接上 Black Wall 的常规下山路，回到 Guardian Angel Pass。途中有两处短的三级地形要倒攀。\n只爬前两段就想下来：可以用 60 米绳，从第 2 站、第 1 站逐段绳降。第 2 段约 27 米，余量不大。\n到了顶还想绳降：带 70 米绳，改从 Tres Hombres 降。几个下降站各在哪里、每降多长都没有写明，先核实。有人说那边的站该翻新了。"
+      }
+    },
+    "125216255": {
+      "loc": {
+        "zh": "先到顶站架绳。可以反着走 Black Wall（也叫 Happy Acres）的常规下山路上去，也可以爬完 Greek Tragedy（有人叫它 All That Jazz），再沿岩架往右，过一丛灌木就到。"
+      },
+      "descent": {
+        "zh": "爬到顶站后，走 Black Wall 的常规下山路下来，途中有两处短的三级地形。也可以沿这条线绳降，但每降多长、要多长的绳没有写明。全长约 55 米，80 米绳对折也不够一次到底，要在半高的站换一次，先核实。",
+        "en": "From the top anchor, take the usual Black Wall descent (the Happy Acres walk-off), with two short third-class steps. You can also rappel the line, but no rope lengths are given. It is about 55 m (180 ft), so even a doubled 80 m rope will not reach in one go. Plan to stop at the halfway anchor and check the distances first."
+      }
+    },
+    "107493132": {
+      "descent": {
+        "zh": "有人说到顶后用 70 米绳，从绕了扁带的树上放下来。但按标长约 55 米算，70 米绳对折只有 35 米，放不到起点。照这个长度，要两条 60 米绳接起来才够一次降到底，先核实。落在哪里、中间有没有站都没有写明，别直接照做。",
+        "en": "One account lowers off the slung tree on a 70 m rope. At the listed 55 m (180 ft), a doubled 70 m rope covers only 35 m, so it will not reach the start. By that length you need two 60 m ropes tied together to get down in one rappel, so check first. No landing or intermediate anchor is identified, so do not rely on the 70 m account."
+      }
+    },
+    "107545762": {
+      "gear": {
+        "zh": "手缝尺寸的带一个，拳缝尺寸的带几个，再带大号机械塞和 Big Bro。烟囱往上收窄的地方，有人放下过一个特大号的 Valley Giant。顶上用扁带套住大石头或树来搭站。一段约 64 米，60 米绳领攀都不够长，要带 70 米的。",
+        "en": "One hand piece, several fist pieces, large cams and Big Bros. One climber got a very large Valley Giant in where the chimney narrows higher up. Sling a block or tree for the belay. At about 64 m (210 ft) in one pitch, a 60 m rope is too short even for leading, so bring a 70 m."
+      },
+      "descent": {
+        "zh": "要从旁边的 Beauty 绳降下来，说是用一条 70 米绳，但降几次没有写明。Beauty 标长约 55 米，70 米绳对折只有 35 米，一次到不了底。照这个长度，要两条 60 米绳接起来才够一次降到底，先核实，也看看中间有没有站。Beauty 顶上是绕在树上的扁带站，从 Truth 顶上怎么走过去也没有写明。",
+        "en": "The way down is to rappel neighboring Beauty with one 70 m rope, but the number of rappels is not stated. Beauty is listed at 55 m (180 ft) and a doubled 70 m rope covers only 35 m, so one rappel will not reach. By that length you need two 60 m ropes tied together to get down in one rappel. Check first, and look for an intermediate anchor. The anchor on top of Beauty is a slung tree, and how to get there from the top of Truth is not stated either."
+      }
+    },
+    "106355715": {
+      "descent": {
+        "zh": "想从顶站一次降到地，一条 70 米绳不够，还差一点。要么带第二条绳，要么最后倒攀一段不好爬的地方。只有一条绳的话，有人分两次降下来，每次多长没人说过：\n① 先短降到正下方 Return of the Jedi 的站。那个站不太显眼，是两个岩塞加一块套着扁带的小石头，先检查再用。\n② 再从那里降到地面。有人用一条 60 米绳从这个站下来过，但 Return of the Jedi 标约 37 米，60 米绳对折只有 30 米，不够，看清两头绳尾都到地了再降。",
+        "en": "One drop from the top anchor is slightly too long for a single 70 m rope, so bring a second rope or expect awkward downclimbing at the end. With one rope, a party got down in two rappels. Neither length is given:\n① Rappel a short way to the station of Return of the Jedi, right below you and easy to miss. It is two nuts and a slung pebble, so inspect it before use.\n② Rappel from there to the ground. Climbers have done this one on a single 60 m rope, but Return of the Jedi is listed at 37 m (120 ft) and a doubled 60 m gives only 30 m (100 ft). Make sure both ends reach the ground."
+      }
+    },
+    "106355722": {
+      "sum": {
+        "zh": "最陡的是起步几步，再往上坡度就缓下来。一条弯弯曲曲的细缝从指缝慢慢变宽到手缝，中间有大把手可以歇。"
+      }
+    },
+    "125270535": {
+      "descent": {
+        "zh": "顶上是双挂片站，有人说还缺几个快接环。能不能直接绳降没有写明，先核实。"
+      }
+    },
+    "105732590": {
+      "sum": {
+        "zh": "从锐利的岩片爬进又长又细的裂缝，这是第 1 段。第 3 段到了大屋檐底下，要往右跨一步，脚踩到哪里事先看不见，接着爬一片陡岩面。"
+      },
+      "descent": {
+        "zh": "和 Lotta Balls 走同一条路下来：\n① 从墙顶往左（面朝岩壁）走进岩壁东边的沟，找带降环的胶栓站。\n② 第一降约 29 米。有人说一条 60 米绳三降都够，但这一降只多出约 1 米，未必够，绳子两头要对齐。\n③ 第二降很短，往右（面朝岩壁）降，从灌木右边过，朝平台边那棵枝叶茂盛的树去，和树一样高时就能看到第三站的挂片。也有人说第三站在左边，容易错过。\n④ 降第三次，多长没有写明，再手脚并用沿沟往下走到底。",
+        "en": "Same way down as Lotta Balls:\n① From the top go climber’s left into the gully on the east side and find the glue-in anchors with rap rings.\n② The first rappel is about 29 m (95 ft). One climber says a single 60 m rope covers all three, but here it leaves only about 1 m (3 ft) spare and may not be enough, so even up the ends.\n③ The second is short and heads climber’s right. Keep right of the brush and aim for the healthy tree on the ledge lip. The third station’s bolts show once you are level with it. Another climber puts that station on the left and says it is easy to miss.\n④ Rappel a third time, length not given, then scramble down the gully."
+      }
+    },
+    "116113947": {
+      "descent": {
+        "zh": "① 从顶上往右（面朝岩壁）约 18 米，找一个挂片站，上面的链条已经生锈。\n② 用两条绳降，途中要往右（面朝岩壁）荡出去很远，才能到 The Maw 底下的挂片站。\n③ 从那里再降一次到地面。这应该就是 The Maw 的第 1 段，那边标约 35 米，和 70 米绳对折一样长，只用一条绳没有余量。\n前面那一降多长没有写明，先核实。",
+        "en": "① From the top go about 18 m (60 ft) climber’s right to a bolted station with rusty chains.\n② Rappel on two ropes and swing a long way to climber’s right to reach the bolts at the foot of The Maw.\n③ Rappel again to the ground. This should be pitch 1 of The Maw, listed there at 35 m (115 ft), exactly half of a 70 m rope, so a single rope leaves no margin.\nThe length of the first rappel is not given, so check first."
+      }
+    },
+    "106560452": {
+      "warn": {
+        "zh": "首攀的人在难点屋檐正上方碰到很多松石，后来的人说还有几处容易碎。最后一段可能超过 60 米，拿不准绳子够不够，就在内角里加一个悬空的站。怎么分段说法不一，有人爬 4 段，有人拆成 5 段，也有人两段爬完。"
+      },
+      "descent": {
+        "zh": "有人是走 Strawberry Hill 的主绳降线下来的：\n① 最后一段到顶的地方就在一棵大枯树附近。从墙顶别处过来的话，往西走约 46 米才到这棵树。从树那里往下倒攀一段三级地形，下降站在左边（面朝山下），有人说比想的要低一点。\n② 第一降约 34 米。有人说一条 70 米绳能降到下一站，但对折只多出约 1 米，未必够。60 米绳对折不够。\n③ 再降两次，每次不到 25 米，到岩壁西端的地面，落地点在起步处往西约 30 米。\n④ 沿斜板手脚并用往下，接上进来时走的步道。\n带两条绳的话，有人说两条 70 米绳能一次降到下面的大平台，两条 60 米绳会很勉强。到平台后往右（面朝岩壁）倒攀，再用一条绳降一次到地。"
+      },
+      "pitches": [
+        {},
+        {},
+        {},
+        {
+          "t": {
+            "zh": "沿长内角一直爬到枯树附近的岩台。绳子吃紧的话，在内角里另设一个悬空的站。"
+          }
+        }
+      ]
+    },
+    "105732398": {
+      "descent": {
+        "zh": "走路下来，不用绳降。\n① 跟着石堆翻过峰顶，左转进一条往东下的沟。别进右边的沟，2021 年有人专门提醒过。\n② 沟底和沟的左侧都有石堆，尽量走左侧（按面朝山下算）的白色岩板。\n③ 出沟以后往左，绕着山腰回到墙脚。\n想直接回停车处，就在走到 Frogland 之前留意一块大石头，顶上堆着一个大石堆，从那里走岔路下山。",
+        "en": "Walk off without rappelling. Follow cairns over the summit and turn left into the eastbound gully. Stay out of the right-hand gully, which a climber warned against in 2021. Cairns mark both the bottom and the left side. Favor the white slabs on skier’s left. Curve left out of the gully and contour back to the base. For a direct return to the car, look for a large cairn atop a boulder before reaching Frogland and take the downhill trail there."
+      }
+    },
+    "107575625": {
+      "sum": {
+        "zh": "一条很长的宽缝，全程没有挂片，一会儿要整个人挤进去，一会儿借岩面上的点。翻过屋檐后还要往右横切，脚下很空，再接上一条指缝。"
+      }
+    },
+    "105732392": {
+      "descent": {
+        "zh": "绳降要两条绳：\n① 从第 4 站先降回第 3 站，约 32 米。\n② 从第 3 站降约 46 米，落在哪个站没有写明。\n③ 再降约 46 米，到地。\n按标的长度算，第 3 段约 49 米，前两段合起来约 52 米，都比 46 米长。照这个算，两条 50 米绳不够，绳子要留余量，先核实。\n登顶以后走下来：\n① 往东，朝停车处的方向走。\n② 前面有三条沟，下哪一条说法相反：有人说下最右边那条，2021 年又有人专门提醒，上了 Whiskey Peak 以后别下右边那条沟。先核实，认准有石堆的再下。Frogland 那边是跟着石堆翻过峰顶，左转进沟。\n③ 再绕回崖脚。\n也有人从平顶往前偏左找一个鞍部，倒攀几步容易的地形，走约 150 米接上有石堆的明显小路，再顺 Epinephrine 的下撤路回停车处。",
+        "en": "To rappel you need two ropes:\n① Get from station 4 back down to station 3, about 32 m (105 ft).\n② Rappel 46 m (150 ft) from there. Nobody says which station that reaches.\n③ Rappel another 46 m (150 ft) to the ground.\nBy the listed lengths pitch 3 is about 49 m (160 ft) and pitches 1 and 2 together about 52 m (170 ft), both more than 46 m. By those figures two 50 m ropes fall short, so allow spare rope and check first.\nTo walk off from the summit:\n① Head east toward the parking.\n② You reach three gullies, and accounts contradict each other. One says take the rightmost. In 2021 another climber warned against the right gully after topping out on Whiskey Peak. Check first and only commit to a gully with cairns. The Frogland notes follow cairns over the summit and turn left into theirs.\n③ Contour back to the base.\nAnother way starts at a saddle ahead and left of the flat top. Downclimb a few easy steps, cover about 150 m (500 ft) to a clear cairned path, then take the Epinephrine descent to the car."
+      }
+    },
+    "105732488": {
+      "descent": {
+        "zh": "从柱顶沿 Our Father 那条线，用一条绳分几次降下来。要降几次、绳子要多长都没有写明，先核实。Wholesome Fullback 也从这根柱子下来，那边有人说两条 60 米绳一次就能到地，只有一条绳就在中间那个站停一下，分两次降。不过三条线标的长度从约 61 米到约 91 米都有，都超过 60 米，绳子到不到得了地要先核实。",
+        "en": "Rappel Our Father from the pillar on one rope, in stages. No count or rope length is given, so check first. Wholesome Fullback comes down the same pillar. There, two 60 m ropes are said to reach the ground in one go, and a single rope makes two rappels with a stop at the intermediate anchor. The three routes are listed from 61 m (200 ft) to 91 m (300 ft), though, all over 60 m, so check that the ropes reach."
+      }
+    },
+    "105732782": {
+      "descent": {
+        "zh": "用一条绳沿线分几次降下来。标的全长约 91 米，要降几次、绳子要多长都没有写明，先核实。Wholesome Fullback 也从这根柱子下来，那边有人说两条 60 米绳一次就能到地，只有一条绳就在中间那个站停一下，分两次降。不过那条标的约 64 米，也超过 60 米，绳子到不到得了地要先核实。",
+        "en": "Rappel the line on one rope, in stages. The route is listed at 91 m (300 ft), but no count or rope length is given, so check first. Wholesome Fullback comes down the same pillar. There, two 60 m ropes are said to reach the ground in one go, and a single rope makes two rappels with a stop at the intermediate anchor. That route is listed at 64 m (210 ft), though, also over 60 m, so check that the ropes reach."
+      }
+    },
+    "105732479": {
+      "descent": {
+        "zh": "从第 4 站绳降，要一条足长的 70 米绳。降两次到地，也可以分三次：\n① 降到第 2 站。这一降要靠绳子拉长才刚够，绳尾一定打结。人保持在面朝岩壁的右边，在第 3 段第二枚挂片上挂一把快挂，给绳子导向。\n② 从第 2 站降到地。\n登顶以后走下来：\n① 沿墙脚走约 30 到 61 米，倒攀进长满灌木的沟。\n② 顺着小路往下穿过密灌木，走约 100 米或更远，再留意右边，往上跨几步，绕过一处突出的岩石，换到紧贴岩壁的另一条沟。\n③ 继续往下，到一个离起点约 18 米高的横台。\n④ 往左走，用树绳降，或者倒攀容易的 5 级地形到墙脚。这一降多长，这里说约 18 米，Quarantine Crack 那边说约 24 米，按长的准备。\n也有人一开始就往右下方切，沿岩板走，几乎没钻灌木，再从一棵树上短短降一次进沟，倒攀一小截到墙脚。",
+        "en": "To rappel from station 4, bring one full-length 70 m rope. Two rappels reach the ground, or split them into three:\n① Down to station 2. This one only reaches on rope stretch, so knot the ends. Stay climber’s right, and clip the rope through a draw at the second bolt on pitch 3 to redirect it.\n② From station 2 to the ground.\nTo walk off from the top:\n① Follow the wall for 30–61 m (100–200 ft) and downclimb into a brushy gully.\n② Take the trail down through thick brush for about 100 m (330 ft) or more, then watch the right side. Step up there and skirt a rock rib into the next gully, tight against the wall.\n③ Descend to a bench about 18 m (60 ft) above the start.\n④ Go left and rappel from a tree, or downclimb easy 5th class to the base. That drop is about 18 m (60 ft) here but 24 m (80 ft) in the Quarantine Crack notes, so plan for the longer one.\nAnother climber cut down and right onto slabs early and met almost no brush, then made one short rappel from a tree into the gully and downclimbed a little to the base."
+      }
+    },
+    "118814794": {
+      "descent": {
+        "zh": "① 面朝山下往右走，到墙边 Only the Good Die Young 的顶上。\n② 折向左，横过一块陡岩板，再倒攀一小段，到一棵可以绳降的树。\n③ 从树上降一次，约 24 米，回到进来的路上。Only the Good Die Young 那边说横台离起点只有约 18 米，按长的准备。",
+        "en": "① Head down to skier’s right until you are above Only the Good Die Young at the edge of the wall.\n② Cut back left across a steep slab and downclimb a short way to a rappel tree.\n③ One 24 m (80 ft) rappel returns you to the approach. The Only the Good Die Young notes put that bench only about 18 m (60 ft) up, so plan for the longer figure."
+      }
+    },
+    "105732713": {
+      "sum": {
+        "zh": "朝左的内角爬上去是第 1 段，起步那条细缝不太好放塞子，要动点脑筋。第 2 段换成连续的手缝。"
+      }
+    },
+    "118814619": {
+      "descent": {
+        "zh": "① 从顶上的灌木台面朝岩壁往左，手脚并用走约 30 米，找到一块套着扁带的大石头。\n② 用两条 60 米绳降一次，长 55 米，落到沟里。\n③ 顺着沟往下倒攀。中间有一道 5.4 的烟囱，不想倒攀可以再降一次。\n④ 转进右边的沟，接上 Only the Good Die Young 的下撤路，走到 Wholesome Fullback 的进山路。那条路末尾还有一截约 18 到 24 米，要从树上绳降，或者倒攀容易的 5 级地形，先核实，绳子别提前收好。\n左边的沟也能回到起点，但要钻灌木，还要多走不少路。",
+        "en": "Scramble 30 m (100 ft) climber’s left to a slung boulder and make one 55 m (180 ft) rappel into the gully with two 60 m ropes. Downclimb with an optional rappel at a 5.4 chimney. Take the right gully down the Only the Good Die Young walk-off to the Wholesome Fullback approach. That walk-off ends with a rappel from a tree or an easy 5th-class downclimb of about 18–24 m (60–80 ft), so keep a rope handy and check first. The left gully goes back to the base, but it is brushy and a longer walk."
+      }
+    },
+    "125336903": {
+      "descent": {
+        "zh": "第 5 段最后往右略微倒攀，就到岩面上的固定站，从那里沿 Hybrid Drive 绳降，要降几次没有写明。有人说一条 60 米绳就行，但最下面一降是 Spark Plug 那一段，标的有约 37 米和约 30 米两种。60 米绳对折只有 30 米，按标的长度算不够；真有 37 米的话，70 米绳对折 35 米也不够。先核实，绳尾打结。",
+        "en": "Downclimb slightly right to a fixed station on the face, then rappel Hybrid Drive. The number of rappels is not given. One account uses a single 60 m rope, but the lowest rappel is the Spark Plug pitch, given as 37 m (120 ft) or 30 m (100 ft). A doubled 60 m covers only 30 m, which is too short on these numbers. If it really is 37 m, a 70 m rope, which covers 35 m doubled, falls short too. Check first and knot the ends."
+      }
+    },
+    "125337282": {
+      "descent": {
+        "zh": "爬完第 5 段想撤，可以从第 5 站沿线绳降。有人说一条 60 米绳就行，但最下面一降是第 1 段，也就是 Spark Plug，标的有约 37 米和约 30 米两种。60 米绳对折只有 30 米，按标的长度算不够；真有 37 米的话，70 米绳对折 35 米也不够。先核实，绳尾打结。\n爬到塔顶的话：\n① 走到平台后方，在靠山的一侧找下降站，用 70 米绳降一次 35 米，进到峡谷。绳子对折正好 35 米，没有余量，绳尾打结。\n② 峡谷是一条现成的溪降路线，沿沟往下，该倒攀就倒攀，该绳降就绳降，要降几次没有写明。\n③ 到沟底后，贴着墙脚手脚并用走一小段回起点，这一截脚下很空。要是没把包留在起点，也可以过沟接 Only the Good Die Young 的下撤路，出去能少走一些。不过那条路末尾还有一截约 18 到 24 米，要从树上绳降，或者倒攀容易的 5 级地形，先核实。",
+        "en": "To retreat after pitch 5, rappel the route from station 5. One account uses a single 60 m rope, but the lowest rappel is pitch 1, the Spark Plug pitch, given as 37 m (120 ft) or 30 m (100 ft). A doubled 60 m covers only 30 m, which is too short on these numbers. If it really is 37 m, a 70 m rope, which covers 35 m doubled, falls short too. Check first and knot the ends. From the tower, find the anchor on the uphill side at the back of the ledge and make one 35 m (115 ft) rappel into the canyon. A 70 m rope covers exactly 35 m doubled, with nothing spare, so knot the ends. Head down the canyon, an established canyoneering route, downclimbing and rappelling as needed (the number is not given). At the bottom, scramble a short exposed stretch along the wall to the base, or cross the gully to the Only the Good Die Young descent, which saves some walking if you left nothing at the base. That one ends with a rappel from a tree or an easy 5th-class downclimb of about 18–24 m (60–80 ft), so check first."
+      }
+    },
+    "107149327": {
+      "gear": {
+        "zh": "机械塞从微型到约 3 号各一个，再带一套岩塞。第 2、3 站要自己搭，留够塞子。有人说第 3 站后来装了新的下降站，先核实。"
+      }
+    },
+    "108382264": {
+      "descent": {
+        "zh": "这条线上没有连续的下降站。有人说要斜着降到 Rock Warrior 那边去，每降多长没有核实。带两条绳，先问清楚再上。"
+      }
+    },
+    "126294367": {
+      "sum": {
+        "zh": "整条 Dream of Wild Turkeys 爬完，上面再接两段 5.10b/c：一段是断断续续的细缝，一段要在悬空的内角里两脚撑开。最后两段不陡，但保护很稀。"
+      }
+    },
+    "105732248": {
+      "warn": {
+        "zh": "第 3 段领攀和跟攀掉下来都可能荡到屋檐外，要会沿绳子爬回来。有人觉得该标 R，因为第 3、4 段扣上第一颗挂片前掉下来，冲坠系数是 2；也有人觉得只算 PG。第 6 段高处保护隔得远，有人抓断岩点，冲坠了 9 米多。各段加起来约 253 米，标的总长约 152 米。"
+      },
+      "descent": {
+        "zh": "沿这条线绳降，从哪一站降都要两条绳，降几次、每降多长没有写明，先核实。降第 3 段时要靠大屋檐的左侧下。\n也可以从顶站往左横到 Prince of Darkness 顶上再降：沿它的原线用一条 80 米绳或两条 60 米绳，走它右边的专用新降线用一条 70 米绳。新降线每降都只是刚好够，误入锈色的老站就够不到下一站，绳尾打结。",
+        "en": "Rappelling this line takes two ropes from any station. The number and length of rappels are not given, so check first. Stay left of the big roof on pitch 3.\nOr traverse left from the top anchor to the top of Prince of Darkness. Rappel that route on one 80 m rope or two 60 m ropes, or the newer dedicated line just to its right on one 70 m. The new line only just reaches each station, and from the old rusty ones a 70 m will not make it, so knot the ends."
+      },
+      "pitches": [
+        {},
+        {},
+        {
+          "t": {
+            "zh": "往右出去，沿裂缝爬约 6 米，再贴着大屋檐上缘往右横一长段，岩点好抓，有 3 颗挂片。最难的在横切刚开始那里。跟攀的人比领攀的人更缺保护。"
+          }
+        }
+      ]
+    },
+    "105732587": {
+      "sum": {
+        "zh": "整个第 1 段都踩着小边找平衡。第 2 段从巨大屋檐的右侧翻出去，脚下全空。"
+      }
+    },
+    "107443433": {
+      "descent": {
+        "zh": "① 爬完第 7 段，横到 Epinephrine 那边。\n② 用两条绳沿 Epinephrine 降下来，降几次没有写明。\n也可以用一条 70 米绳沿原线退，不过每降多长没有写明。要自己带快接环（quicklink）补在挂片站上，再带扁带补第 5 站。有人说这条线的挂片该换了，先核实。"
+      }
+    },
+    "105732422": {
+      "descent": {
+        "zh": "正常是走下山，不用绳降，也不会回到墙脚。\n① 裂缝爬完后，到顶还有约 183 米四级到 5.2 的斜板。沿斜坡一直往右上爬，这一路看不到大松树。尽头是一道朝右的内角，爬出来到一个大平台。\n② 平台正上方那堵带沙、有时还湿的墙约 4 米高，别爬。往右走约 9 米，爬几步绕过棱，沿有岩檐遮着的大沙台走，再上一道往右的斜坡，到大松树。\n③ 绕过松树，登上 Black Velvet Peak。面朝拉斯维加斯，右后方（四点钟方向）还有一座很大的山头。沿山脊下到鞍部，再爬上去。\n④ 上到这座山头后，往左后方（八点钟方向）看，有一道往东、通向 160 号公路的山脊。攀下去接上它，尽量留在高处，依次翻过三四个小山头。一路有石堆，跟丢了就退回去找。\n⑤ 有四五个大石堆挨在一起的，才是最后一个山头，没看到就是还没到。从那里往左、朝 Whiskey Peak 下，下早了会被逼得要绳降。往下走看不到石堆，就是走错了。\n⑥ 进 Whiskey Peak 的下撤沟，遇到岔口往右，从 Frogland 后面下来。出沟后跟着小路往左绕过 Whiskey Peak。离 Frogland 还有一两百米时，有块大石头上堆着个大石堆，从那里拐回停车场。\n中途想沿线退下来，要两条绳，降几次、每降多长没有写明。按 11–12 段的分法，第 7 站往下，降线直着走，不经过第 5、6 段；第 11 段顶上没有下降站，要退最晚从第 10 站退。"
+      }
+    },
+    "105732725": {
+      "warn": {
+        "zh": "第 2 段的烟囱里堆着松动的石块，别处偶尔也有碎石。第 7 段的保护隔得远。有人说，平时领攀 5.7 的人来爬会有些吃不消。土路从哪里拐进去说法不一，地图上的停车点也没核实过。各段加起来约 235 米，比标的 244 米略短。"
+      }
+    }
+  }
+}

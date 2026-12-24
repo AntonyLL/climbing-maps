@@ -1,0 +1,2444 @@
+{
+ "order": 3,
+ "name": "Moab",
+ "title": {
+  "zh": "Moab 攀岩地图",
+  "en": "Moab Climbing Map"
+ },
+ "accent": "#8a4a1c",
+ "built": "2026-12-24",
+ "map": {
+  "center": [
+   -109.59,
+   38.626
+  ],
+  "zoom": 9,
+  "minZoom": 8,
+  "terrainMin": 800,
+  "bounds": [
+   38.37,
+   -109.985,
+   38.91,
+   -109.26
+  ]
+ },
+ "zones": [
+  {
+   "key": "wall-street",
+   "name": {
+    "zh": "Wall Street 路段",
+    "en": "Wall Street access"
+   },
+   "lat": 38.5462944,
+   "lng": -109.5992784,
+   "group": {
+    "zh": "Potash Road（279 号公路）",
+    "en": "Potash Road (Hwy 279)"
+   },
+   "short": {
+    "zh": "Wall Street",
+    "en": "Wall Street"
+   },
+   "warn": {
+    "zh": "岩壁紧贴公路，保护时留意身后车流。",
+    "en": "Belays are on the road shoulder. Watch for passing traffic."
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {wall-street} 公里。沿公路一英里多都是线路，按线路就近找停车带，图上只标中段。",
+    "en": "{wall-street} km from downtown Moab. Climbs line over a mile of highway. Use a designated pullout near your route. The pin marks only the middle of the stretch."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/105716961/wall-street",
+    "https://www.openstreetmap.org/way/141562379"
+   ],
+   "checked": "2026-12-12",
+   "status": "unverified",
+   "unverified": true
+  },
+  {
+   "key": "scar",
+   "name": {
+    "zh": "The Scar / Mars 路段",
+    "en": "The Scar / Mars access"
+   },
+   "lat": 38.5699994,
+   "lng": -109.5805036,
+   "group": {
+    "zh": "Potash Road（279 号公路）",
+    "en": "Potash Road (Hwy 279)"
+   },
+   "short": {
+    "zh": "The Scar / Mars",
+    "en": "The Scar / Mars"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {scar} 公里。从 191 号公路转入 279 号公路后，开约 2.5–3 英里到 The Scar 下方。",
+    "en": "{scar} km from downtown Moab. Look for The Scar 2.5–3 miles along SR 279 from US 191."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/106466022/mars",
+    "https://www.mountainproject.com/area/106427928/the-scar",
+    "https://www.openstreetmap.org/way/141562379"
+   ],
+   "checked": "2026-12-12",
+   "status": "unverified",
+   "unverified": true,
+   "warn": {
+    "zh": "",
+    "en": ""
+   }
+  },
+  {
+   "key": "jaycee",
+   "name": {
+    "zh": "JayCee Park 停车场",
+    "en": "JayCee Park parking"
+   },
+   "lat": 38.5565591,
+   "lng": -109.5903293,
+   "group": {
+    "zh": "Potash Road（279 号公路）",
+    "en": "Potash Road (Hwy 279)"
+   },
+   "short": {
+    "zh": "JayCee Park",
+    "en": "JayCee Park"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {jaycee} 公里。沿 279 号公路到 JayCee 营地，King’s Hand 在营地正上方。",
+    "en": "{jaycee} km from downtown Moab. Follow SR 279 to JayCee campground, directly below King’s Hand."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/105938658/kings-hand",
+    "https://www.mountainproject.com/area/105938618/point-of-moab",
+    "https://www.openstreetmap.org/way/1422938310"
+   ],
+   "checked": "2026-12-12",
+   "status": "verified",
+   "warn": {
+    "zh": "",
+    "en": ""
+   }
+  },
+  {
+   "key": "middle-earth",
+   "name": {
+    "zh": "Middle Earth 路段",
+    "en": "Middle Earth access"
+   },
+   "lat": 38.5556668,
+   "lng": -109.6312965,
+   "group": {
+    "zh": "Potash Road（279 号公路）",
+    "en": "Potash Road (Hwy 279)"
+   },
+   "short": {
+    "zh": "Middle Earth",
+    "en": "Middle Earth"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {middle-earth} 公里。在 279 号公路旁找宽阔的停车带。",
+    "en": "{middle-earth} km from downtown Moab. Look for a wide pullout on SR 279."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/200806733/chimneys-are-beautiful",
+    "https://www.mountainproject.com/area/107521602/middle-earth",
+    "https://www.openstreetmap.org/way/141562379"
+   ],
+   "checked": "2026-12-12",
+   "status": "unverified",
+   "unverified": true,
+   "warn": {
+    "zh": "",
+    "en": ""
+   }
+  },
+  {
+   "key": "jeep-arch",
+   "name": {
+    "zh": "Jeep Arch 停车场",
+    "en": "Jeep Arch parking"
+   },
+   "lat": 38.5785232,
+   "lng": -109.6360994,
+   "group": {
+    "zh": "Potash Road（279 号公路）",
+    "en": "Potash Road (Hwy 279)"
+   },
+   "short": {
+    "zh": "Jeep Arch",
+    "en": "Jeep Arch"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {jeep-arch} 公里。沿 279 号公路开过 Corona Arch 步道口，留意涵洞。",
+    "en": "{jeep-arch} km from downtown Moab. Continue past the Corona Arch trailhead on SR 279 and look for the culvert."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/115328141/block-tower-area",
+    "https://www.mountainproject.com/area/106091102/gold-bar-tower",
+    "https://www.mountainproject.com/area/120430997/mouth-of-jeep-arch-boulders-mojab",
+    "https://www.mountainproject.com/area/106091202/pyrite-tower",
+    "https://www.mountainproject.com/area/125338106/wash-boulders",
+    "https://www.mountainproject.com/area/110118471/zen-garden-aka-ninja-training-cave",
+    "https://www.mountainproject.com/area/105717262/culvert-canyon-block-tower",
+    "https://www.openstreetmap.org/way/1457074785"
+   ],
+   "checked": "2026-12-12",
+   "status": "verified",
+   "warn": {
+    "zh": "",
+    "en": ""
+   }
+  },
+  {
+   "key": "day-canyon",
+   "name": {
+    "zh": "Day Canyon 路段",
+    "en": "Day Canyon access"
+   },
+   "lat": 38.5708743,
+   "lng": -109.6559449,
+   "group": {
+    "zh": "Potash Road（279 号公路）",
+    "en": "Potash Road (Hwy 279)"
+   },
+   "short": {
+    "zh": "Day Canyon",
+    "en": "Day Canyon"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {day-canyon} 公里。在公路靠河一侧找停车带，铁路涵洞通往峡谷。",
+    "en": "{day-canyon} km from downtown Moab. Look for a riverside pullout opposite the railroad culvert into the canyon."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/119968282/boulder-house",
+    "https://www.mountainproject.com/area/201062697/field-day-boulders",
+    "https://www.mountainproject.com/area/200290427/left-side-cragging",
+    "https://www.mountainproject.com/area/108214198/boognish-tower",
+    "https://www.mountainproject.com/area/105954441/bootleg-tower",
+    "https://www.mountainproject.com/area/106151440/pillar-of-bubdom",
+    "https://www.mountainproject.com/area/112776236/priapism-pillar",
+    "https://www.mountainproject.com/area/119890177/raptor-tower",
+    "https://www.mountainproject.com/area/105716904/right-side-cragging",
+    "https://www.mountainproject.com/area/105717241/wall-street-south",
+    "https://www.openstreetmap.org/way/141562379"
+   ],
+   "checked": "2026-12-12",
+   "status": "unverified",
+   "unverified": true,
+   "warn": {
+    "zh": "Wall Street South 的线路散布在公路沿线。请逐条确认停车带，不要沿图上的直线走。",
+    "en": "Wall Street South climbs are spread along the highway. Check the pullout for each route and ignore the straight line."
+   }
+  },
+  {
+   "key": "jug-handle",
+   "name": {
+    "zh": "Jug Handle Arch 停车场",
+    "en": "Jug Handle Arch parking"
+   },
+   "lat": 38.5468033,
+   "lng": -109.64853,
+   "group": {
+    "zh": "Potash Road（279 号公路）",
+    "en": "Potash Road (Hwy 279)"
+   },
+   "short": {
+    "zh": "Jug Handle Arch",
+    "en": "Jug Handle Arch"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {jug-handle} 公里。在 Long Canyon 路口附近找拱门旁的停车场。",
+    "en": "{jug-handle} km from downtown Moab. Look for the lot by the arch near the Long Canyon turnoff."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/123677501/left-side",
+    "https://www.mountainproject.com/area/120431120/mouth-of-long-canyon-offwidth-boulders-molcow-area",
+    "https://www.mountainproject.com/area/106787961/offwidth-city",
+    "https://www.mountainproject.com/area/109663414/shady-crag",
+    "https://www.openstreetmap.org/way/1133869040"
+   ],
+   "checked": "2026-12-12",
+   "status": "verified",
+   "warn": {
+    "zh": "",
+    "en": ""
+   }
+  },
+  {
+   "key": "physics",
+   "name": {
+    "zh": "Physics Department 路段",
+    "en": "Physics Department access"
+   },
+   "lat": 38.5412283,
+   "lng": -109.6541078,
+   "group": {
+    "zh": "Potash Road（279 号公路）",
+    "en": "Potash Road (Hwy 279)"
+   },
+   "short": {
+    "zh": "Physics Department",
+    "en": "Physics Department"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {physics} 公里。沿 279 号公路往南开，过 Long Canyon 路口约半英里找河侧停车带。",
+    "en": "{physics} km from downtown Moab. Continue south on SR 279 about half a mile past Long Canyon to a riverside pullout."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/106252706/physics-department",
+    "https://www.openstreetmap.org/way/141562379"
+   ],
+   "checked": "2026-12-12",
+   "status": "unverified",
+   "unverified": true,
+   "warn": {
+    "zh": "图上部分步道与下车处不相连。先核对起步位置和走法。",
+    "en": "Some mapped trails start away from the parking area. Check the actual start and approach first."
+   }
+  },
+  {
+   "key": "shipyard",
+   "name": {
+    "zh": "Long Canyon / Shipyard 路段",
+    "en": "Long Canyon / Shipyard access"
+   },
+   "lat": 38.5462038,
+   "lng": -109.660937,
+   "group": {
+    "zh": "Potash Road（279 号公路）",
+    "en": "Potash Road (Hwy 279)"
+   },
+   "short": {
+    "zh": "Long Canyon / Shipyard",
+    "en": "Long Canyon / Shipyard"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {shipyard} 公里。转入 Long Canyon Road，留意右侧第一处营地旁的停车带。",
+    "en": "{shipyard} km from downtown Moab. On Long Canyon Road, look for the pullout by the first campsite on the right."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/105716916/deadmans-buttress",
+    "https://www.mountainproject.com/area/105716928/the-shipyard",
+    "https://www.openstreetmap.org/way/337626156"
+   ],
+   "checked": "2026-12-12",
+   "status": "unverified",
+   "unverified": true,
+   "warn": {
+    "zh": "去 Deadman’s Buttress 可继续开过第一处营地，在土路约 1.3 公里处找冲沟。",
+    "en": "For Deadman’s Buttress, you can continue past the first campsite to the drainage about 0.8 miles up the dirt road."
+   }
+  },
+  {
+   "key": "gin",
+   "name": {
+    "zh": "Long Canyon / Gin & Tonic 路段",
+    "en": "Long Canyon / Gin & Tonic access"
+   },
+   "lat": 38.545841,
+   "lng": -109.668706,
+   "group": {
+    "zh": "Potash Road（279 号公路）",
+    "en": "Potash Road (Hwy 279)"
+   },
+   "short": {
+    "zh": "Long Canyon / Gin & Tonic",
+    "en": "Long Canyon / Gin & Tonic"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {gin} 公里。从 279 号公路转入峡谷，约 1.1–1.3 英里后留意左侧停车带。",
+    "en": "{gin} km from downtown Moab. Look for pullouts on the left 1.1–1.3 miles up the canyon from SR 279."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/121758687/gin-tectonics",
+    "https://www.mountainproject.com/area/204239061/gitche-gumee",
+    "https://www.mountainproject.com/area/110881715/triple-buttress-area",
+    "https://www.openstreetmap.org/way/337626156"
+   ],
+   "checked": "2026-12-12",
+   "status": "unverified",
+   "unverified": true,
+   "warn": {
+    "zh": "Gin & Tectonics 从土路约 1.8 公里处起步。Triple Buttress 和 Gitche Gumee 从约 2.1 公里处起步。",
+    "en": "Start about 1.1 miles up the dirt road for Gin & Tectonics and 1.3 miles up for Triple Buttress and Gitche Gumee."
+   }
+  },
+  {
+   "key": "warrior",
+   "name": {
+    "zh": "Long Canyon / Warrior Tower 路段",
+    "en": "Long Canyon / Warrior Tower access"
+   },
+   "lat": 38.5464541,
+   "lng": -109.6828841,
+   "group": {
+    "zh": "Potash Road（279 号公路）",
+    "en": "Potash Road (Hwy 279)"
+   },
+   "short": {
+    "zh": "Long Canyon / Warrior Tower",
+    "en": "Long Canyon / Warrior Tower"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {warrior} 公里。转入 Long Canyon Road 约 3.2 公里，在左侧岩壁找明显缺口。",
+    "en": "{warrior} km from downtown Moab. About 2 miles up Long Canyon Road, look for a distinct break in the cliffs on the left."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/106604513/warrior-tower",
+    "https://www.openstreetmap.org/way/337626156"
+   ],
+   "checked": "2026-12-12",
+   "status": "unverified",
+   "unverified": true,
+   "warn": {
+    "zh": "图钉按公路里程估算。先认准缺口，再找安全停车处，别照直线切坡。",
+    "en": "The pin is based on road mileage. Identify the break and find a safe pullout. Do not follow the straight line up the slope."
+   }
+  },
+  {
+   "key": "switchback",
+   "name": {
+    "zh": "Long Canyon / First Switchback 路段",
+    "en": "Long Canyon / First Switchback access"
+   },
+   "lat": 38.5469218,
+   "lng": -109.6856159,
+   "group": {
+    "zh": "Potash Road（279 号公路）",
+    "en": "Potash Road (Hwy 279)"
+   },
+   "short": {
+    "zh": "Long Canyon / First Switchback",
+    "en": "Long Canyon / First Switchback"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {switchback} 公里。沿 Long Canyon Road 开到第一个急弯，各岩壁下车处不同。",
+    "en": "{switchback} km from downtown Moab. Follow Long Canyon Road to the first switchback. Pullouts vary by climb."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/121705630/first-switchback",
+    "https://www.mountainproject.com/area/110499345/forming-arch",
+    "https://www.mountainproject.com/area/105717256/reptilian-wall",
+    "https://www.openstreetmap.org/way/337626156"
+   ],
+   "checked": "2026-12-12",
+   "status": "unverified",
+   "unverified": true,
+   "warn": {
+    "zh": "去 Forming Arch 在土路开始爬坡处找停车带。去 Reptilian Wall 先找双沟，具体下车处未核实，别照直线走。",
+    "en": "For Forming Arch, look for a pullout where the road starts to climb. For Reptilian Wall, locate the two gullies first. The pullout is unconfirmed. Do not follow the straight line."
+   }
+  },
+  {
+   "key": "maverick",
+   "name": {
+    "zh": "Long Canyon / Maverick 路段",
+    "en": "Long Canyon / Maverick access"
+   },
+   "lat": 38.5456342,
+   "lng": -109.6988203,
+   "group": {
+    "zh": "Potash Road（279 号公路）",
+    "en": "Potash Road (Hwy 279)"
+   },
+   "short": {
+    "zh": "Long Canyon / Maverick",
+    "en": "Long Canyon / Maverick"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {maverick} 公里。上段路面粗糙，过连续急弯后找 Maverick。",
+    "en": "{maverick} km from downtown Moab. The upper road is rough. Look for Maverick after the switchbacks."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/121796347/the-galactica-wall",
+    "https://www.mountainproject.com/area/106169718/longs-canyon-tower",
+    "https://www.mountainproject.com/area/105716985/maverick-buttress",
+    "https://www.mountainproject.com/area/121796352/pucker-pass",
+    "https://www.openstreetmap.org/way/337626156"
+   ],
+   "checked": "2026-12-12",
+   "status": "unverified",
+   "unverified": true,
+   "warn": {
+    "zh": "",
+    "en": ""
+   }
+  },
+  {
+   "key": "lions",
+   "name": {
+    "zh": "Lions Park 南岸停车场",
+    "en": "Lions Park south bank parking"
+   },
+   "lat": 38.6024476,
+   "lng": -109.5752295,
+   "group": {
+    "zh": "River Road（128 号公路）",
+    "en": "River Road (Hwy 128)"
+   },
+   "short": {
+    "zh": "南岸 Mile 0",
+    "en": "South bank Mile 0"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {lions} 公里。在 191 号公路桥南端转入 128 号公路，在路口旁的 Lions Park 停车。",
+    "en": "{lions} km from downtown Moab. Turn onto SR 128 at the south end of the US 191 bridge and park at Lions Park by the junction."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/108631399/mile-0",
+    "https://www.openstreetmap.org/way/962380230"
+   ],
+   "checked": "2026-12-12",
+   "status": "verified",
+   "warn": {
+    "zh": "去 Mile 0 从南岸路口起步，别走到 1 英里停车点。",
+    "en": "Start at the south bank junction for Mile 0. The Mile 1 lot is farther upriver."
+   }
+  },
+  {
+   "key": "mile-one",
+   "name": {
+    "zh": "River Road 南岸 1 英里停车场",
+    "en": "River Road south bank Mile 1 parking"
+   },
+   "lat": 38.6044903,
+   "lng": -109.5584467,
+   "group": {
+    "zh": "River Road（128 号公路）",
+    "en": "River Road (Hwy 128)"
+   },
+   "short": {
+    "zh": "南岸 Mile 1",
+    "en": "South bank Mile 1"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {mile-one} 公里。图钉在 128 号公路 1 英里处。去 Mile 0 从 191 与 128 号公路交叉口起步。",
+    "en": "{mile-one} km from downtown Moab. The pin marks Mile 1 on SR 128. For Mile 0 start at the US 191 junction."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/107135836/mile-1",
+    "https://www.mountainproject.com/area/105717095/the-sorcerers-apprentice",
+    "https://www.mountainproject.com/area/106758604/the-sorcerer",
+    "https://www.openstreetmap.org/way/1227636484"
+   ],
+   "checked": "2026-12-12",
+   "status": "verified",
+   "warn": {
+    "zh": "Mile 0 在南岸路口，不能从 1 英里停车点按图上直线走。",
+    "en": "Mile 0 starts at the south bank junction. Do not follow the line from the Mile 1 lot."
+   }
+  },
+  {
+   "key": "dihedrals",
+   "name": {
+    "zh": "River Road Dihedrals 路段",
+    "en": "River Road Dihedrals access"
+   },
+   "lat": 38.6074804,
+   "lng": -109.5406294,
+   "group": {
+    "zh": "River Road（128 号公路）",
+    "en": "River Road (Hwy 128)"
+   },
+   "short": {
+    "zh": "River Road Dihedrals",
+    "en": "River Road Dihedrals"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {dihedrals} 公里。沿 128 号公路往上游开，过内角岩壁后另有停车带。",
+    "en": "{dihedrals} km from downtown Moab. Follow SR 128 upriver. There is another pullout just past the dihedrals."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/105717209/anasazi-buttress",
+    "https://www.mountainproject.com/area/105716994/river-road-dihedrals",
+    "https://www.openstreetmap.org/way/1451109570"
+   ],
+   "checked": "2026-12-12",
+   "status": "unverified",
+   "unverified": true,
+   "warn": {
+    "zh": "留意车流。去 Anasazi Buttress 请按线路找停车带。",
+    "en": "Watch for traffic. For Anasazi Buttress, check the pullout for your route."
+   }
+  },
+  {
+   "key": "lighthouse",
+   "name": {
+    "zh": "Buffalo Chip Boulder 路段",
+    "en": "Buffalo Chip Boulder access"
+   },
+   "lat": 38.6475535,
+   "lng": -109.4774583,
+   "group": {
+    "zh": "River Road（128 号公路）",
+    "en": "River Road (Hwy 128)"
+   },
+   "short": {
+    "zh": "Buffalo Chip Boulder",
+    "en": "Buffalo Chip Boulder"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {lighthouse} 公里。沿 128 号公路往上游开，过大石后留意左侧靠河的小停车带。",
+    "en": "{lighthouse} km from downtown Moab. Heading upriver on SR 128, look for a small riverside pullout on the left past the boulder."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/105717167/big-bend-butte",
+    "https://www.mountainproject.com/area/105717164/dolomite-spire",
+    "https://www.mountainproject.com/area/105716919/lighthouse-tower",
+    "https://www.mountainproject.com/area/105886256/ogrady",
+    "https://www.openstreetmap.org/way/10108124"
+   ],
+   "checked": "2026-12-12",
+   "status": "unverified",
+   "unverified": true,
+   "warn": {
+    "zh": "",
+    "en": ""
+   }
+  },
+  {
+   "key": "big-bend-east",
+   "name": {
+    "zh": "Big Bend / Group Site 停车场",
+    "en": "Big Bend / Group Site parking"
+   },
+   "lat": 38.6500718,
+   "lng": -109.4790058,
+   "group": {
+    "zh": "River Road（128 号公路）",
+    "en": "River Road (Hwy 128)"
+   },
+   "short": {
+    "zh": "Big Bend / Group Site",
+    "en": "Big Bend / Group Site"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {big-bend-east} 公里。沿 128 号公路到 Big Bend 团体营地附近，先核对日间停车位置。",
+    "en": "{big-bend-east} km from downtown Moab. On SR 128 near the Big Bend group site, check where day parking is allowed."
+   },
+   "src": [
+    "https://www.blm.gov/visit/big-bend-recreation-site",
+    "https://www.mountainproject.com/area/106347513/block-top-boulder",
+    "https://www.mountainproject.com/area/204176500/the-doof",
+    "https://www.mountainproject.com/area/127239090/el-japoniste-boulder",
+    "https://www.mountainproject.com/area/125693188/the-shackleton-boulder",
+    "https://www.mountainproject.com/area/110653396/podium-spire",
+    "https://www.openstreetmap.org/way/1422350046",
+    "https://www.openstreetmap.org/way/1422350028"
+   ],
+   "checked": "2026-12-12",
+   "status": "unverified",
+   "warn": {
+    "zh": "去 The D.O.O.F. 先找团体营地北边的旱厕，石头在它以西约 90 米。日间停车权限未核实。",
+    "en": "For The D.O.O.F., locate the pit toilet at the north end of the group site. The boulder is about 100 yards west of it. Day parking is unconfirmed."
+   }
+  },
+  {
+   "key": "big-bend",
+   "name": {
+    "zh": "Big Bend 停车场",
+    "en": "Big Bend parking"
+   },
+   "lat": 38.6507087,
+   "lng": -109.48374,
+   "group": {
+    "zh": "River Road（128 号公路）",
+    "en": "River Road (Hwy 128)"
+   },
+   "short": {
+    "zh": "Big Bend",
+    "en": "Big Bend"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {big-bend} 公里。在 128 号公路旁找抱石区停车带。",
+    "en": "{big-bend} km from downtown Moab. Look for the bouldering pullout on SR 128."
+   },
+   "src": [
+    "https://www.blm.gov/visit/big-bend-recreation-site",
+    "https://www.mountainproject.com/area/106960661/army-of-darkness-boulder",
+    "https://www.mountainproject.com/area/120598273/big-horn-beaver",
+    "https://www.mountainproject.com/area/106135587/the-black-box",
+    "https://www.mountainproject.com/area/106135564/chaos-boulder",
+    "https://www.mountainproject.com/area/108179096/corbin-boulder",
+    "https://www.mountainproject.com/area/106150077/flat-top-boulder",
+    "https://www.mountainproject.com/area/106631354/the-hidden-crack-boulder",
+    "https://www.mountainproject.com/area/106631326/the-hueco-traverse-boulder",
+    "https://www.mountainproject.com/area/107611620/orange-peel-boulder",
+    "https://www.mountainproject.com/area/200653883/portal-cave",
+    "https://www.mountainproject.com/area/106631261/the-punisher-boulder",
+    "https://www.mountainproject.com/area/106631340/the-sand-traverse-boulder-aka-the-mushroom-boulder",
+    "https://www.mountainproject.com/area/106631333/the-scoopula-boulder",
+    "https://www.mountainproject.com/area/107929212/split-decision",
+    "https://www.mountainproject.com/area/107920436/trail-boulder",
+    "https://www.mountainproject.com/area/106631345/various-areas",
+    "https://www.mountainproject.com/area/106631319/the-wash-boulder",
+    "https://www.openstreetmap.org/way/1227636511"
+   ],
+   "checked": "2026-12-12",
+   "status": "verified",
+   "warn": {
+    "zh": "",
+    "en": ""
+   }
+  },
+  {
+   "key": "utopia",
+   "name": {
+    "zh": "Utopia 停车场",
+    "en": "Utopia parking"
+   },
+   "lat": 38.6468928,
+   "lng": -109.4936858,
+   "group": {
+    "zh": "River Road（128 号公路）",
+    "en": "River Road (Hwy 128)"
+   },
+   "short": {
+    "zh": "Utopia",
+    "en": "Utopia"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {utopia} 公里。从 Big Bend 抱石区往上游开约半英里，在限速牌旁找河侧停车带。",
+    "en": "{utopia} km from downtown Moab. About half a mile upriver from Big Bend’s boulders, look for a riverside pullout by the speed limit signs."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/106203519/north-big-bend-boulders",
+    "https://www.mountainproject.com/area/107509723/utopia",
+    "https://www.openstreetmap.org/way/1227636512"
+   ],
+   "checked": "2026-12-12",
+   "status": "verified",
+   "warn": {
+    "zh": "图上部分步道与下车处不相连。先核对起步位置和走法。",
+    "en": "Some mapped trails start away from the parking area. Check the actual start and approach first."
+   }
+  },
+  {
+   "key": "take-out",
+   "name": {
+    "zh": "Take-Out Beach 停车场",
+    "en": "Take-Out Beach parking"
+   },
+   "lat": 38.6617777,
+   "lng": -109.5001239,
+   "group": {
+    "zh": "River Road（128 号公路）",
+    "en": "River Road (Hwy 128)"
+   },
+   "short": {
+    "zh": "Take-Out Beach",
+    "en": "Take-Out Beach"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {take-out} 公里。沿 128 号公路找快挂标志，下车后要过公路。",
+    "en": "{take-out} km from downtown Moab. Look for the quickdraw sign along SR 128. The cliffs are across the road."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/112254693/beach-view",
+    "https://www.mountainproject.com/area/112542428/the-cinema",
+    "https://www.mountainproject.com/area/124193563/the-marquee",
+    "https://www.mountainproject.com/area/201145846/peanut-gallery",
+    "https://www.mountainproject.com/area/120002714/the-stage",
+    "https://www.mountainproject.com/area/112542422/the-theater",
+    "https://www.openstreetmap.org/way/1115221090"
+   ],
+   "checked": "2026-12-12",
+   "status": "verified",
+   "warn": {
+    "zh": "",
+    "en": ""
+   }
+  },
+  {
+   "key": "pritchett",
+   "name": {
+    "zh": "Pritchett Canyon 停车场",
+    "en": "Pritchett Canyon parking"
+   },
+   "lat": 38.5357461,
+   "lng": -109.5990614,
+   "group": {
+    "zh": "Kane Springs 峡谷",
+    "en": "Kane Springs Canyon"
+   },
+   "short": {
+    "zh": "Pritchett Canyon",
+    "en": "Pritchett Canyon"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {pritchett} 公里。沿 Kane Creek 开到铺装路尽头，留意峡谷入口。",
+    "en": "{pritchett} km from downtown Moab. Look for the canyon mouth where the pavement ends along Kane Creek."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/120893013/pritchett-canyon",
+    "https://www.mountainproject.com/area/108381689/kane-springs-campground",
+    "https://www.openstreetmap.org/way/1422939279"
+   ],
+   "checked": "2026-12-12",
+   "status": "verified",
+   "warn": {
+    "zh": "",
+    "en": ""
+   }
+  },
+  {
+   "key": "jackson-trail",
+   "name": {
+    "zh": "Jackson Trail 停车场",
+    "en": "Jackson Trail parking"
+   },
+   "lat": 38.5331751,
+   "lng": -109.6007948,
+   "group": {
+    "zh": "Kane Springs 峡谷",
+    "en": "Kane Springs Canyon"
+   },
+   "short": {
+    "zh": "Jackson Trail",
+    "en": "Jackson Trail"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {jackson-trail} 公里。沿 Kane Creek 开到溪口附近的 Jackson Trail 入口。",
+    "en": "{jackson-trail} km from downtown Moab. Follow Kane Creek to the Jackson Trail access near the creek mouth."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/106341795/the-power-line-buttress",
+    "https://www.openstreetmap.org/way/1422934728"
+   ],
+   "checked": "2026-12-12",
+   "status": "verified",
+   "warn": {
+    "zh": "",
+    "en": ""
+   }
+  },
+  {
+   "key": "amasa",
+   "name": {
+    "zh": "Amasa Back 路段",
+    "en": "Amasa Back access"
+   },
+   "lat": 38.5284828,
+   "lng": -109.5968746,
+   "group": {
+    "zh": "Kane Springs 峡谷",
+    "en": "Kane Springs Canyon"
+   },
+   "short": {
+    "zh": "Amasa Back",
+    "en": "Amasa Back"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {amasa} 公里。铺装路结束后，沿土路找 Amasa Back 步道口。",
+    "en": "{amasa} km from downtown Moab. After the pavement ends, follow the dirt road to the Amasa Back trailhead."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/106343968/abraxas-wall",
+    "https://www.mountainproject.com/area/105717036/the-cirque-of-the-climbables",
+    "https://www.mountainproject.com/area/105896476/kyles-tower",
+    "https://www.mountainproject.com/area/123669245/oh-chute",
+    "https://www.mountainproject.com/area/105717227/isolated-climbs",
+    "https://www.openstreetmap.org/way/1050329401"
+   ],
+   "checked": "2026-12-12",
+   "status": "unverified",
+   "unverified": true,
+   "warn": {
+    "zh": "",
+    "en": ""
+   }
+  },
+  {
+   "key": "hunter",
+   "name": {
+    "zh": "Hunter Canyon 停车场",
+    "en": "Hunter Canyon parking"
+   },
+   "lat": 38.5098941,
+   "lng": -109.5970231,
+   "group": {
+    "zh": "Kane Springs 峡谷",
+    "en": "Kane Springs Canyon"
+   },
+   "short": {
+    "zh": "Hunter Canyon",
+    "en": "Hunter Canyon"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {hunter} 公里。沿土路到 Hunter Canyon 营地旁的步道口。",
+    "en": "{hunter} km from downtown Moab. Follow the dirt road to the trailhead by Hunter Canyon campground."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/116171044/campground-area",
+    "https://www.mountainproject.com/area/111933398/three-towers",
+    "https://www.mountainproject.com/area/110598590/grave-wall",
+    "https://www.mountainproject.com/area/105978087/stimulants-wall",
+    "https://www.openstreetmap.org/way/1052769662"
+   ],
+   "checked": "2026-12-12",
+   "status": "verified",
+   "warn": {
+    "zh": "",
+    "en": ""
+   }
+  },
+  {
+   "key": "ice-cream",
+   "name": {
+    "zh": "Ice Cream Parlor 停车场",
+    "en": "Ice Cream Parlor parking"
+   },
+   "lat": 38.508608,
+   "lng": -109.599949,
+   "group": {
+    "zh": "Kane Springs 峡谷",
+    "en": "Kane Springs Canyon"
+   },
+   "short": {
+    "zh": "Ice Cream Parlor",
+    "en": "Ice Cream Parlor"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {ice-cream} 公里。铺装路结束后还要开约 3.6 英里土路，沿途全地形车多，扬尘大。",
+    "en": "{ice-cream} km from downtown Moab. Allow 3.6 miles of dusty dirt road with heavy ATV traffic after the pavement ends."
+   },
+   "src": [
+    "https://www.blm.gov/visit/kane-creek-recreation-area",
+    "https://www.mountainproject.com/area/105716967/ice-cream-parlor",
+    "https://www.mountainproject.com/area/120006657/fall-guys-boulder",
+    "https://www.mountainproject.com/area/105717018/space-tower-area",
+    "https://www.openstreetmap.org/node/5618185059"
+   ],
+   "checked": "2026-12-12",
+   "status": "verified",
+   "warn": {
+    "zh": "",
+    "en": ""
+   }
+  },
+  {
+   "key": "kiosk",
+   "name": {
+    "zh": "Kane Creek / Cattle Guard 路段",
+    "en": "Kane Creek / Cattle Guard access"
+   },
+   "lat": 38.503293,
+   "lng": -109.604592,
+   "group": {
+    "zh": "Kane Springs 峡谷",
+    "en": "Kane Springs Canyon"
+   },
+   "short": {
+    "zh": "Kane Creek / Cattle Guard",
+    "en": "Kane Creek / Cattle Guard"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {kiosk} 公里。过 Ice Cream Parlor 约半英里，在防牲畜栅格旁找停车带。",
+    "en": "{kiosk} km from downtown Moab. Look for pullouts by the cattle guard about half a mile past Ice Cream Parlor."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/111710945/camalot-wall",
+    "https://www.mountainproject.com/area/120217540/dog-wall",
+    "https://www.openstreetmap.org/way/338654266"
+   ],
+   "checked": "2026-12-12",
+   "status": "unverified",
+   "unverified": true,
+   "warn": {
+    "zh": "图上部分步道与下车处不相连。先核对起步位置和走法。",
+    "en": "Some mapped trails start away from the parking area. Check the actual start and approach first."
+   }
+  },
+  {
+   "key": "ledge-c",
+   "name": {
+    "zh": "Ledge C 路段",
+    "en": "Ledge C access"
+   },
+   "lat": 38.479564,
+   "lng": -109.602408,
+   "group": {
+    "zh": "Kane Springs 峡谷",
+    "en": "Kane Springs Canyon"
+   },
+   "short": {
+    "zh": "Ledge C",
+    "en": "Ledge C"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {ledge-c} 公里。沿土路找 Ledge C 停车带，北侧岩塔另有下车处。",
+    "en": "{ledge-c} km from downtown Moab. Look for the Ledge C pullout on the dirt road. The towers to the north have separate access."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/107150313/big-brain",
+    "https://www.mountainproject.com/area/105716907/happy-turk-hoodoo",
+    "https://www.mountainproject.com/area/114082853/ledge-c-boulders",
+    "https://www.mountainproject.com/area/105873542/pensive-putterman",
+    "https://www.openstreetmap.org/way/10152545"
+   ],
+   "checked": "2026-12-12",
+   "status": "unverified",
+   "unverified": true,
+   "warn": {
+    "zh": "图上部分步道与下车处不相连。先核对起步位置和走法。",
+    "en": "Some mapped trails start away from the parking area. Check the actual start and approach first."
+   }
+  },
+  {
+   "key": "hurrah-junction",
+   "name": {
+    "zh": "Hurrah Pass Junction 路段",
+    "en": "Hurrah Pass Junction access"
+   },
+   "lat": 38.4637627,
+   "lng": -109.6032513,
+   "group": {
+    "zh": "Kane Springs 峡谷",
+    "en": "Kane Springs Canyon"
+   },
+   "short": {
+    "zh": "Hurrah Pass Junction",
+    "en": "Hurrah Pass Junction"
+   },
+   "warn": {
+    "zh": "图钉只标第一处下车点，各条线路的起点分散。",
+    "en": "The pin marks only the first stop. Check the start of each climb."
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {hurrah-junction} 公里。过 Ledges 营地需高底盘四驱车，岔口以南有多处下车点。",
+    "en": "{hurrah-junction} km from downtown Moab. Beyond Ledges, use a high-clearance 4WD. Stops are spread south of the junction."
+   },
+   "src": [
+    "https://www.blm.gov/visit/kane-creek-recreation-area",
+    "https://www.mountainproject.com/area/116221535/invert-offwidth-boulder-circuit",
+    "https://www.openstreetmap.org/way/452788728"
+   ],
+   "checked": "2026-12-12",
+   "status": "unverified",
+   "unverified": true
+  },
+  {
+   "key": "castleton",
+   "name": {
+    "zh": "Castleton Tower 停车场",
+    "en": "Castleton Tower parking"
+   },
+   "lat": 38.6423159,
+   "lng": -109.3768038,
+   "group": {
+    "zh": "Castle Valley 塔群",
+    "en": "Castle Valley"
+   },
+   "short": {
+    "zh": "Castleton Tower",
+    "en": "Castleton Tower"
+   },
+   "warn": {
+    "zh": "步道口禁止明火。不要在停车场露营或带拖挂房车。",
+    "en": "No open fires at the trailhead. No camping in the parking lot or camping trailers."
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {castleton} 公里。沿 Castle Valley 的公路找步道口登记处。",
+    "en": "{castleton} km from downtown Moab. Look for the trailhead registration area on the road through Castle Valley."
+   },
+   "src": [
+    "https://www.utahopenlands.org/castleton-registration",
+    "https://www.mountainproject.com/area/105716850/castleton-tower",
+    "https://www.mountainproject.com/area/105717128/the-nuns",
+    "https://www.mountainproject.com/area/105716853/the-priest",
+    "https://www.mountainproject.com/area/105716925/the-rectory",
+    "https://www.openstreetmap.org/node/9606124227"
+   ],
+   "checked": "2026-12-12",
+   "status": "verified"
+  },
+  {
+   "key": "ida-gulch",
+   "name": {
+    "zh": "Ida Gulch 路段",
+    "en": "Ida Gulch access"
+   },
+   "lat": 38.6928687,
+   "lng": -109.4095122,
+   "group": {
+    "zh": "Castle Valley 塔群",
+    "en": "Castle Valley"
+   },
+   "short": {
+    "zh": "Ida Gulch",
+    "en": "Ida Gulch"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {ida-gulch} 公里。过了 Castle Valley 的岔口再开约 1.5 公里，在桥旁拐下公路，直着开进 Ida Gulch 骑马步道的停车场。左边往干沟里去的土路 2018 年起不让车开进去，从停车场走。",
+    "en": "{ida-gulch} km from downtown Moab. About 1.5 km (0.9 mi) past the Castle Valley turnoff, leave the highway by the bridge and drive straight into the Ida Gulch Equestrian Trail lot. The dirt road on the left, up the wash, has been closed to cars since 2018. Walk from the lot."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/105717107/the-convent",
+    "https://www.mountainproject.com/area/105716865/parriot-mesa",
+    "https://www.mountainproject.com/area/105716949/sister-superior-group",
+    "https://www.openstreetmap.org/way/364707366"
+   ],
+   "checked": "2026-12-12",
+   "status": "unverified",
+   "maxApproach": 4000,
+   "unverified": true,
+   "warn": {
+    "zh": "图钉只标干沟入口，停车场的具体位置没有核实。沟里不能开车，从这里去的塔都从停车场走。图上的距离是直线，实际要走得更远。",
+    "en": "The pin marks only the wash entrance; the lot’s exact position has not been checked. You cannot drive up the wash, so any tower you reach from here is a walk from the lot. Distances on the map are straight lines, and the real walk is longer."
+   }
+  },
+  {
+   "key": "fisher",
+   "name": {
+    "zh": "Fisher Towers 停车场",
+    "en": "Fisher Towers parking"
+   },
+   "lat": 38.7248975,
+   "lng": -109.3088946,
+   "group": {
+    "zh": "Fisher Towers 塔群",
+    "en": "Fisher Towers"
+   },
+   "short": {
+    "zh": "Fisher Towers",
+    "en": "Fisher Towers parking"
+   },
+   "warn": {
+    "zh": "步道遮阴少，营地无饮用水。",
+    "en": "Little shade on the trail. No drinking water at camp."
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {fisher} 公里。从 128 号公路转入砂石路，再开约 2.2 英里。",
+    "en": "{fisher} km from downtown Moab. Turn off SR 128 and follow the gravel road for about 2.2 miles."
+   },
+   "src": [
+    "https://www.blm.gov/visit/fisher-towers-national-recreation-trail",
+    "https://www.mountainproject.com/area/105716859/ancient-art",
+    "https://www.mountainproject.com/area/106378257/carsons-tower",
+    "https://www.mountainproject.com/area/105716874/cottontail-tower",
+    "https://www.mountainproject.com/area/105716913/dock-rock",
+    "https://www.mountainproject.com/area/109721226/the-dragons-tail",
+    "https://www.mountainproject.com/area/106378297/dunce-rock",
+    "https://www.mountainproject.com/area/105716871/echo-tower",
+    "https://www.mountainproject.com/area/105823643/great-googly-moogly",
+    "https://www.mountainproject.com/area/105716856/kingfisher",
+    "https://www.mountainproject.com/area/105716889/lizard-rock",
+    "https://www.mountainproject.com/area/110529396/the-netherworld",
+    "https://www.mountainproject.com/area/105917583/the-oracle",
+    "https://www.mountainproject.com/area/116774232/puttermans-pile",
+    "https://www.mountainproject.com/area/105967976/rocky-top",
+    "https://www.mountainproject.com/area/106447578/sundial",
+    "https://www.mountainproject.com/area/105717006/the-titan",
+    "https://www.mountainproject.com/area/121799403/the-voodoo-hoodoo",
+    "https://www.openstreetmap.org/way/364635106"
+   ],
+   "checked": "2026-12-12",
+   "status": "verified"
+  },
+  {
+   "key": "penguins",
+   "name": {
+    "zh": "Three Penguins 停车场",
+    "en": "Three Penguins parking"
+   },
+   "lat": 38.618482,
+   "lng": -109.6172646,
+   "group": {
+    "zh": "Arches 国家公园",
+    "en": "Arches National Park"
+   },
+   "short": {
+    "zh": "Three Penguins",
+    "en": "Three Penguins"
+   },
+   "warn": {
+    "zh": "禁止攀爬开口大于 3 英尺的天然拱门，也不得走上拱门、绕绳或从上面绳降。Balanced Rock 全年禁爬。禁用白色镁粉。出发前核对猛禽季节性封闭范围。",
+    "en": "Do not climb, walk on, wrap ropes around or rappel from natural arches with openings over 3 ft. Balanced Rock is closed year-round. No white chalk. Check seasonal raptor closures before visiting."
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {penguins} 公里。沿园路上坡，过三座岩塔后留意左侧停车带。",
+    "en": "{penguins} km from downtown Moab. Drive uphill on the park road and look for a turnout on the left just beyond the towers."
+   },
+   "src": [
+    "https://www.nps.gov/arch/planyourvisit/rockclimbing.htm",
+    "https://www.nps.gov/arch/learn/management/compendium.htm",
+    "https://www.mountainproject.com/area/105717122/the-three-penguins",
+    "https://www.openstreetmap.org/way/125553574"
+   ],
+   "checked": "2026-12-12",
+   "status": "verified"
+  },
+  {
+   "key": "arches-bend",
+   "name": {
+    "zh": "Main Park Road / Zippy 停车场",
+    "en": "Main Park Road / Zippy parking"
+   },
+   "lat": 38.6198679,
+   "lng": -109.6044785,
+   "group": {
+    "zh": "Arches 国家公园",
+    "en": "Arches National Park"
+   },
+   "short": {
+    "zh": "Main Park Road / Zippy",
+    "en": "Main Park Road / Zippy"
+   },
+   "warn": {
+    "zh": "禁止攀爬开口大于 3 英尺的天然拱门，也不得走上拱门、绕绳或从上面绳降。Balanced Rock 全年禁爬。禁用白色镁粉。出发前核对猛禽季节性封闭范围。",
+    "en": "Do not climb, walk on, wrap ropes around or rappel from natural arches with openings over 3 ft. Balanced Rock is closed year-round. No white chalk. Check seasonal raptor closures before visiting."
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {arches-bend} 公里。从游客中心沿弯曲的园路开约 1.7–1.8 英里。",
+    "en": "{arches-bend} km from downtown Moab. Follow the winding park road about 1.7–1.8 miles from the visitor center."
+   },
+   "src": [
+    "https://www.nps.gov/arch/planyourvisit/rockclimbing.htm",
+    "https://www.nps.gov/arch/learn/management/compendium.htm",
+    "https://www.mountainproject.com/area/105956149/the-100-yard-wall",
+    "https://www.mountainproject.com/area/105956530/zippy-zebra-wall",
+    "https://www.openstreetmap.org/way/1149239525"
+   ],
+   "checked": "2026-12-12",
+   "status": "verified"
+  },
+  {
+   "key": "park-avenue",
+   "name": {
+    "zh": "Park Avenue 路段",
+    "en": "Park Avenue access"
+   },
+   "lat": 38.6240683,
+   "lng": -109.6000171,
+   "group": {
+    "zh": "Arches 国家公园",
+    "en": "Arches National Park"
+   },
+   "short": {
+    "zh": "Park Avenue",
+    "en": "Park Avenue"
+   },
+   "warn": {
+    "zh": "禁止攀爬开口大于 3 英尺的天然拱门，也不得走上拱门、绕绳或从上面绳降。Balanced Rock 全年禁爬。禁用白色镁粉。出发前核对猛禽季节性封闭范围。",
+    "en": "Do not climb, walk on, wrap ropes around or rappel from natural arches with openings over 3 ft. Balanced Rock is closed year-round. No white chalk. Check seasonal raptor closures before visiting."
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {park-avenue} 公里。从园路转入 Park Avenue 南端观景台。",
+    "en": "{park-avenue} km from downtown Moab. Turn off the park road at the south end of Park Avenue for the overlook."
+   },
+   "src": [
+    "https://www.nps.gov/arch/planyourvisit/rockclimbing.htm",
+    "https://www.nps.gov/arch/learn/management/compendium.htm",
+    "https://www.mountainproject.com/area/125395252/cleopatras-rock-south-west",
+    "https://www.mountainproject.com/area/125395330/not-tierdrop-canyon",
+    "https://www.openstreetmap.org/way/10107022"
+   ],
+   "checked": "2026-12-12",
+   "status": "unverified",
+   "unverified": true
+  },
+  {
+   "key": "la-sal",
+   "name": {
+    "zh": "La Sal Mountains Viewpoint 停车场",
+    "en": "La Sal Mountains Viewpoint parking"
+   },
+   "lat": 38.6241677,
+   "lng": -109.5950882,
+   "group": {
+    "zh": "Arches 国家公园",
+    "en": "Arches National Park"
+   },
+   "short": {
+    "zh": "La Sal Mountains Viewpoint",
+    "en": "La Sal Mountains Viewpoint"
+   },
+   "warn": {
+    "zh": "图上部分步道与下车处不相连。先核对起步位置和走法。",
+    "en": "Some mapped trails start away from the parking area. Check the actual start and approach first."
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {la-sal} 公里。沿园路开到观景台支路，转入大停车场。",
+    "en": "{la-sal} km from downtown Moab. Take the viewpoint side road off the main park road to the large lot."
+   },
+   "src": [
+    "https://www.nps.gov/arch/planyourvisit/rockclimbing.htm",
+    "https://www.nps.gov/arch/learn/management/compendium.htm",
+    "https://www.mountainproject.com/area/118127000/la-sal-mountain-viewpoint-area",
+    "https://www.mountainproject.com/area/106091551/mars-hotel",
+    "https://www.mountainproject.com/area/123449028/moons-of-mars",
+    "https://www.mountainproject.com/area/126008972/queen-victoria-rock",
+    "https://www.openstreetmap.org/way/125553596"
+   ],
+   "checked": "2026-12-12",
+   "status": "verified"
+  },
+  {
+   "key": "courthouse",
+   "name": {
+    "zh": "Courthouse Towers 停车场",
+    "en": "Courthouse Towers parking"
+   },
+   "lat": 38.6370845,
+   "lng": -109.6002109,
+   "group": {
+    "zh": "Arches 国家公园",
+    "en": "Arches National Park"
+   },
+   "short": {
+    "zh": "Courthouse Towers",
+    "en": "Courthouse Towers"
+   },
+   "warn": {
+    "zh": "禁止攀爬开口大于 3 英尺的天然拱门，也不得走上拱门、绕绳或从上面绳降。Balanced Rock 全年禁爬。禁用白色镁粉。出发前核对猛禽季节性封闭范围。",
+    "en": "Do not climb, walk on, wrap ropes around or rappel from natural arches with openings over 3 ft. Balanced Rock is closed year-round. No white chalk. Check seasonal raptor closures before visiting."
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {courthouse} 公里。沿园路到 Park Avenue 北端的观景停车场。",
+    "en": "{courthouse} km from downtown Moab. Follow the park road to the viewpoint lot at the north end of Park Avenue."
+   },
+   "src": [
+    "https://www.nps.gov/arch/planyourvisit/rockclimbing.htm",
+    "https://www.nps.gov/arch/learn/management/compendium.htm",
+    "https://www.mountainproject.com/area/105717051/argon-tower",
+    "https://www.mountainproject.com/area/105930950/the-organ",
+    "https://www.mountainproject.com/area/125395172/ne-crag",
+    "https://www.mountainproject.com/area/105716922/the-three-gossips",
+    "https://www.mountainproject.com/area/105716937/tower-of-babel",
+    "https://www.openstreetmap.org/way/1278318317"
+   ],
+   "checked": "2026-12-12",
+   "status": "verified"
+  },
+  {
+   "key": "garden",
+   "name": {
+    "zh": "Garden of Eden 路段",
+    "en": "Garden of Eden access"
+   },
+   "lat": 38.6977499,
+   "lng": -109.5500857,
+   "group": {
+    "zh": "Arches 国家公园",
+    "en": "Arches National Park"
+   },
+   "short": {
+    "zh": "Garden of Eden",
+    "en": "Garden of Eden"
+   },
+   "warn": {
+    "zh": "禁止攀爬开口大于 3 英尺的天然拱门，也不得走上拱门、绕绳或从上面绳降。Balanced Rock 全年禁爬。禁用白色镁粉。出发前核对猛禽季节性封闭范围。",
+    "en": "Do not climb, walk on, wrap ropes around or rappel from natural arches with openings over 3 ft. Balanced Rock is closed year-round. No white chalk. Check seasonal raptor closures before visiting."
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {garden} 公里。过 Balanced Rock 后往 Windows 方向开，转入观景支路。",
+    "en": "{garden} km from downtown Moab. Past Balanced Rock, head toward the Windows and take the overlook turnoff."
+   },
+   "src": [
+    "https://www.nps.gov/arch/planyourvisit/rockclimbing.htm",
+    "https://www.nps.gov/arch/learn/management/compendium.htm",
+    "https://www.mountainproject.com/area/105717235/bullwinkle-tower",
+    "https://www.mountainproject.com/area/105957284/devils-golf-ball-aka-the-bulbous-head",
+    "https://www.mountainproject.com/area/105957116/elephant-butte",
+    "https://www.mountainproject.com/area/118490296/garden-of-eden-unknown-tower-1",
+    "https://www.mountainproject.com/area/105716997/harkonnen-castle",
+    "https://www.mountainproject.com/area/105716955/owl-rock",
+    "https://www.openstreetmap.org/way/1149239500"
+   ],
+   "checked": "2026-12-12",
+   "status": "unverified",
+   "unverified": true
+  },
+  {
+   "key": "sand-dune",
+   "name": {
+    "zh": "Sand Dune Arch 停车场",
+    "en": "Sand Dune Arch parking"
+   },
+   "lat": 38.7647445,
+   "lng": -109.5835487,
+   "group": {
+    "zh": "Arches 国家公园",
+    "en": "Arches National Park"
+   },
+   "short": {
+    "zh": "Sand Dune Arch",
+    "en": "Sand Dune Arch"
+   },
+   "warn": {
+    "zh": "禁止攀爬开口大于 3 英尺的天然拱门，也不得走上拱门、绕绳或从上面绳降。Balanced Rock 全年禁爬。禁用白色镁粉。出发前核对猛禽季节性封闭范围。",
+    "en": "Do not climb, walk on, wrap ropes around or rappel from natural arches with openings over 3 ft. Balanced Rock is closed year-round. No white chalk. Check seasonal raptor closures before visiting."
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {sand-dune} 公里。沿园路到 Sand Dune Arch 步道口停车场。",
+    "en": "{sand-dune} km from downtown Moab. Follow the park road to the Sand Dune Arch trailhead lot."
+   },
+   "src": [
+    "https://www.nps.gov/arch/planyourvisit/rockclimbing.htm",
+    "https://www.nps.gov/arch/learn/management/compendium.htm",
+    "https://www.mountainproject.com/area/126371262/big-block",
+    "https://www.mountainproject.com/area/126371167/broken-arch",
+    "https://www.mountainproject.com/area/114938310/red-sand-wall",
+    "https://www.mountainproject.com/area/114938282/sand-dune-wall",
+    "https://www.openstreetmap.org/way/1149254729"
+   ],
+   "checked": "2026-12-12",
+   "status": "verified"
+  },
+  {
+   "key": "slabs",
+   "name": {
+    "zh": "Seven Mile Canyon 路段",
+    "en": "Seven Mile Canyon access"
+   },
+   "lat": 38.6529184,
+   "lng": -109.7197242,
+   "group": {
+    "zh": "313 号公路",
+    "en": "State Highway 313"
+   },
+   "short": {
+    "zh": "Seven Mile Canyon",
+    "en": "Seven Mile Canyon"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {slabs} 公里。从 191 号公路转入 313 号公路，在峡谷旁找停车带。",
+    "en": "{slabs} km from downtown Moab. Turn onto SR 313 from US 191 and look for a pullout beside the canyon."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/200567261/313-huecos",
+    "https://www.mountainproject.com/area/112833470/small-adventures-wall-313-slabs",
+    "https://www.mountainproject.com/area/112833477/random-unsorted",
+    "https://www.openstreetmap.org/way/327467874"
+   ],
+   "checked": "2026-12-12",
+   "status": "unverified",
+   "unverified": true,
+   "warn": {
+    "zh": "",
+    "en": ""
+   }
+  },
+  {
+   "key": "weathertop",
+   "name": {
+    "zh": "Weathertop 停车场",
+    "en": "Weathertop parking"
+   },
+   "lat": 38.6484202,
+   "lng": -109.7328304,
+   "group": {
+    "zh": "313 号公路",
+    "en": "State Highway 313"
+   },
+   "short": {
+    "zh": "Weathertop",
+    "en": "Weathertop"
+   },
+   "note": {
+    "zh": "距 Moab 市中心 {weathertop} 公里。转入 313 号公路后开约 2.7 英里，留意右侧的碎石停车场。",
+    "en": "{weathertop} km from downtown Moab. About 2.7 miles along SR 313, look for a small gravel lot on the right."
+   },
+   "src": [
+    "https://www.mountainproject.com/area/120517886/beggars-bargain",
+    "https://www.mountainproject.com/area/120501194/weathertop",
+    "https://www.openstreetmap.org/way/1586002690"
+   ],
+   "checked": "2026-12-12",
+   "status": "verified",
+   "warn": {
+    "zh": "",
+    "en": ""
+   }
+  }
+ ],
+ "drive": {
+  "origin": [
+   -109.550788,
+   38.573272
+  ]
+ },
+ "checks": {
+  "rope": 118,
+  "boulder": 36,
+  "zones": 41,
+  "minRoutes": 858,
+  "minProblems": 165,
+  "maxApproach": 3000
+ },
+ "offline": {
+  "boxes": {
+   "potash-road": [
+    38.52335,
+    -109.72241,
+    38.608113,
+    -109.5655036
+   ],
+   "river-road": [
+    38.5866,
+    -109.59015,
+    38.67715,
+    -109.45221
+   ],
+   "kane-springs": [
+    38.41879,
+    -109.63385,
+    38.5507461,
+    -109.5469316
+   ],
+   "castle-valley": [
+    38.6273159,
+    -109.4245122,
+    38.7078687,
+    -109.3528
+   ],
+   "fisher-towers": [
+    38.70245,
+    -109.33294,
+    38.75028,
+    -109.27964
+   ],
+   "arches": [
+    38.603482,
+    -109.63302,
+    38.786787,
+    -109.52534
+   ],
+   "hwy-313": [
+    38.62974,
+    -109.7485,
+    38.66925,
+    -109.70342
+   ],
+   "wall-street": [
+    38.5361084,
+    -109.6060579,
+    38.5564283,
+    -109.5908078
+   ],
+   "scar": [
+    38.5669994,
+    -109.5845,
+    38.5744,
+    -109.5775036
+   ],
+   "jaycee": [
+    38.553538,
+    -109.59417,
+    38.57668,
+    -109.580396
+   ],
+   "middle-earth": [
+    38.5523,
+    -109.63439,
+    38.55946,
+    -109.62822
+   ],
+   "jeep-arch": [
+    38.575472,
+    -109.640484,
+    38.596113,
+    -109.630931
+   ],
+   "day-canyon": [
+    38.56419,
+    -109.68272,
+    38.575815,
+    -109.652783
+   ],
+   "jug-handle": [
+    38.54144,
+    -109.66043,
+    38.55058,
+    -109.64553
+   ],
+   "physics": [
+    38.5382283,
+    -109.6606,
+    38.549762,
+    -109.650715
+   ],
+   "shipyard": [
+    38.5432038,
+    -109.663937,
+    38.55373,
+    -109.65657
+   ],
+   "gin": [
+    38.53535,
+    -109.67449,
+    38.55109,
+    -109.665706
+   ],
+   "switchback": {
+    "zone": "switchback",
+    "margin": 0.003
+   },
+   "maverick": [
+    38.54,
+    -109.71041,
+    38.549012,
+    -109.69354
+   ],
+   "lions": {
+    "zone": "lions",
+    "margin": 0.003
+   },
+   "mile-one": {
+    "zone": "mile-one",
+    "margin": 0.003
+   },
+   "dihedrals": [
+    38.60402,
+    -109.5436294,
+    38.61155,
+    -109.53308
+   ],
+   "lighthouse": [
+    38.643542,
+    -109.480665,
+    38.65377,
+    -109.46773
+   ],
+   "big-bend-east": [
+    38.64512,
+    -109.482404,
+    38.65804,
+    -109.46421
+   ],
+   "big-bend": [
+    38.647244,
+    -109.48849,
+    38.65441,
+    -109.4775
+   ],
+   "utopia": [
+    38.6438928,
+    -109.49862,
+    38.65392,
+    -109.486483
+   ],
+   "take-out": [
+    38.65706,
+    -109.5031239,
+    38.66515,
+    -109.49255
+   ],
+   "pritchett": [
+    38.531,
+    -109.60229,
+    38.5387461,
+    -109.596
+   ],
+   "jackson-trail": [
+    38.5283,
+    -109.605806,
+    38.536456,
+    -109.5977948
+   ],
+   "amasa": [
+    38.52,
+    -109.6054,
+    38.53226,
+    -109.59124
+   ],
+   "hunter": [
+    38.50169,
+    -109.60297,
+    38.51591,
+    -109.5844
+   ],
+   "ice-cream": [
+    38.5048,
+    -109.60541,
+    38.51284,
+    -109.5965
+   ],
+   "kiosk": [
+    38.498085,
+    -109.62185,
+    38.50806,
+    -109.59804
+   ],
+   "ledge-c": [
+    38.4762,
+    -109.606168,
+    38.48566,
+    -109.59789
+   ],
+   "hurrah-junction": [
+    38.460672,
+    -109.6062513,
+    38.4667627,
+    -109.600051
+   ],
+   "castleton": [
+    38.6393159,
+    -109.379804,
+    38.662,
+    -109.3648
+   ],
+   "ida-gulch": [
+    38.6696,
+    -109.4125122,
+    38.6958687,
+    -109.3723
+   ],
+   "fisher": [
+    38.71445,
+    -109.32094,
+    38.73828,
+    -109.29164
+   ],
+   "penguins": [
+    38.615482,
+    -109.62102,
+    38.62225,
+    -109.6142646
+   ],
+   "arches-bend": [
+    38.61642,
+    -109.61168,
+    38.62402,
+    -109.6014785
+   ],
+   "park-avenue": [
+    38.621068,
+    -109.60601,
+    38.63163,
+    -109.596674
+   ],
+   "la-sal": [
+    38.6211677,
+    -109.60237,
+    38.63165,
+    -109.57983
+   ],
+   "courthouse": [
+    38.62833,
+    -109.60675,
+    38.64401,
+    -109.59539
+   ],
+   "garden": [
+    38.69149,
+    -109.55582,
+    38.70236,
+    -109.53734
+   ],
+   "sand-dune": [
+    38.76117,
+    -109.5865487,
+    38.774787,
+    -109.57463
+   ],
+   "slabs": [
+    38.6499184,
+    -109.7234,
+    38.65725,
+    -109.71542
+   ],
+   "weathertop": [
+    38.64174,
+    -109.7365,
+    38.6521,
+    -109.71973
+   ],
+   "wall-street-detail": [
+    38.5387584,
+    -109.6034079,
+    38.5537783,
+    -109.5934578
+   ],
+   "take-out-detail": [
+    38.65906,
+    -109.5011239,
+    38.6628,
+    -109.4952
+   ],
+   "big-bend-detail": [
+    38.64936,
+    -109.48649,
+    38.65241,
+    -109.4795
+   ],
+   "ice-cream-detail": [
+    38.50745,
+    -109.60276,
+    38.5102,
+    -109.5985
+   ],
+   "warrior": {
+    "zone": "warrior",
+    "margin": 0.003
+   }
+  },
+  "plan": [
+   [
+    "sat",
+    "big",
+    8,
+    12
+   ],
+   [
+    "topo",
+    "big",
+    8,
+    12
+   ],
+   [
+    "dem",
+    "big",
+    8,
+    12
+   ],
+   [
+    "sat",
+    "potash-road",
+    13,
+    15
+   ],
+   [
+    "topo",
+    "potash-road",
+    13,
+    15
+   ],
+   [
+    "dem",
+    "potash-road",
+    13,
+    14
+   ],
+   [
+    "sat",
+    "river-road",
+    13,
+    15
+   ],
+   [
+    "topo",
+    "river-road",
+    13,
+    15
+   ],
+   [
+    "dem",
+    "river-road",
+    13,
+    14
+   ],
+   [
+    "sat",
+    "kane-springs",
+    13,
+    15
+   ],
+   [
+    "topo",
+    "kane-springs",
+    13,
+    15
+   ],
+   [
+    "dem",
+    "kane-springs",
+    13,
+    14
+   ],
+   [
+    "sat",
+    "castle-valley",
+    13,
+    15
+   ],
+   [
+    "topo",
+    "castle-valley",
+    13,
+    15
+   ],
+   [
+    "dem",
+    "castle-valley",
+    13,
+    14
+   ],
+   [
+    "sat",
+    "fisher-towers",
+    13,
+    15
+   ],
+   [
+    "topo",
+    "fisher-towers",
+    13,
+    15
+   ],
+   [
+    "dem",
+    "fisher-towers",
+    13,
+    14
+   ],
+   [
+    "sat",
+    "arches",
+    13,
+    15
+   ],
+   [
+    "topo",
+    "arches",
+    13,
+    15
+   ],
+   [
+    "dem",
+    "arches",
+    13,
+    14
+   ],
+   [
+    "sat",
+    "hwy-313",
+    13,
+    15
+   ],
+   [
+    "topo",
+    "hwy-313",
+    13,
+    15
+   ],
+   [
+    "dem",
+    "hwy-313",
+    13,
+    14
+   ],
+   [
+    "sat",
+    "wall-street",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "wall-street",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "scar",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "scar",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "jaycee",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "jaycee",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "middle-earth",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "middle-earth",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "jeep-arch",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "jeep-arch",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "day-canyon",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "day-canyon",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "jug-handle",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "jug-handle",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "physics",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "physics",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "shipyard",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "shipyard",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "gin",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "gin",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "warrior",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "warrior",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "switchback",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "switchback",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "maverick",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "maverick",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "lions",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "lions",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "mile-one",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "mile-one",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "dihedrals",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "dihedrals",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "lighthouse",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "lighthouse",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "big-bend-east",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "big-bend-east",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "big-bend",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "big-bend",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "utopia",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "utopia",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "take-out",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "take-out",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "pritchett",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "pritchett",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "jackson-trail",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "jackson-trail",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "amasa",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "amasa",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "hunter",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "hunter",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "ice-cream",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "ice-cream",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "kiosk",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "kiosk",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "ledge-c",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "ledge-c",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "hurrah-junction",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "hurrah-junction",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "castleton",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "castleton",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "ida-gulch",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "ida-gulch",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "fisher",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "fisher",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "penguins",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "penguins",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "arches-bend",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "arches-bend",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "park-avenue",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "park-avenue",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "la-sal",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "la-sal",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "courthouse",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "courthouse",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "garden",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "garden",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "sand-dune",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "sand-dune",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "slabs",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "slabs",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "weathertop",
+    16,
+    17
+   ],
+   [
+    "topo",
+    "weathertop",
+    16,
+    16
+   ],
+   [
+    "sat",
+    "wall-street-detail",
+    18,
+    19
+   ],
+   [
+    "sat",
+    "take-out-detail",
+    18,
+    19
+   ],
+   [
+    "sat",
+    "big-bend-detail",
+    18,
+    19
+   ],
+   [
+    "sat",
+    "ice-cream-detail",
+    18,
+    19
+   ]
+  ]
+ },
+ "place": {
+  "zh": "犹他 · Moab",
+  "en": "Utah · Moab"
+ }
+}

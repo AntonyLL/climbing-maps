@@ -1,0 +1,889 @@
+{
+  "crags": {
+    "rainbow-mountain-east-face": {
+      "way": {
+        "zh": "从 Oak Creek 砂石路尽头的停车场沿主路向西进谷。在 Knoll Trail 路牌右转向北，走约 5 分钟，过了一块扁石和一棵树，再走约百步。先在路上看准东壁上要去的裂缝，再顺着小石堆左转，穿过抱石区走上山脊。想去上层那几条宽缝，到了下层墙脚还要翻乱石、穿灌木，再过一段固定绳。"
+      },
+      "warn": {
+        "zh": "地图最后一截只画了大致方向。路上的石堆指的方向不一样，上层怎么上去、固定绳现在什么状况，都没有核实过。也可从环线出口以南约 800 米的 159 号公路旁穿小门向西走，路更长但不受关门时间限制。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。"
+      }
+    },
+    "solar-slab-upper-tier": {
+      "warn": {
+        "zh": "步行时间只算到下层墙脚。走 Painted Bowl 下撤也要绳降，还要横过几段又陡又空的石板，天黑了很难找路。下雨时 Solar Slab Gully 会汇水，从那里绳降很危险。也可从环线出口以南约 800 米的 159 号公路旁穿小门向西走，路更长但不受关门时间限制。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "The hike ends at the lower wall, and Painted Bowl still involves rappels and exposed slab traverses that are hard to follow in darkness. Rain funnels into Solar Slab Gully and makes rappelling there dangerous. For a longer walk without the loop deadline, start on SR 159 about 800 m (0.5 mi) south of the exit and hike west through the pedestrian gate. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "league-of-notions-area": {
+      "warn": {
+        "zh": "地图最后一截只画了大致方向，具体从哪里过溪没有核实过。也可从环线出口以南约 800 米的 159 号公路旁穿小门向西走，路更长但不受关门时间限制。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。"
+      }
+    },
+    "eagle-wall": {
+      "sun": {
+        "zh": "高墙上有一大片深色岩漆，轮廓像一只往西飞的鹰。这面墙几点晒、几点阴，没有核实过。"
+      },
+      "warn": {
+        "zh": "地图最后一截只画了大致方向。要是台阶陡到让你想用绳子，多半走错了，先退回去核对。也可从环线出口以南约 800 米的 159 号公路旁穿小门向西走，路更长但不受关门时间限制。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。"
+      }
+    }
+  },
+  "routes": {
+    "105732425": {
+      "sum": {
+        "zh": "这道内角里，手卡、反拉和撑开轮着用，中间有好几处能歇。第 2 段很短，要反拉绕过一个鼓包，先锋会更吃力。"
+      },
+      "loc": {
+        "zh": "从 Solar Slab Gully 往东走约 5 分钟，有一处朝西的凹壁，线就是里面那道朝左的内角。"
+      },
+      "gear": {
+        "zh": "从细指缝到手缝的机械塞带两套，宽指缝到窄手缝的尺寸再多带两个，有人建议 0.5 和 0.75 号各带三个。另带中小号岩塞。两段顶上都有绳降站。",
+        "en": "Double cams from thin fingers to hands, with a couple extra in off-finger and thin-hand sizes. One climber suggests three each of #0.5 and #0.75. Small and medium nuts. Rappel stations on both pitches."
+      },
+      "descent": {
+        "zh": "分两次绳降，别跳过中间的站。下面的长度是按段长算的。\n① 从屋檐下的第 2 站降到大平台，约 11 米。有人写这一站是岩塞加扁带搭的，用之前先检查。\n② 从大平台上的第 1 站降到地，约 23 米。\n有人说单条 60 米绳也许刚好能从第 2 站一次降到地，但两段加起来约 34 米，60 米绳对折只有 30 米，不够。",
+        "en": "Make two rappels and do not skip the middle station. Lengths below are the pitch lengths.\n① From the anchor under the roof to the big ledge, about 11 m (35 ft). One account describes this anchor as nuts and slings, so inspect it first.\n② From the ledge anchor to the ground, about 23 m (75 ft).\nOne climber thought a 60 m rope could just reach the ground from the top anchor, but the pitches add up to 34 m (110 ft) and a doubled 60 m covers only 30 m (100 ft)."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿裂缝往上，中间有好几处能站稳休息。爬到约四分之三高度，要撑开腿去够一个很远的点。顶上是大平台。"
+          }
+        },
+        {
+          "t": {
+            "zh": "反拉绕过鼓包，爬到大屋檐底下的保护站。"
+          }
+        }
+      ]
+    },
+    "106388280": {
+      "sum": {
+        "zh": "这是 Red Zinger 的直上收尾，沿一道往外张开的宽缝，从屋檐底下一直爬出去。"
+      },
+      "loc": {
+        "zh": "先爬完 Red Zinger，到内角顶、屋檐下的那个保护站。从这里别往左横移，沿宽缝直接往外爬。"
+      },
+      "gear": {
+        "zh": "Red Zinger 用的那套照带：指缝到手缝的机械塞两套，加岩塞。宽缝再加一个旧款 5 号 Camalot，5 号和 6 号 Friend 各一个，也有人用了两个 6 号。顶上是双挂片站。",
+        "en": "Double finger-to-hand cams and nuts for Red Zinger plus an old #5 Camalot and #5 and #6 Friends. One climber used two #6s. Two-bolt anchor."
+      },
+      "descent": {
+        "zh": "有人用单条 60 米绳从顶上的双挂片站下来，但没写明降几次、落在哪里。底下的 Red Zinger 就有约 34 米，60 米绳对折只有 30 米，一次降不到地。中间停在哪个站，先核实。",
+        "en": "One climber got down from the top bolts on a single 60 m rope but gave no landing or rappel count. Red Zinger below is already 34 m (110 ft) and a doubled 60 m covers only 30 m (100 ft), so it will not reach the ground in one drop. Work out the middle station first."
+      },
+      "warn": {
+        "zh": "收尾那段裂缝容易把绳子卡住。有人建议在那里塞一个黑色 Totem，把绳子挡在缝外。",
+        "en": "The finishing crack can trap the rope. One climber suggests plugging a black Totem there to keep the rope out."
+      }
+    },
+    "108771139": {
+      "sum": {
+        "zh": "难点在第 1 和第 2 个挂片之间，得想办法把左脚踩上内角左壁。后面的缝细得只容得下指尖，要两脚撑在两边一路往上，过了最后一个挂片才有好抓的点。"
+      },
+      "loc": {
+        "zh": "在 Red Zinger 左边约 5 米，Trim 右边约 1 米。"
+      },
+      "gear": {
+        "zh": "一共 4 个挂片，顶站是两个环。"
+      }
+    },
+    "116579816": {
+      "sum": {
+        "zh": "开头是手缝，越往上越宽，最后要用拳头卡。后半段几乎全是 3 号的宽度，快到顶再横移到链条站。"
+      },
+      "loc": {
+        "zh": "在 Solar Flare 起步处左边约 30 米。"
+      },
+      "gear": {
+        "zh": "0.4、0.5、1 号各带一个，2 号带一到两个，3 号带两到三个。后半段至少 12 米都是 3 号的宽度，没把握就带足三个，1 号留到横移前用。顶站是双挂片加链条。",
+        "en": "Singles #0.4, #0.5 and #1, one or two #2s and two or three #3s. At least 12 m (40 ft) of the upper half takes only #3s, so bring three if unsure, and save the #1 for just before the traverse. Two-bolt chain anchor."
+      },
+      "descent": {
+        "zh": "有人用 70 米绳从链条站放到了地，还有富余。标长约 30.5 米是估出来的，按它算，60 米绳对折只有 30 米，不够，先核实。",
+        "en": "One party lowered from the chains on a 70 m rope with some to spare. The listed 30.5 m (100 ft) is an estimate, and a doubled 60 m covers only 30 m (98 ft), which falls short. Check first."
+      },
+      "warn": {
+        "zh": "快到顶站的浅色岩石发软，岩片敲着是空的，起步上岩台那一小截也容易碎，手脚都放轻。戴好头盔，保护员别站在落石会砸到的地方。",
+        "en": "The pale rock near the anchor is soft with hollow flakes, and the short step onto the ledge at the start is friable too. Climb gently, wear helmets and belay out of the fall line."
+      }
+    },
+    "105732413": {
+      "sum": {
+        "zh": "全线最难的是第 2 段，先爬烟囱，再沿一道往右弯的指缝往上。最后一段容易得多，但有一长截横移放不了保护。"
+      },
+      "loc": {
+        "zh": "往 Solar Slab Gully 走，快到沟口时往左，沿岩台走过去。挤过两棵树，就到起步的短内角，头顶有一块卡石。"
+      },
+      "gear": {
+        "zh": "0.3 到 3 号机械塞各两个，4 号和 5 号各一个留给烟囱，0.3 到 0.5 号可以各再加一个。带岩塞、两把快挂和长扁带。第 1 站要自己搭，后两站有挂片。"
+      },
+      "descent": {
+        "zh": "爬到 Terrace 以后，可以接着爬 Solar Slab，也可以从 Solar Slab Gully 绳降。有人用单条 70 米绳分五次降到了地，步骤在下面。每一降多长没有写明，左右也没说是面朝岩壁还是面朝山下，每次都先看准下一站再降。\n① 从 Terrace 上的大环站起降，它在 Johnny Vegas 顶上那块大石旁边，面朝岩壁时沟在它的右边。往左下到一组胶栓。\n② 降到一个宽平台，再倒攀一段，找到沟里的保护站。\n③ 短短一降，到树旁边的保护站，那是沟里第 1 段的顶。\n④ 直着往下，到稍偏左的一个站。\n⑤ 降到地。",
+        "en": "From the Terrace, continue onto Solar Slab or rappel Solar Slab Gully. One party did the gully in five drops on a single 70 m rope. They gave no lengths and did not say whether left and right mean facing the wall or facing out, so spot each station before you commit.\n① Start from the large ring by the Johnny Vegas boulder on the Terrace. Facing the wall, the gully is to its right. Go down left to glue-in bolts.\n② Rappel to a broad ledge, then downclimb to the anchor in the gully.\n③ Make a short drop to the belay by the tree, the top of the gully’s first pitch.\n④ Go straight down to a station slightly left.\n⑤ Rappel to the ground."
+      },
+      "warn": {
+        "zh": "第 3 段过了挂片往右横移，有 9 到 12 米放不了保护，跟攀掉了也会荡出去。这一段有人用足了 60 米绳。标的总长和三段加起来对不上，别照总长算绳子。环线冬天通常 17:00 关门，估计赶不上，就提前办好晚归许可。",
+        "en": "Expect 9–12 m (30–40 ft) without gear above the third-pitch bolt and swing potential for the second. One party used a full 60 m rope on pitch three. Pitch lengths do not add up to the listed total, so do not plan rope from it. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      },
+      "time": {
+        "zh": "走进来 45 到 60 分钟，爬和下撤要多久没人说过。要接着爬上层，就按一整天安排，冬天可能要摸黑走回来。",
+        "en": "Approach 45–60 min. No times are given for the climb or the descent. Allow a full day with the upper tier, and in winter you may walk out in the dark."
+      },
+      "sun": {
+        "zh": "墙朝南到东南，冬天也晒得到。下撤很花时间，记得把天亮的时间留给它。"
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿短内角往上，到卡石处往左跨，过一个挂片接着爬岩面。上到烟囱下面的平台自己搭站，位置在 Walking on Sunshine 第 1 站的左边。"
+          }
+        },
+        {
+          "t": {
+            "zh": "进烟囱，过一个挂片。出来以后沿往右弯的指缝内角爬，到浅色岩柱顶上往左跨，就是双挂片站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "过了挂片往右横过石板，再沿断断续续的裂缝往上，到 Terrace 边的大石旁。"
+          }
+        }
+      ]
+    },
+    "125589931": {
+      "sum": {
+        "zh": "第 2 段要在陡壁上抠一指节深的小边。第 3 段绕回左边，翻过一个大屋檐，脚下很空，保护得仔细找地方放。"
+      },
+      "loc": {
+        "zh": "起步和 Beulah’s Book 是同一处，就是卡石下面那道短内角。"
+      },
+      "gear": {
+        "zh": "带小号到 2 号的机械塞，加岩塞，绳子用单条 70 米的。三段顶上都有绳降站。"
+      },
+      "descent": {
+        "zh": "用单条 70 米绳，从第 3 站沿原线分三次降。下面的长度是按段长算的。\n① 从第 3 站降到第 2 站，约 30 米。\n② 从第 2 站降到第 1 站，约 20 米。\n③ 从第 1 站降到地，约 35 米。70 米绳对折正好 35 米，没有余量，盯住两边的绳尾。\n也可以不降，接着爬 Beulah’s Book 的最后一段，上到 Terrace，再按那条线的办法下来。",
+        "en": "Three rappels on a single 70 m rope from the third anchor. Lengths below are the pitch lengths.\n① To the second anchor, about 30 m (98 ft).\n② To the first anchor, about 20 m (66 ft).\n③ To the ground, about 35 m (115 ft). A doubled 70 m gives exactly 35 m (115 ft) with nothing spare, so watch both ends.\nAlternatively finish on Beulah’s Book to the Terrace and descend as for that route."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "绕过卡石，进烟囱右边的小内角，再绕过屋檐继续往上。左边那个保护站别停，往右上爬到陡壁底下的站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿陡壁直着往上，翻过鼓包，到一个宽平台。"
+          }
+        },
+        {
+          "t": {
+            "zh": "从两道并排的裂缝往上，再偏右，接上一道往左弯的弧形裂缝。顺着它回到左边的大屋檐，横移过去再翻上来。"
+          }
+        }
+      ]
+    },
+    "105732251": {
+      "sum": {
+        "zh": "起步的两道裂缝往上并成一道，第 2 段撑着内角往上。第 3 段的石板保护隔得很远，要看准从哪里绕过棱。"
+      },
+      "loc": {
+        "zh": "面朝 Solar Slab Gully，就在沟的左边。找一块架在矮石座上的大石，从它后面起步。"
+      },
+      "gear": {
+        "zh": "带一套常规传统攀器材，要哪些尺寸没人细说。前三站有挂片，第 4 站要自己搭。",
+        "en": "Standard rack, no sizes given. Bolted belays through pitch three, gear at the fourth."
+      },
+      "descent": {
+        "zh": "有两种下法，看你带了几条绳。\n带了两条绳，可以从第 3 站沿原线降。这条线抽绳容易卡，不过也有人觉得比走沟里好理绳。降几次、绳要多长都没有写明，先核实。\n只有一条绳，就爬上 Terrace，从 Solar Slab Gully 降。有人用单条 70 米绳分五次降到了地。每一降多长没说，左右是面朝岩壁还是面朝山下也没说，看准了下一站再降：\n① 从 Terrace 上的大环站起降，它在 Johnny Vegas 顶上那块大石旁边，面朝岩壁时沟在它的右边。往左下到一组胶栓。\n② 降到一个宽平台，再倒攀一段，找到沟里的保护站。\n③ 短短一降，到树旁边的保护站，那是沟里第 1 段的顶。\n④ 直着往下，到稍偏左的一个站。\n⑤ 降到地。",
+        "en": "The way down depends on how many ropes you have.\nWith two ropes, rappel the route from belay three. Ropes tend to snag here, although one climber found rope handling easier than in the gully. No lengths or rappel count are given, so check first.\nWith one rope, climb to the Terrace and rappel Solar Slab Gully. One party did it in five drops on a single 70 m rope. They gave no lengths and did not say whether left and right mean facing the wall or facing out, so spot each station before you commit.\n① Start from the large ring by the Johnny Vegas boulder on the Terrace. Facing the wall, the gully is to its right. Go down left to glue-in bolts.\n② Rappel to a broad ledge, then downclimb to the anchor in the gully.\n③ Make a short drop to the belay by the tree, the top of the gully’s first pitch.\n④ Go straight down to a station slightly left.\n⑤ Rappel to the ground."
+      },
+      "warn": {
+        "zh": "前三段都有容易碎的点。第 3 段绕过棱以后别爬过头，不然绳降站就落在你脚下了。朝右内角里的那个挂片是 5.9 变线的。标的是 5.7，也有人说前三段都是 5.6。环线冬天通常 17:00 关门，估计赶不上，就提前办好晚归许可。",
+        "en": "Watch for brittle holds on the first three pitches. On pitch three avoid overshooting the anchor around the arête; the bolt in the right-facing corner marks a 5.9 variation. Listed as 5.7, though some call the first three pitches 5.6. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      },
+      "time": {
+        "zh": "走进来 45 到 60 分钟。爬和下撤的时间没有可靠的说法，接着爬上层的话要留一整天，冬天可能摸黑才走得出来。",
+        "en": "Approach 45–60 min. No times are given for the climb or the descent. Allow a full day with the upper tier, and in winter you may walk out in the dark."
+      },
+      "sun": {
+        "zh": "朝南到东南，冬天有太阳。下撤要花时间，别等太阳快下山了才动身。"
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿两道裂缝往上，并成一道以后保护越来越少。这时往左上走，到一道短的深色内角底下，平台上就是第 1 站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "撑着内角往上，爬过一片不太牢靠的岩面，稍微往右，到一道朝右的内角底下，内角顶上压着屋檐。"
+          }
+        },
+        {
+          "t": {
+            "zh": "往右上爬过石板，绕过棱以后保护会好起来。趁坡还没变缓，留意左边的保护站，往左爬回去。"
+          }
+        },
+        {
+          "t": {
+            "zh": "爬到 Terrace 边上的大石堆，再往上就是 Solar Slab 的起步。"
+          }
+        }
+      ]
+    },
+    "105732227": {
+      "sum": {
+        "zh": "这条宽沟主要是用来上 Terrace 的，绳降下来的队伍也走这里。难点是上部那道烟囱，里面经常是湿的。"
+      },
+      "loc": {
+        "zh": "沿 Oak Creek 进谷，右手边那条很深的大沟就是，Johnny Vegas 在它左边。"
+      },
+      "gear": {
+        "zh": "按常规传统攀带就行，没给具体尺寸。沟里有一些固定站，中间也有用树和穿洞扁带当站的，用之前都要检查。",
+        "en": "Standard rack, no sizes given. Inspect fixed stations, tree slings and threads."
+      },
+      "descent": {
+        "zh": "沿沟绳降五次，中间还要倒攀几小段。带两条绳可以少降几次。有人用单条 70 米绳降到了地，步骤如下。每一降多长没有写明，左右也没说是面朝岩壁还是面朝山下，先看准下一站再降。\n① 从 Terrace 上的大环站起降，它在 Johnny Vegas 顶上那块大石旁边，面朝岩壁时沟在它的右边。往左下到一组胶栓。\n② 降到一个宽平台，再倒攀一段，找到沟里的保护站。\n③ 短短一降，到树旁边的保护站，那是沟里第 1 段的顶。\n④ 直着往下，到稍偏左的一个站。\n⑤ 降到地。\n有的站要到跟前才看得见，降过了头会很麻烦。",
+        "en": "Five rappels plus some easy downclimbing. Two ropes cut the number of drops. One party did it on a single 70 m rope. They gave no lengths and did not say whether left and right mean facing the wall or facing out, so spot each station before you commit.\n① Start from the large ring by the Johnny Vegas boulder on the Terrace. Facing the wall, the gully is to its right. Go down left to glue-in bolts.\n② Rappel to a broad ledge, then downclimb to the anchor in the gully.\n③ Make a short drop to the belay by the tree, the top of the gully’s first pitch.\n④ Go straight down to a station slightly left.\n⑤ Rappel to the ground.\nSome stations stay hidden until you are right on them, and overshooting one can leave you stuck."
+      },
+      "warn": {
+        "zh": "爬上去的时候就把每个绳降站的位置记住。有人发现约一半的挂片松了，有几个还会晃。下雨时水全往沟里汇，绳降很危险。标的是 5.4，也有人说最难只有 5.3，在哪里分段比较随意。环线冬天通常 17:00 关门，估计赶不上，就提前办好晚归许可。",
+        "en": "Note every rappel station on the way up. One climber found about half the bolts loose, and a couple wobbled. Rain funnels into the gully and endangers rappels. Listed as 5.4, though some say no harder than 5.3, with flexible belays. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      },
+      "time": {
+        "zh": "走进来要 45 到 60 分钟，爬和下撤的时间没有写明。要是还爬上层，就留出一整天，冬天可能摸黑回来。",
+        "en": "Approach 45–60 min. No times are given for the climb or the descent. Allow a full day with the upper tier, and in winter you may walk out in the dark."
+      },
+      "sun": {
+        "zh": "沟里的保护站大多背阴，最后那道烟囱经常是湿的。"
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "中间的宽缝和右边的小缝都能上，最后往左绕，到固定站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "靠左边爬烟囱往上。沟变宽以后，可以停在右边那棵橡树，也可以接着爬到更陡的那一截下面。"
+          }
+        },
+        {
+          "t": {
+            "zh": "爬过一片被水磨光的岩面，经过一个穿着扁带的洞，再往上找个舒服的地方搭站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "手脚并用往上，到那道直立的宽烟囱底下。"
+          }
+        },
+        {
+          "t": {
+            "zh": "爬出烟囱，左手边就有一组固定站，也可以接着爬到 Terrace。"
+          }
+        }
+      ]
+    },
+    "120503445": {
+      "sum": {
+        "zh": "动作最难的地方在前三个挂片。第 2 段最后两个挂片在 5.8 的石板上，不算难，但心里会发虚。"
+      },
+      "loc": {
+        "zh": "在 Wise Guys Off Size 和 Beelzebub 的正下方，有一条挂片线从下层一直通到上层。"
+      },
+      "gear": {
+        "zh": "第 1 段有 7 个挂片，可以再加几个指缝尺寸的机械塞，有人在最后一个动作前放了 0.3 号。第 2 段有 10 个挂片。",
+        "en": "Seven bolts plus optional finger cams on the first pitch, where one climber placed a #0.3 before the last move. Ten bolts on the second."
+      },
+      "descent": {
+        "zh": "沿着线路绳降两次，就回到放背包的地方。从上层下来的人也走这里。\n① 从第 2 段顶站降到第 1 站，按段长算约 27 米。\n② 再降到地，约 26 米。\n绳子至少要多长不清楚。60 米绳对折 30 米，只比长的那一降多出不到 3 米，先核实。",
+        "en": "Two rappels back to your packs. Parties leaving the upper tier use this line too.\n① From the top anchor to the first station, about 27 m (90 ft) by pitch length.\n② To the ground, about 26 m (85 ft).\nNo rope length is given. A doubled 60 m covers 30 m (98 ft), under 3 m (10 ft) more than the longer drop, so check first."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "借旁边的大石撑开腿，先挂上第 1 个挂片。过了前三个挂片的难点，再琢磨怎么钻进那道烟囱。"
+          }
+        },
+        {
+          "t": {
+            "zh": "先爬 8 个挂片的岩面，再转到石板上，过最后两个挂片到顶。"
+          }
+        }
+      ]
+    },
+    "113240189": {
+      "sum": {
+        "zh": "很陡的内角里有一道偏窄的手缝，缝口微微往外张，从头到尾都吃力。"
+      },
+      "loc": {
+        "zh": "先远远认准 Wise Guys Off Size 那道往左倾的大宽缝，再从墙下左边长满灌木的沟往上爬，中间有 4 级地形。上到大平台后，线在左边的内角里。"
+      },
+      "gear": {
+        "zh": "主要靠 1 号。有人建议 1 号带三个，0.75、2、3、4 号各带一个。"
+      },
+      "descent": {
+        "zh": "从线路顶上怎么回到大平台，没人说清楚，爬之前先核实。从大平台下地，有人在右侧分两次绳降，绳子要多长也没说。也可以沿下面的 B’east Face 绳降，两降约 27 米和 26 米。",
+        "en": "How to get from the top of the route back to the shelf is not recorded, so check before you start. One party left the shelf with two rappels off the right side to the ground, rope length not given. B’east Face below can also be rappelled in two drops of about 27 m (90 ft) and 26 m (85 ft)."
+      },
+      "warn": {
+        "zh": "有人说离地约 2 米处有块大石会晃，现在还在不在没核实。别碰它，保护员和绳子都离开它的正下方。上平台的陡坡浮土和松石多，固定绳的状况也要先核实。",
+        "en": "A rocking block was reported about 2 m (8 ft) up. It may still be there, so leave it alone and keep the belayer and ropes out from under it. Loose dirt and blocks guard the shelf, and the fixed rope needs checking too."
+      }
+    },
+    "113240381": {
+      "sum": {
+        "zh": "一道很陡的宽缝把整面光墙从中间劈开，缝外面几乎没有能抓能踩的点。"
+      },
+      "loc": {
+        "zh": "在上层平台那面墙的正中间，右边挨着 Wise Guys Off Size。"
+      },
+      "gear": {
+        "zh": "6 号带三个，5 号带一个。也有人用两个 6 号、一个 5 号，再加一个 3 号 Big Bro。",
+        "en": "Three #6 cams and one #5. One climber used two #6s, one #5 and a #3 Big Bro."
+      },
+      "descent": {
+        "zh": "爬完怎么回到大平台，没人说清楚，先核实。到了大平台，有人从右侧分两次绳降到地，没说绳子多长。另一个选择是沿 B’east Face 绳降，两降约 27 米和 26 米。",
+        "en": "No one records how to get from the top of the route back to the shelf, so check first. From the shelf, one party made two rappels off the right side to the ground without giving a rope length. B’east Face below can also be rappelled in two drops of about 27 m (90 ft) and 26 m (85 ft)."
+      },
+      "warn": {
+        "zh": "上平台的坡很陡，浮土和松石多。再往上有一截固定绳，有人背着重包拉不上去，改用上升器才上去，绳子的状况先核实。下过雨，裂缝左壁会积沙，爬起来更不踏实。",
+        "en": "The slope to the shelf is steep, with loose dirt and blocks. One party could not pull up the fixed rope with heavy packs and had to use ascenders. Check its condition first. Rain leaves sand on the left wall of the crack, which makes it less secure."
+      }
+    },
+    "113240424": {
+      "sum": {
+        "zh": "往左倾的一道大缝，下面宽得能挤进身子，越往上越窄。很长一段都得用全身卡住，一点点往上蹭。"
+      },
+      "loc": {
+        "zh": "从左边长着灌木的岩台爬上大平台，最右边那条就是。在步道上就能看见它。"
+      },
+      "gear": {
+        "zh": "起步用几个中小号的，往上要多带 Big Bro 或者大号机械塞，要多大的号数没人细说。",
+        "en": "A few small to medium pieces, then plenty of Big Bros or big cams. No sizes given."
+      },
+      "descent": {
+        "zh": "从顶上怎么回到大平台不清楚，先核实。标长约 32 米，60 米绳对折只有 30 米，按这个长度算不够。从大平台下地，有人在右侧分两次绳降，没说绳长。也可以沿 B’east Face 降，两降约 27 米和 26 米。",
+        "en": "No one records how to get from the top of the route back to the shelf, so check first. The pitch is listed at 32 m (105 ft), and a doubled 60 m covers only 30 m (98 ft). From the shelf, one party made two rappels off the right side to the ground, rope length not given. B’east Face below can also be rappelled in two drops of about 27 m (90 ft) and 26 m (85 ft)."
+      },
+      "warn": {
+        "zh": "上平台要爬一段很陡的坡，浮土和松石都多，还要过一截固定绳，先核实绳子还牢不牢。",
+        "en": "The way up to the shelf is steep, with loose dirt and blocks. It also uses a fixed rope, so check its condition first."
+      }
+    },
+    "120352326": {
+      "sum": {
+        "zh": "起步那截很宽，得把身子挤进去往上拱，越往上缝越窄。"
+      },
+      "loc": {
+        "zh": "在下层。先找到从上层绳降下来的那条挂片线，沿小路往右转过墙角就到。裂缝左上方有一片伸出去的尖岩面，很好认。"
+      },
+      "gear": {
+        "zh": "机械塞从 0.2 号到 9 号 Valley Giant 各带一个，另加 Big Bro。用哪个 Big Bro 有两种说法，一说蓝色，一说金色，金色的放在底下那截很牢。",
+        "en": "Singles from #0.2 to a #9 Valley Giant, plus a Big Bro. Blue and gold are both recommended, with the gold said to be solid in the lower section."
+      },
+      "descent": {
+        "zh": "顶站在裂缝左上方那片尖岩面上。怎么下来、要多长的绳都不清楚，先核实。",
+        "en": "The anchor is on the pointed face up left. How to get down and what rope you need are not recorded, so check first."
+      },
+      "warn": {
+        "zh": "离起步不远，缝里有一块卡石夹得很不稳，千万别碰。"
+      }
+    },
+    "201181427": {
+      "sum": {
+        "zh": "第 2 段要连翻两个宽缝鼓包。第 3 段先挤进一道光滑的烟囱，再找机会转到外面，出来的那几步不好走。"
+      },
+      "loc": {
+        "zh": "从 Beelzebub 那面主墙右边的灌木沟往上走，对准墙中央那道显眼的大宽缝。没有路直通缝底，从左边的内角绕上去。"
+      },
+      "gear": {
+        "zh": "机械塞 0.1 到 7 号带一套，3 号一共三个，4 号一共两个。另外写了双份的“1/2”，指哪个号数说不清。再带些绳带，换保护站上的旧绳套。",
+        "en": "Singles #0.1–7 with three #3s and two #4s total. Doubles are also called for in “1/2”, and it is unclear which size that means. Take cord to replace old anchor slings."
+      },
+      "descent": {
+        "zh": "从树上绳降，要带两条 60 米绳，每一降多长没有写明。\n① 先倒攀一道短烟囱，走到一棵松树旁。面朝岩壁时，松树在线路顶端的右边。\n② 从松树降到下面一层岩台，那里有一棵大树。\n③ 从大树降到地。这一降只用单条绳够不够没核实过，有人猜 80 米绳也许行，70 米绳说不准。\n树上的绳套可能已经旧了，用之前先检查。",
+        "en": "Rappel from trees with two 60 m ropes. No drop lengths are given.\n① Downclimb a short chimney and work over to a pine, climber’s right of the top.\n② Rappel to a lower ledge with a large tree.\n③ Rappel from that tree to the ground. No one has confirmed a single rope here. One climber guessed an 80 m might reach and was unsure about a 70 m, so check first.\nSlings on the trees may be old. Inspect them before use."
+      },
+      "warn": {
+        "zh": "下半截枯树和松石多，虽然有人清掉过一些，还是要小心落石。三段加起来比标的总长还长，别照总长算绳子。",
+        "en": "Dead trees and loose blocks low down. One party cleared some, but keep watching for rockfall. The pitches add up to more than the listed total, so do not plan rope from it."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "先钻过一片灌木，再爬一道岩石松碎的内角。"
+          }
+        },
+        {
+          "t": {
+            "zh": "连着翻过两个宽缝鼓包，第二个更难。绕过缝里长出来的树，进到上面的凹槽设站。",
+            "en": "Pass two offwidth bulges, the second harder than the first. Get around the tree and belay in the recess."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿烟囱往上挤，等它变宽了，先找地方放保护，再往外横移出来，沿手缝翻过最后一个鼓包。",
+            "en": "Once the squeeze widens, find gear and traverse out. Jam past a final bulge."
+          }
+        }
+      ]
+    },
+    "113240561": {
+      "sum": {
+        "zh": "一道粉色的朝左内角里，两条裂缝弯弯曲曲地并排往上，宽窄变化很大。"
+      },
+      "loc": {
+        "zh": "从 Da Boneyard 往坡上走约 46 米，到一块扁平的大石旁边。"
+      },
+      "gear": {
+        "zh": "1.9 到 12.7 厘米宽的缝（约 0.5 到 5 号），每个尺寸的保护都带两个。再带一个能放进约 18 厘米宽缝的大号机械塞（约 6 号）。"
+      },
+      "descent": {
+        "zh": "有人用单条 70 米绳降下来过，没说顶上是什么站。标长约 33.5 米，70 米绳对折 35 米，只多出约 1 米，未必够。60 米绳对折不够。先核实。",
+        "en": "One party rappelled on a single 70 m rope but did not describe the anchor. The pitch is listed at 33.5 m (110 ft). A doubled 70 m covers 35 m (115 ft), about 1 m (4 ft) more, and may not be enough. A doubled 60 m is too short. Check first."
+      },
+      "warn": {
+        "zh": "保护员旁边那块扁石以前会晃。有人说后来又压上了一块石头，已经不晃了。绳子还是别压在它底下，免得被夹住。",
+        "en": "The flat block at the belay used to rock. One party says another boulder landed on it and it no longer moves. Still keep the rope clear underneath."
+      }
+    },
+    "105733172": {
+      "sum": {
+        "zh": "深色内角里有两种爬法可以选。第 2 段绕过屋檐，接一片浅色的缓石板，不难爬，但不好放保护。"
+      },
+      "loc": {
+        "zh": "在上层岩壁的最左边，找那道深色的内角。"
+      },
+      "gear": {
+        "zh": "常规一套，最大到 3 号（约 7.6 厘米）。保护站多半要用岩塞搭，多带几个。"
+      },
+      "descent": {
+        "zh": "① 从拱顶的大平台往右走。可以钻灌木，也可以踩着平台外沿走，脚下很空。\n② 下一条小沟，找藏在里面的挂片站，那是 Solar Slab 的第 2 站。\n③ 从这里绳降，或者接着往上爬 Solar Slab。第一降旁边有一块夹着卡石的岩片，抽绳时很容易卡住。降几次、绳要多长都没有写明，先核实。",
+        "en": "① Go right along the big ledge above the arch, either through brush or along the exposed lip.\n② Drop down a short gully to hidden bolts, the anchor atop Solar Slab pitch two.\n③ Rappel from there or carry on up Solar Slab. A flake with a chockstone tends to snag the first pull. No rappel count or rope length is given, so check first."
+      },
+      "warn": {
+        "zh": "第 2 段的黑色岩石很脆，有人拽掉过一个大把手，用力之前先试一试。",
+        "en": "Brittle dark rock on pitch two. One climber pulled off a large hold, so test before you commit."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿裂缝爬进一条破碎的黑色岩带。可以撑着左边的内角往上，也可以走右边的裂缝，再往左横回来。裂缝到头以后，找个能站脚的小地方搭站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "往左上绕过屋檐，爬过浅色石板，到拱顶的大平台。"
+          }
+        }
+      ]
+    },
+    "105813007": {
+      "sum": {
+        "zh": "有一道往左弯的大拱，要从拱底下钻过去，这几步最难。钻出来以后，是一整段指缝。"
+      },
+      "loc": {
+        "zh": "在 Terrace 上，紧挨着 Solar Slab 起步的左边。找一道往左弯成拱的内角，起步的石板就在它下面。"
+      },
+      "gear": {
+        "zh": "机械塞 0.3 到 3 号各两个，4 号一个，再带小号岩塞。第 2 段可以加一个 5 号，第 3 段想多放保护的话，指缝尺寸带三套。",
+        "en": "Doubles #0.3–3, one #4 and small nuts. Optional #5 for pitch two and a third set of finger sizes for pitch three."
+      },
+      "descent": {
+        "zh": "从 Solar Slab 的第 3 站起，沿固定的绳降站降回 Terrace。降几次、绳要多长都不清楚，先看 Solar Slab 的下撤，核实了再降。也可以接着爬 Solar Slab 到顶。",
+        "en": "Rappel from Solar Slab’s third belay via bolted stations to the Terrace. No count or rope length is given, so read the Solar Slab descent and check first. You can also carry on up Solar Slab."
+      },
+      "warn": {
+        "zh": "标的是 5.9，第 2 段有人给 5.9+，也有人觉得有 5.10a，甚至 5.10b。挂片下面靠右有两道并排的裂缝，外侧那道看着正好放 1 号。可是形成这道缝的大岩片是松的，有人一靠它就动了，别碰。",
+        "en": "Listed as 5.9, though pitch two is also given 5.9+ and one climber called it 5.10a or even 5.10b. Below the bolts on the right, twin cracks include an outer one that looks perfect for a #1. The huge flake forming it moved when someone leaned on it, so stay off."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "先爬一片保护很少的石板，到深色岩面那里才有地方放塞子。再往左上进内角，沿它爬到带绳降环的挂片站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "过两个挂片，从拱底下钻过去，到一个宽平台上自己搭站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "往右上爬约 6 米，到指缝底下的挂片站。再沿这道指缝一直往上，到 Solar Slab 的第 3 站。"
+          }
+        }
+      ]
+    },
+    "105732257": {
+      "sum": {
+        "zh": "从 Terrace 往上还有九段。先爬一片保护稀疏的金色石板，再接手缝。第 4 段从深色内角往右横出去最难。到第 6 站就能绳降，想登顶，要给倒攀回来留够时间。"
+      },
+      "loc": {
+        "zh": "从 Oak Creek 走到 Solar Slab Gully，先爬一条下层线路上到 Terrace，那里离地约 152 米。走沟是五段，Johnny Vegas 是四段，Beulah’s Book 是三段。到了 Terrace，找一片金色石板，上面有手缝，右下方有一组绳降用的胶栓。"
+      },
+      "gear": {
+        "zh": "0.3 到 3 号机械塞各两个，长扁带快挂至少 8 把，岩塞可带可不带。头灯要带。前六段有固定站，再往上要自己搭站。下层走哪条线，器材另外算。"
+      },
+      "descent": {
+        "zh": "很多人爬到第 6 站，就沿原线绳降。登了顶的要先回到第 7 段上部的保护站：从第 9 段右边的 3 级石板倒攀，横回黑色内角底下，再倒攀第 8 段和第 7 段靠上的那一截。\n带两条绳更稳妥。只用一条 70 米绳的话，降 7 到 9 次能回到 Terrace。每一降都在两边绳尾打结，下面的左右按面朝岩壁算：\n① 从第 6 段柱顶的站，或者沟里更高的站，降到第 6 段起点的平台。从高的那个站降，绳子差不多正好用完。\n② 降到第 5 段中间、稍偏右的站。\n③ 短短一降，到第 5 段起点的大平台。\n④ 降到第 3 段右边的绳降站。\n⑤ 降到第 2 段胶栓上方的悬空站，那是 Arch Enemy 的站。这一降很长，绳子也快用完了。\n⑥ 往右下降到第 1 段顶。\n⑦ 降到第 1 段右下方的胶栓站，再短短降一次，就到 Terrace。也可以直着降下去，解了绳再倒攀石板。\n⑧ 从 Terrace 走 Solar Slab Gully，再降五次到地，站位看那条线的下撤。每一降多长没有写明，先核实。别从 Johnny Vegas 降，绳子容易卡。\n还有人从第 7 段的站开始降，第一降往右下 35 米，第四降 30 米。那套站位和上面不一样，别混着用。\n不走原线的话，可以从第一处大岩肩往西，沿红色岩石上的岩台下到挂片站。用单条 70 米绳先短降两次，再长降一次，进 Painted Bowl，然后横过石板走到溪床。中间有几处很空，有人劝别带新手走，走之前先核实。溪里水大的话，可以改从 Plate of Fate 旁的挂片站绳降出去，避开湿的上游。\n背面也能走下来，但又难又费时间。东边那条长沟，有人劝千万别走。",
+        "en": "Many parties rappel the route from the pitch-six anchor. From the summit, first get back to the anchor on upper pitch seven: downclimb the third-class slabs right of pitch nine, traverse back below the black corner, then reverse pitch eight and the top of seven.\nTwo ropes are safer. With a single 70 m rope, 7–9 rappels reach the Terrace. Knot both ends every time. Left and right are as you face the wall:\n① From the pillar anchor on pitch six, or the higher one in the gully, to the ledge at the base of six. From the higher anchor the rope only just reaches.\n② To the anchor partway up pitch five, slightly right.\n③ A short drop to the big ledge at the base of five.\n④ To the station right of pitch three.\n⑤ To the hanging Arch Enemy anchor above the glue-ins on pitch two. This drop is long and uses nearly all the rope.\n⑥ Down right to the top of pitch one.\n⑦ To the glue-ins low on the right of pitch one, then one more short drop to the Terrace. Or rappel straight down, come off the rope and downclimb the slab.\n⑧ From the Terrace, make five more rappels down Solar Slab Gully, using the stations given for that route. No lengths are given, so check first. Avoid Johnny Vegas, which tends to snag ropes.\nAnother account starts from the pitch-seven anchor with 35 m (115 ft) down right and has a 30 m (98 ft) fourth drop. Its stations differ, so do not mix the two.\nTo avoid the route, go west from the first broad shoulder along ledges in the red rock to a bolted anchor. With a single 70 m rope, make two short rappels and one long one into Painted Bowl, then traverse slabs out to the wash. Parts are very exposed, and one account advises against taking beginners. Check details first. If Oak Creek is running high, skip its wet upper section by rappelling from the bolts near Plate of Fate.\nWalking off the back is possible but hard and slow. One climber warns strongly against the long gully to the east."
+      },
+      "warn": {
+        "zh": "沿原线绳降要几条绳，说法对不上：有人说必须两条，也有人说一条 70 米绳就行。带两条最稳。只带一条的话，先确认真有 70 米，绳尾打结，一站一站核对。有的绳降站不在攀爬线上，别漏过去。绳子很容易卡，降的时候理好挂在身上，边降边放。人多的日子常常堵。下雨时 Solar Slab Gully 会汇水，很难绳降，变天就早点撤。环线冬天通常 17:00 关门，估计赶不上，就提前办好晚归许可。",
+        "en": "Accounts disagree on ropes for the route rappels: some call for two, others use a single 70 m. Two is the safer choice. With one, verify a full 70 m, knot the ends and check every station. Do not skip off-route stations, saddlebag the rope to avoid snags, and expect queues on busy days. Rain funnels into Solar Slab Gully and makes it very hard to rappel, so retreat early if the weather turns. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      },
+      "time": {
+        "zh": "走进来 45 到 60 分钟，后面还有下层、上层和下撤，按一整天安排。各部分要多久、来回一趟要多久，都没有可靠的说法。冬天未必能在天黑前走出山谷。"
+      },
+      "sun": {
+        "zh": "墙朝南到东南，冬天也晒得到太阳。从背面下山的话，天色一晚就很难认路。"
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "先爬金色石板，保护很少，也容易走偏到更难的地方。进手缝的那一步最难，之后沿裂缝爬到平台，上面有两组双挂片站，用哪组都行。",
+            "en": "Runout slab where it is easy to stray onto harder ground, then a tricky entry into the hand crack. Belay at either pair of bolts."
+          }
+        },
+        {
+          "t": {
+            "zh": "走左边那道多沙的烟囱。中途有上下两个站，高低差约 8 米，绳降时要用靠上的那个，先记住位置。再从石板或左边的烟囱往上，到长着灌木的平台。这一段也有几截保护少。",
+            "en": "Take the sandy chimney left. Note the two stations about 8 m (25 ft) apart vertically, as the rappel uses the upper one. Then take slab or the left chimney to bushes. Some runouts here too."
+          }
+        },
+        {
+          "t": {
+            "zh": "开头约 6 米没有保护，上去以后接指缝。再往右横切进一道内角，爬到半悬空的小站。留意右边的绳降站，下来时要用。"
+          }
+        },
+        {
+          "t": {
+            "zh": "往右上进一道朝左的深色内角，再往右横出去，到一个大平台，上面有好几组固定站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿手缝往上，约 18 米高处的右边有个中间站，绳降要用，先记住。再绕过一个鼓包，到斜坡道下面的站。要是一直爬到柱顶，全长约 67 米，70 米绳也很紧。"
+          }
+        },
+        {
+          "t": {
+            "zh": "从斜坡道下面的站出发，偏右进一条很陡的沟。左手边会经过柱顶的站，别停，继续爬到沟里更高的挂片站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿一道平缓的裂缝往上，会经过一个保护站。先别停，记住位置，下来时要用。再往右横，爬一道简单的内角上到大平台。"
+          }
+        },
+        {
+          "t": {
+            "zh": "手脚并用往上，到黑色内角底下搭站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿黑色内角爬，到坡度变缓的地方搭站。"
+          }
+        }
+      ]
+    },
+    "105732791": {
+      "sum": {
+        "zh": "裂缝爬着爬着就没了，要走过一大片光石板，才接得上高处的另一道裂缝。第 4 段脚点很细，后面还有一长段没有保护。"
+      },
+      "loc": {
+        "zh": "从 Solar Slab Gully 爬出来，紧挨着右边的那道缓岩脊就是起步。"
+      },
+      "gear": {
+        "zh": "常规一套，最大到 3 号（约 7.6 厘米），可以加一个 4 号（约 10 厘米）。第 2 站有人只看到一个挂片和一个留在缝里的岩塞，到了先检查。"
+      },
+      "descent": {
+        "zh": "这条线最后接到 Solar Slab 的上部，可以沿 Solar Slab 绳降，也可以爬到顶走 Painted Bowl。具体从哪一站接进去没有写明，绳长的说法也对不上，先看 Solar Slab 的下撤，按带两条绳准备。",
+        "en": "The route joins upper Solar Slab. Rappel that route or top out and take Painted Bowl. The joining station is not given and rope advice differs, so read the Solar Slab descent and plan on two ropes."
+      },
+      "warn": {
+        "zh": "标的是 R，危险在第 4 段：过了最后一个挂片，要到上面的裂缝才能再放保护，掉下来会擦着石板滑很远。有人数过，这一段有五个挂片，第 2 和第 4 个很旧。2006 年有人发现难点处的挂片被拔出来一截。从第 3 段末尾到第 4 段开头，松石多。",
+        "en": "R for pitch four. Nothing protects the slab between the last bolt and the crack, and a fall there means a long slide. One climber counted five bolts, the second and fourth very old. In 2006 the bolt at the crux was found partly pulled out. Loose rock from the end of pitch three into the start of four."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "先爬一片很缓的石板，不难。"
+          }
+        },
+        {
+          "t": {
+            "zh": "继续往上，到一个好平台，头顶是一道朝右的小内角。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿内角直着往上，爬到双挂片站。这个站一开始看不见，路上会先经过一个保护用的挂片。",
+            "en": "Follow the corner to a two-bolt anchor. You pass a protection bolt before the anchor comes into view."
+          }
+        },
+        {
+          "t": {
+            "zh": "跟着挂片往上。挂片没了以后，接着爬剩下的光石板，直到接上头顶的裂缝，自己搭站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿裂缝继续往上，到下一处能站稳的地方。"
+          }
+        },
+        {
+          "t": {
+            "zh": "轻松的一段，爬到 Solar Slab 最后几段的底下。"
+          }
+        }
+      ]
+    },
+    "105789746": {
+      "sum": {
+        "zh": "先爬一道内角，再横过一片点很小、保护很少的岩面。最后从宽缝穿过屋檐，转进一道指缝。"
+      },
+      "loc": {
+        "zh": "站在 Oak Creek Trail 和 Knoll Trail 的路口往上看，线就在 Mount Wilson 峰顶的正下方。穿过粉红岩带以后往右横，走到内角底下。"
+      },
+      "gear": {
+        "zh": "常规一套，再加宽缝的器材。有人说第 1 段的缝要用 0.75 到 1 号，还建议手上缠胶布。第 1 站要自己搭。",
+        "en": "Standard rack plus wide gear. One climber used #0.75–1 on the first pitch and advises taping your hands. Build the first anchor."
+      },
+      "descent": {
+        "zh": "带两条绳，沿原线绳降。第 1 站有人见过扁带，也从那里撤下来过。降几次、绳要多长、站的状况怎样都不清楚，先核实。",
+        "en": "Rappel the route with two ropes. One party found slings at the first stance and bailed from them. Rappel count, rope length and anchor condition are not recorded, so check first."
+      },
+      "warn": {
+        "zh": "有两个人都说比 5.9 难，其中一个觉得第 1 段有 5.10b 到 5.10c，最后靠器械才过去。那一段有苔，一蹭就掉，脚下打滑。第 2 段往右横移约 5 米，保护很少，先锋和跟攀掉了都会荡出去。",
+        "en": "Two climbers found it stiff for 5.9. One called pitch one 5.10b or 5.10c and aided through it. Moss there makes friction moves slippery. Pitch two traverses about 5 m (15 ft) right with little gear and a pendulum risk for both climbers."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿内角往上，在右边的灌木旁自己搭站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "先往右下走，再抓着小点横过岩面，到下一道裂缝。这一截保护很少。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿烟囱和宽缝往上，穿过屋檐，再接着爬指缝。"
+          }
+        }
+      ]
+    },
+    "105732278": {
+      "sum": {
+        "zh": "第 5 段从岩面上那只鹰的脖子穿过去。第 8 段是一道往外倾的挂片梯，要靠器械一步步拉上去，很费力。"
+      },
+      "loc": {
+        "zh": "先找一根约 46 米高的岩柱，再往东约 15 米，有一道浅浅的内角，从那里起步。"
+      },
+      "gear": {
+        "zh": "线上挂片很多，中间要自己补传统保护，另外带器械攀的装备。要哪些尺寸没人细说。",
+        "en": "Bolts supplemented by trad gear and aid equipment. No sizes given."
+      },
+      "descent": {
+        "zh": "爬完挂片梯，多数人再爬一两段就绳降。用单条 70 米绳，从第 9 段顶开始分九次降，每一降的起点依次是：\n① 第 9 段顶。\n② 第 8 段顶。\n③ 第 7 段顶。\n④ 第 5 段顶，跳过第 6 段顶。\n⑤ 第 4 段顶。\n⑥ 第 3 段顶。\n⑦ 第 3 段中间的站。\n⑧ 第 2 段顶。\n⑨ 前两段左边那片岩面中间的站，从这里降到地。\n每一降多长没有写明，先核实。\n也可以爬到墙顶走下来。有人说沿山脊往西，走到砂岩尽头的红色鞍部，往左下去，再顺着溪走回放背包的地方。",
+        "en": "Most parties climb a pitch or two past the bolt ladder, then rappel. On a single 70 m rope there are nine drops, each starting from:\n① Top of pitch 9.\n② Top of 8.\n③ Top of 7.\n④ Top of 5, skipping the top of 6.\n⑤ Top of 4.\n⑥ Top of 3.\n⑦ The station halfway up 3.\n⑧ Top of 2.\n⑨ The station mid-face, left of the first two pitches, for the last drop to the ground.\nNo drop lengths are given, so check first.\nYou can also top out and walk. One account goes west along the crest to a red saddle where the sandstone ends, then drops left to the creek and back to your packs."
+      },
+      "warn": {
+        "zh": "别只带一条 60 米绳，有人说倒数第二降会差一点，够不到最后一个站。登顶的最后两段沙多，有些点已经掉了。挂片新旧说法不一：有人说倒数第二段换过新的，最后一段还是几个旧挂片。环线冬天通常 17:00 关门，估计赶不上，就提前办好晚归许可。",
+        "en": "Do not rely on a single 60 m rope, which reportedly falls short on the penultimate rappel. The last two pitches are sandy and some holds have broken. Bolt reports conflict: one climber found new bolts on the penultimate pitch but only a few old ones on the last. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "105732443": {
+      "sum": {
+        "zh": "最难的是第 5 段，一道很陡的裂缝，拳头、手掌、手指要轮着卡。到了第 7 段，岩石又白又软，还得一直使劲。"
+      },
+      "loc": {
+        "zh": "先找到那只鹰的尾巴。它下方偏右有一道光滑的深色内角，上面约有 4 个挂片，就从那里起步。再往上的陡墙上，能看见一道笔直的裂缝。"
+      },
+      "gear": {
+        "zh": "机械塞一套，最大到 3 号，每一站都有挂片。快挂有人说至少带 13 把，可第 7 段就有 17 个挂片，最好多带几把。",
+        "en": "Single rack to #3 and bolted belays. The usual advice is at least 13 draws, but pitch seven has 17 bolts, so carry more."
+      },
+      "descent": {
+        "zh": "下来的办法有三种说法，要降几次都没有写明，先核实。\n一是从第 7 站用两条绳沿原线降，多数人这么走。\n二是从第 9 站用单条 70 米绳沿原线降。第 4 段标长约 34 米，70 米绳对折 35 米，只多出约 1 米，未必够。\n三是爬完第 10 段，从墙顶走下来。有人说沿山脊往西，到砂岩尽头的红色鞍部，往左下去，再顺着溪走回放背包的地方。",
+        "en": "There are three accounts of the way down, none with a rappel count, so check first.\nMost parties rappel the route with two ropes from the top of pitch seven.\nAnother option is a single 70 m rope from the top of pitch nine. Pitch four is listed at 34 m (110 ft) and a doubled 70 m covers 35 m (115 ft), about 1 m (4 ft) more, which may not be enough.\nThe third is to finish pitch ten and walk off. One account follows the crest west to a red saddle where the sandstone ends, then drops left to the creek and back to your packs."
+      },
+      "warn": {
+        "zh": "一共几段，说法对不上。标的是十段，但只有前七段说得清楚，上面还提到两段，5.9 和 5.8。打算爬过第 7 段的话，先把上面的情况核实清楚。环线冬天通常 17:00 关门，估计赶不上，就提前办好晚归许可。",
+        "en": "Pitch counts disagree. Ten are listed, but only the first seven are described, plus two more above at 5.9 and 5.8. If you plan to go past pitch seven, check what is up there first. The loop normally closes at 17:00 in winter. Arrange a Late Exit Pass ahead of time if you may run late."
+      },
+      "time": {
+        "zh": "走进来要多久，从 60 分钟到 180 分钟都有人说。把路上几截加起来算，更接近 180 分钟。",
+        "en": "Estimates for the hike in range from 60 to 180 min. Adding up the stages of the approach points to the longer end."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿光滑的深色内角往上，爬到挂片站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "往右跨一步，进一道开阔的内角。抓着一片片大岩片往上，再从头顶的大屋檐翻出去。"
+          }
+        },
+        {
+          "t": {
+            "zh": "先走一道往左斜的裂缝，再往右爬回来，进一道朝左的内角。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿挂片直着往上，翻过一个鼓包后进裂缝，爬到陡墙脚下。"
+          }
+        },
+        {
+          "t": {
+            "zh": "一共 13 个挂片。最难的地方离站约 6 米，要卡着裂缝爬进一道浅内角。",
+            "en": "Thirteen bolts. The hardest moves come about 6 m (20 ft) up, jamming into a shallow corner."
+          }
+        },
+        {
+          "t": {
+            "zh": "还是沿这道裂缝，坡度慢慢缓下来。"
+          }
+        },
+        {
+          "t": {
+            "zh": "从白色岩石爬进一个凹槽，再往右出来，沿一道边缘圆钝的裂缝到站。"
+          }
+        }
+      ]
+    },
+    "105732368": {
+      "sum": {
+        "zh": "一共八段，在那只鹰的右边、转过墙角的那一面。过了黑塔，走右边的大内角会碰上难点，有几处约 5 米没有保护。"
+      },
+      "loc": {
+        "zh": "沿进山的缓坡往右上走，经过 Eagle Dance 和 Levitation 29，到一个能往下看见 Painted Bowl 的鞍部，就是起步。"
+      },
+      "gear": {
+        "zh": "常规一套，最大到 4 号。这条线没有一路连着的固定站，要做好自己搭站的准备。"
+      },
+      "descent": {
+        "zh": "没有成套的固定站，不能沿原线绳降，只能翻过顶走下来。多余的水和东西，上去前就留在溪床里。下面的走法是一个人说的，先核实。\n① 从顶上沿山脊往西，走到砂岩尽头的红色鞍部。\n② 往左下沟，回到溪床。\n③ 顺着溪床走出山谷。",
+        "en": "You cannot rappel this route because the fixed anchors are not continuous, so go over the top. Leave spare water and gear at the creek before heading up. The way down below comes from one climber. Check it first.\n① Follow the crest west to a red saddle at the end of the sandstone.\n② Drop left down to the creek.\n③ Hike out along the creek."
+      },
+      "warn": {
+        "zh": "约五段以后有两种走法，一种偏左往上，一种往右横进朝左的大内角，哪条是原线有争议。走内角的话，上面的烟囱松石多。最后一段往左上的原线是 5.5 X，掉下来可能没命。直着往上有一排挂片，约 5.7。环线冬天通常 17:00 关门，估计赶不上，就提前办好晚归许可。",
+        "en": "After about five pitches angle left or traverse right to the left-facing corner; which one is original is disputed. Above the corner the chimneys are loose. The original left finish is 5.5 X with fatal fall exposure, while bolts go straight up at about 5.7. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      },
+      "time": {
+        "zh": "要一整天。有人从顶上走到停车处用了至少 2 小时，也有人说这个时间只够走到溪床，出谷还要将近 2 小时。",
+        "en": "Full day. One party took at least 2 hours from the summit to the car. Another climber says that only gets you to the creek, with nearly 2 hours still to hike."
+      }
+    },
+    "107384640": {
+      "sum": {
+        "zh": "开头一截岩石很碎，越往上越好。第 2 段一上来就要翻一个带宽缝的屋檐。第 3 段是一道很长的内角，裂缝和岩面上的点轮着用。"
+      },
+      "loc": {
+        "zh": "沿 Kraft Mountain Loop Trail 走，过了 Plumber’s Crack 不久就离开步道上坡。找一道白色的朝左内角，形状像倒过来的 L。墙脚有一块方方的大石，从它左边进沟。"
+      },
+      "gear": {
+        "zh": "机械塞带一套，最大到 4 至 5 号（约 11.4 厘米），0.5 到 2 号各两个，再带岩塞和能放长的扁带。有人说屋檐那里 4 号就够，要往缝的高处、深处放。每一段的保护站都要自己搭。",
+        "en": "Cams to 11.4 cm (4.5 in, #4–5) with doubles #0.5–2, nuts and extendable slings. One climber says a #4 set high and deep covers the roof. Build gear anchors at each belay."
+      },
+      "descent": {
+        "zh": "从顶上走下来，中间有几小段 4 级的倒攀。\n① 先往山上再走一小段，然后往右（东）横切山坡，走到第二条沟。也有人把这个方向说成往北，同样是往右，要走约 137 米。\n② 先找到沟里的石堆标记，认准了再下，跟着石堆往下走。\n③ 走到半路离开这条沟，往右（西）横切山坡，回到线路底下。在哪里离开没有写明，留意石堆。",
+        "en": "Walk off, with a few short fourth-class downclimbs.\n① Go a little farther uphill, then traverse right (east) to the second gully. Other accounts call this direction north, still to the right, for about 137 m (150 yd).\n② Find the cairns before you commit, then follow them down the gully.\n③ Leave the gully partway down and traverse right (west) to the base. The exit point is not described, so watch the cairns."
+      },
+      "warn": {
+        "zh": "第 1 段有多长说法不一，一说约 46 米，有人从沟里量到约 61 米。用 60 米绳别把前两段连着爬，从沟里就开始保护的话，光第 1 段都未必够。顶上搭站的地方岩石较碎。难度只给了整条线的，没有分段给。",
+        "en": "Pitch 1 is listed at 46 m (150 ft) but measured up to 61 m (200 ft) from the gully. Do not link pitches 1 and 2 on a 60 m rope, which may not even cover pitch 1 if you belay from the gully. Expect crumbly rock for the top gear belay. No pitch grades are given."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿朝左的内角往上，左边有几道裂缝可以借着用。到屋檐底下往左横移，在那道宽缝的正下方搭站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "直接翻过带宽缝的屋檐，再顺着一道朝右的内角爬到大平台。"
+          }
+        },
+        {
+          "t": {
+            "zh": "先把保护站往右下方挪一点，再沿一道很长的朝左内角往上，爬到坡度变缓的地方搭站。"
+          }
+        }
+      ]
+    },
+    "123443896": {
+      "sum": {
+        "zh": "先踩着细边往上，接着岩面变陡，石头也容易碎。翻过一个小鼓包，就能一直爬到顶。"
+      },
+      "loc": {
+        "zh": "Great Line of Calico 起步的内角右边，有一根形状像蝌蚪的岩柱，沿它正中间往上爬。"
+      },
+      "gear": {
+        "zh": "至少 6 个挂片，顶上有保护站。绳子按长的准备，有人建议带两条。",
+        "en": "At least 6 bolts and a top anchor. Plan for extra rope length. One climber recommends two ropes."
+      },
+      "warn": {
+        "zh": "标长只有约 21 米，实际可能长得多。有人用 70 米绳，爬到第 5 个挂片就用掉了一半，觉得 80 米绳要靠拉伸才够，先核实。陡的那截挂片隔得远，有些岩面敲着是空的，手脚放轻。",
+        "en": "Listed at 21 m (70 ft) but it may be much longer. One climber hit the middle of a 70 m rope at bolt 5 and thought an 80 m would only reach with stretch. Check first. Bolts are widely spaced on the steep ground and some of the rock is hollow, so climb gently."
+      }
+    },
+    "204343178": {
+      "sum": {
+        "zh": "沿裂缝爬到一块像耳朵的岩片，从它左边爬上去是难点。过后继续沿裂缝到一处缓台，最后一小段是黑色岩面。"
+      },
+      "loc": {
+        "zh": "从主乱石坡往右上走，靠近 Kraft Mountain 的东侧。手脚并用爬到墙脚，找一道裂缝，离地不高处有块耳朵形的岩片。"
+      },
+      "gear": {
+        "zh": "机械塞和岩塞带一套，要哪些尺寸不清楚。顶上有没有固定站也没人提到，做好自己搭站的准备。",
+        "en": "Single rack of cams and nuts, no sizes given. No one mentions a fixed anchor on top, so be ready to build one."
+      },
+      "descent": {
+        "zh": "① 从顶上往东，手脚并用爬到山脊。\n② 从山脊哪里下山没有写明，先核实。这面墙通常的下法是往右上（北）走约 137 米，再从沟里爬下来，和 Classic Crack of Calico 一样。",
+        "en": "① Scramble up east to the ridge.\n② No one says where to go down from there, so check first. The usual way off this crag is up and right (north) for about 137 m (150 yd), then down the gully used for Classic Crack of Calico."
+      }
+    },
+    "123124819": {
+      "sum": {
+        "zh": "沿一道斜着的裂缝和石板往上爬。头 5 米最难，不过再往上也没有轻松多少。"
+      },
+      "loc": {
+        "zh": "面朝岩壁，起步左边约 30 米处有条小路通到墙顶。"
+      },
+      "gear": {
+        "zh": "保护带到 2 号（约 5 厘米）就行，爬到顶要自己搭站。"
+      },
+      "descent": {
+        "zh": "左边那条小路能上到墙顶，但能不能从那里走下来没人确认过，先核实。要架顶绳的话，标长约 30.5 米，60 米绳对折只有 30 米，按这个长度算不够。",
+        "en": "The trail on the left reaches the top, but no one has confirmed it as a walk-off, so check first. For top-roping, the climb is listed at 30.5 m (100 ft) and a doubled 60 m covers only 30 m (98 ft), which falls short."
+      }
+    },
+    "125661287": {
+      "sum": {
+        "zh": "起步是一段又短又陡的抱石难点，接着很长一截都要抠小边。快到顶时好爬一些，挂片也隔得更远。"
+      },
+      "loc": {
+        "zh": "在 The Fringe 对面那面墙上，起点下方有一块约 9 米高的石板。从右边横切过去起步。"
+      },
+      "gear": {
+        "zh": "一共 16 个挂片，顶站是下降钩。第 1 个挂片高，够不着就用预挂杆。"
+      },
+      "warn": {
+        "zh": "这条线足有 35 米，70 米绳对折正好也是 35 米，没有余量，先核实绳长。放下来之前，绳尾一定要打结。有些点还很脆，抓的时候小心。",
+        "en": "A full 35 m (115 ft), exactly what a doubled 70 m rope covers, with nothing spare. Check your rope length and knot the end before lowering. Watch for fragile holds."
+      }
+    }
+  }
+}

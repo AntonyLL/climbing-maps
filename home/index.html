@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#fffaf2">
+<title>攀岩地图</title>
+<style>
+:root{color-scheme:light;--bg:#fffaf2;--card:#fff;--ink:#1d1a17;--mute:#5f574f;--line:#e3d9cb;--soft:#f1e9dd}
+*{box-sizing:border-box}
+html[lang=zh] [lang=en],html[lang=en] [lang=zh]{display:none}
+body{background:var(--bg);color:var(--ink);margin:auto;max-width:560px;padding:16px;
+  font:16px/1.4 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,"PingFang SC",sans-serif;
+  font-variant-numeric:tabular-nums;-webkit-text-size-adjust:100%;overflow-wrap:anywhere}
+header{display:flex;align-items:center;justify-content:space-between;gap:8px}
+h1{margin:0;font-size:20px}
+.segments{display:flex;background:var(--soft);border-radius:999px;padding:3px}
+button{position:relative;min-height:30px;min-width:44px;padding:0 12px;border:1px solid transparent;border-radius:999px;
+  font:inherit;font-size:14px;font-weight:700;background:transparent;color:var(--mute);cursor:pointer}
+button:after{content:"";position:absolute;inset:-8px 0}
+button[aria-pressed=true]{background:white;color:var(--ink);border-color:var(--line)}
+small,p,footer{display:block;font-size:14px;font-weight:500;color:var(--mute)}
+p{margin:8px 0 0}
+main{display:grid;gap:12px;margin:24px 0}
+a{display:flex;align-items:center;gap:12px;padding:16px 12px 16px 15px;background:var(--card);color:inherit;text-decoration:none;
+  border:1px solid var(--line);border-radius:14px;position:relative;overflow:hidden}
+a:before{content:"";position:absolute;inset:0 auto 0 0;width:6px;background:var(--accent)}
+a:active{background:var(--soft)}
+a:after{content:"";width:8px;height:8px;flex:none;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(-45deg);margin-left:auto}
+img{flex:none;border-radius:14px}
+strong{font-size:17px}
+small{margin-top:4px;text-wrap:balance}
+small:has(.count){display:flex;flex-wrap:wrap;column-gap:1em;overflow:hidden}
+.count{white-space:nowrap;position:relative}
+.count+.count:before{content:"·";position:absolute;right:100%;width:1em;text-align:center}
+.arrow{width:1em;height:1em;vertical-align:baseline;fill:none;stroke:currentColor;stroke-width:1.4}
+h2{font-size:17px;margin:0}
+footer{margin-top:24px;text-wrap:pretty;padding-top:12px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header>
+  <h1><span lang="zh">攀岩地图</span><span lang="en">Climbing Maps</span></h1>
+  <div class="segments"><button lang="zh-Hans" value="zh">中文</button><button lang="en-US" value="en">English</button></div>
+</header>
+<p lang="zh">离线可用的岩场地图，每个区域单独装到主屏幕</p>
+<p lang="en">Offline climbing maps. Add each area to your Home Screen separately.</p>
+<main>
+{{links}}
+</main>
+<section lang="zh">
+  <h2>添加到主屏幕</h2>
+  <p>在 Safari 里打开一个区域，点“分享” <svg class="arrow" viewBox="0 0 14 14" role="img" aria-label="→"><path d="M0 9H13M8 4l5 5-5 5"/></svg> “添加到主屏幕”。从主屏幕图标打开后，在“须知与离线”里下载离线地图。</p>
+  <p>每个区域是独立的，要分别下载。</p>
+</section>
+<section lang="en">
+  <h2>Add to Home Screen</h2>
+  <p>Open an area in Safari. Tap Share <svg class="arrow" viewBox="0 0 14 14" role="img" aria-label="→"><path d="M0 9H13M8 4l5 5-5 5"/></svg> Add to Home Screen. Open the new icon and download the map under Info &amp; offline.</p>
+  <p>Download each area separately.</p>
+</section>
+<footer>
+  <span lang="zh">底图来自 Esri 和 USGS，道路与步道 © OpenStreetMap 贡献者，线路资料来自 Mountain Project。地图和线路资料仅供参考，请按现场情况判断。</span>
+  <span lang="en">Maps by Esri and USGS. Roads and trails © OpenStreetMap contributors. Routes from Mountain Project. Maps and routes are for reference only. Check conditions on site.</span>
+</footer>
+<script>
+const buttons = document.querySelectorAll('.segments button');
+function language(lang) {
+  document.documentElement.lang = lang;
+  document.title = document.querySelector('h1 [lang="'+lang+'"]').textContent;
+  for (const button of buttons) button.setAttribute('aria-pressed', button.value === lang);
+}
+function restore() {
+  let saved;
+  try { saved = localStorage.getItem('cm-lang'); } catch {}
+  language(['zh','en'].includes(saved) ? saved : navigator.language.startsWith('zh') ? 'zh' : 'en');
+}
+for (const button of buttons) button.onclick = () => {
+  language(button.value);
+  try { localStorage.setItem('cm-lang', button.value); } catch {}
+};
+restore();
+window.addEventListener('pageshow', restore);
+</script>
+</body>
+</html>

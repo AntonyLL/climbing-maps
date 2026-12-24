@@ -1,0 +1,320 @@
+{
+  "crags": {
+    "flight-path-area": {
+      "warn": {
+        "zh": "地图末段 429 米直线只示方向，45 分钟只到下层。经 Idaho 各线上方的冲沟去上层，要过碎石烟囱和暴露的 5 级跨步，需按攀爬准备。环线 11 月至次年 2 月 17:00 关门（感恩节和圣诞节 12:00），长多段或预计晚归提前在 Recreation.gov 办 Backcountry Late Exit Pass。",
+        "en": "The last 429 m (1,407 ft) on the map is a straight bearing, and 45 min reaches the lower tier only. Reaching the upper tier via the gully above the Idaho routes crosses a loose chimney and an exposed fifth-class step. The loop closes at 17:00 Nov–Feb (12:00 on Thanksgiving and Christmas); get a Backcountry Late Exit Pass in advance at Recreation.gov for long routes or a late exit."
+      }
+    },
+    "the-abutment": {
+      "warn": {
+        "zh": "地图末段 496 米直线只示方向。区域资料给的步道里程比地图长，按地标转弯，别只看距离。环线 11 月至次年 2 月 17:00 关门（感恩节和圣诞节 12:00），长多段或预计晚归提前在 Recreation.gov 办 Backcountry Late Exit Pass。",
+        "en": "The final 496 m (1,627 ft) on the map is a bearing only. The approach description gives a longer trail distance than the map, so turn by landmarks. The loop closes at 17:00 Nov–Feb (12:00 on Thanksgiving and Christmas); get a Backcountry Late Exit Pass in advance at Recreation.gov for long routes or a late exit."
+      }
+    },
+    "gemstone-gully": {
+      "warn": {
+        "zh": "地图末段 653 米只示方向，别直接从正沟底上；去 Blue Feathers 有进山 3 小时的记录。下山可原路返回，顺正沟下需多次树上绳降，大干瀑处按两条绳准备。环线 11 月至次年 2 月 17:00 关门（感恩节和圣诞节 12:00），长多段或预计晚归提前在 Recreation.gov 办 Backcountry Late Exit Pass。",
+        "en": "The final 653 m (2,142 ft) is a bearing only—do not approach straight up the main gully, and allow for a reported 3 h to Blue Feathers. Retrace the approach, or expect several tree rappels down the main drainage with two ropes at the big dryfall. The loop closes at 17:00 Nov–Feb (12:00 on Thanksgiving and Christmas); get a Backcountry Late Exit Pass in advance at Recreation.gov for long routes or a late exit."
+      }
+    },
+    "little-manhattan": {
+      "warn": {
+        "zh": "地图末段 837 米为直线，不能照线穿崖。区域页报进山 45 分钟，地图估算约 60 分钟。环线 11 月至次年 2 月 17:00 关门（感恩节和圣诞节 12:00），长多段或预计晚归提前在 Recreation.gov 办 Backcountry Late Exit Pass。",
+        "en": "The last 837 m (2,746 ft) on the map is a bearing only; do not follow it across cliffs. The area description gives 45 min versus a map estimate of about 60 min. The loop closes at 17:00 Nov–Feb (12:00 on Thanksgiving and Christmas); get a Backcountry Late Exit Pass in advance at Recreation.gov for long routes or a late exit."
+      }
+    },
+    "magic-mountain-north": {
+      "warn": {
+        "zh": "区域页未写走法，以上按 Chocolate Flakes 等线路定位。长线下撤有松石冲沟和暴露横切。环线 11 月至次年 2 月 17:00 关门（感恩节和圣诞节 12:00），长多段或预计晚归提前在 Recreation.gov 办 Backcountry Late Exit Pass。",
+        "en": "The area page lacks approach directions; these follow Chocolate Flakes and nearby routes. Long descents can involve loose gullies and exposed traverses. The loop closes at 17:00 Nov–Feb (12:00 on Thanksgiving and Christmas); get a Backcountry Late Exit Pass in advance at Recreation.gov for long routes or a late exit."
+      }
+    },
+    "southeast-buttress": {
+      "warn": {
+        "zh": "上下共用站，旺季排队和卡绳都可能耽搁。冬季雨后砂岩可能要 3–4 天才干透，未干别爬。环线 11 月至次年 2 月 17:00 关门（感恩节和圣诞节 12:00），长多段或预计晚归提前在 Recreation.gov 办 Backcountry Late Exit Pass。",
+        "en": "Shared stations, queues and stuck ropes can all cause delays. Winter rain can leave sandstone wet for 3–4 days—wait until fully dry. The loop closes at 17:00 Nov–Feb (12:00 on Thanksgiving and Christmas); get a Backcountry Late Exit Pass in advance at Recreation.gov for long routes or a late exit."
+      }
+    },
+    "mescalito-east-face": {
+      "warn": {
+        "zh": "东壁多条线接入 Cat in the Hat，别把到汇合平台当成已经下山。环线 11 月至次年 2 月 17:00 关门（感恩节和圣诞节 12:00），长多段或预计晚归提前在 Recreation.gov 办 Backcountry Late Exit Pass。",
+        "en": "Several east-face lines feed into Cat in the Hat; allow time for the descent beyond the junction ledge. The loop closes at 17:00 Nov–Feb (12:00 on Thanksgiving and Christmas); get a Backcountry Late Exit Pass in advance at Recreation.gov for long routes or a late exit."
+      }
+    },
+    "dark-shadows-wall": {
+      "warn": {
+        "zh": "春天可能要跨溪，收绳时当心裂缝和水潭。砂岩潮湿时别爬。环线 11 月至次年 2 月 17:00 关门（感恩节和圣诞节 12:00），长多段或预计晚归提前在 Recreation.gov 办 Backcountry Late Exit Pass。",
+        "en": "Expect a possible creek crossing in spring, and watch for cracks and pools when retrieving ropes. Stay off damp sandstone. The loop closes at 17:00 Nov–Feb (12:00 on Thanksgiving and Christmas); get a Backcountry Late Exit Pass in advance at Recreation.gov for long routes or a late exit."
+      }
+    }
+  },
+  "routes": {
+    "105732287": {
+      "gear": {
+        "zh": "微型保护到 2 号（约 5 厘米）一套，首段有 6 个挂片。前两站为挂片站，第 3 站自建。",
+        "en": "Micro gear to 5 cm (2 in, #2) and six bolts on pitch 1. Bolted anchors at stations 1 and 2, gear belay at 3."
+      }
+    },
+    "105732350": {
+      "gear": {
+        "zh": "岩塞带齐（含黄铜小塞），机械塞从小号到 3 号（约 7.6 厘米），三角塞可选。顶有固定站。",
+        "en": "Full set of nuts including brass, small cams through 7.6 cm (3 in, #3), optional tricams. Fixed anchor."
+      }
+    },
+    "105732380": {
+      "warn": {
+        "zh": "常排队，多条邻线共用前两段；继续过檐是全线，找路和退路完全不同。第 3 段长约 37 米，单条 60 米绳不能照上攀站直降，起攀前先确认借用的邻线绳降站，否则带两条绳。评论有双绳分 2 降的记录，但未列绳长。",
+        "en": "Expect queues, as neighboring lines share pitches 1 and 2; continuing above the roof enters the full route with different navigation and descent demands. Pitch 3 is about 37 m (120 ft), so a single 60 m cannot rappel straight down the climbing anchors—locate the neighboring station before relying on one rope, or bring two. Comments report a two-rope, 2-rappel descent without stating rope lengths."
+      },
+      "descent": {
+        "zh": "从巨檐下顶站用单条 60 米绳分 4 降，中途须借用 Chasing Shadows 与 Edge Dressing 的共用站（各降距离和切站位置原文未列）。也有人用双绳分 2 降（先 3、4 段再 1、2 段，绳长未注明）。确认绳尾打结且两端到站，上部防绳卡裂缝，末降收好绳尾避开水潭。",
+        "en": "From below the roof, make 4 rappels on a single 60 m rope using the shared Chasing Shadows/Edge Dressing anchor (drop lengths and crossover point unspecified). A two-rope descent in 2 rappels (pitches 3+4, then 1+2; rope lengths unspecified) is also reported. Knot ends and check both reach each station; keep ropes out of upper cracks and the pool below."
+      }
+    },
+    "105732419": {
+      "loc": {
+        "zh": "进 Mescalito 南岔，沿北岸绕过山嘴，右上灌木宽沟。在右侧朝西南的岩壁找往左上方延伸的裂缝，别往左绕去 Lightning-Rod Men。",
+        "en": "Take the south fork past the buttress on the north bank of the wash, then head right up the broad brushy gully. Find the left-trending crack on the southwest-facing wall to your right; turning left leads to Lightning-Rod Men."
+      },
+      "warn": {
+        "zh": "旺季共用站易排队；第 5 段横切需保护跟攀，第 6 段末保护稀疏。第 1、4 降抽绳阻力大且首降易卡凸点（双绳对接别用 8 字结），逐站查扁带、绳尾打结并确认两端到站。全线 4 降须带两条绳，不能用单条 70 米绳；仅第 4 降从中间凹处站到地可用单条 70 米绳（60 米未核实）。",
+        "en": "Expect queues at shared stations in season; protect the second on the pitch 5 traverse and expect runout gear near the finish. Rappels 1 and 4 pull hard with snagging knobs on the first (avoid a figure-8 to join ropes); inspect slings, knot ends, and confirm both reach each station. Bring two ropes—one 70 m will not cover all 4 rappels, reaching the ground only from the rap 4 alcove anchor (60 m unconfirmed)."
+      },
+      "gear": {
+        "zh": "常规一套机械塞到 3 号，首段可加一个约 10 厘米（4 号）的宽缝保护，多带长扁带延长横切保护。第 1、2、6 站有挂片，第 3 站用树，第 4 站用套扁带的圆石。下撤需带两条绳，最长一降约 46 米（资料未注明单绳最低长度）。",
+        "en": "Standard rack to #3, optional 10 cm (4 in, #4) piece for pitch 1, and long slings for the traverse. Bolted belays at pitches 1, 2 and 6, a tree at 3, and a slung round block at 4. Bring two ropes for the descent; the longest rappel is about 46 m (150 ft), with minimum per-rope length unspecified."
+      },
+      "descent": {
+        "zh": "第 6 站双绳 4 降（面朝下坡）：① 40 米到第 4 站圆石，别去右下 37 米挂片，或借 5.10d 站拆 15、24 米；② 43 米到第 3 站树；③ 21 米到岩台，倒攀过垫脚石到大台（末步可保护），向右找巨石上游侧第 2 站；④ 46 米略偏右到地，或先降 15 米到略偏左凹处站再降。",
+        "en": "From station 6, make 4 two-rope rappels (directions facing downhill): ① 40 m (130 ft) to the station 4 block—avoid bolts 37 m (120 ft) down right, or split at the 5.10d anchor into 15 m (50 ft) and 24 m (80 ft); ② 43 m (140 ft) to the station 3 tree; ③ 21 m (70 ft) to ledges, downclimb past the stepping block to the broad terrace (consider belaying the last step), then go right to station 2 on the upstream side of a detached block; ④ 46 m (150 ft) slightly right to ground, or split via bolts in an alcove 15 m (50 ft) down and slightly left."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿缝向左上到双挂片站。前两段合评 5.6，连爬建议用 60 米绳，第 2 段单独长度未注明。",
+            "en": "Follow the crack up left to two bolts. Pitches 1 and 2 are graded 5.6 together (a 60 m rope is suggested for linking; pitch 2 length unspecified)."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿缝继续，找右边平台上的挂片站，别跟沟向左。再沿大平台向右上到最高点，多为 3 级，第一步可保留绳保。",
+            "en": "Continue to bolts on a ledge right of the crack, avoiding the gully left. Move up right to the terrace high point, mostly third class with a tricky first step worth protecting."
+          }
+        },
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "105732668": {
+      "warn": {
+        "zh": "R 级。第 3 段第 5 个挂片到岩角间有超过 9 米的 5.10 动作，途中岩片能否放稳保护说法不一，可能长冲坠。线路总标 5.11b，分段描述给第 2 段 5.11b/c。",
+        "en": "R rated. Above bolt 5 on pitch 3, expect over 9 m (30 ft) of 5.10 to a horn with a possible long fall, as reports differ on gear behind intervening flakes. Listed at 5.11b overall, though the description grades pitch 2 as 5.11b/c."
+      }
+    },
+    "105732677": {
+      "warn": {
+        "zh": "R 级，下部石板保护稀疏。有人报翻檐后到陡壁第一个挂片前可能摆坠约 8 米撞回石板，也有人在此放到了可靠保护。",
+        "en": "R rated, with a runout lower slab. One report warns of an 8 m (25 ft) swinging fall onto the slab before the first headwall bolt, though others found solid gear there."
+      }
+    },
+    "105732773": {
+      "warn": {
+        "zh": "比 Cat in the Hat 难约一级，全程自建站且无固定分段长度；评论有队伍两段连到 Cat 上段时用尽 60 米绳，别硬连。到 Lunch Ledge 后需经过暴露横切，再与 Cat 队伍共用绳降站，易排队。单条 70 米绳切勿从 Cat 第 2 站直降，双绳直降该段抽绳阻力大。",
+        "en": "About a full grade harder than Cat in the Hat, with gear belays and no fixed pitch lengths; one party stretched a 60 m on both pitches linking into upper Cat, so do not over-link. Reaching the shared Cat rappel stations from Lunch Ledge involves exposed scrambling and potential queues. Do not rap straight to ground from Cat station 2 on a single 70 m, and expect a hard pull there on two ropes."
+      },
+      "gear": {
+        "zh": "常规一套保护器材，可用大号机械塞（资料未列具体号数和数量）。全程自建站，务必给下一站留器材。从 Lunch Ledge 撤退需一条 70 米绳或两条绳。",
+        "en": "Standard rack with opportunities for large cams (specific sizes and quantities unlisted). Build gear anchors throughout and reserve pieces for each belay. Bring one 70 m rope or two ropes to rappel from Lunch Ledge."
+      },
+      "descent": {
+        "zh": "在 Lunch Ledge 结束时，顺时针绕过暴露岩段下到 Cat 第 3 站树：双绳 2 降，先约 21 米到岩台，倒攀过垫脚石到大台，面朝下坡向右找巨石上游侧第 2 站，再降约 46 米到地。单条 70 米绳须 3 降，把末降拆为先降约 15 米到略偏左凹处挂片站，再降到地（后半距离未注明）。",
+        "en": "From Lunch Ledge, scramble clockwise over exposed rock down to the Cat pitch 3 tree. On two ropes make 2 rappels: 21 m (70 ft) to tiered ledges, downclimb past the stepping block to the broad terrace, go skier’s right to station 2 on the upstream side of a detached block, then 46 m (150 ft) to ground. On one 70 m make 3 rappels, splitting the last at bolts in an alcove 15 m (50 ft) down and slightly left (remaining drop unspecified)."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "从小平台沿内角上，约 12 米有可建站的台阶。继续约 18 米到仰角，别左切到 Ebony Way。",
+            "en": "Follow the corner to an optional stance about 12 m (40 ft) up. Continue another 18 m (60 ft) to the overhang and stay in the corner where Ebony Way breaks left."
+          }
+        },
+        {},
+        {}
+      ]
+    },
+    "105732896": {
+      "gear": {
+        "zh": "一套岩塞，小机械塞到 0.75 号各两个，向上到 3 号（约 7.6 厘米）各一个，4 号（约 10 厘米）可选。评论称有双挂片站。",
+        "en": "Nuts, doubles through #0.75 and singles to 7.6 cm (3 in, #3), with an optional 10 cm (4 in, #4) piece. Two-bolt anchor reported."
+      }
+    },
+    "105732959": {
+      "gear": {
+        "zh": "带大号宽缝保护。评论有人带到 4 号双套、一个 5 号和岩塞仍有长段放不了保护。全程无固定保护站，上部在洞内自建站。",
+        "en": "Bring wide gear. Even doubles to #4, a #5 and nuts left long gaps for one party. No fixed anchors; gear belays throughout, with cave belays on the upper pitches."
+      }
+    },
+    "105733070": {
+      "warn": {
+        "zh": "R 级，首段向右绕行的 5.8 路线无保护。评论称直上线已有挂片，但第 2 段起步的旧挂片是否更换未核实。",
+        "en": "R rated; the 5.8 right bypass is unprotected. A bolt is reported on the direct line, while replacement of the old bolt starting pitch 2 is unconfirmed."
+      }
+    },
+    "105733115": {
+      "warn": {
+        "zh": "第 6 段 5.7 R，保护稀少且松石就在保护者头顶，建议在第 5 站折返。上下队伍常在站上相遇，预留排队时间。评论对 60 米单绳说法不一，有人明确报第 5 段降不到、第 1 和第 2 段需倒攀，别按 60 米单绳计划。",
+        "en": "Pitch 6 is 5.7 R with sparse gear and loose rock directly over the belayer; turn around at pitch 5. Allow for queues where ascending and descending teams meet. Reports on a single 60 m conflict—one says it falls short on pitch 5 and forces downclimbing on pitches 1 and 2—so do not plan on a single 60 m."
+      },
+      "gear": {
+        "zh": "常规一套机械塞到 3 号（约 7.6 厘米），岩塞带齐，多带长扁带延长横切保护。各段均为挂片站，下撤带一条 70 米绳或两条绳。",
+        "en": "Standard rack to 7.6 cm (3 in, #3), a broad selection of nuts, and plenty of long slings for the traverses. Bolted belays throughout; bring one 70 m rope or two ropes to rappel."
+      },
+      "descent": {
+        "zh": "第 5 段顶折返，用一条 70 米绳或两条绳沿线逐站降（原文未写次数，逐站共 5 降）。除第 1 站外各有两组挂片站，先与上攀队确认再降。各降实测长度未注明，别跳站，确认绳尾打结且两端都到下一站。",
+        "en": "Turn around atop pitch 5 and rappel the route with one 70 m rope or two ropes (count unspecified; 5 rappels station to station). All stations except the first have two sets of bolts—coordinate with ascending parties. Individual drop lengths are unspecified; skip no stations, knot the ends, and check both reach the next anchor."
+      },
+      "pitches": [
+        {},
+        {},
+        {},
+        {
+          "t": {
+            "zh": "先上再右移 6–9 米，延长保护，沿黑色岩皮上小站，离站约 5 米才看得见。直上会走到无保护的碎岩。",
+            "en": "Move up and traverse right 6–9 m (20–30 ft), extending gear, then follow black varnish to a small stance visible only from about 5 m (15 ft) below. Going straight up leads onto poor, unprotected rock."
+          }
+        },
+        {},
+        {}
+      ]
+    },
+    "105815502": {
+      "gear": {
+        "zh": "常规一套机械塞到 4 号（约 10 厘米）。正文写固定站，评论曾报需用岩塞建站。",
+        "en": "Standard rack to 10 cm (4 in, #4). Fixed anchor listed, though nut belays have been reported."
+      }
+    },
+    "105959443": {
+      "sum": {
+        "zh": "内角直上是 5.12，向右沿横缝绕开再切回左方，难度约 5.11 或更低。",
+        "en": "The corner direct goes at 5.12. Loop right via horizontals and back left for about 5.11 or less."
+      }
+    },
+    "106419142": {
+      "gear": {
+        "zh": "常规一套机械塞到 3 号（约 7.6 厘米），顶上石块有绳套。",
+        "en": "Standard rack to 7.6 cm (3 in, #3). Slung block at the top."
+      }
+    },
+    "106603522": {
+      "gear": {
+        "zh": "从小三凸轮机械塞到 3 号（约 7.6 厘米）一套，至少 10 把快挂。第 4 站为挂片站，末段全挂片。",
+        "en": "Single rack from TCUs to 7.6 cm (3 in, #3), at least 10 draws. Bolted fourth belay and fully bolted finish."
+      }
+    },
+    "107114058": {
+      "gear": {
+        "zh": "正文建议双套机械塞到 3 号（约 7.6 厘米），末段可加 5 号（约 13 厘米），评论对大号需求有分歧。各站均有挂片。",
+        "en": "Doubles to 7.6 cm (3 in, #3), optional 13 cm (5 in, #5) for the finish; opinions differ on wide gear. Bolted belays."
+      }
+    },
+    "108920286": {
+      "gear": {
+        "zh": "攀爬用到 2 号（约 5 厘米），自建站留 2–3 号（约 5–7.6 厘米）机械塞。评论另报柱顶左边有双挂片环站，未核实。",
+        "en": "Gear to 5 cm (2 in, #2), saving 5–7.6 cm (2–3 in, #2–3) cams for the belay. A two-bolt ring anchor left on the pillar top is reported but unconfirmed."
+      }
+    },
+    "109607912": {
+      "warn": {
+        "zh": "第 8、9 段可合并，末段用 60 米绳可能很紧；2024 年 11 月有人报末段下方的双挂片站只剩一个挂片。别把前 4 段的单绳降法套到全线。西南沟下撤可能需要多做树降并有卡绳风险，带上备用扁带。",
+        "en": "Pitches 8 and 9 may link, a 60 m rope can be tight on the last pitch, and only one hanger was reported on the two bolts below it in Nov 2024. The lower four-pitch rappel plan does not cover the full route. Carry spare webbing, as the southwest gully descent can involve extra tree rappels and rope snag risk."
+      },
+      "gear": {
+        "zh": "两套机械塞到 2–3 号（约 5–7.6 厘米），配大岩塞、细缝保护和备用扁带。下部为挂片站，上部有旧挂片、自建站和树站。",
+        "en": "Double cams to 5–7.6 cm (2–3 in, #2–3), large nuts, thin gear, and spare webbing. Bolted belays below; aging bolts, gear belays, and trees above."
+      },
+      "pitches": [
+        {},
+        {},
+        {},
+        {},
+        {
+          "t": {
+            "zh": "过挂片翻小檐，沿缝左上，经窄烟囱或外壁到独立塔顶的两个胶粘挂片。",
+            "en": "Pass a bolt and bulge, then trend left via squeeze or face to two glue-ins atop a detached tower."
+          }
+        },
+        {
+          "t": {
+            "zh": "爬塔后烟囱，从右绕小檐，往左上缓壁找一新一旧两个挂片，可用小塞补强。",
+            "en": "Climb behind the tower, pass the roof on the right and angle left to old and new bolts on a slab. Back up with thin gear."
+          }
+        },
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "118230440": {
+      "gear": {
+        "zh": "常规一套机械塞到 4 号（约 10 厘米）。首站留指缝保护和 4–6 号（约 10–15 厘米）机械塞，屋檐用 5 号（约 13 厘米）。",
+        "en": "Rack to 10 cm (4 in, #4). Save finger pieces and 10–15 cm (4–6 in, #4–6) cams for the first belay, plus a 13 cm (5 in, #5) cam for the roof."
+      }
+    },
+    "118800619": {
+      "warn": {
+        "zh": "首段裂缝会夹绳，去末降站的方向描述不统一。塔顶和末站有旧绳套破损报告，先检查再降，并备好替换绳套。",
+        "en": "Pitch 1 can pinch the rope, and directions to the final rappel station vary. Worn cord is reported at the summit and final anchor—inspect stations and carry replacement cord."
+      }
+    },
+    "118806365": {
+      "loc": {
+        "zh": "Falcon Ledge 最平的一段靠左，起步右边有一根约 2 米高、形似腿骨的白石。",
+        "en": "Far left on the flat part of Falcon Ledge, with a white bone-shaped pillar about 2 m (7 ft) tall to the right of the start."
+      }
+    },
+    "120294847": {
+      "gear": {
+        "zh": "4 个胶粘挂片，一套机械塞到 2 号（约 5 厘米），配中小岩塞。两站均为双挂片站。",
+        "en": "Four glue-ins, a single rack to 5 cm (2 in, #2), and small to medium nuts. Two-bolt belays."
+      }
+    },
+    "123795082": {
+      "gear": {
+        "zh": "2–5 号（约 5–13 厘米）机械塞各一个，站型未注明。",
+        "en": "Singles from 5–13 cm (2–5 in, #2–5). Anchor unspecified."
+      }
+    },
+    "124604034": {
+      "gear": {
+        "zh": "常规一套机械塞到 2 号，多带岩塞和约 2.5 厘米（约 0.75 号）以下机械塞；前约 21 米可用 3 号。第 2 段有 4 个挂片，到双挂片站。",
+        "en": "Standard rack to #2 with extra wires and cams to 2.5 cm (1 in, ~#0.75); optional #3 for the first 21 m (70 ft). Four protection bolts to a two-bolt anchor on pitch 2."
+      }
+    },
+    "125464673": {
+      "gear": {
+        "zh": "到 3 号各两个，4 号一个。首段横切留 0.5、0.75 号，第 1 站可用指缝尺寸或 3 号、4 号（原文写 3/4）。",
+        "en": "Doubles through #3 and one #4. Save #0.5 and #0.75 for the first traverse, and finger sizes or #3/#4 for the pitch 1 belay."
+      },
+      "descent": {
+        "zh": "左树旁向攀爬者左侧进窄谷，岔口左转找左壁站，经 Raptor 用 70 米单绳 6 降：① 15 米，攀下到开阔处，向下坡左侧切灌木台到 Raptor 顶站；② 到绳尾倒攀 3 米到树；③ 35 米到双挂片台；④ 略向下坡右侧 35 米到棕色挂片；⑤ 约 20 米到 Sky Dive；⑥ 到地。",
+        "en": "Enter by the left tree, head climber’s left down the slot and take the left branch to left-wall bolts for 6 rappels via Raptor on one 70 m: ① 15 m (49 ft), scramble until the slot opens and traverse skier’s left across brush to the top Raptor anchor; ② full rope with a 3 m (10 ft) downclimb to a tree; ③ 35 m (115 ft) to two bolts; ④ slightly skier’s right 35 m (115 ft) to brown bolts; ⑤ about 20 m (66 ft) to Sky Dive; ⑥ to ground."
+      }
+    },
+    "126261206": {
+      "pitches": [
+        {},
+        {},
+        {
+          "t": {
+            "zh": "R 级，右移入细缝上陡壁，过 2 个挂片后上石板，用 0.5 号保护到左边小台。",
+            "en": "R rated; step right to a seam and steep wall. Pass two bolts and protect the slab to the small left ledge with a #0.5."
+          }
+        },
+        {}
+      ]
+    }
+  }
+}

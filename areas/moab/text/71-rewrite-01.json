@@ -1,0 +1,1068 @@
+{
+  "crags": {
+    "wall-street": {
+      "warn": {
+        "zh": "有些线的顶站已经不见了，在下面看不到顶站的，要带一套塞子再上。雨后等砂岩完全干透再爬，石头没干透，机械塞可能会被拉出来。停车图钉没核实，只是大概位置。",
+        "en": "Anchors have gone missing from some climbs. If you cannot see one from the ground, carry a trad rack. Wait for the sandstone to dry completely after rain. Cams can pull out of wet rock. The parking pin is approximate."
+      }
+    }
+  },
+  "routes": {
+    "106402021": {
+      "sum": {
+        "zh": "下半段是坡度缓的斜板，很好爬。最难的是刚进内角那几步，过了再对付几步别扭的，往上就能一路反拉到顶站。"
+      },
+      "loc": {
+        "zh": "在南端 Williams Bottom 营地的上方，找那道很显眼的长内角。沿现成的路走过去，别再踩出新路。"
+      },
+      "gear": {
+        "zh": "斜板那截带一套岩塞和几把快挂。内角里用 BD 0.75 到 3 号机械塞，1 号多带几个。有人说最上面反拉那截要留一个 2 号或 3 号，不然掉下来会很远。",
+        "en": "Nuts and draws for the slab. BD #0.75–3 cams with extra #1s for the corner. One climber advises saving a #2 or #3 for the liebacks up top to avoid a long fall."
+      },
+      "descent": {
+        "zh": "从顶站绳降要两条绳，每条至少多长没有写明，标的约 49 米，照这个准备。要是想在中途的链条站停一下，分两次降，先看清楚那个站：有人说只有一个挂片，另一个钻孔是空的。",
+        "en": "Rappel from the top with two ropes. No minimum length is given, so plan for the listed 49 m (160 ft). Look hard at the chain station partway down before splitting the rappel. One climber found a single bolt there and an empty hole."
+      },
+      "warn": {
+        "zh": "标的是 PG13。可以一口气爬完，也可以在内角底下分成两段。单条 60 米绳放不到地。2011 年有人看到下半段第 2 个螺栓上的挂片没了，现在怎样没核实。石头上沙也不少。",
+        "en": "Rated PG13. Link it in one pitch or split it at the base of the corner. A single 60 m rope will not reach the ground. In 2011 the second bolt on the slab was missing its hanger, and its condition now is unknown. Expect sandy rock."
+      }
+    },
+    "105894776": {
+      "sum": {
+        "zh": "挂完最后一个挂片，紧接着的那一步最难。挂片隔得有点远，头一回先锋 5.9 的人要先掂量一下。"
+      },
+      "loc": {
+        "zh": "从南端的 Indian Writing 路牌往右走约 30 米，有一道烟囱，底下是沙，线就贴着它的左边。烟囱右边那条是 Shadowfax。"
+      },
+      "gear": {
+        "zh": "5 个挂片，顶站是两个挂片。"
+      }
+    },
+    "112857157": {
+      "sum": {
+        "zh": "第 1 个挂片离地约 6 米，要小心翼翼爬上去才够得着。往上是几道竖槽，反拉、外撑、两脚撑开轮着来，越接近顶越费力。"
+      },
+      "loc": {
+        "zh": "这条线就叫 Unknown。在南段，紧挨着 Jacob's Ladder 的右边，再往右是 Armageddon。"
+      },
+      "gear": {
+        "zh": "挂上第 1 个挂片之前，底下铺抱石垫，再带一个黄色或绿色的 Alien 小号机械塞。往上都是挂片，有几个没人说过，快挂多带几把。",
+        "en": "Pad the start and bring a yellow or green Alien for the moves below bolt 1. Everything above is bolted. No count is given, so bring extra draws."
+      },
+      "descent": {
+        "zh": "顶站什么样、怎么下来都没人说过，先核实。这面墙上有些线的顶站已经不见了。",
+        "en": "No one describes the anchor or the way down. Check before you climb. Some anchors on this wall have disappeared."
+      }
+    },
+    "112557529": {
+      "sum": {
+        "zh": "光是够到第 1 个挂片就很难，挂上以后那一步还要更难。天冷、摩擦好的时候再来试。"
+      },
+      "loc": {
+        "zh": "在南段，Walk on the Wide Side 的左边，再往左是 Unknown。有人说它和 Walk on the Wide Side 之间还隔着一条，找线时留意。",
+        "en": "South end, between the Unknown right of Jacob's Ladder and Walk on the Wide Side. One account leaves another line between it and Walk on the Wide Side, so check the neighbors."
+      },
+      "gear": {
+        "zh": "沿途有挂片，也有钻孔岩钉，两种混着来。"
+      },
+      "warn": {
+        "zh": "有本旧指南给的是 5.12a/b，试过的人觉得有 5.12+，别照低的那个准备。",
+        "en": "An older guide gives 5.12a/b. People who have tried it call it 5.12+."
+      }
+    },
+    "204331413": {
+      "sum": {
+        "zh": "中段是一组抱石难度的动作，脚点很滑，有人说试之前一定要先把脚点刷干净、做上记号。最后一截斜板很讲技术，全靠脚踩得准。",
+        "en": "A slippery boulder sequence leads into a technical slab finish on precise feet. Brush and tick the crux footholds before you try it."
+      },
+      "loc": {
+        "zh": "在南段，夹在 Walk on the Wide Side 和 Big Sky Mud Flaps 之间。",
+        "en": "Near the south end, between Walk on the Wide Side and Big Sky Mud Flaps."
+      },
+      "gear": {
+        "zh": "沿途 12 个胶栓，还有一枚老岩钉，顶上是固定站。"
+      },
+      "warn": {
+        "zh": "标的约 34 米。有人说 60 米绳刚好能下来，可按标的长度算，60 米绳对折不够，70 米绳也只多出约 1.5 米，未必够。先核实绳长，绳尾打结。",
+        "en": "Listed at 34 m (110 ft). One climber says a 60 m rope just makes it, but by that figure a doubled 60 m is too short and a 70 m has only about 1.5 m (5 ft) to spare. Check your rope and knot the end."
+      }
+    },
+    "204331376": {
+      "sum": {
+        "zh": "起步就是抱石难度的几步，往上技术动作一个接一个。爬到约四分之三高，手脚点变得很小，那里最难。石头表面有点沙。"
+      },
+      "loc": {
+        "zh": "从南段的 Big Sky Mud Flaps 往右数，下一条就是它。再往右是 Just Another Pretty Face。"
+      },
+      "gear": {
+        "zh": "一路 13 个胶栓。"
+      },
+      "warn": {
+        "zh": "标的约 30 米，正好是 60 米绳的一半，放人下来几乎没有余量，未必够。绳尾打结，或者换 70 米绳。"
+      }
+    },
+    "110130825": {
+      "sum": {
+        "zh": "一路是斜板，中间有个小鼓包，从它的右边缘翻过去。坡度一变就得换脚法，拿来练脚正合适。"
+      },
+      "loc": {
+        "zh": "在南段，Brownie 和 Chaco-late Chunk 之间。看到一排挂片从小鼓包的右边绕上去，就是它。"
+      },
+      "gear": {
+        "zh": "8 个挂片，顶站是两个挂片，带链条。"
+      }
+    },
+    "108945216": {
+      "sum": {
+        "zh": "从一段陡峭的挂片梯开始，接着是很薄的裂缝。前两段主要靠鸟嘴钉和薄岩钉往上挪，最后一段换成自由攀，爬进一个凹洞。"
+      },
+      "loc": {
+        "zh": "在 Top 40 的上方，Schoolroom #2 的最右端。先爬到斜板顶，再一直往右横切，过一个挂片，到一个挂片站。从这个站往上才算第 1 段。"
+      },
+      "gear": {
+        "zh": "鸟嘴钉和薄岩钉多带，再带箭形岩钉，机械塞到 BD 2 号。想不敲钉爬第 1 段，就把中号和大号的鸟嘴钉用手塞进去，再配上凸轮钩和最小号的黄铜岩塞，不过有人说凸轮钩在这里信不过。",
+        "en": "Plenty of beaks, thin pins and Lost Arrows, plus cams to BD #2. To climb pitch 1 clean, hand place medium and large beaks and add cam hooks and tiny brass nuts. One climber does not trust the hooks here."
+      },
+      "descent": {
+        "zh": "怎么下来没有说清楚。有人爬到第 3 段的凹洞，怕松石滚到公路上，就从那里撤了。用哪些站、每一降多长、要几条绳都没提，先核实。",
+        "en": "No one gives a full descent. One climber backed off from the pitch 3 alcove because loose rock was ending up on the road. Work out the stations, rappel lengths and number of ropes before you go."
+      },
+      "warn": {
+        "zh": "第 3 段松石多，掉下去会落到公路上。后来有人加了第 4 段（5.10 C2+），能爬到崖顶，自己却不太敢推荐：半高处有一大摞很不稳的巨石，塌下来会砸死保护的人，也会砸到公路，只能沿旁边后打的挂片绕过去。有人在第 2 段冲坠，保护被扯脱，一直掉到保护站下面（坠落系数 2）。",
+        "en": "Loose rock on pitch 3 can land on the highway. A later pitch 4 (5.10 C2+) reaches the rim, but its climbers hesitate to recommend it. A huge, unstable stack of blocks sits halfway up and could kill the belayer and hit the road. Bolts now lead around it. On pitch 2 a climber ripped gear and fell past the belay (factor 2)."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿陡峭的挂片梯往上，接一道很薄的裂缝，爬到一个悬空站。现在也有人不敲钉爬完这段，难度给到 C3。",
+            "en": "Leave the bolt ladder for steep thin nailing to a hanging belay. It also goes clean at C3."
+          }
+        },
+        {
+          "t": {
+            "zh": "先用薄岩钉和箭形岩钉，往上改成不用敲的活动保护，爬到一个挺好的平台。"
+          }
+        },
+        {
+          "t": {
+            "zh": "这段换成自由攀，石头松，手脚要轻，一路爬进凹洞。"
+          }
+        }
+      ]
+    },
+    "105945424": {
+      "sum": {
+        "zh": "最难的地方在最上面那两个挂片。过了以后离链条站还有一截带沙的岩面，虽然容易些，却几乎放不了保护。",
+        "en": "The top two bolts guard the crux. The sandy face from there to the chains is easier but runout."
+      },
+      "loc": {
+        "zh": "在 Static Cling 左边，找一道朝右的内角，从那棵树的正下方起步。"
+      },
+      "gear": {
+        "zh": "4 个挂片，另外带机械塞，最大到 BD 1 号，主要用小号。顶站是固定的，有下降环。"
+      },
+      "descent": {
+        "zh": "从顶站的下降环上绳降。有人说 50 米绳就行，可它对折是 25 米，比标的约 23 米只多出约 2 米，未必够，绳尾打结。",
+        "en": "Rappel from the rings. One climber says a 50 m rope is fine, but doubled it is 25 m (82 ft), only about 2 m (7 ft) more than the listed 23 m (75 ft). Knot the ends."
+      },
+      "warn": {
+        "zh": "标的是 PG13。挂完最后一个挂片，有人在它上面一点又放了一个 0.5 号，再往上就没地方放了。有人在这里掉下来，撞得昏了过去。",
+        "en": "Rated PG13. One climber added a #0.5 just above the last bolt. Beyond that there is nowhere to place gear. A fall there knocked someone unconscious."
+      },
+      "sun": {
+        "zh": "下午晒不到太阳。"
+      }
+    },
+    "106104201": {
+      "sum": {
+        "zh": "顺着一块大岩片的边缘卡手往上，约 9 米处裂缝变宽，往右拐。手小或者刚学卡手的人会更吃力。"
+      },
+      "loc": {
+        "zh": "在 Static Cling 左边约 5 米、Skeletonic 右边。跟着往右斜的主裂缝走，往左岔出去的挂片是另一条 5.11b/c 的线，别跟过去。",
+        "en": "About 5 m (15 ft) left of Static Cling, right of Skeletonic. Stay with the rightward crack. The bolts branching left are a separate 5.11b/c."
+      },
+      "gear": {
+        "zh": "BD 0.5 到 5 号各带一个，3 号多带几个，2 号再加一两个。"
+      },
+      "descent": {
+        "zh": "和 Static Cling 共用顶站。从这里怎么下来没有写明，先核实。",
+        "en": "Shares the Static Cling anchor. No one says how to get down. Check first."
+      },
+      "warn": {
+        "zh": "你爬的是一块和主墙分开的巨大岩片，越往上越明显。上半段放机械塞，尽量让它往左右两边撑，别朝公路那边往外撑，免得把岩片顶开。有的指南只当它是顶绳线，其实有人先锋，全程都放得了保护。",
+        "en": "You are on a huge flake detached from the wall, and it shows more as you climb. Up high, place cams to push left and right, not out toward the road, or they could lever it off. Some guides give only a top-rope, but people lead it and it takes gear all the way."
+      }
+    },
+    "105939455": {
+      "sum": {
+        "zh": "沿细缝往上，借着侧拉点爬到屋檐底下，这是第一处难点。翻过屋檐是第二处，之后转到右边墙上收尾。"
+      },
+      "loc": {
+        "zh": "从 Top 40 往右约 15 米，找一道朝左的内角。镁粉印很重，约三分之二高的地方有个屋檐。"
+      },
+      "gear": {
+        "zh": "机械塞一套到 BD 3 号，加小号三凸轮机械塞和一套岩塞。屋檐下的塞子用快挂延长。有人说护住难点全靠三凸轮的 0 号和 00 号。要架顶绳，先在屋檐下放一个塞子定住绳子的方向。",
+        "en": "Cams through BD #3, small TCUs, nuts and draws to extend placements under the roof. One climber protected both cruxes with #0 and #00 TCUs. For a top-rope, leave a directional under the roof."
+      },
+      "descent": {
+        "zh": "顶站在右边墙上，和 Potash Bong Hit 共用。怎么下来没人提过，先核实。",
+        "en": "The anchor is on the right wall, shared with Potash Bong Hit. No one says how to get down. Check first."
+      }
+    },
+    "106389546": {
+      "sum": {
+        "zh": "第 1 段头 9 米微微带仰角，开始是宽缝，很快收成指尖缝，再往上还有手缝和一截浅烟囱。大多数人只爬这一段。",
+        "en": "The first 9 m (30 ft) overhang slightly. A wide crack narrows to tips before hands and a shallow chimney. Most people stop after pitch 1."
+      },
+      "loc": {
+        "zh": "从 Static Cling 往右约 6 米，就是下一条。再往右约 18 米是 Eat the Rich。"
+      },
+      "gear": {
+        "zh": "带沙漠裂缝常用的一套，起步的宽缝再加一两个大号，离地约 3 米处正好放 BD 5 号。指尖到指缝的小号多带，尤其是 0.3 号，有人带了三个，说五个都用得上。",
+        "en": "Standard desert rack plus 1–2 wide pieces for the start. A BD #5 fits about 3 m (10 ft) up. Bring extra tips and finger sizes, especially #0.3. One climber brought three and wanted five."
+      },
+      "descent": {
+        "zh": "只有第 1 段的绳降说得清楚：一条 70 米绳，或者两条 60 米绳，单条 60 米不够。爬了第 2、3 段以后怎么下来没有写明，先核实。",
+        "en": "Rappel pitch 1 with one 70 m rope or two 60 m ropes. A single 60 m is too short. No one says how to get down from pitches 2 and 3. Check first."
+      },
+      "warn": {
+        "zh": "第 1 段上半截石头又松又软，正下方别停车，没事的人也别待在那里。往上两段是没爬过的人写的，只能当参考。从第 1 站稍微往下、再往右横，有一排较新的挂片，是另一种走法。左边这条的末段，有本指南说有 5.12。",
+        "en": "Rock high on pitch 1 is loose and soft. Keep cars and bystanders out from under it. The next two pitches were described by someone who had not climbed them, so treat them as a guess. From the first anchor you can also step down and right to newer bolts. One guidebook gives the left finish 5.12."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "先爬宽缝，从约 25 厘米收到约 10 厘米。接着是指缝、指尖缝和一小截手缝，过了浅烟囱，就到大平台上的链条站，这个站从公路上就看得见。",
+            "en": "Start in a crack tapering from 25 to 10 cm (10 to 4 in). Pass fingers, tips, some hands and a shallow chimney to chains on a big ledge. You can see them from the road."
+          }
+        },
+        {
+          "t": {
+            "zh": "往左上爬，到一道朝右的内角底下。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿内角里那道细缝往上，到一个看着很旧的站。指尖到指缝大小的塞子可能要好几个。",
+            "en": "Follow the thin crack to an older anchor. Expect to use several cams in tips and finger sizes."
+          }
+        }
+      ]
+    },
+    "108353525": {
+      "sum": {
+        "zh": "先沿一道黑色外角往上，再上一块斜板。到第 4 个挂片开始变难，得一下一下拍着棱边往上抓，最后几步脚点也很差。"
+      },
+      "loc": {
+        "zh": "就在 Man After Midnight 左边。起步的地方常被灌木挡着，找那道有挂片的黑色外角。"
+      },
+      "gear": {
+        "zh": "一共 5 个挂片。"
+      },
+      "warn": {
+        "zh": "标的是 PG13。第 1 个挂片很高，够到它之前有几步很吓人。上了斜板，离第 2 个挂片还有很长一段没有保护。",
+        "en": "Rated PG13. The first bolt is high, with scary moves below it. Then comes a long runout across the slab to bolt 2."
+      }
+    },
+    "106353365": {
+      "sum": {
+        "zh": "下半段难度中等，一会儿有挂片，一会儿要自己放塞子。难点在上面那道外角，点都很小。"
+      },
+      "loc": {
+        "zh": "左边是 Desp-Arete，右边是 Baby Blue，它夹在中间。"
+      },
+      "gear": {
+        "zh": "6 个挂片，还要带 BD 0.75、3、4 号机械塞。"
+      },
+      "warn": {
+        "zh": "虽然归在运动线里，只带快挂不够，下半段要自己放塞子。",
+        "en": "Filed as a sport route, but draws alone are not enough. The lower half needs gear."
+      }
+    },
+    "105717559": {
+      "sum": {
+        "zh": "一道很窄的内角，里面是指缝，累了可以两脚撑在两边歇一歇。离链条站还有约 2 米时内角没了，只剩一道笔直的指缝。"
+      },
+      "loc": {
+        "zh": "从 30 Seconds Over Potash 往左约 30 米，找一道朝左的窄内角。"
+      },
+      "gear": {
+        "zh": "机械塞用 BD 0.3、0.4、0.5 号，加上 Metolius 1 号和 2 号，各带两个左右。也有人建议 2 厘米上下的多带几个。",
+        "en": "BD #0.3, #0.4 and #0.5 cams plus about a couple each of Metolius #1 and #2. One climber suggests extra pieces around 2 cm (0.75 in)."
+      },
+      "descent": {
+        "zh": "顶上有链条站，怎么下来没有写明。这条线也没标长度，绳子按长的准备，绳尾打结。",
+        "en": "Chains at the top, but no one says how to get down. No length is given either, so bring a longer rope and knot the end."
+      }
+    },
+    "106353378": {
+      "sum": {
+        "zh": "刚起步就费劲，中间一截岩面好爬些，最难的几步偏偏留在顶站旁边。"
+      },
+      "loc": {
+        "zh": "就在 Baby Blue 右边，两条紧挨着。"
+      }
+    },
+    "110190724": {
+      "sum": {
+        "zh": "头 6 米左右是指尖缝，动作很吃力，过了就轻松些，可以一路指锁。快到顶时缝又收成指尖大小，有人觉得那里才最难。",
+        "en": "Power through about 6 m (20 ft) of tips, then ease into finger locks. The crack thins again high up, which one climber found the hardest part."
+      },
+      "loc": {
+        "zh": "在 Under the Boardwalk 左边的沟里，紧挨着 I Love Loosey 的右边。"
+      },
+      "gear": {
+        "zh": "起步用最小号的机械塞或者小岩塞。往上从指尖大小到 BD 0.5 号，每样带三个。也有人只带三个 0.3 号、三个 0.4 号，其余各一个。",
+        "en": "Micro cams or small nuts for the start, then triples from tips through BD #0.5. One climber was happy with triples in #0.3 and #0.4 and singles in the rest."
+      },
+      "warn": {
+        "zh": "起步左边那道岩片是近几年才裂开的，敲着发空，也有点松，别把塞子放在它后面。有人说自从它裂开，起步反而比从前容易。",
+        "en": "The flake on the left at the start opened up only in recent years. It sounds hollow and feels loose, so do not place gear behind it. People say it made the opening moves easier than before."
+      },
+      "descent": {
+        "zh": "没人说过顶站什么样、从哪里下来，先核实。",
+        "en": "No one describes the anchor or the way down. Check before you climb."
+      }
+    },
+    "107892079": {
+      "sum": {
+        "zh": "从右边的棱往左横移到岩面，再夹住左右两道棱往上挤。最后两个挂片那里坡度缓下来，可脚下有沙，还是踩不踏实。",
+        "en": "Traverse left from the right edge and compress the twin arêtes. The angle eases for the last two bolts, but the sandy feet stay insecure."
+      },
+      "loc": {
+        "zh": "在 Nervous in Suburbia 左边，找那块往外凸、有两道棱的岩体，从右边那道棱起步。"
+      },
+      "gear": {
+        "zh": "8 把快挂，顶上是链条站。有人说挂片已经全部换成新胶栓。",
+        "en": "8 draws to chains. The bolts have reportedly been replaced with glue-ins."
+      },
+      "warn": {
+        "zh": "第 1 个挂片很高，够到它之前的几步又别扭。往上有两处很难挂绳，有人觉得比标的更难。",
+        "en": "Awkward moves to a high first bolt. A couple of clips higher up are desperate, and one climber thinks it is harder than listed."
+      }
+    },
+    "105717502": {
+      "sum": {
+        "zh": "第 1 个挂片挂上以后就在腰的高度，难点也在这里，要抠着几道斜得不顺手的小边过去。往上还有三个挂片，岩面约 5.8 到 5.9。"
+      },
+      "loc": {
+        "zh": "在 30 Seconds Over Potash 左边，比 Lucy in the Sky with Potash 还要往左一点。第 1 个挂片有点高，从右边爬过去挂。"
+      },
+      "gear": {
+        "zh": "4 个挂片，顶站也是挂片。有人说 50 米绳就够用。",
+        "en": "4 bolts and a bolted anchor. One climber found a 50 m rope long enough."
+      }
+    },
+    "105717463": {
+      "sum": {
+        "zh": "沿一道朝左的内角往上，反拉和卡手换着来。费劲的地方有三段，每段之间都能站稳，歇口气、放好塞子再走。"
+      },
+      "loc": {
+        "zh": "从 Moab 方向过来，岩壁上有个大缺口，过了它再走约 107 米，有一小块停车带，线就在它右端的内角里。旁边要是变成一长片缓斜板，就是走过头了。"
+      },
+      "gear": {
+        "zh": "常规一套机械塞到 BD 3 号，再带小号到中号的三凸轮机械塞和岩塞。离地那几步可以用粉色的 Tricam。"
+      },
+      "descent": {
+        "zh": "顶站在对面那面墙上，从那里沿原线绳降下来。"
+      },
+      "warn": {
+        "zh": "几乎总有人在爬或者排队。等的时候别站到车道上。"
+      }
+    },
+    "120344782": {
+      "sum": {
+        "zh": "上下各有一小截裂缝，中间是一段直墙，跟着 4 个挂片爬，动作很刁。最后约 3 米是好爬的斜板。"
+      },
+      "loc": {
+        "zh": "从 30 Seconds Over Potash 往右走，过了 Rhino Might 和 Right Side In 就是。看到 Sand and Steel 就走过头了。"
+      },
+      "gear": {
+        "zh": "从下往上依次用：一个 BD 2 号，4 个挂片，3 号和 4 号各一个，最后再挂一个挂片，就到顶站。"
+      },
+      "descent": {
+        "zh": "顶上有现成的站，不过怎么下来没有写明，先核实。",
+        "en": "There is an anchor at the top, but no one says how to get down. Check first."
+      }
+    },
+    "110130879": {
+      "sum": {
+        "zh": "沿一道朝右的内角一直往上。沿途固定的保护，只知道有两枚岩钉。",
+        "en": "Climb a right-facing corner. The only fixed gear known on it is two pins."
+      },
+      "loc": {
+        "zh": "在 Treasure Trove Cove 右边。这道内角爬到顶，右边紧挨着的就是 Full Spectrum 的顶端。"
+      },
+      "gear": {
+        "zh": "两枚固定岩钉，顶站是两个挂片。还要带哪些塞子没人说过，上去前先看清裂缝有多宽。",
+        "en": "Two fixed pins and a two-bolt anchor. No one says what else to bring, so size up the crack from the ground first."
+      },
+      "descent": {
+        "zh": "没有写明怎么下来，先核实。",
+        "en": "No one says how to get down. Check first."
+      }
+    },
+    "204149189": {
+      "sum": {
+        "zh": "爬的是两道内角中间的岩面，左边那道内角朝右，右边那道朝左。"
+      },
+      "loc": {
+        "zh": "左边是 Sand and Steel，右边是 Blowing Chunks，它在中间。"
+      },
+      "gear": {
+        "zh": "带 7 把快挂。"
+      }
+    },
+    "105718330": {
+      "sum": {
+        "zh": "最难的就是离地那几步。过了第 3 个挂片就好爬多了，但挂片也隔得更远。"
+      },
+      "loc": {
+        "zh": "从 30 Seconds Over Potash 往右约 46 米，找一片发亮的深色岩面，底下镁粉印很重。"
+      }
+    },
+    "105813163": {
+      "sum": {
+        "zh": "第 1 段是一道浅宽缝，保护很少。第 2 段在内角里，左右各有一道大缝。再往上是烟囱，宽得身体卡不稳。"
+      },
+      "loc": {
+        "zh": "在 Jingus Launch 左边，Wild-eyed Dear 右边约 1 米。两条起步挨得很近，别认错。"
+      },
+      "gear": {
+        "zh": "第 1 段带小号机械塞和岩塞，第 2 段从手缝大小带到 BD 5 号。第 3 段有人建议带大号 Big Bro，爬过的人却说烟囱比它还宽，用不上。第 3 站要自己搭，塞子留够。第 4 段要带什么没人说过。",
+        "en": "Small cams and nuts for pitch 1, hand sizes through BD #5 for pitch 2. Large Big Bros are suggested for pitch 3, but someone who climbed it says the chimney is too wide for them. Save gear for the pitch 3 belay. No one says what pitch 4 takes."
+      },
+      "descent": {
+        "zh": "怎么下来没人说得清楚，上去之前先核实。\n只爬到第 2 段就撤：有人在第 2 段顶上的独立石柱上绕了扁带和下降环，从那里降下来。扁带现在怎样不知道，别直接信。\n爬到顶再下：有人说顶上只有一枚岩钉，也有人说是一个挂片，可以降到右边另一条线上。两种说法都只有一个固定点，那一降多长、要几条绳也没有写明。",
+        "en": "No one gives a clear way down. Check before you go.\nTo bail after pitch 2: one party slung the detached pillar on top of it with webbing and a rap ring. Do not trust old webbing there.\nFrom the summit: one account gives a single pin, another a single bolt, for a rappel to another route on the right. Either way it is only one piece. Length and number of ropes are not given."
+      },
+      "warn": {
+        "zh": "标的是 5.9，可介绍它的人自己只爬到第 2 段就撤了。上面的烟囱又沙又滑，松石多，爬过的人说要做好约 30 米没有保护的准备。全长约 125 米，一条 60 米绳远远放不到地。",
+        "en": "Listed at 5.9, but the climber who described it bailed after pitch 2. The chimney above is silty and insecure with plenty of loose rock, and someone who finished it warns of a 30 m (100 ft) runout. At 125 m (410 ft), one 60 m rope comes nowhere near the ground."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "爬一道浅宽缝，只有缝的最里面能放小塞子，要仔细找。"
+          }
+        },
+        {
+          "t": {
+            "zh": "内角左右各有一道大缝，在两边之间来回换着爬，一直到那根独立石柱。"
+          }
+        },
+        {
+          "t": {
+            "zh": "进宽烟囱，又沙又滑。有人说一路几乎放不了保护，直到保护站，站要自己搭。",
+            "en": "A wide, silty, insecure chimney. A climber reports almost no gear until the belay, which you build yourself."
+          }
+        },
+        {
+          "t": {
+            "zh": "还是那道宽烟囱，沙多，同样几乎没有保护，一直爬到顶。",
+            "en": "More of the same silty, wide chimney to the top, again with almost no gear."
+          }
+        }
+      ]
+    },
+    "112557500": {
+      "sum": {
+        "zh": "到第 1 个挂片之前，深色岩面上全是 5.12 的难动作。往上难度在 5.10d 和 5.12a 之间，有很长一段要在竖槽里双手外撑。",
+        "en": "Continuous 5.12 moves on varnish to the first bolt. Above it the climbing is 5.10d to 5.12a, with a long sequence of double gastons in vertical grooves."
+      },
+      "loc": {
+        "zh": "在 Summit Chimney 和 Jug Roof 之间。抬头看，第 1 个挂片高得很显眼。"
+      },
+      "warn": {
+        "zh": "标的是 X。第 1 个挂片离地约 11 米，够到它之前就有好几步难动作，掉下来可能没命。标的约 30.5 米，60 米绳对折只有 30 米，差一点。用 70 米绳，绳尾打结。",
+        "en": "Rated X. Several hard moves precede the first bolt about 11 m (35 ft) up, and a fall could be fatal. Listed at 30.5 m (100 ft), so a 60 m rope doubled to 30 m (98 ft) falls just short. Use a 70 m and knot the end."
+      },
+      "gear": {
+        "zh": "沿途能放的保护很少，该带哪些也没人说过。",
+        "en": "Very little protection on the way, and no one says what to bring."
+      },
+      "descent": {
+        "zh": "顶上有没有站、怎么下来，都没有写明。这面墙有些线的顶站已经不见了，先核实再上。",
+        "en": "No one describes an anchor or a way down. Some anchors on this wall have disappeared. Check before you climb."
+      }
+    },
+    "111851144": {
+      "sum": {
+        "zh": "在第 1 个挂片那里就要撑上一个岩台，这一下很难。往上还有约 30 米，直墙和斜板都有，手脚点一路在变。"
+      },
+      "loc": {
+        "zh": "在 Shoot Up or Shut Up 和 Frogs of a Feather 左边，是冲沟前的最后一条线。"
+      },
+      "gear": {
+        "zh": "17 把快挂，15 把一路上用，剩下 2 把留给顶站。"
+      },
+      "warn": {
+        "zh": "有人说必须用 70 米绳，绳尾一定要打结。可标的约 37 米，70 米绳对折只有 35 米，按这个算放不到地。80 米绳对折 40 米，也只多出约 3 米。先核实绳长和落点，再放人。",
+        "en": "One climber says a 70 m rope is a must, with a knot in the end. But the listed length is 37 m (120 ft) and a 70 m doubles to only 35 m (115 ft), which falls short. An 80 m doubles to 40 m (131 ft), about 3 m (10 ft) to spare. Check your rope and the landing before lowering."
+      }
+    },
+    "109814347": {
+      "sum": {
+        "zh": "从内角爬进一小截手缝，前面的鼓包石质不好，往右绕开。上面是一道斜着的指尖缝，最考验放塞子的功夫。",
+        "en": "A corner leads to a short hand crack. Step right to avoid poor rock in the bulge, then protect a diagonal tips crack above."
+      },
+      "loc": {
+        "zh": "起点是 Points West 的顶站，不在地面。Points West 就在 Bolts to Bumpy Land 右边，先爬完它，再从站往右上方走，找一道朝左的内角。"
+      },
+      "gear": {
+        "zh": "BD C3 00 号机械塞一个，0.3 号两个，0.4 号三个，0.5、0.75、2 号各一个，再加 10 把快挂。有人说小号机械塞不够的话，上面那道指尖缝全用岩塞也护得住。",
+        "en": "One BD #00 C3, two #0.3s, three #0.4s, singles #0.5, #0.75 and #2, plus 10 draws. One climber says nuts alone will protect the upper tips crack if you are short on thin cams."
+      },
+      "warn": {
+        "zh": "标的是 PG13。下半段有块岩片，塞子在那里吃力会把它崩碎，要用旁边的挂片。路上有松石，保护的人戴头盔。有人说光这一段就正好 30 米，截短过的 60 米绳不够。按标的约 30.5 米算，没截短的也差一点。",
+        "en": "Rated PG13. Loading gear behind the flake low down could shatter it, so use the bolts there. Some rock is loose and the belayer should wear a helmet. One climber puts this pitch alone at exactly 30 m (98 ft), too long for a shortened 60 m rope. By the listed 30.5 m (100 ft), even a full-length one falls just short."
+      },
+      "descent": {
+        "zh": "怎么回到 Points West 的站，再怎么从那里下到地面，都没有写明，先核实。",
+        "en": "No one says how to get back to the Points West anchor, or from there to the ground. Check first."
+      }
+    },
+    "112487526": {
+      "sum": {
+        "zh": "岩面凹凹凸凸，点的形状很怪，动作要边爬边琢磨。从起步到第 2 枚岩钉那一截最要当心。"
+      },
+      "loc": {
+        "zh": "紧挨着 Visible Panty Line 的右边。再往右走，才是 Shoot Up or Shut Up Corner。"
+      },
+      "gear": {
+        "zh": "3 枚钻孔岩钉，加 2 个挂片。"
+      },
+      "warn": {
+        "zh": "标的是 PG13。还没挂上第 2 枚岩钉就掉下来的话，会离地面非常近。爬的人和保护的人都要盯紧这一截。",
+        "en": "Rated PG13. A fall before clipping pin 2 could bring you very close to the ground. Climber and belayer both need to stay alert there."
+      }
+    },
+    "118083512": {
+      "sum": {
+        "zh": "两脚撑在内角两边，手抠着小点往上挪。往上要翻几个鼓包，那里石头偏软，然后往右到顶站。"
+      },
+      "loc": {
+        "zh": "起步藏在灌木后面，要钻到后头去找。这道内角在 Shoot Up or Shut Up 和 Frogs of a Feather 的左边。",
+        "en": "The corner just left of Shoot Up or Shut Up, two lines left of Frogs of a Feather. The start hides behind bushes."
+      },
+      "gear": {
+        "zh": "起步那截要自己放小塞子，多大没有写明。往上有 4 个挂片。",
+        "en": "Small gear for the start, sizes not given, then 4 bolts."
+      },
+      "descent": {
+        "zh": "顶站和右边两条线共用。怎么下来没有写明，先核实。",
+        "en": "Shares the anchor with the two lines to the right. No one says how to get down. Check first."
+      },
+      "warn": {
+        "zh": "标的是 5.11a，有人说这低了差不多一个数字级，起码 5.12-，别按 5.11a 来准备。",
+        "en": "Listed at 5.11a, but one climber thinks that is about a full number grade too low, 5.12- or harder."
+      }
+    },
+    "105966226": {
+      "sum": {
+        "zh": "先直着往上，再跟着挂片往左，挂片之间可以自己补塞子。最后一个难点在最后一个挂片的上面。"
+      },
+      "loc": {
+        "zh": "在 Summit Chimney 右边的下一座大岩堡上。路边有根 4 号反光路桩，线就在它左边一点。"
+      },
+      "gear": {
+        "zh": "机械塞到 BD 2 号，6 把快挂，几条扁带。有人建议加几个小岩塞，再带一个 4 号放在最后一个挂片上面，护住最后那个难点。",
+        "en": "Cams to BD #2, 6 draws and a few slings. Climbers suggest adding small nuts, and a #4 above the last bolt for the final crux."
+      },
+      "descent": {
+        "zh": "和左边的内角线共用顶站，从那里怎么下来没人说过，先核实。",
+        "en": "Shares the anchor with the corner to the left. No one says how to get down. Check first."
+      }
+    },
+    "106146660": {
+      "sum": {
+        "zh": "一离地就是很费力的反拉，顺着岩片爬进裂缝。到了缝顶有一个挂片，从那里往左，爬到链条站。"
+      },
+      "loc": {
+        "zh": "从 Shoot Up or Shut Up 右边的那道岩片起步。"
+      },
+      "gear": {
+        "zh": "带机械塞，要哪些号没有写明。缝顶那个挂片用一把快挂。",
+        "en": "Cams, sizes not given, and one draw for the bolt above the crack."
+      },
+      "descent": {
+        "zh": "顶上是链条站，和左边的 Shoot Up or Shut Up 共用。这条没标长度，那条标的约 24 米，带多长的绳可以照它估。怎么下来没有写明，先核实。",
+        "en": "Chains at the finish, shared with Shoot Up or Shut Up. That route is listed at 24 m (80 ft) and this one has no length, so use it as a guide for rope. No one says how to get down. Check first."
+      },
+      "warn": {
+        "zh": "起步那截放塞子姿势很别扭，有人索性先硬爬过去再放。到了缝顶一定要往左。有人没拐、继续直上，磨出绳沟的软石头断在手里，还砸到了头，人摔出去一大截。",
+        "en": "Placing gear low is awkward, so one climber prefers to boulder through and place higher. Go left at the top of the crack. Someone who kept straight up broke off soft, rope-grooved rock, was hit in the head and took a long fall."
+      }
+    },
+    "106412192": {
+      "sum": {
+        "zh": "从头到尾都比垂直稍缓一点，靠的是脚法。刚离地有一处难点，爬到一半又有一处。"
+      },
+      "loc": {
+        "zh": "从 Flakes of Wrath 往左约 9 米。"
+      },
+      "gear": {
+        "zh": "固定保护一共 5 处，有的是挂片，有的是钻孔岩钉。顶站是两个挂片，带链条。"
+      }
+    },
+    "106927403": {
+      "sum": {
+        "zh": "先卡着宽手缝往上，接着变成两道越来越细的缝。缝没了以后，还得在岩面上继续爬。"
+      },
+      "loc": {
+        "zh": "在 Flakes of Wrath 那道内角的左边起步，爬到上面，两条线用同一个顶站。"
+      },
+      "gear": {
+        "zh": "带机械塞，要哪些号没有写明。上面那截岩面没有挂片，有人打过一个，后来又被拆掉了。",
+        "en": "Cams, sizes not given. No bolts on the face. One was added there and has since been removed."
+      },
+      "descent": {
+        "zh": "可以先爬 Flakes of Wrath，在共用的顶站架好顶绳，再来爬它。这条没标长度，那条标的约 21 米，带多长的绳可以照它估。怎么下来没有写明，先核实。",
+        "en": "Top-rope it from the shared Flakes of Wrath anchor. That route is listed at 21 m (70 ft) and this one has no length, so use it as a guide for rope. No one says how to get down. Check first."
+      },
+      "warn": {
+        "zh": "标的是 R。裂缝到头以后，岩面上一长段没有保护，全靠缝尾那几个塞子。它们都塞在一片约 2.5 厘米厚的岩片后面，掉下来可能连岩片一起扯掉。有人建议在缝尾多放几个。",
+        "en": "Rated R. The face above the cracks is a long runout. Your last gear sits behind a flake only about 2.5 cm (1 in) thick, and a fall could rip the flake off. One climber would stack several pieces where the crack ends."
+      }
+    },
+    "105717511": {
+      "sum": {
+        "zh": "沿一道往左斜的内角爬。中段裂缝变窄，小号机械塞塞不进去，几处收口的地方正好放岩塞，有人觉得这里最难。",
+        "en": "Follow the left-leaning corner to a pinched middle section where small cams will not fit and constrictions favor nuts. One climber found this the crux."
+      },
+      "loc": {
+        "zh": "从 Mississippi High Step 往右约 9 米，爬朝左的那道内角。它左边并排的两道缝是 Direct，别走错。"
+      },
+      "gear": {
+        "zh": "Friend 机械塞带到 3.5 号，2 号和 2.5 号可以多带一个，注意这是 Friend 的号数，不是 BD 的。岩塞带中号到大号，有人用的是 6 到 12 号，过屋檐时放 1 号和 2 号机械塞。",
+        "en": "Friends to #3.5 with an optional extra #2 and #2.5. Those are Friend sizes, not BD. Bring medium to large nuts. One climber suggests #6–12, plus #1 and #2 cams at the roof."
+      },
+      "descent": {
+        "zh": "左边的 Direct 也用这个顶站，爬完可以顺便给它架顶绳。怎么下来没有写明，先核实。",
+        "en": "The Direct on the left uses the same anchor, so you can top-rope it next. No one says how to get down. Check first."
+      }
+    },
+    "106145161": {
+      "sum": {
+        "zh": "爬到第一道横缝就往右移，进一小截笔直的裂缝。再往上是岩面，手点好抓，保护也好放。"
+      },
+      "loc": {
+        "zh": "起步和 Flakes of Wrath 走同一道内角，到第一道横缝才分开。"
+      },
+      "gear": {
+        "zh": "带岩塞，机械塞到 BD 3 号。有人在往右移的时候放 0.5 或 0.75 号，到上面那道横缝放 3 号。"
+      },
+      "descent": {
+        "zh": "直着往上就到顶站。怎么下来没人说过，先核实。",
+        "en": "Finish straight up at an anchor. No one says how to get down. Check first."
+      },
+      "warn": {
+        "zh": "有人说快到顶的地方石质差一些，不过塞子还是放得牢。",
+        "en": "One climber reports poorer rock near the top, though the gear there is still good."
+      }
+    },
+    "107304086": {
+      "sum": {
+        "zh": "顺着大屋檐底下的横缝一路往右，手点大多好抓，脚却几乎没处踩。最难的是最后往上撑的那一下。"
+      },
+      "loc": {
+        "zh": "起步和 Bad Moki Roof 一样，走那道坡度缓的内角。到了屋檐底下，跟着固定快挂往右，别进往左去的窄手缝。"
+      },
+      "gear": {
+        "zh": "起步那截带几个 BD 0.3 到 0.75 号机械塞，第 1 个挂片用一把快挂。再往后本来都挂着固定快挂，现在还在不在没核实。",
+        "en": "Several BD #0.3–0.75 cams and one draw for the first bolt. Fixed draws used to cover the rest, so check that they are still there."
+      },
+      "warn": {
+        "zh": "有人说有个挂片松得能拧动，快到终点的几个手点也容易碎。挂片和固定快挂现在怎样都没核实，先看清楚再信它。",
+        "en": "One climber found a bolt loose enough to twist, and holds near the end are friable. The state of the bolts and fixed draws today is unknown, so look before you trust them."
+      },
+      "descent": {
+        "zh": "顶站在哪、怎么下来都没有写明，先核实。",
+        "en": "No one describes the anchor or the way down. Check first."
+      }
+    },
+    "112285312": {
+      "sum": {
+        "zh": "够到第 1 个挂片难，从它上面爬过去也难。之后能站稳歇一下，再横移一段。过了第 2 个挂片就容易些，往左上爬到顶站。",
+        "en": "Hard moves to and past bolt 1 lead to a stance and a traverse. It eases above bolt 2. Angle up left to the anchor."
+      },
+      "loc": {
+        "zh": "Half Pipe 左边紧挨着的那块弧形黑色斜板就是。"
+      },
+      "gear": {
+        "zh": "5 个挂片，起步可以铺一块抱石垫。虽然归在传统线里，要不要另外带塞子却没人说过。",
+        "en": "5 bolts, plus an optional pad for the start. It is filed as trad, but no one says whether you need gear as well."
+      },
+      "warn": {
+        "zh": "过了第 1 个挂片要横移一段，在这里掉下来后果很严重。"
+      },
+      "descent": {
+        "zh": "没有写明顶站什么样、怎么下来，先核实。",
+        "en": "No one describes the anchor or the way down. Check first."
+      }
+    },
+    "107120893": {
+      "sum": {
+        "zh": "沿朝左的内角往上，快到第 1 个挂片时裂缝变细，这是第一处难点。第二处在最上面，够到顶站前的那几步。"
+      },
+      "loc": {
+        "zh": "从 Bad Moki Roof 往右走 30 多米，紧挨着 Welcome to Anexia 的右边。"
+      },
+      "gear": {
+        "zh": "机械塞从 Metolius 1 号带到 BD 2 号，快挂 2 把。有人说带少了心里没底，建议 BD 0.75 和 1 号各带两个，再加一套中小号岩塞。"
+      },
+      "warn": {
+        "zh": "头 6 米左右，内角左边的石质很差。上面原来有枚岩钉，有人说已经不在了，好在那个位置能放塞子。也有人觉得它比这面墙上别的 5.11 内角更难放保护。",
+        "en": "Poor rock just left of the corner for the first 6 m (20 ft). The upper piton is reportedly gone, but the spot takes good gear. One climber finds it harder to protect than the other 5.11 corners here."
+      },
+      "descent": {
+        "zh": "顶站在内角右边，有三个挂片。怎么下来没有写明，先核实。",
+        "en": "Three-bolt anchor right of the corner. No one says how to get down. Check first."
+      }
+    },
+    "107557785": {
+      "sum": {
+        "zh": "跟着一道细缝往上，一会儿爬到它左边，一会儿爬到右边。过了第 2 个挂片有一处难点，往上就顺多了。细缝只有几小截张开，能放塞子。",
+        "en": "Weave across the seam through a crux above bolt 2, after which it eases. Only short openings in the seam take gear."
+      },
+      "loc": {
+        "zh": "从 Knapping With The Alien 往左数第一条。下面有两个挂片，上面还有两个，中间空了很长一截。"
+      },
+      "gear": {
+        "zh": "4 把快挂和岩塞，再带小号到手缝大小的机械塞，具体哪几号没有写明。",
+        "en": "4 draws, nuts and small to hand-size cams. Exact sizes are not given."
+      },
+      "warn": {
+        "zh": "标的是 PG13。虽然归在运动线里，只带快挂不够，还得自己放塞子。有些地方蒙着一层细沙。",
+        "en": "Rated PG13. Filed as a sport route, but draws alone are not enough and you need gear as well. Expect patches of silt."
+      },
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "105828966": {
+      "sum": {
+        "zh": "岩面比垂直稍缓一点，一会儿抠小边，一会儿撑上平台。有几下要够得很远，个子矮的人更吃力。"
+      },
+      "loc": {
+        "zh": "从 Bad Moki Roof 往右约 46 米，找一片布满小边的岩面，很好认。"
+      },
+      "gear": {
+        "zh": "5 枚钻孔岩钉，顶上是链条站。"
+      }
+    },
+    "106440671": {
+      "sum": {
+        "zh": "开头靠指锁和岩面上的点，爬到一半裂缝变宽，可以卡手。最后要使劲反拉，才够得着链条站。"
+      },
+      "loc": {
+        "zh": "在 Knapping With The Alien 右边。再往右的那道外角，是 Take A Chance On Me。"
+      },
+      "gear": {
+        "zh": "小号机械塞，最大带到 BD 0.75 或 1 号，C3 在这里很好放。接近顶的地方，中号岩塞放得很牢。"
+      },
+      "descent": {
+        "zh": "顶上有链条站，不过离得远，很难够到，有人是直接扑过去的。怎么下来没有写明，先核实。",
+        "en": "The chains at the top are a long reach, and some climbers lunge for them. No one says how to get down. Check first."
+      }
+    },
+    "112797882": {
+      "sum": {
+        "zh": "头两个挂片全靠平衡，比看上去难，第 3 个挂片也不好挂。使劲翻上屋檐，有个大把手可以歇，后面就容易了。",
+        "en": "Balance past the first two bolts, harder than they look, to a delicate third clip. Pull hard over the roof to a jug rest, then it eases."
+      },
+      "loc": {
+        "zh": "就是 Mother Trucker 右边的那道外角。"
+      }
+    },
+    "106274763": {
+      "sum": {
+        "zh": "下面一段又陡又要发力。上面换成指尖缝，还有一组抱石难度的动作，和下面完全是两回事。"
+      },
+      "loc": {
+        "zh": "先沿 Another Roadside Distraction 爬约 6 米，再往左切出去。"
+      },
+      "gear": {
+        "zh": "机械塞从 BD 00 号带到 2 号，沿途还有 4 个挂片。有人说上面的难点用 0.1 号正好，顶站正下方还能放一个 2 号 Friend。",
+        "en": "BD #00–2 cams and 4 bolts. One climber likes a #0.1 at the upper crux and a #2 Friend just below the anchor."
+      },
+      "descent": {
+        "zh": "怎么下来没人说过，先核实。",
+        "en": "No one says how to get down. Check first."
+      }
+    },
+    "105717901": {
+      "sum": {
+        "zh": "先靠指锁和反拉，爬到一个能好好歇的地方。接着挂两个挂片，过卡缝的难点，往上也不轻松。到难点时往左出去才是这条，留在内角里直上是 Astro Dad，有人说更难。",
+        "en": "Finger locks and liebacks lead to a rest. Clip two bolts before the jamming crux and keep working to the finish. This line breaks out left at the crux. Staying in the corner is Astro Dad, said to be harder."
+      },
+      "loc": {
+        "zh": "从 Bad Moki Roof 往右隔几条线，找一道朝右的内角，里面是细缝。半高的地方有两个挂片，内角另一面墙上镁粉印很重。"
+      },
+      "gear": {
+        "zh": "机械塞从绿色 Alien 带到 BD 2 号，快挂 2 把。指锁那截可以加几个中号岩塞。"
+      },
+      "descent": {
+        "zh": "怎么下来没有写明。这条标的约 18 米，和它起点终点都一样的 Astro Dad 却标约 24 米，绳子按长的准备，先核实。",
+        "en": "No one says how to get down. This is listed at 18 m (60 ft), but Astro Dad, with the same start and finish, is listed at 24 m (80 ft). Plan your rope for the longer one and check first."
+      }
+    },
+    "111857451": {
+      "sum": {
+        "zh": "Astro Lad 的直上版本，一直留在内角里。挂片旁边有一组很紧凑的抱石动作。"
+      },
+      "loc": {
+        "zh": "起步和顶站都跟 Astro Lad 一样，只是中间不往左绕，留在内角里。",
+        "en": "Share the start and finish of Astro Lad, but stay in the corner where that line breaks left."
+      },
+      "gear": {
+        "zh": "BD 0.3 到 2 号各一个，外加一把快挂。有人没用那个挂片，靠 0.5 号和一个小号岩塞过了难点。",
+        "en": "One set of BD #0.3–2 cams and one draw. One climber skipped the bolt and protected the crux with a #0.5 and a small nut."
+      },
+      "descent": {
+        "zh": "没有写明怎么下来，先核实。",
+        "en": "No one says how to get down. Check first."
+      }
+    },
+    "105964117": {
+      "sum": {
+        "zh": "沿朝左的内角往上，左边墙上有一枚钻孔岩钉。爬到宽缝形成的屋檐，翻过去以后接着反拉。"
+      },
+      "loc": {
+        "zh": "从 Pinhead 往左约 9 米。它左边是一条老器械线，岩面上全是钉子留下的疤。"
+      },
+      "gear": {
+        "zh": "机械塞带到 BD 3 号，手缝和更小的多带几个。屋檐那里有人用老款 5 号，有人说新款 6 号更合适，新老两代号数不一样，别弄混。宽缝靠上的地方还能再放一个 4 号。",
+        "en": "Cams to BD #3 with extras in hand sizes and smaller. At the roof one climber used an old-style #5 and another prefers a modern #6. Do not mix sizing across generations. A #4 also fits high in the wide crack."
+      },
+      "descent": {
+        "zh": "顶站在屋檐上面，怎么下来没有写明，先核实。",
+        "en": "The anchor is above the roof. No one says how to get down. Check first."
+      }
+    },
+    "106151932": {
+      "sum": {
+        "zh": "一路踩着很薄的小边找平衡，越往上越考验脚法。点上可能有浮沙，容易打滑。"
+      },
+      "loc": {
+        "zh": "从 Pinhead 往右走，还没到 A Fistful of Potash。"
+      },
+      "gear": {
+        "zh": "6 把快挂。嫌挂片隔得远，就再带 BD 2 号、几个小岩塞和小机械塞。有人把 2 号放在头两个挂片之间，后来掉下来，正是它兜住的。",
+        "en": "6 draws. To shorten the runouts, add a BD #2, small nuts and small cams. One climber fell on a #2 placed between the first two bolts and was glad to have it."
+      },
+      "descent": {
+        "zh": "没人提过怎么下来，先核实。",
+        "en": "No one says how to get down. Check first."
+      }
+    },
+    "123574384": {
+      "sum": {
+        "zh": "从左边那道细缝起步，低处就是难点。过了马上换到右边那道缝，快到顶站时还有一处难的。"
+      },
+      "loc": {
+        "zh": "在北段，从 Coup D'etat 往左约 5 米。那里有两道细缝，从左边那道开始爬。"
+      },
+      "gear": {
+        "zh": "5 个挂片，再带 BD 0.75、2、3 号机械塞各一个。顶站是两个挂片。"
+      },
+      "warn": {
+        "zh": "第 1 个挂片很高，有些地方石头偏软。"
+      },
+      "descent": {
+        "zh": "怎么下来没有写明，先核实。",
+        "en": "No one says how to get down. Check first."
+      }
+    },
+    "112153499": {
+      "sum": {
+        "zh": "离地就要使劲。在裂缝里放好塞子以后，还有一串又费力又讲技术的动作。"
+      },
+      "loc": {
+        "zh": "在北段，紧挨着 El Cracko Diablo 的左边。"
+      },
+      "gear": {
+        "zh": "起步可以铺抱石垫。裂缝里放 BD 0.5 和 0.75 号，往上经过一枚钻孔岩钉和一个挂片。挂片下面有个槽，想多放一个就用紫色或绿色的 C3。顶站是两个挂片。",
+        "en": "Pad for the start, BD #0.5 and #0.75 in the crack, then a drilled angle and a bolt. A slot below that bolt takes an optional purple or green C3. Two-bolt anchor."
+      },
+      "warn": {
+        "zh": "挂上那枚钻孔岩钉之前要特别当心。有人在这里掉下来，停住时离地只剩约 30 厘米。",
+        "en": "Take care before clipping the drilled angle. One climber fell there and stopped about 30 cm (1 ft) off the ground."
+      },
+      "descent": {
+        "zh": "从顶站怎么下来没人说过，先核实。",
+        "en": "No one says how to get down. Check first."
+      }
+    },
+    "112861489": {
+      "sum": {
+        "zh": "先爬上一个石墩，不难。从那里往左，靠平衡移到一块岩片上，撑上去才够得着挂片。再往上过两枚岩钉，动作很讲技术。"
+      },
+      "loc": {
+        "zh": "在北段，El Cracko Diablo 和 Diablo Direct 的右边。"
+      },
+      "gear": {
+        "zh": "站在石墩上，先放两个 BD 2 号，配一条长扁带。往上用一个黄色 Alien 和 3 把快挂，顶站的快挂另外留好。",
+        "en": "Two BD #2 cams with a long sling from the pedestal, then one yellow Alien and 3 draws, plus anchor draws."
+      },
+      "warn": {
+        "zh": "标的是 PG13。有本旧指南说可以用扁带套住那块岩片，爬过的人觉得基本套不上，别指望它。",
+        "en": "Rated PG13. An older guide suggests slinging the flake. Someone who climbed it doubts that works, so do not count on it."
+      },
+      "descent": {
+        "zh": "怎么下来没人写过，先核实。",
+        "en": "No one says how to get down. Check first."
+      }
+    },
+    "114347229": {
+      "sum": {
+        "zh": "难的地方一头一尾。起步的内角岩面光亮，缝里只塞得进指尖，快到顶时还要翻一个屋檐。"
+      },
+      "loc": {
+        "zh": "在北段，紧挨着 Junk In The Trunk 的右边，找那道朝左的内角。顶站在左边墙上很高的地方，从下面就看得见。"
+      },
+      "gear": {
+        "zh": "指缝、指尖和更小的机械塞各带两个，其余大小各一个，具体号数没有写明。屋檐那里有一个挂片。",
+        "en": "Doubles from finger sizes down through tips and micros, singles elsewhere. Exact sizes are not given. One bolt at the roof."
+      },
+      "descent": {
+        "zh": "没有写明怎么下来，先核实。",
+        "en": "No one says how to get down. Check first."
+      }
+    },
+    "106009284": {
+      "sum": {
+        "zh": "也叫 The Bush Line。第 1 段沿一道往右斜的裂缝爬，第 2 段换到坡度缓一些的岩面上。"
+      },
+      "loc": {
+        "zh": "在北端，Seibernetics 的左边。半路会和 Small Dog 交叉，别爬串了。"
+      },
+      "gear": {
+        "zh": "机械塞从 BD 00 号带到 3 号，再带几条扁带。第 2 段沿途有 3 枚钻孔岩钉。"
+      },
+      "warn": {
+        "zh": "有本旧指南说第 1 段有一枚小岩钉，现在已经没了。全长约 37 米，60 米绳和 70 米绳对折都放不到地，上去前先想好怎么下来。",
+        "en": "The small piton an older guide mentions on pitch 1 is gone. At 37 m (120 ft), neither a 60 m nor a 70 m rope reaches the ground when doubled. Plan the way down before you start."
+      },
+      "descent": {
+        "zh": "有人没看到保护站。保护站在哪里、怎么下来都没有写明，先核实再上。",
+        "en": "One climber could not see the anchors. No one says where they are or how to get down. Check before you go."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿往右斜的裂缝一路往上。"
+          }
+        },
+        {
+          "t": {
+            "zh": "换到坡度缓一些的岩面，沿途经过 3 枚钻孔岩钉。"
+          }
+        }
+      ]
+    },
+    "203970906": {
+      "sum": {
+        "zh": "沿斜板爬到屋檐，从挂片的正下方翻过去，最难的就是这里。再往右上，顶站在平台边上。"
+      },
+      "loc": {
+        "zh": "在北端，Seibernetics 的左边，半路和 Unemployment Line 交叉。"
+      },
+      "warn": {
+        "zh": "最后那截不难，但石头很松，下脚要小心。这条线没标长度，放人下来前先确认绳子够长，绳尾打结。",
+        "en": "The topout is easy but loose, so watch your feet. No length is given. Make sure your rope reaches before lowering, and knot the end."
+      }
+    },
+    "111747969": {
+      "sum": {
+        "zh": "一组一组的抱石动作，中间都有地方好好歇。过了以后还没完，再连着爬一段 5.11 才到链条站。"
+      },
+      "loc": {
+        "zh": "左边是 The Zipper，右边是 The Flapper，它在中间。"
+      },
+      "warn": {
+        "zh": "第 1 个挂片最好先用预挂杆挂上。"
+      }
+    },
+    "106427953": {
+      "sum": {
+        "zh": "先把 Tender to the Touch 整条爬完，再顺着好抓的大点往右上，继续爬到链条站。"
+      },
+      "loc": {
+        "zh": "在 Eviscerate 左边。先爬 Staph 的头两个挂片，再往右切进 Tender to the Touch。"
+      }
+    },
+    "106427959": {
+      "sum": {
+        "zh": "先爬 Eviscerate 的前 4 个挂片，再往右横切，然后直上到链条站。"
+      },
+      "loc": {
+        "zh": "从 Eviscerate 起步，它在 The Butterfly 和 Hot Popsicle 中间。"
+      },
+      "gear": {
+        "zh": "大约 12 把快挂。说这话的人自己也拿不准，最好多带两把。",
+        "en": "About 12 draws by one climber's guess. Bring a couple more."
+      }
+    },
+    "118702372": {
+      "sum": {
+        "zh": "难点在第 1 和第 2 个挂片之间，要从一个圆滑的捏点往左，够到侧拉点。往上并进 Extended Care，到链条站前还有一组抱石动作。"
+      },
+      "loc": {
+        "zh": "从 Eviscerate 和 Extended Care 往右约 5 米，挂片涂成了橙色，很好认。"
+      },
+      "gear": {
+        "zh": "8 到 10 把快挂，顶站和 Extended Care 共用。有人用一条长扁带延长第 2 个挂片，好爬难点那一步。",
+        "en": "8–10 draws to the shared Extended Care anchor. One climber extended bolt 2 with a long sling for the crux."
+      },
+      "warn": {
+        "zh": "第 1 个挂片很高，够到它之前就有难动作，先用预挂杆挂好再爬。"
+      }
+    },
+    "111800709": {
+      "sum": {
+        "zh": "一离地就要讲技术，小步挪几下，又得远远够一把，一路这样换着来。过了最后一个挂片还没完，上面仍然不好爬。"
+      },
+      "loc": {
+        "zh": "在 Alien Abduction 和 Hubble 之间，挂片是黑色的。"
+      },
+      "gear": {
+        "zh": "8 个挂片，再加顶站。"
+      },
+      "warn": {
+        "zh": "有人说高处断过好几个小边。往左去的那个难点，岩片本来就会晃，现在可能更松了，用力前先试一试。",
+        "en": "Several small edges have broken up high. The flake at the leftward crux always flexed and may be worse now, so test it before you pull."
+      }
+    },
+    "106466053": {
+      "sum": {
+        "zh": "线很长，一路跟着挂片走。先爬一道朝左的内角，再换到一道朝右的内角，最后到链条站。"
+      },
+      "loc": {
+        "zh": "在岩壁右侧那块大石头旁边，Propulsion 的右边。"
+      },
+      "gear": {
+        "zh": "挂片很多，到底几个没人说过，快挂多带几把。",
+        "en": "Plenty of bolts, but no one gives a count. Bring extra draws."
+      },
+      "warn": {
+        "zh": "标的约 29 米，60 米绳对折只多出约 1 米，放人下来未必够。绳尾打结，或者换 70 米绳。",
+        "en": "Listed at about 29 m (95 ft), so a doubled 60 m rope has only about 1 m (3 ft) to spare and may not reach. Knot the end or use a 70 m."
+      }
+    },
+    "106466062": {
+      "sum": {
+        "zh": "约 29 米长，5.10 的动作一个接一个，一直连到顶上的链条站。"
+      },
+      "loc": {
+        "zh": "在 Hubble 右边，那堆大石头上方的一排挂片就是。"
+      },
+      "warn": {
+        "zh": "右边的 Space Walker 会横穿这条线，有人说交会处的岩片是松的，现在怎样没核实，别使劲拉它。标的约 29 米，60 米绳对折只多出约 1 米，放人下来未必够。绳尾打结，或者换 70 米绳。",
+        "en": "Space Walker crosses from the right, and climbers warn of loose rock at the flake where the two meet. Its state today is unknown, so go easy on it. Listed at about 29 m (95 ft), so a doubled 60 m rope has only about 1 m (3 ft) to spare and may not reach. Knot the end or use a 70 m."
+      }
+    }
+  }
+}

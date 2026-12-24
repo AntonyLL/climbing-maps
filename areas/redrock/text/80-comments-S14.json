@@ -1,0 +1,330 @@
+{
+  "crags": {
+    "angel-food-wall": {
+      "way": {
+        "zh": "从 White Rock Spring 停车场沿 Grand Circle Loop 往西走，约 90 米处靠左，别拐到去泉水的支路上。离停车场约 800 米时，主路右边就是沟沿，两棵刺柏旁边有条往下的小路，从这里离开主路，沿陡坡下到沟底。要是走到一根棕色的小路牌，就过头了，往回退约 45 米。在沟底左转走约 18 米，再往右爬上一片平台。往西横过约 200 米的平台，下到第二条沟，翻过巨石，爬上对面的斜坡。直着往上走就到 Tunnel Vision。要去 Purblind Pillar 的话，到墙脚之前就提早往右岔。",
+        "en": "Head west on Grand Circle Loop from White Rock Spring parking, keeping left past the spring spur after 90 m (100 yd). About 800 m (0.5 mi) from the lot, where a trail starts down beside two junipers, drop steeply into the gully on the right. If you reach a small brown signpost, you are about 45 m (50 yd) too far. At the bottom go left for 18 m (20 yd), then climb right onto a plateau. Cross west for 200 m (660 ft), drop into a second gully and scramble over boulders to the far slope. Go straight up to Tunnel Vision or fork right before the cliff for Purblind Pillar."
+      },
+      "sun": {
+        "zh": "东北向，早上晒。一般说不到中午就进阴影，可 5 月有两队在 Purblind Pillar 上晒到下午两点左右；11 月下旬到 12 月几乎整天没太阳。Tunnel Vision 多是烟囱，早上也大半背阴，起步常排队。",
+        "en": "The northeast face gets morning sun. It is usually said to be shaded before noon, but two parties on Purblind Pillar in May had sun until around 14:00. From late November through December it sees almost none. Tunnel Vision is mostly chimneys and shady even in the morning. Expect queues at its start."
+      },
+      "warn": {
+        "zh": "爬到顶的线都从墙背后那条沟走下来，沟里石堆多，夹着几处 4 级倒攀，怎么走看 Tunnel Vision 的下撤。地图末段 454 米直线只示方向，没画出过沟走法。环线冬季 17:00 关门，感恩节和圣诞节 12:00。长多段或关门后离场须提前办晚归许可。",
+        "en": "All routes that reach the top walk off down the gully behind the wall. It has plenty of cairns and a few class 4 downclimbs. See the descent for Tunnel Vision. The final 454 m (1,490 ft) of the map line give direction only and miss the gully crossings. The loop closes at 17:00 in winter and 12:00 on Thanksgiving and Christmas. Get a Late Exit Pass in advance for long multipitch climbs or an exit after closing."
+      }
+    },
+    "seraphim-wall": {
+      "warn": {
+        "zh": "爬到顶的线走 Angel Food Wall 背后那条沟下来，看 Purblind Pillar 的下撤。地图末段 554 米直线只示方向，接近墙脚要四级攀爬。有人在 Turiel 用缩水的 70 米绳绳降才勉强够长，出发前先核对实际绳长。环线冬季 17:00、感恩节和圣诞节 12:00 关门，长多段或关门后离场要提前办晚归许可。",
+        "en": "Routes that top out walk off down the gully behind Angel Food Wall (see Purblind Pillar). The final 554 m (1,818 ft) on the map show direction only, with class 4 scrambling near the base. A shrunken 70 m rope barely reached the ground on Turiel, so check your actual rope length. The loop closes at 17:00 in winter and 12:00 on Thanksgiving and Christmas; get a Late Exit Pass in advance for long multipitch climbs or exiting after closing."
+      },
+      "sun": {
+        "zh": "东偏北的凹壁，岩质好、人少，清早短暂见光，冬天冷。2026 年 3 月底有人说裂缝上午 11 点起就阴了。",
+        "en": "The recessed ENE face has sound rock, little traffic and brief early sun. In late March 2026 the cracks went into shade from about 11:00. Dress for cold winter belays."
+      }
+    },
+    "the-case-face": {
+      "warn": {
+        "zh": "2026 年 2 月，Basket Case 上方装好了新的下降线，一条 70 米绳降三次到墙脚左端，Basket Case、Cold Case、Men In Back 和 Men In Black 都能从那里下。最后一站从上面不好找。环线冬季 17:00 关门，感恩节和圣诞节 12:00。长多段或关门后离场须提前办晚归许可。",
+        "en": "A new rappel line went in above Basket Case in February 2026. Three rappels on one 70 m rope reach the left end of the base, and it serves Basket Case, Cold Case, Men In Back and Men In Black. The last station is hard to see from above. The loop closes at 17:00 in winter and 12:00 on Thanksgiving and Christmas. Get a Late Exit Pass in advance for long multipitch climbs or an exit after closing."
+      }
+    }
+  },
+  "routes": {
+    "105732509": {
+      "loc": {
+        "zh": "找一道裂缝，它往上约 5 米就顶到一片屋檐。线路从那里朝右的内角起步，2023 年有人记的坐标是 36.16902, -115.48933。前面有人排队，可以走右边约 15 米的 Tele-vision 第 1 段（5.9+，有挂片），再往上约 9 米接回第 1 站。",
+        "en": "Look for a crack meeting a roof about 5 m (15 ft) up. Start in the right-facing corner, recorded by one climber in 2023 at 36.16902, -115.48933. If there is a queue, take the bolted first pitch of Tele-vision (5.9+), 15 m (50 ft) to the right, and climb about 9 m (30 ft) more to join at the first belay."
+      },
+      "gear": {
+        "zh": "常规一套，机械塞带到 4 号，两个人说 4 号几乎每段都放得下。第 3 段要走烟囱，最好再加一个 5 号或 6 号。粉色和红色三角塞留给隧道。原线只有第 2 站有挂片，别的站都要自己搭。烟囱里背包很碍事，能不带就不带，要带就用辅绳吊在身下。",
+        "en": "Standard rack with cams to #4, a size two climbers could place on almost all the pitches. Add a #5 or #6 if you climb the chimney on pitch three, and save pink and red Tricams for the tunnel. Only the second belay on the original line has bolts, so build the rest. A pack is a nuisance in the chimneys. Leave it behind or trail it below you on a cord."
+      },
+      "warn": {
+        "zh": "起步往右横移那几步保护很差，掉下来可能直接落地，好几个人都提醒过。第 3 段的烟囱一离站就有 6 到 12 米几乎放不了保护，2009 年有人在这段滑落，摔得很疼，领攀 5.7 还吃力的人先别来。最后一段要往左横，别爬到最顶上。起步常排队。环线冬天 17:00 关门，感恩节和圣诞节 12:00 就关。爬长的多段线，或者要在关门后离开，都得提前办晚归许可。",
+        "en": "The moves right at the very start take poor gear and a fall can reach the ground, as several climbers warn. The pitch-three chimney has 6–12 m (20–40 ft) with almost no protection straight off the belay. A climber slipped there in 2009 and took a painful fall, so choose something else if leading 5.7 is still hard for you. On the last pitch traverse left and stay off the very top. Expect queues at the start. The loop closes at 17:00 in winter and 12:00 on Thanksgiving and Christmas; get a Late Exit Pass in advance for long multipitch climbs or exiting after closing."
+      },
+      "descent": {
+        "zh": "走路下来，石堆摆得很密。除了第 1 步，左右都按往下走的方向算。\n① 最后一段别爬到最顶，往左横到大平台上再收绳，怎么横看第 6 段。从平台背后往西南，手脚并用翻过一道约 4.5 米高的岩脊，就进了墙背后的沟。\n② 左转，跟着石堆顺沟往东南下。大多是 3 级地形，夹着几处 4 级倒攀，开头最陡，有的地方脚下很空。只跟石堆走，有的岔路会把人带到断崖边上。\n③ 往下有一块约 12 米见方的黑色大岩块，最难倒攀的一截就在它右边。不想倒攀，可以绕着那里的一棵刺柏绳降，不过 2023 年有人说树已经磨得厉害。岩块左边另有一条小路，通到一块套着旧扁带的大石头，看着也能降，就是可能偏长。两边在下面会合。\n④ 快到墙脚时，包放在起点的，往左出沟，沿墙脚的小路走回去，那里岔路很多。东西都带在身上的，靠右走，直接接上主路回停车场，更省事。\n十来个人没有绳降，直接倒攀下来，2014 年有人从降点旁边的窄缝挤下去，说很容易。一定要降，就带 60 米或更长的绳：2009 年和 2016 年各有一队从带下降环的扁带站往下降，都说一条 60 米绳对折刚刚够到底，绳尾要打结。\n第 3 步也能绕开。要是停在一个石墩顶上，头上还有竖直的岩壁，就别再往上爬。从石墩另一侧下去，往后约 6 米有道烟囱，下面连着一条沟，顺着下几分钟、上百米，再往右急转，跟石堆横过一段很窄的深色岩面，出来就比那个降点低得多了。2011 年和 2020 年各有一个人这么走。\n白天从顶上走回车上要一个多小时。天黑后有人靠着石堆走下来过，也有一队说又陡又吓人，走了近两小时。车钥匙别留在墙脚的包里，2012 年有人摸黑没找着。\n爬到半路不好撤。2016 年有队爬完第 3 段往下降，绳子卡住了，他们说还不如往上爬完。",
+        "en": "Walk off. The way is thick with cairns. Except in step 1, left and right are as you walk down.\n① Do not climb to the very top on the last pitch. Traverse left to the huge ledge and unrope there (see pitch six). Behind the ledge, scramble southwest over a rib about 4.5 m (15 ft) high into the gully at the back of the wall.\n② Turn left and follow cairns southeast down the gully. It is mostly class 3 with a few class 4 downclimbs, steepest at the start and exposed in places. Stay with the cairns, because some side tracks end at a drop.\n③ Farther down is a black block about 12 m (40 ft) across, with the biggest downclimb of the descent on its right side. To avoid it you can rappel from a juniper there, though one climber said in 2023 that the tree was badly worn. A small path on the left of the block leads to a boulder with old slings that also looks usable, if a bit long for a rappel. The two sides meet again below.\n④ Near the base, leave the gully to the left if your packs are at the start, and take the path along the wall, where side trails branch off all over. If you carried everything, it is less trouble to keep right and join the main trail straight to the parking lot.\nAbout a dozen climbers downclimbed without a rappel, and one in 2014 squeezed down a slot next to the anchor and found it easy. If you do want to rappel, bring at least a 60 m rope. Parties in 2009 and 2016 went down from slings with a ring, and both said a doubled 60 m rope only just reached. Knot the ends.\nYou can also skip step 3. If you find yourself on a pedestal with vertical rock still overhead, climb no higher. Go down its far side to a chimney about 6 m (20 ft) back, which leads into a gully. Follow that for a few minutes, a hundred meters or more, turn hard right and follow cairns across a narrow strip of dark rock. You come out well below the rappel. One climber went this way in 2011 and another in 2020.\nIn daylight it takes a little over an hour from the top to the car. People have followed the cairns down after dark, but one party called it steep and scary and needed nearly two hours. Do not leave car keys in a pack at the base. In 2012 someone could not find theirs in the dark.\nRetreat is awkward. In 2016 a party rappelled after pitch three and got a rope stuck. They said going up would have been the better choice."
+      },
+      "time": {
+        "zh": "从停车场来回，几队人用了 5 到 8 个半小时。前面有队伍堵着会久得多，2012 年有一队 10:30 起步，20:30 才回到车上，头灯要带着。",
+        "en": "Parties took 5–8.5 hours car to car. Slower teams ahead can add a lot. In 2012 one party started climbing at 10:30 and was back at the car at 20:30, so carry headlamps."
+      },
+      "sun": {
+        "zh": "大半条线藏在烟囱和内角里，早上也晒不到多少，夏天中午到下午两点之间全部转阴，盛夏也有人爬。8 月有队每人带 4 升水还不够。保护站总在阴影里，冬天很冷，要带保暖的衣服。",
+        "en": "Most of the route hides in chimneys and corners, so even the morning brings little sun. In summer the whole line is shaded from somewhere between noon and 14:00, and people climb it in midsummer. One pair in August found 4 liters of water each was not enough. The belays never see the sun and get very cold in winter, so bring warm layers."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿内角爬到屋檐底下，手抓着点往右横移几步，接上主裂缝，再穿过一段烟囱到站。横移那几步把手好，脚点要找准，能放的保护很少，放了要用长扁带，不然绳阻很大。往上待在缝里，岩面上的点不牢，2018 年有人掰断过一块。绳子拖不动，就在约三分之二高的大岩台上先停一站。",
+            "en": "Climb the corner and hand-traverse right beneath the roof. Then follow the main crack through a chimney to the belay. The traverse has good hands, but look for the feet. It takes little gear, and anything you place needs a long sling or the drag is heavy. Above, stay in the crack, because a face hold broke on a climber in 2018. If the rope will not move, belay on the big ledge about two-thirds of the way up."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿宽烟囱往上，到一个大岩台，右边有块大圆石，常套着扁带。它上方分成两道烟囱，走左边那道，右边是 Stilgar's Wild Ride。再往上 9 到 12 米是双挂片站，2026 年还有人用。那里半悬空，脚下的裂缝很会卡绳，收绳要一圈圈搭在身上。好几个人宁可停在大岩台上自己搭站。",
+            "en": "Take the broad chimney to a big ledge with a boulder on the right that often has slings around it. Two chimneys rise above. Go left, as the right one is Stilgar's Wild Ride. The two-bolt belay is 9–12 m (30–40 ft) higher and was still in use in 2026. It is half hanging and the crack under it eats ropes, so lap-coil as you bring the rope in. Several climbers would rather build a belay on the big ledge."
+          }
+        },
+        {
+          "t": {
+            "zh": "烟囱更陡更窄，一离站就有很长一段放不了保护，有大塞子就推着往上走。钻得深更稳，块头大就只能撑在外面爬。不想钻烟囱，就先挂站上方那颗挂片，再往左到岩面上，沿开口朝右的浅内角边挂边放塞子，约 5.8，近二十个人改走这边。约 12 米后回到烟囱，最后约 4.5 米还是没有保护；也可以沿岩面一直爬到隧道，那是 Tele-vision 的第 3、4 段。别从右边的岩面绕，2013 年有人在那里碰到一大块松石。烟囱尽头是个很大的岩台，在那里建站。别和第 2 段连着爬，60 米绳不够长。",
+            "en": "A steeper, narrower chimney with a long stretch straight off the belay that takes almost no gear, so push a big cam along if you have one. It is more secure deep inside, but big climbers have to stay on the outside. To avoid the chimney, clip the bolt above the belay, move left onto the face and follow a shallow right-facing corner on bolts and gear, about 5.8. Nearly twenty climbers chose this side. Go back into the chimney after about 12 m (40 ft), where the last 4.5 m (15 ft) are still unprotected. Or stay on the face to the tunnel, which is pitches three and four of Tele-vision. Do not go around on the face to the right, where a climber met a big loose block in 2013. The chimney ends on a very large ledge, where you belay. Do not link this with pitch two, since a 60 m rope is too short."
+          }
+        },
+        {
+          "t": {
+            "zh": "先翻过一个小屋檐，再沿裂缝爬将近一整条绳的长度，把手很大。离开岩台要偏左，2025 年有队跟着右边的粉印走，把隧道整个错过了。半路那个小洞不是隧道，接着往上，到隧道前面那个很大的平台才停。",
+            "en": "Pull a small roof and follow the crack on big holds for nearly a rope length to the large tunnel ledge. Bear left as you leave the belay. In 2025 a party followed chalk on the right and missed the tunnel completely. The small cave partway up is not the tunnel, so keep climbing until you reach a huge ledge."
+          }
+        },
+        {
+          "t": {
+            "zh": "保护员也站进洞里，绳阻小很多。往左走约 6 米，从沾着粉的岩片起步，背后那面墙上也有好点。爬约 8 米到卡石附近就往左，沿斜台横到侧面的出口。别朝头顶的亮光直上，三个人爬高了，越高越窄也越难。能放保护的地方很少：卡石前右侧有人放过两个六角塞，后壁洞点能放三角塞，往左横约 3 米处能放 4 号。出洞前几步最滑。出来后先往上爬一截，把第一个塞子放高、放在右边，不然跟攀的人脱手会荡进内角，绳子也会卡进左边的缝。再沿短裂缝到平台。块头大也过得去，有个约 91 公斤的人说里面很稳。",
+            "en": "Bring the belayer inside too, which cuts the drag. Walk about 6 m (20 ft) left and start at the chalked flake. The wall behind you has good holds as well. After about 8 m (25 ft), near the chockstone, head left along a ramp to the opening at the side. Do not go up toward the light overhead. Three climbers ended up too high, where it only gets tighter and harder. Gear is scarce. Two hexes have gone in on the right below the chockstone, pockets in the back wall take Tricams, and a #4 fits about 3 m (10 ft) into the leftward traverse. The moves just before the exit are the slickest. Once out, climb a bit before placing anything and put the first piece high and on the right. Otherwise a falling second swings into the corner and the rope jams in the crack on the left. Finish up a short crack to a ledge. Big climbers fit, and one of about 91 kg (200 lb) felt secure in there."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿朝左内角里的手缝往上，翻过一个好爬的小屋檐，屋檐前少放塞子，不然绳阻很大。头顶只剩最后一截陡墙时往左横，绕过转角，约 9 米外有个很大的平台。横切不难，可脚下很空，跟攀的人也要护好。到了上面和保护员互相听不见，先约好信号。别顺着岩面直上，那里约 5.8，几乎放不了保护，上去了也不好下来，2026 年 12 月还有人特意提醒。",
+            "en": "Follow the hand crack in the left-facing corner and pull an easy small roof. Place little before it, or the drag gets heavy. When only a last steep wall remains overhead, traverse left around the corner to a huge ledge about 9 m (30 ft) away. It is easy but exposed, so protect your second as well. You cannot hear each other from up there, so agree on signals first. Do not go straight up the face. It is about 5.8 with almost no gear, and getting down from the top of it is awkward, as a climber warned again in December 2026."
+          }
+        }
+      ]
+    },
+    "108141213": {
+      "warn": {
+        "zh": "2014 年有人到第 1 站时只剩 1 个挂片能用，上去先检查，自己加固。第 5 段隧道又滑又难放保护，最后一段要往左横，别爬到最顶上。每段多长都是爬过的人估的。第 2、5、6 段有人评 5.4、5.6、5.7，都比下面标的难。环线冬天 17:00 关门，感恩节和圣诞节 12:00 就关。爬长的多段线，或者要在关门后离开，都得提前办晚归许可。",
+        "en": "In 2014 the first belay was down to a single usable bolt, so inspect it and back it up. The pitch-five tunnel is slick with scarce gear, and on the last pitch traverse left and stay off the very top. Pitch lengths are climbers' estimates, and one climber graded pitches two, five and six 5.4, 5.6 and 5.7, all harder than shown below. The loop closes at 17:00 in winter and 12:00 on Thanksgiving and Christmas; get a Late Exit Pass in advance for long multipitch climbs or exiting after closing."
+      },
+      "descent": {
+        "zh": "终点和 Tunnel Vision 是同一个，照它的走法下来。走路就行，石堆摆得很密。除了第 1 步，左右都按往下走的方向算。\n① 最后一段别爬到最顶，往左横到大平台上再收绳，怎么横看第 6 段。从平台背后往西南，手脚并用翻过一道约 4.5 米高的岩脊，就进了墙背后的沟。\n② 左转，跟着石堆顺沟往东南下。大多是 3 级地形，夹着几处 4 级倒攀，开头最陡，有的地方脚下很空。只跟石堆走，有的岔路会把人带到断崖边上。\n③ 往下有一块约 12 米见方的黑色大岩块，最难倒攀的一截就在它右边。不想倒攀，可以绕着那里的一棵刺柏绳降，不过 2023 年有人说树已经磨得厉害。岩块左边另有一条小路，通到一块套着旧扁带的大石头，看着也能降，就是可能偏长。两边在下面会合。\n④ 快到墙脚时，包放在起点的，往左出沟，沿墙脚的小路走回去，那里岔路很多。东西都带在身上的，靠右走，直接接上主路回停车场，更省事。\n十来个人没有绳降，直接倒攀下来，2014 年有人从降点旁边的窄缝挤下去，说很容易。一定要降，就带 60 米或更长的绳：2009 年和 2016 年各有一队从带下降环的扁带站往下降，都说一条 60 米绳对折刚刚够到底，绳尾要打结。\n第 3 步也能绕开。要是停在一个石墩顶上，头上还有竖直的岩壁，就别再往上爬。从石墩另一侧下去，往后约 6 米有道烟囱，下面连着一条沟，顺着下几分钟、上百米，再往右急转，跟石堆横过一段很窄的深色岩面，出来就比那个降点低得多了。2011 年和 2020 年各有一个人这么走。\n白天从顶上走回车上要一个多小时。天黑后有人靠着石堆走下来过，也有一队说又陡又吓人，走了近两小时。车钥匙别留在墙脚的包里，2012 年有人摸黑没找着。",
+        "en": "This shares its finish with Tunnel Vision, so descend the same way. Walk off. The way is thick with cairns. Except in step 1, left and right are as you walk down.\n① Do not climb to the very top on the last pitch. Traverse left to the huge ledge and unrope there (see pitch six). Behind the ledge, scramble southwest over a rib about 4.5 m (15 ft) high into the gully at the back of the wall.\n② Turn left and follow cairns southeast down the gully. It is mostly class 3 with a few class 4 downclimbs, steepest at the start and exposed in places. Stay with the cairns, because some side tracks end at a drop.\n③ Farther down is a black block about 12 m (40 ft) across, with the biggest downclimb of the descent on its right side. To avoid it you can rappel from a juniper there, though one climber said in 2023 that the tree was badly worn. A small path on the left of the block leads to a boulder with old slings that also looks usable, if a bit long for a rappel. The two sides meet again below.\n④ Near the base, leave the gully to the left if your packs are at the start, and take the path along the wall, where side trails branch off all over. If you carried everything, it is less trouble to keep right and join the main trail straight to the parking lot.\nAbout a dozen climbers downclimbed without a rappel, and one in 2014 squeezed down a slot next to the anchor and found it easy. If you do want to rappel, bring at least a 60 m rope. Parties in 2009 and 2016 went down from slings with a ring, and both said a doubled 60 m rope only just reached. Knot the ends.\nYou can also skip step 3. If you find yourself on a pedestal with vertical rock still overhead, climb no higher. Go down its far side to a chimney about 6 m (20 ft) back, which leads into a gully. Follow that for a few minutes, a hundred meters or more, turn hard right and follow cairns across a narrow strip of dark rock. You come out well below the rappel. One climber went this way in 2011 and another in 2020.\nIn daylight it takes a little over an hour from the top to the car. People have followed the cairns down after dark, but one party called it steep and scary and needed nearly two hours. Do not leave car keys in a pack at the base. In 2012 someone could not find theirs in the dark."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿红色陡壁往上，一离地就很累手，过三四个挂片，再接一道短裂缝，爬上大平台。两个人觉得比标的难。上面没人的话，可以再往上爬约 9 米，停在 Tunnel Vision 的第 1 站。",
+            "en": "Climb steep, pumpy red rock past three or four bolts and a short crack to a large ledge. Two climbers found it harder than graded. If nobody is above, you can go about 9 m (30 ft) higher and use the first belay of Tunnel Vision."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿烟囱往上爬，中途横穿 Tunnel Vision，到它左边的双挂片站。出了第二道烟囱要靠左走，往右看到扁带，就是上了 Tunnel Vision。别和第 1 段连着爬，2017 年有队每走一步都在拽绳子。",
+            "en": "Chimney across Tunnel Vision to a two-bolt stance on its left. Keep left after the second chimney, since the slings out right belong to Tunnel Vision. Do not link it with pitch one. A leader did in 2017 and had to haul the ropes up at every step."
+          }
+        },
+        {},
+        {
+          "t": {
+            "zh": "继续爬岩面，挂片之间自己补塞子，到隧道口的大平台，在那里自己建站。中途那个挂片站别停，四个人都这么说，不然爬下一段时绳阻会很大。隧道口在它上方 9 到 12 米、稍微偏右，不到跟前看不见。",
+            "en": "Supplement bolts with gear to the big tunnel ledge and build a belay there. Four climbers say to skip the bolted belay on the way, or the next pitch gets heavy rope drag. The tunnel is 9–12 m (30–40 ft) above it and slightly right, hidden until you are right there."
+          }
+        },
+        {
+          "t": {
+            "zh": "保护员也站进洞里，绳阻小很多。往左走约 6 米，从沾着粉的岩片起步，背后那面墙上也有好点。爬约 8 米到卡石附近就往左，沿斜台横到侧面的出口。别朝头顶的亮光直上，三个人爬高了，越高越窄也越难。能放保护的地方很少：卡石前右侧有人放过两个六角塞，后壁洞点能放三角塞，往左横约 3 米处能放 4 号。出洞前几步最滑。出来后先往上爬一截，把第一个塞子放高、放在右边，不然跟攀的人脱手会荡进内角，绳子也会卡进左边的缝。再沿短裂缝到平台。块头大也过得去，有个约 91 公斤的人说里面很稳。",
+            "en": "Bring the belayer inside too, which cuts the drag. Walk about 6 m (20 ft) left and start at the chalked flake. The wall behind you has good holds as well. After about 8 m (25 ft), near the chockstone, head left along a ramp to the opening at the side. Do not go up toward the light overhead. Three climbers ended up too high, where it only gets tighter and harder. Gear is scarce. Two hexes have gone in on the right below the chockstone, pockets in the back wall take Tricams, and a #4 fits about 3 m (10 ft) into the leftward traverse. The moves just before the exit are the slickest. Once out, climb a bit before placing anything and put the first piece high and on the right. Otherwise a falling second swings into the corner and the rope jams in the crack on the left. Finish up a short crack to a ledge. Big climbers fit, and one of about 91 kg (200 lb) felt secure in there."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿朝左内角里的手缝往上，翻过一个好爬的小屋檐，屋檐前少放塞子，不然绳阻很大。头顶只剩最后一截陡墙时往左横，绕过转角，约 9 米外有个很大的平台。横切不难，可脚下很空，跟攀的人也要护好。到了上面和保护员互相听不见，先约好信号。别顺着岩面直上，那里约 5.8，几乎放不了保护，上去了也不好下来，2026 年 12 月还有人特意提醒。",
+            "en": "Follow the hand crack in the left-facing corner and pull an easy small roof. Place little before it, or the drag gets heavy. When only a last steep wall remains overhead, traverse left around the corner to a huge ledge about 9 m (30 ft) away. It is easy but exposed, so protect your second as well. You cannot hear each other from up there, so agree on signals first. Do not go straight up the face. It is about 5.8 with almost no gear, and getting down from the top of it is awkward, as a climber warned again in December 2026."
+          }
+        }
+      ]
+    },
+    "105821892": {
+      "loc": {
+        "zh": "从 Tunnel Vision 起步处稍往下，沿墙脚的小路往右横着走，经过 Healy's Chimney 那个巨大的洞。再往右、稍微往上一点，那道显眼的裂缝就是起点，右边不远有个小拱洞，可以当标志。先爬约 12 米很陡的 3 级地形，才到系绳子的地方。",
+        "en": "Traverse right below Tunnel Vision, pass the cavern of Healy's Chimney and head slightly up right to an obvious crack. A small arch just to the right is a good landmark. You scramble about 12 m (40 ft) of steep class 3 before roping up."
+      },
+      "gear": {
+        "zh": "绳子至少 60 米。机械塞从最小号带到 3 号（约 8 厘米），最小的在第 2、5 段一离站就用得上。4 号有人用得上，也有人白带一趟。只有第 4 站有挂片，其余都要自己搭，留好 2、3 号。第 4 段刚进宽缝时，留心找一道小横缝，能放小号机械塞或中号滑动岩塞。",
+        "en": "At least a 60 m rope and cams from the tiniest to 8 cm (3 in, #3). The tiniest go in right off the belays on pitches two and five. Some made use of a #4, others carried it for nothing. Only the fourth belay has bolts, so save a #2 and #3 for the others. Look for a small horizontal taking a small cam or medium slider nut at the wide start on pitch four."
+      },
+      "warn": {
+        "zh": "这条线左右横来横去，第 1、3、5 段都有人爬错，先把那几段看清楚。第 5 段一离站踩的小凸点可能会断，挂上挂片之前掉下来会砸到保护员。第 4 段开头约 6 米不好放保护。从第 3 段起就不适合往回撤了。环线冬天 17:00 关门，感恩节和圣诞节 12:00 就关。爬长的多段线，或者要在关门后离开，都得提前办晚归许可。",
+        "en": "The route weaves back and forth, and people have gone wrong on pitches one, three and five, so read those closely. The small knobs just off the fifth-pitch belay may snap, and a fall before the bolt lands on your belayer. The first 6 m (20 ft) of pitch four are hard to protect. Retreating from pitch three or higher is not advisable. The loop closes at 17:00 in winter and 12:00 on Thanksgiving and Christmas; get a Late Exit Pass in advance for long multipitch climbs or exiting after closing."
+      },
+      "descent": {
+        "zh": "走路下来，石堆摆得很密。除了第 1 步，左右都按往下走的方向算。\n① 到顶后往南、稍微上坡，穿过一片松林。一进松林就往左偏，也就是面朝山的左边、东南方向，去接一条明显的大沟。另有一排石堆贴着上方的岩壁往右走，2010 年有队跟错了，又折回来。\n② 顺大沟往东下，会和 Tunnel Vision 下来的沟会合。大多是 3 级地形，夹着几处 4 级倒攀，石头有松的，有的地方脚下很空。只跟石堆走，有的岔路会把人带到断崖边上。\n③ 往下有一块约 12 米见方的黑色大岩块，最难倒攀的一截就在它右边。不想倒攀，可以绕着那里的一棵刺柏绳降，不过 2023 年有人说树已经磨得厉害。岩块左边另有一条小路，通到一块套着旧扁带的大石头，看着也能降，就是可能偏长。两边在下面会合。\n④ 快到墙脚时，包放在起点的，往左出沟，沿墙脚的小路走回去，那里岔路很多。东西都带在身上的，靠右走，直接接上主路回停车场，更省事。\n十来个人没有绳降，直接倒攀下来，2014 年有人从降点旁边的窄缝挤下去，说很容易。一定要降，就带 60 米或更长的绳：2009 年和 2016 年各有一队从带下降环的扁带站往下降，都说一条 60 米绳对折刚刚够到底，绳尾要打结。\n白天从顶上走回车上要一个多小时。天黑后有人靠着石堆走下来过，也有一队说又陡又吓人，走了近两小时。车钥匙别留在墙脚的包里，2012 年有人摸黑没找着。\n走下来的路不短，好几个人都说要把走路的鞋带上。爬完第 1 段就想撤的话，要用两条 60 米绳绳降。",
+        "en": "Walk off. The way is thick with cairns. Except in step 1, left and right are as you walk down.\n① Head south and slightly uphill through the pines. Bear left (southeast, as you face the mountain) as soon as you are among the trees, toward an obvious big gully. Another line of cairns heads off to the right, along the headwall. A party followed it by mistake in 2010 and had to come back.\n② Go east down the gully, which joins the one used from Tunnel Vision. It is mostly class 3 with a few class 4 downclimbs, some loose rock and exposure in places. Stay with the cairns, because some side tracks end at a drop.\n③ Farther down is a black block about 12 m (40 ft) across, with the biggest downclimb of the descent on its right side. To avoid it you can rappel from a juniper there, though one climber said in 2023 that the tree was badly worn. A small path on the left of the block leads to a boulder with old slings that also looks usable, if a bit long for a rappel. The two sides meet again below.\n④ Near the base, leave the gully to the left if your packs are at the start, and take the path along the wall, where side trails branch off all over. If you carried everything, it is less trouble to keep right and join the main trail straight to the parking lot.\nAbout a dozen climbers downclimbed without a rappel, and one in 2014 squeezed down a slot next to the anchor and found it easy. If you do want to rappel, bring at least a 60 m rope. Parties in 2009 and 2016 went down from slings with a ring, and both said a doubled 60 m rope only just reached. Knot the ends.\nIn daylight it takes a little over an hour from the top to the car. People have followed the cairns down after dark, but one party called it steep and scary and needed nearly two hours. Do not leave car keys in a pack at the base. In 2012 someone could not find theirs in the dark.\nThe walk is fairly long, and several climbers suggest carrying approach shoes. Retreat from pitch one takes two 60 m ropes."
+      },
+      "time": {
+        "zh": "光爬这条线，有人慢慢来用了约 4 小时，另一队从墙脚到墙脚约 6 小时。从停车场来回，三个人用过 9 小时，四个人分两组用过 10 小时。",
+        "en": "The climbing alone took one party about 4 hours at a relaxed pace, and another needed about 6 hours base to base. Car to car, a team of three took 9 hours and four people in two teams took 10."
+      },
+      "sun": {
+        "zh": "5 月早上起步会一路晒着，两队人说到下午两点左右才阴。3 月和 10 月早起也晒到中午前后，3 月有队 11:30 才起步，整天没见到太阳。11 月下旬要很早才赶得上一点，12 月底完全没有。天热多带水，有人带了 3 升，爬完第 4 段就喝光了。",
+        "en": "In May a morning start means sun the whole way, and two parties found no shade until around 14:00. Early climbers in March and October had sun until about noon, while a party that started at 11:30 in March saw none all day. In late November only a very early start catches a little, and in late December there is none. Carry extra water in the heat. One climber finished 3 liters by the end of pitch four."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "爬一小段到长着树丛的平台，从树丛右边绕过去，再沿裂缝往上。约 43 米处有片往右斜的小屋檐，它右边那条缝看着好爬，其实是岔路，2022 年有人就跟错了。从屋檐左边直上，再爬约 12 米，到看得见第 2 段那颗挂片的小岩台，自己搭站。那里的缝多在一块空心岩片后面，三个人建议停在屋檐底下搭。扁带 2024 年底起就没了，2026 年 11 月有人见到左边有个挂片站，但离线太远。",
+            "en": "Pass the bushes on the right and follow the crack. At about 43 m (140 ft) there is a small roof slanting right. The crack on its right looks inviting but leads off route, as a party found in 2022. Stay left of the roof and go straight up another 12 m (40 ft) to a small ledge with a view of the pitch-two bolt, and build a belay. Most cracks there are behind a hollow flake, so three climbers suggest belaying under the roof instead. The slings have been gone since late 2024. In November 2026 someone saw a bolted anchor on the left, too far off the line to be handy."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿仰角下面的裂缝往右上走，缝变细后往右踩上白色石板，走低一点更好爬。挂片左下方有个沙漏形的大把手，捏着用，别往外拽。过了挂片，抓着圆滑的点往右翻过岩肩，再往上几步到平台，自己建站。2024 年底这里有过三颗挂片，2026 年 5 月已经没了。",
+            "en": "Follow the crack up right below the overhang. Where it fades, stay low across white slab to a bolt. The big hourglass-shaped hold to its lower left is for pinching, so do not yank it outward. Then round the shoulder right to a gear belay. There were three bolts here in late 2024, but they were gone by May 2026."
+          }
+        },
+        {
+          "ft": 100,
+          "t": {
+            "zh": "从第 2 站往右横移约 6 米，进一道宽水槽，往上约 9 米，挂上大岩洞旁边的挂片就从右边出来。别顺着水槽一直往上，2007 年和 2014 年都有人走错；看到白色竖壁上的挂片，就是爬过头了。第 1 颗上方 3 到 4.5 米、略偏右还有第 2 颗，2026 年有人说要先往右上去够它；也有好几个人直接往右横过褐色岩面，沿它右边的裂缝上一小段。再往右上，到宽缝下面的大平台就停，有根很粗的石柱能套着做站。这段约 30 米，老说法写 46 米，有两队因此爬过了头。第 2 站正上方那条是 5.9 的变线。",
+            "en": "Traverse right 6 m (20 ft) from the second belay into a wide groove. Climb it for 9 m (30 ft), clip the bolt beside a big hueco and leave the groove to the right. Do not keep going up it, as people did by mistake in 2007 and 2014. If you see a bolt on a vertical white face, you are too high. A second bolt is 3–4.5 m (10–15 ft) above the first and a little right. In 2026 a climber advised going up right to that one first. Several others simply crossed the brown face rightward and took the crack on its right edge for a short way. Then move up right and stop on the roomy ledge below the wide crack, where you can sling a very thick pillar. The pitch is about 30 m (100 ft). Older notes give 46 m (150 ft), and two parties overshot the ledge because of that. Straight up from the second belay is a 5.9 variation."
+          }
+        },
+        {
+          "t": {
+            "zh": "从大平台沿宽裂缝爬到头，再顺着一串岩台走，左手边就是深沟。走到白色岩石上的挂片站，几乎用满一条 60 米绳。开头约 6 米不好放保护，往上隔一段就收窄一次，放得下 1 到 3 号。把手很大，撑着两边、踩着岩面就能上，不用挤进缝里。有两个人觉得没带大塞子算 5.7 R。",
+            "en": "Follow the wide crack from the big ledge to its end, then ledges above a chasm on the left, and belay at bolts in white rock. It uses nearly all of a 60 m rope. The first 6 m (20 ft) are hard to protect. Above, the crack pinches down now and then to take #1–3. The holds are huge, so stem and use the face instead of squirming into the crack. Two climbers call it 5.7 R without big cams."
+          }
+        },
+        {
+          "t": {
+            "zh": "出站先过一个挂片，爬白色岩面上的细缝。挂片离站约 2.5 米，挂上之前先塞一个最小号的机械塞，小凸点可能会断，只踩大的。快到缝头有个小屋檐，左右都能过，有人说走右边绳阻大很多。离站 18 到 30 米、坡度一缓就往右横切，到朝左的大内角下面建站，再顺着缝往上就错过第 6 段了。",
+            "en": "Pass a bolt in the white seams about 2.5 m (8 ft) off the belay. Slot a tiny cam before you reach it and stand only on the larger knobs, as small ones may snap. At a small roof near the end of the seams, one climber found that going left gave much less rope drag. As soon as the angle eases, 18–30 m (60–100 ft) up, traverse right and belay beneath the big left-facing corner. Keep following the crack and you will miss pitch six."
+          }
+        },
+        {
+          "t": {
+            "zh": "在岩台上看不见灌木丛，就再往右挪几步。朝大灌木丛的方向爬，还没到就往左拐上岩面。过 2 个挂片后往右横回裂缝，再沿 4 级斜坡走到顶。第 1 个挂片偏低，在裂缝左边约 3 米，容易错过。两个挂片隔着 6 到 12 米，岩片薄，踩之前先看牢不牢。60 米绳可能够不到顶上那棵树，提前自己搭站。",
+            "en": "If you cannot see the bush from the ledge, move a few steps right. Climb toward it but break left below it onto the face, pass two bolts and traverse right into the crack to a class 4 summit ramp. The first bolt is low and about 3 m (10 ft) left of the crack, so it is easy to miss. The bolts are 6–12 m (20–40 ft) apart and the flakes are thin, so check them before you commit. A 60 m rope may not reach the tree on top, so build a belay before it."
+          }
+        }
+      ]
+    },
+    "123004807": {
+      "gear": {
+        "zh": "机械塞带两套到 2 号（约 5 厘米），再带一到两个 4 号（约 10 厘米），护第 3 段那截宽缝。下来最好用一条 70 米绳。",
+        "en": "Double cams to 5 cm (2 in, #2), plus one or two 10 cm (4 in, #4) for the wide section on pitch three. Bring a 70 m rope for the way down."
+      },
+      "warn": {
+        "zh": "走到墙脚那一截最要当心，最后是 4 级地形，脚下很空，四个人提醒过，其中两个人说它比爬线还难。",
+        "en": "Take the most care on the approach. It ends with exposed class 4 scrambling that four climbers mention, and two of them call it harder than the route itself."
+      },
+      "descent": {
+        "zh": "从第 3 站接 Fools Rush In 的绳降线下来，最好带一条 70 米绳，降两次，绳尾打结。\n① 从第 3 站降约 30 米，到 Fools Rush In 第 2 段下方的树。第 3 站 2023 年起是两个挂片。树上的扁带 2026 年 3 月有人说还好，用之前自己看一眼。\n② 从树往东斜着降，落到 Foolish Other 起步的沟里，70 米绳要用满，最后还得手脚并用走一小截。途中有棵树把路分成两边，走面朝墙的左边。2025 年有人看过右边，70 米绳离地还差约 10 米。沟里有副大鸟骨架，2026 年 3 月还在，看见就对了。\n2026 年有人说第 2 降 60 米绳也行，放完约 30 米要接着倒攀几步，不好回头。",
+        "en": "Join the Fools Rush In rappels at the third belay. One 70 m rope is best. Make two rappels and knot the ends.\n① Rappel about 30 m (100 ft) to the tree below pitch two of Fools Rush In. The third belay has had two bolts since 2023. One climber found the slings on the tree in good shape in March 2026, but look for yourself.\n② Angle east from the tree into the gully where Foolish Other starts. This takes all of a 70 m rope and ends with a short scramble. Partway down a tree splits the way, so stay on the left as you face the wall. On the right a 70 m rope was about 10 m (33 ft) short of the ground in 2025. A large bird skeleton, still in the gully in March 2026, tells you that you are in the right place.\nIn 2026 one climber said a 60 m rope also works for the second rappel, but after about 30 m (100 ft) you have to downclimb a few committing moves."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿那条容易的裂缝爬到头，再往右斜着横切约 3 米，到一个宽敞的岩架设站。全长约 27 米。",
+            "en": "Follow the easy crack to its end and traverse diagonally right 3 m (10 ft) onto a broad shelf. About 27 m (89 ft) in all."
+          }
+        },
+        {
+          "t": {
+            "zh": "从岩架左端钻进烟囱，先过几步带砂的岩面，有人觉得一离站这几步最难。再往右上方横出来，这一截脚下很空。接着进第二道烟囱，爬到顶上的岩架设站。全长约 45 米。",
+            "en": "Start in the chimney on the left and work through a gritty section, which one party found the hardest part. Step up right onto exposed face holds to a second chimney and ledge. About 45 m (148 ft)."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿左斜的裂缝一直往上，抓着一个个圆洞爬到第 3 站，这个站和 Fools Rush In 共用。约 30 米，2026 年有人评 5.6。",
+            "en": "Follow the pocketed left-leaning crack to the anchor shared with Fools Rush In. About 30 m (100 ft), and 5.6 according to one climber in 2026."
+          }
+        }
+      ]
+    },
+    "105732839": {
+      "warn": {
+        "zh": "从斜台到进裂缝那一截最要当心，能放的地方不显眼：横缝里放 0.3 号，岩洞里放 4 号，掉下来才不至于落地。进了裂缝一路都好放。最后到顶站的岩面又没什么可放的，两个人觉得有点悬。早年评过 R，后来爬的人都说不至于。",
+        "en": "Take care between the ramp and the crack, where the placements are not obvious. A #0.3 in the horizontal and a #4 in a hueco should keep you off the ground. The crack itself protects well all the way. The last face to the anchor has little again, and two climbers found it a bit runout. It was once rated R, but later climbers disagree."
+      }
+    },
+    "105732632": {
+      "gear": {
+        "zh": "带几个中号到大号的岩塞，机械塞一套到 4 号（约 10 厘米）。顶站是挂片，2011 年换过，2023 年有人说状况很好。",
+        "en": "Several medium to large nuts and cams to 10 cm (4 in, #4). Bolted anchor, replaced in 2011 and said to be in good shape in 2023."
+      },
+      "descent": {
+        "zh": "用一条绳从顶站沿原路绳降。标约 18 米，可 2016 年有人说实际长得多，一条 70 米绳用掉了大半才到地。别带短绳，绳尾打结。",
+        "en": "Rappel the line with one rope. It is listed at 18 m (60 ft), but in 2016 a climber found it much longer and used up most of a 70 m rope to reach the ground. Do not bring a short rope, and knot the end."
+      },
+      "warn": {
+        "zh": "顶站上方还有一小段两颗挂片的 5.11c，别顺手接着爬：2014 年有人上去，只找到一根没有挂耳的旧螺杆，没有顶站，最后倒攀一步跳了下来。",
+        "en": "Above the anchor is a short 5.11c extension with two bolts. Do not carry on up it by default. A climber in 2014 found no anchor at the top, only an old stud with no hanger, and ended up reversing a move and jumping off."
+      }
+    },
+    "105732863": {
+      "gear": {
+        "zh": "带一套岩塞，机械塞到 3 号（约 8 厘米），好几个人说最小的几号很有用。第 3 站是两个挂片，其余的站自己搭，顶上有三个固定岩塞。绳子带一条 70 米的还是两条，先看下撤再定。",
+        "en": "Set of nuts and cams to 8 cm (3 in, #3). Several climbers were glad of the tiniest cams. Two bolts at pitch three, gear belays elsewhere and three fixed nuts on top. Read the descent before deciding between one 70 m rope and two ropes."
+      },
+      "descent": {
+        "zh": "有两种降法，要带的绳不一样，上去之前先想好。\n新线只要一条 70 米绳，2024 年 12 月有一个人说的：\n① 从顶上大石头的三个固定岩塞，再往左上爬约 4.5 米，到一个带链条的站。\n② 沿左边那条 Ovis 降四次到地。Ovis 标约 137 米，70 米绳降四次最多 140 米，几乎没有余量，绳尾打结。\n老线必须带两条绳。没把握找到链条站，就按这个准备：\n① 从顶上的固定岩塞降到第 3 站的两个挂片。岩塞上的扁带是 2014 年换的，自己带一段备用。\n② 从第 3 站降约 50 米，到线路右边岩架上的站，一条 70 米绳不够。\n③ 从岩架上的站，降到起步附近的岩架。2006 年有人说这个站只有一个挂片加一枚岩钉，后来换没换不清楚，先检查再用。",
+        "en": "There are two ways down and they need different ropes, so decide before you start up.\nThe new line takes a single 70 m rope. One climber described it in December 2024:\n① From the three fixed nuts in the summit block, climb up left about 4.5 m (15 ft) to an anchor with chains.\n② Make four rappels down Ovis, the route to the left. Ovis is listed at 137 m (450 ft) and four rappels on a 70 m rope cover 140 m (459 ft) at most, so there is almost nothing to spare. Knot the ends.\nThe old line needs two ropes. Plan on it if you are not sure of finding the chains:\n① From the fixed nuts to the two bolts at the third belay. The slings on the nuts date from 2014, so bring some of your own.\n② From the third belay about 50 m (164 ft) to a ledge anchor right of the line. A single 70 m rope will not reach.\n③ From that ledge anchor to the ledge near the start. In 2006 it was one bolt and one piton, and nobody says whether that has changed. Inspect it before you use it."
+      },
+      "warn": {
+        "zh": "R 级，2019 年也有人觉得没那么险。第 1 段和第 4 段保护都隔得远。第 3 段过了挂片还有约 3 米没有保护，下面就是岩台，有人说这里最危险。第 2 段跟攀的人掉下来会荡出去，领攀绕棱时尽量把保护放高。直接横切有人评 5.11+，有人评 5.11a；先上棱的走法难度低一些，但有人觉得更危险。保护挂片 2011 年大多换了新的，旧挂片还留在旁边，会转，别挂错。",
+        "en": "Rated R, though one climber in 2019 found it less serious. The first and last pitches are runout. On pitch three you climb about 3 m (10 ft) past the bolt above a ledge, which one climber calls the most dangerous spot. The second can take a big swing on pitch two, so place gear as high as you can at the corner. The direct traverse is graded 5.11+ by some and 5.11a by others. Climbing the rib first is easier, but one climber finds it more dangerous. Most protection bolts were replaced in 2011. The old ones were left beside them and spin, so clip the right one."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿岩面爬向一道又短又细的裂缝，到小灌木。灌木上方约 6 米有个挂片，过了它翻鼓包，这里保护隔得有点远，鼓包那里能放最小的机械塞。然后进另一道裂缝，在明显的位置自己搭站。旧绳结 2020 年清掉了，只剩一个固定岩塞。",
+            "en": "Take a thin crack to a bush, then pass a bolt about 6 m (20 ft) up and pull a slightly runout bulge, where the tiniest cams fit. Build a belay at the obvious spot in the next crack. The old knotted slings were removed in 2020 and only a fixed nut is left."
+          }
+        },
+        {
+          "t": {
+            "zh": "先沿裂缝往上，再往右爬到岩面上，横切时要让那个挂片高过自己。绕过岩棱还有一个挂片，过了它才分两种走法：直接横切要抓薄片，有人说脆，有人说很结实，两个人说最难的几步离挂片已经有约 2.7 米；先上棱再往右横的难度低一些。两种走法在下一个挂片会合，再接两道深色内角，到大平台左边设站。",
+            "en": "Leave the crack for a bolt on the right and keep it above you as you traverse. Another bolt sits around the arête. From there cross directly on thin holds, called breakable by one party and solid by another, with the hardest moves about 2.7 m (9 ft) out from the bolt according to two climbers. Or climb the rib and hand-traverse right. Link two corners to the left end of a ledge."
+          }
+        },
+        {
+          "t": {
+            "zh": "从大平台往右上，沿一道很浅的内角往上，再回头往左，找白色岩面上的挂片。别往左去灌木那边，也别一直往右进那道又宽又脏的裂缝。过了挂片直上到双挂片站，这一截没有保护。有人劝别和第 4 段连着爬，也有人建议不停这个站，一口气到顶。",
+            "en": "From the big ledge go up right along a very shallow corner, then look back left for the bolt on white rock. Do not head left to the bush, and do not keep going right into the wide dirty crack. Climb straight up past the bolt to the two-bolt belay, with no gear in between. One climber advises against linking this with pitch four, while another skips the belay and goes to the top."
+          }
+        }
+      ]
+    },
+    "106196669": {
+      "sum": {
+        "zh": "沿一道黑色水痕往上，最紧张的是第一个挂片往上那一截，中间那个挂片 2024 年只剩螺杆。之后只剩一小截石板。",
+        "en": "Climb the black streak. The crux is the stretch above the first bolt, where one bolt had lost its hanger in 2024. A short slab follows."
+      },
+      "warn": {
+        "zh": "标的是 PG13，但 2024 年有人说实际是 X，够最后一个挂片时掉下来会直接落地。约 5 米处有个新挂片，约 7 米处只剩一根生锈的螺杆，挂不了快挂，下一个新挂片要到约 11 米。有说法是右边小缝能补保护，这个人说没有那道缝，别处也放不了。那年 11 月再去，挂耳还是没有。后来补没补上没人说过，起步前先从地面看清楚。也有人改用顶绳爬。",
+        "en": "Listed PG13, but in 2024 one climber called it X, with a ground fall if you come off reaching for the last bolt. That climber found a new bolt at 5 m (15 ft), a rusted stud with no hanger at 7 m (23 ft) and the next new bolt at 11 m (35 ft). A small seam on the right is supposed to take gear, but the same climber found no seam and nothing else to protect the gap. The hanger was still missing that November. Nobody says whether it has been put back since, so look from the ground before you start. It has been top-roped instead."
+      },
+      "gear": {
+        "zh": "机械塞带到 3 号（约 8 厘米），1 到 3 号留着在顶上搭站。2024 年也有人说顶上已经有固定站，一个挂片加一枚岩钉，带链条和降环，和 DIC 共用。",
+        "en": "Gear to 8 cm (3 in, #3), saving #1–3 for a belay. In 2024 a fixed anchor was reported on top, one bolt and one pin with chains and rings, shared with DIC."
+      }
+    },
+    "105732737": {
+      "warn": {
+        "zh": "有人说头 8 米左右很考验胆量，够第一个挂片的那几步又很别扭。三个人觉得不止 5.8，2023 年有人猜是掉了手点。",
+        "en": "One climber found the first 8 m (25 ft) heady, and the moves up to the first bolt are awkward. Three climbers think it is harder than 5.8, and one wondered in 2023 whether holds had broken."
+      },
+      "descent": {
+        "zh": "2023 年顶上有两组站：一组是旧的胶栓，一组是新挂片，但没有下降环。那次有人改到旁边 Hard Case 的站绳降，那里是新挂片带下降环。更早有人见到的是开口下降环，2012 年已经生锈，右边那个还有点松。先检查再下放。这条线标约 21 米，也有人说约 24 米。",
+        "en": "In 2023 there were two anchors on top, one of older glue-ins and one of new bolts without rings. That climber moved over and rappelled from Hard Case next door, which has modern bolts and rings. Earlier climbers found cold shuts, rusty by 2012 with the right one slightly loose. Inspect everything before you lower. The route is listed at 21 m (70 ft), though one climber makes it 24 m (80 ft)."
+      }
+    },
+    "126970560": {
+      "warn": {
+        "zh": "下来要走 2026 年 2 月新装的下降线，别照更早的说法找站：2025 年有人落到 Mossy Ledges 一带，有人要在灌木丛里倒攀 5 级地形。三段加起来约 94 米，比标的约 85 米长。",
+        "en": "Use the rappel line installed in February 2026 and ignore older accounts. In 2025 some ended up near Mossy Ledges and others had to downclimb bushy fifth-class ground. The pitches total about 94 m (310 ft) versus the listed 85 m (280 ft)."
+      },
+      "descent": {
+        "zh": "用一条 70 米绳降三次，落在 The Case Face 左侧的 Basket Case 起点。这条新线 2026 年 10 月有人降过，说很省事，当天还接着爬了第二条线。\n① 从顶上面朝墙往左走约 30 米，到 Basket Case 上方的挂片站。\n② 沿 Basket Case 降三次到地。最后一个站从上面很难看见，爬第 1 段的时候就先找好它在哪里。\n每一降有多长没人说过，说过够用的只有 70 米绳，绳尾打结。2025 年的人还没有这条线，用过活树、CU on Top 附近的站和一丛灌木，降了两次到四次，路上还要倒攀，别再跟着走。",
+        "en": "Make three rappels on one 70 m rope to the base of Basket Case, at the left end of The Case Face. A climber who used the new line in October 2026 found it so convenient that they did a second route the same day.\n① From the top walk left (facing the wall) about 30 m (100 ft) to the bolts above Basket Case.\n② Make three rappels down Basket Case to the ground. The last station is hard to spot from above, so find it while you climb pitch one.\nNobody gives the length of each rappel, and a 70 m rope is the only one people say works, so knot the ends. In 2025, before this line existed, climbers used a live tree, anchors near CU on Top and a bush, made two to four rappels and had to downclimb in between. Do not copy them."
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+[
+  { "name": "01-groups" },
+  { "name": "02-expanded", "click": "[data-action='group:lot']" },
+  { "name": "03-parking", "click": "[data-action='zone:lot']" },
+  { "name": "04-no-trail", "click": "[data-action='crag:wall']" },
+  { "name": "05-sport", "eval": "document.querySelector('#cFind').click();document.querySelector('#r461>summary').click()", "wait": 1000 },
+  { "name": "06-unknown", "eval": "document.querySelector('#panelBack').click();__rr.selectCrag('east');document.querySelector('#cFind').click();document.querySelector('.routeMore').click()" }
+]

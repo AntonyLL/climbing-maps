@@ -1,0 +1,202 @@
+{
+ "crags": {
+  "anasazi-buttress": {
+   "warn": {
+    "zh": "里程说法不一。入口未核实，不要照地图直线走，也别把 Foam Flake 的停车带当作所有线路的入口。",
+    "en": "Mileages disagree and access is unconfirmed, so avoid the straight map line. Do not treat the Foam Flake pullout as the access for all routes."
+   }
+  },
+  "lighthouse-tower": {
+   "warn": {
+    "zh": "停车带未核实，不要照地图直线走。顶块有无保护站说法不一，准备反向下攀。雨后等砂岩干透再爬。",
+    "en": "Turnout is unconfirmed, so avoid the straight map line. Summit anchor reports conflict; be ready to reverse the mantle. After rain, wait until the sandstone is completely dry."
+   }
+  },
+  "chaos-boulder": {
+   "warn": {
+    "zh": "多条高球线，先看落地区和下攀线。营地能否日间停车未核实。雨后等砂岩干透再爬。",
+    "en": "Several highballs here; inspect landings and downclimbs first. Day parking at the campground is unconfirmed. After rain, wait until the sandstone is completely dry."
+   }
+  },
+  "utopia": {
+   "sun": {
+    "zh": "开阔向阳，人少。5 月中旬 Terma 约 15:20 入阴，塔和主壁之间的烟囱全天背阴。",
+    "en": "Sunny and quiet. Terma enters shade around 15:20 in mid-May, while the chimney between tower and cliff stays shaded all day."
+   },
+   "warn": {
+    "zh": "图上步道起点偏离下车处约 429 米，别照直线走。轻装约 30 分钟，重装约 45 分钟。雨后等砂岩干透再爬。",
+    "en": "The mapped trail starts about 429 m (1,410 ft) away, so avoid the straight line. Allow 30 min light or 45 min loaded. After rain, wait until the sandstone is completely dry."
+   }
+  },
+  "the-theater": {
+   "sun": {
+    "zh": "岩壁弯曲，浅橙色屋檐朝北、面向河，右手深色岩面偏东，早上更容易晒到。",
+    "en": "The curving wall has a pale orange roof facing north toward the river. The darker panel to its right faces more east and catches earlier sun."
+   },
+   "warn": {
+    "zh": "过路留意车流，雨后等砂岩干透再爬。上层入口有一段短攀爬，资料分别标为三级和四级。Ticket Master 在下层，不用翻岩坎。",
+    "en": "Watch traffic when crossing, and wait until the sandstone is completely dry after rain. The short scramble to the upper tier is described as class 3 in one account and class 4 in another. Stay below the scramble for Ticket Master."
+   }
+  }
+ },
+ "routes": {
+  "105717637": {
+   "warn": {
+    "zh": "接近段岩石松、保护差；评论称第 1 段挂片站上方紧接难点易砸到保护员，建议在站下约 9–12 米大平台自建站。正文写顶块有挂片和链条，但区域页、Iron Maiden 与评论均称顶上无可靠保护站，须准备反向下攀回第 3 站。",
+    "en": "Loose rock and poor protection on the approach pitch; a comment warns the pitch 1 bolted belay puts the belayer under the crux and suggests a gear belay on the large ledge 9–12 m (30–40 ft) below. The description mentions summit bolts and chains, but the area page, Iron Maiden and comments report no reliable summit anchor, so be ready to reverse the mantle to belay 3."
+   },
+   "descent": {
+    "zh": "从顶块下站用单根 70 米绳走东北面：① 朝 Dolomite 降 15 米到大台，走约 6 米至临河边站。② 近满绳降 35 米到塔背（距起步约 15 米）。③ 走回南缺口，沿接近段降回西南面背包处。也可双绳沿原线降 3 次（15、23、46 米，绳长未注明），再经南缺口降回。",
+    "en": "From the belay below the summit block, take the northeast side with one 70 m rope: ① Face Dolomite, rap 15 m (50 ft) to the large ledge and walk 6 m (20 ft) to its river-facing edge station. ② Rap nearly 35 m (115 ft) to the back base, about 15 m (50 ft) from the start. ③ Walk back to the south notch and rap the approach pitch to packs on the southwest side. Alternatively, rap the route in 3 drops of 15 m (50 ft), 23 m (75 ft) and 46 m (150 ft) with two ropes (length unspecified), then finish via the south notch."
+   },
+   "pitches": [
+    {},
+    {
+     "t": {
+      "zh": "沿紧手缝右移换内角，爬宽缝进烟囱。檐下放指缝塞，陡峭左移上平台后补保护，再爬薄点到上层平台。",
+      "en": "Jam tight hands, switch corners right and take the offwidth into the chimney. Place finger gear under the roof, stem left to a ledge, place solid gear and finish up thin moves to the next ledge."
+     }
+    },
+    {},
+    {}
+   ]
+  },
+  "105717706": {
+   "warn": {
+    "zh": "能否用单根 60 米绳从扁带站降到地，攀登记录与旧指南有出入；保守请带 70 米绳或双绳，降前核实扁带站况并打尾结。",
+    "en": "Reports conflict with an older guide on whether one 60 m rope reaches the ground from the sling station; bring a 70 m or two ropes to be safe, inspect the slings and knot the ends."
+   },
+   "descent": {
+    "zh": "从烟囱右侧约 26–27 米高的扁带站绳降（单根 60 米绳能否到底未核实）。",
+    "en": "Rappel from the slings 26–27 m (85–90 ft) up on the right of the chimney (reaching the ground on one 60 m rope is unconfirmed)."
+   }
+  },
+  "105717754": {
+   "warn": {
+    "zh": "标 R 且沿途有松石，横台暴露、跨步仅 1 个挂片，登顶后须反向下攀。线路栏写 4 段，正文把横台单列共 5 段。绳降正文要求两根 60 米绳，有评论称单根 70 米绳可行但未给分站，保守请带两根 60 米绳。",
+    "en": "Rated R with loose spots: the exposed shelf has one bolt at the step-across, and the summit requires downclimbing. Listed as 4 pitches, described as 5 with the shelf separate. The description calls for two 60 m ropes to rappel while a comment reports one 70 m without stations; bring two 60 m ropes to be safe."
+   },
+   "gear": {
+    "zh": "机械塞近两套，首段可带 2 个 BD 0.75 号。第 2 段正文用旧款 BD 4 号 2 个、4.5 号 1 个及 Friend 5 号（或另加大号塞），评论建议带 3 个 4 号。缺口、横台另一头及顶段中途均有固定站。",
+    "en": "Nearly two sets of cams, with two BD #0.75s useful on pitch 1. Pitch 2 uses two old BD #4s, an old #4.5 and a #5 Friend (or another wide piece), while comments suggest three #4s. Anchors sit at the notch, across the shelf and midway up the summit pitch."
+   },
+   "descent": {
+    "zh": "① 从顶块下攀回横台旁较低的站（不用上方中途站）。② 用两根 60 米绳降到东侧南缺口地面。③ 再降约 15 米回西面地面。",
+    "en": "① Downclimb from the summit to the lower station near the shelf (not the upper intermediate anchor). ② Rappel on two 60 m ropes to the south notch on the east side. ③ Make a 15 m (50 ft) rappel to the ground on the west side."
+   }
+  },
+  "105717997": {
+   "warn": {
+    "zh": "很容易卡绳，抽绳时远离墙脚并向左移。标长约 36 米，60 米绳放不到地，正文虽提到单根 70 米绳但已超过半绳且邻线要求双绳，保守请带双绳。",
+    "en": "Severe snag hazard; pull from well out and far left of the wall. Listed at 36 m (120 ft), too long for a 60 m rope; the description mentions a single 70 m even though it exceeds half a rope and the neighboring route specifies two ropes, so bring two ropes to be safe."
+   },
+   "descent": {
+    "zh": "从第一站双绳绳降，单绳方案未核实。",
+    "en": "Rappel from the first station on two ropes; a single-rope descent is unconfirmed."
+   }
+  },
+  "105718174": {
+   "warn": {
+    "zh": "全线标 5.11d，正文只说首段多处 5.11。两段均有 R 风险。手点可能松动，喇叭缝里的机械塞难放稳，第 2 段挂片相距很远，冲坠可能撞台阶。",
+    "en": "Listed 5.11d, with several 5.11 sections but no precise pitch 1 grade in the description. Both pitches have R terrain: holds can flex, cams are marginal in the flare and bolts are widely spaced on pitch 2 with ledge-fall potential."
+   }
+  },
+  "105886259": {
+   "gear": {
+    "zh": "绿 Alien 或蓝 TCU 1 个、黄 Alien 或黄 TCU 2 个，BD 0.5 号 3 个、0.75 号 5–6 个、1 号 7–8 个（偏紧，Friend 2 号更合适），可加 BD 2 号 1 个。有人用更少的重复号。另带几条扁带，两站均有绳降挂片。",
+    "en": "One green Alien or blue TCU, two yellow Aliens or yellow TCUs, three BD #0.5s, 5–6 #0.75s, 7–8 #1s (tight; #2 Friends fit better) and an optional BD #2. Some climbers used fewer duplicates. Bring a few slings; both stations have rap hangers."
+   }
+  },
+  "106024105": {
+   "gear": {
+    "zh": "微型至拳缝机械塞各 2–3 个。正文建议至少 3 个 BD 3 号，宽缝不熟可带 2 个新款 4 号，也有人没用 4 号。第 1 站留约 2–3.8 厘米（约 BD 0.5–0.75 号）的塞子，第 2 站至少留 1 个 3 号。",
+    "en": "Two or three sets of cams from micro to fists. The description suggests at least three BD #3s and two modern #4s if less comfortable with wide cracks, though some used no #4s. Save 2–3.8 cm (0.75–1.5 in, roughly BD #0.5–0.75) pieces for belay 1 and at least one #3 for belay 2."
+   },
+   "descent": {
+    "zh": "① 从顶块反向下攀。② 往塔背绳降。③ 从缺口朝公路一侧降回背包处。此线未注明绳长和绳降次数。",
+    "en": "① Be ready to downclimb the summit block. ② Rappel the back of the tower. ③ Descend from the notch toward the road and packs. Rope lengths and rappel count are unspecified for this route."
+   }
+  },
+  "106060687": {
+   "warn": {
+    "zh": "区域页标 5.11+ R，正文第 2 段标 5.11 PG13，先锋和跟攀横移时都有大幅摆荡风险。第 3 站和顶端斜石片上的扁带曾严重老化，逐站检查。",
+    "en": "Area gives 5.11+ R and the description gives pitch 2 5.11 PG13, with big swing potential for both climbers on the traverse. Bad webbing was reported at the third station and around the leaning flake on top, so inspect each station."
+   }
+  },
+  "107932354": {
+   "sum": {
+    "zh": "站起，右手抱棱、左手抓锋利的侧拉小边，高抬脚踩腰高的粗糙处。越高脚点越少，要用对夹和摩擦撑住。",
+    "en": "Stand with the right hand on the fin and left on a sharp sidepull, stepping high onto a waist-high rough patch. Feet thin out higher up, demanding compression and smears."
+   }
+  },
+  "108179105": {
+   "sum": {
+    "zh": "原线从西南角起步，沿较低一排点往左横移，手好脚差，到东北角翻顶。也常有人从西北角的平大点起步。",
+    "en": "Start at the southwest corner and traverse left on the low rail with scant feet to top out around the northeast corner. A common shorter start uses the flat jug at the northwest corner."
+   }
+  },
+  "110653400": {
+   "pitches": [
+    {
+     "t": {
+      "zh": "手缝进烟囱，过嵌石后烟囱收紧、深处裂缝变宽。出烟囱朝塔走到灌木站。",
+      "en": "Jam into the chimney past chockstones, where the slot narrows as the back crack widens. Exit and walk toward the tower to a bush belay."
+     }
+    },
+    {}
+   ]
+  },
+  "112254706": {
+   "warn": {
+    "zh": "资料列 4 段，正文另算第 5 段登顶。高处有沙和碎岩，检查绳降站扁带。下撤正文要求两根 60 米绳分 2 次降，有评论称单根 60 米绳可分 4 次降但站况未核实，保守请带两根 60 米绳。",
+    "en": "Listed as 4 pitches with a fifth scramble in the description. Expect sand and fragile rock high up, and inspect rappel webbing. The description calls for two 60 m ropes in 2 rappels while a comment reports one 60 m in 4 rappels with unconfirmed stations; bring two 60 m ropes to be safe."
+   },
+   "descent": {
+    "zh": "① 原路下攀第 5 段。② 沿线路用两根 60 米绳分 2 次绳降（单根 60 米方案未核实）。",
+    "en": "① Reverse pitch 5. ② Rappel the route in 2 drops with two 60 m ropes (single 60 m option unconfirmed)."
+   }
+  },
+  "112542533": {
+   "warn": {
+    "zh": "标长约 29 米，用 60 米绳放人接近极限，务必打尾结或改用 70 米绳。",
+    "en": "Listed at 29 m (95 ft), near the limit for lowering on a 60 m rope; tie a stopper knot or use a 70 m rope."
+   }
+  },
+  "112869159": {
+   "warn": {
+    "zh": "首段正文 5.10、线路栏 5.10a，全线松石多。有人把第 2 段评为 R，横移前保护稀疏，旧卡绳不能当保护。右边看似好爬的手缝会走偏。",
+    "en": "Pitch 1 is described as 5.10 (5.10a listed), with loose rock throughout. One account rates pitch 2 R for sparse gear before the traverse; do not trust the old stuck rope. The tempting hand crack to the right is off route."
+   },
+   "gear": {
+    "zh": "从小号 C3 至 BD 6 号各 1 个，并段时指缝、手缝尺寸各 2 个，可带岩塞和三向塞。第 1、4 站各两枚岩钉，第 2 站自建，第 3 站单钉需补强。",
+    "en": "Singles from small C3s to BD #6 (double fingers and hands if linking), with optional nuts and tricams. Belays 1 and 4 have two pins each, belay 2 is gear and belay 3 is a single pin needing backup."
+   },
+   "descent": {
+    "zh": "用双绳降（绳长未注明）：① 从上站降到第 1 站，抽绳避开第 2 段裂缝。② 从第 1 站降到地面。",
+    "en": "Rappel with two ropes (length unspecified): ① From the upper station to belay 1, keeping the pull clear of the pitch 2 crack. ② From belay 1 to the ground."
+   }
+  },
+  "125629878": {
+   "descent": {
+    "zh": "沿原线用单根 70 米绳绳降。第 2、3 段标长均达 35 米，刚好为 70 米绳一半，务必打尾结并核实绳端。",
+    "en": "Rappel the route with one 70 m rope. Pitches 2 and 3 are each listed at 35 m (115 ft), the exact half-length of a 70 m rope; knot the ends and check reach."
+   },
+   "pitches": [
+    {},
+    {
+     "t": {
+      "zh": "出站左上走浅缝，再向右回到有 1 个挂片的石板，沿浅缝和硬壳小边到平台。",
+      "en": "Trend up left in a seam, return right onto the slab past 1 bolt, then follow shallow seams and patina edges to a ledge."
+     }
+    },
+    {}
+   ]
+  },
+  "127239114": {
+   "sum": {
+    "zh": "右手抓小内角高边、左手稍低，起步很吃臂展，第一下就远够大圆包。过小边后在高处对撑收尾。",
+    "en": "Start high right in a small corner with a lower left crimp on a reachy opening span to a rounded sloper. Pull on edges and stem through the high finish."
+   }
+  }
+ }
+}

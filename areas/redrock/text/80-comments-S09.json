@@ -1,0 +1,356 @@
+{
+  "crags": {
+    "dark-shadows-wall": {
+      "walk": {
+        "zh": "约 45 分钟",
+        "en": "about 45 min"
+      },
+      "way": {
+        "zh": "从 Pine Creek Canyon 停车场沿主步道向西进谷。过谷口到溪床分岔处靠右，绕过 Mescalito 的东北角，沿北岔向里走。别太早过溪，沿高处走到岩壁跟前再过去，2022 年有人提醒，过早了要钻灌木。找溪边深色岩面上、巨檐下方的弧形裂缝，Dark Shadows 从溪边石板起步。",
+        "en": "Hike west on the main trail from Pine Creek Canyon parking. Beyond the canyon mouth, keep right at the stream fork and round the northeast corner of Mescalito into the north fork. Do not cross the creek early. Keep high until you are level with the wall, because crossing sooner means a fight with brush (a 2022 tip). Look above the creek for a curving crack below a giant roof on dark rock. Dark Shadows starts on the slab by the water."
+      },
+      "sun": {
+        "zh": "Mescalito 的北壁，又挨着溪水，大部分时间阴凉。7、8 月的早上晒得到，9 点到中午之间才转阴。冬天要防冷，冬雨后可能需 3–4 天才干透。",
+        "en": "The north face of Mescalito is mostly shady, right by the creek. In July and August it gets morning sun and turns shady some time between 9:00 and noon. Expect cold conditions in winter and allow for 3–4 days of drying after winter rain."
+      },
+      "warn": {
+        "zh": "起步处会落石，2019 年和 2023 年各有一块大石头掉在水潭边。春天可能要跨溪，收绳时当心裂缝和水潭。砂岩潮湿时别爬。环线 11 月至次年 2 月 17:00 关门（感恩节和圣诞节 12:00），长多段或预计晚归提前在 Recreation.gov 办 Backcountry Late Exit Pass。",
+        "en": "Rocks come down onto the start. Big ones landed by the pool in 2019 and 2023. Expect a possible creek crossing in spring, and watch for cracks and pools when retrieving ropes. Stay off damp sandstone. The loop closes at 17:00 Nov–Feb (12:00 on Thanksgiving and Christmas); get a Backcountry Late Exit Pass in advance at Recreation.gov for long routes or a late exit."
+      }
+    }
+  },
+  "routes": {
+    "105959438": {
+      "gear": {
+        "zh": "带快挂和岩塞，再多带几个小号机械塞，到 0.75 号。另加一个 1 号，2022 年有人说第 2 段两处难点之间最该放它。第一个挂片之前，有两个人先在岩柱左边的岩片后面放 0.3 号，再在小屋檐底下塞更小的。",
+        "en": "Draws, wires and plenty of small cams to #0.75, plus one #1, which a climber in 2022 rated the best piece between the two cruxes on pitch 2. Before the first bolt, two climbers put a #0.3 behind the flake left of the pillar, then smaller cams under the little roof."
+      },
+      "descent": {
+        "zh": "沿线降两次。2022 年有人说两个站都该修整了，先看清再降。有人说单条 60 米绳就行，但两段都标的 30 米出头，60 米绳对折只有 30 米，按长度算差一点，带 70 米绳更好。绳尾打结，确认两头都到站再降。",
+        "en": "Two rappels down the route. In 2022 a climber said both anchors need work, so inspect them first. A single 60 m rope reportedly does it, but each pitch is listed at just over 30 m (100 ft) and a doubled 60 m covers only 30 m (98 ft). A 70 m is better. Knot the ends and check both reach each station."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "捏着小点先往右，再折回左边，这里最难。沿空鼓的大岩片往上，那里有个挂片，有人就没往岩片后面放塞子。上面还有一截小点岩面，踩到一个好脚点就到站。有几片薄岩片拉着会动，2014 年断过一片。",
+            "en": "Pinch right and back left, climb the big flake and work through thin varnish to a good foothold by the anchor. A bolt protects the flake, so one climber placed no gear behind it. Several thin flakes flex, and one broke off in 2014."
+          }
+        }
+      ]
+    },
+    "105732866": {
+      "warn": {
+        "zh": "R 级，要能稳爬 5.10c 再来领。第 1 段过了第二个挂片，好几个人说掉下来可能落地。2019 年第 1 站上方掉了一大块石头，第 2 段离站 6 到 8 米才有挂片。第 3 段往左横回岩钉那几步没有保护，掉下来荡得很远。",
+        "en": "R rated, so only lead it if you are solid at 5.10c. Several climbers warn you could hit the ground from above the second bolt on pitch 1. A big block above station 1 fell off in 2019, and the first bolt on pitch 2 is now 6–8 m (20–25 ft) above the belay. The moves back left to the pin on pitch 3 are unprotected, with a long swing possible."
+      },
+      "gear": {
+        "zh": "岩塞一套，小号的加一份。机械塞从绿色 Alien 到 1 号带一套，再加一个 3 号，放在第 2 段起步的屋檐底下。线上有些挂片，2018 年有人说是新换的，还有一枚固定的岩钉。",
+        "en": "Nuts with extra small sizes, cams from green Alien to #1 Camalot, plus a #3 for under the roof where pitch 2 starts. Some bolts, reported as new in 2018, and a fixed pin."
+      },
+      "descent": {
+        "zh": "带两条 60 米绳最稳，从第 4 段顶的站沿线往下降，每次绳尾打结。按段长算，从上往下各约 21、37、30、27 米。\n两条 60 米绳：从第 2 站能一次到地，约 58 米，只多出约 2 米，够不到就停在途中 Short Circuit 的站。对着起步处左边的大石头降，绳子就不会掉进水里。\n一条 70 米绳：有三个人说能行，但第 3 段约 37 米，对折只有 35 米，按长度算差约 2 米。\n一条 60 米绳：第 3 段差约 7 米，2015 年有一队勉强够到，别学。只爬前两段时有人用过，按长度算第 2 段也差一点。",
+        "en": "Two 60 m ropes are safest. Rappel the route from the top of pitch 4 and knot the ends every time. By the pitch lengths, the drops from the top down are about 21, 37, 30 and 27 m (70, 120, 100 and 90 ft).\nTwo 60 m ropes: one drop reaches the ground from station 2. That is about 58 m (190 ft), so only about 2 m (6 ft) to spare. Stop at the Short Circuit anchor on the way if they come up short. Aim for the big blocks left of the start to keep the ropes dry.\nOne 70 m rope: three climbers say it works, but pitch 3 is about 37 m (120 ft) and half the rope is 35 m (115 ft), about 2 m (5 ft) short by the numbers.\nOne 60 m rope: about 7 m (22 ft) short on pitch 3. A party in 2015 only just made it, so do not copy them. It has been used for the first two pitches, though by the numbers pitch 2 is slightly too long as well."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿一片朝左的短岩片往上，再往右跨到朝右的岩片，沿浅内角上到拱檐下的小平台。从这里往左横切，到一个很明显的平台，站就在那里。最难的几步刚过第二个挂片，往上容易了但掉不得。浅内角里有人放过 0.2 号，靠上还有两个石角能套长扁带。挂第二个挂片时抓的手点 2023 年 10 月断过，有人掉了约 12 米，没落地。",
+            "en": "Switch from a left-facing flake to a right-facing one, climb a shallow corner and traverse left below the arch. The hardest moves come just past bolt 2. It eases after that, but do not fall. One climber got a #0.2 in the shallow corner, and another mentions two horns near the top that take long slings. In October 2023 the hold people used to clip bolt 2 broke, and a leader fell about 12 m (40 ft) without hitting the ground."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿站左上方的内角往上，挂片离站 6 到 8 米，一离站先在屋檐底下放一个 3 号。2019 年掉石头以后，这里比以前难一点。内角到头后跟着断续的细缝，朝第二个挂片爬，再往右上到横缝。爬一截岩面，接上另一组细缝，到大鼓包正下方的站。有些塞子只能放在空鼓的薄岩片后面，靠不靠得住说法不一。",
+            "en": "Angle left up the corner. The first bolt is 6–8 m (20–25 ft) off the belay, so place a #3 under the roof first. The start got a little harder when the rock fell in 2019. Follow seams to a second bolt and move right to a horizontal, then up thin cracks to the belay below a big bulge. Some gear sits behind thin, hollow flakes, and opinions differ on whether it would hold."
+          }
+        },
+        {
+          "t": {
+            "zh": "先往左，再往上扣挂片，然后直上，别往左走。约 4.5 米高有道横缝，放好塞子再往右横约 6 米，接上断续的细缝。过一处陡的地方，再往左横回岩钉，这一截没有保护。最后沿朝右的浅内角爬到悬空的站。也可以从中间的岩洞直上到 Excellent Adventure 的站，保护只有微型塞子，但脚下有个小台，离站后往左上回到本线。",
+            "en": "Go left and up to a bolt, then straight up, not left. A horizontal crack about 4.5 m (15 ft) higher takes a good cam. Traverse right 6 m (20 ft) into seams, get past steep rock and return left to a pin, with no gear on the way. Take the corner to a hanging belay. You can instead go straight up from the hole to the Excellent Adventure anchor. The gear is tiny, but you get a ledge for your feet. Rejoin up and left."
+          }
+        },
+        {}
+      ]
+    },
+    "105732668": {
+      "warn": {
+        "zh": "R 级。第 3 段过了第 5 个挂片，要爬 9 米多的 5.10 才到岩角，中间的岩片能不能放稳塞子说法不一。从那里掉下来会荡到大屋檐外面，2013 年有人没受伤，绳子外皮却磨坏了。第 2 段的挂片也隔得远。",
+        "en": "R rated. Above bolt 5 on pitch 3, expect over 9 m (30 ft) of 5.10 to a horn, and reports differ on gear behind the flakes in between. A fall there drops you over the lip of the big roof. In 2013 a climber was unhurt but the rope sheath was damaged. The bolts on pitch 2 are far apart too."
+      },
+      "gear": {
+        "zh": "机械塞一套到 0.75 号，可以加一个 1 号。小号要多带：微型机械塞、中小号岩塞、微型铜塞、偏置岩塞。快挂和扁带也多带。2018 年有人说挂片换了新的。",
+        "en": "Single cams to #0.75, optional #1. Extra micros, small and medium wires, RPs, offsets, draws and slings. The bolts were reported as new in 2018."
+      },
+      "descent": {
+        "zh": "和 Risky Business 共用顶站，照那条线的下撤走：带两条 60 米绳，沿线往下降，每次绳尾打结。只带一条绳的话，难在它的第 3 段，约 37 米。70 米绳对折只有 35 米，按长度算差约 2 米，也有人说能行。60 米绳差约 7 米，别指望。",
+        "en": "Shares the finish with Risky Business, so follow the descent there: bring two 60 m ropes, rappel the route and knot the ends every time. With one rope the problem is pitch 3 of Risky Business, about 37 m (120 ft). Half a 70 m is 35 m (115 ft), about 2 m (5 ft) short by the numbers, though some say it works. A 60 m is about 7 m (22 ft) short, so do not count on it."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "从石板上第一个挂片下面踩着石头上岩面，沿水磨光的石板往上，第二个挂片上方有一步 5.10。在白色屋檐右端偏左一点翻过去，沿指尖宽的细缝过一两个挂片，再往左接上一道右斜的容易裂缝，到宽平台。2014 年有人说靠下几个手点拉着会动。也可以从右边的 Sandstone Sandwich 爬到同一个站，有两个人推荐。",
+            "en": "Start below the first bolt on the slab. Climb polished rock, with a 5.10 move past bolt 2, and pull the white roof near its right edge. Follow a tips seam and step left into cracks slanting right to a broad ledge. In 2014 a climber felt some low holds flex. You can also reach the same anchor by Sandstone Sandwich to the right, which two climbers recommend."
+          }
+        },
+        {},
+        {}
+      ]
+    },
+    "126261206": {
+      "warn": {
+        "zh": "第 1、3 段是 R 级，容易的岩面上掉下来也会很远。第 1 段的挂片挂得高，2026 年有人担心在那之前掉下来砸到平台。第 2 段最难处出过事，2026 年好几个人说起：铁锁从扁带上脱开，人摔到了下面的平台。",
+        "en": "Pitches 1 and 3 are R with long falls possible even on easier ground. The bolt on pitch 1 is high, and a climber in 2026 worried about hitting the ledge before it. The crux of pitch 2 has seen an accident, which several people discussed in 2026. A carabiner came off its sling and the leader fell to the ledge below."
+      },
+      "gear": {
+        "zh": "从微型到 3 号的机械塞都要，有小号偏置机械塞就带 2 到 3 个，岩塞一直带到微型铜塞。给第 2 段难点留一个 2 号和一个 3 号，给第 3 段的石板留一个 0.5 号。",
+        "en": "Micros through #3, ideally 2–3 small offset cams, and nuts down to RPs. Save a #2 and a #3 for pitch 2 and a #0.5 for pitch 3."
+      },
+      "descent": {
+        "zh": "从第 4 段顶上沿沟爬到上面的平台，就是 Dark Shadows (Full) 第 8 段的顶。可以接着把那条线爬完，照它的下撤下山。要折返就绳降，一直下到地要带两条 60 米绳：\n① 先降这 4 段，按段长算每段降一次，回到起步的平台。只用一条绳的话带 70 米的：第 2、3 段各约 30 米，60 米绳对折后没有余量，2024 年有一队降到绳尾的结才够到。\n② 下面还有 Risky Business 整面墙要降。它的第 3 段约 37 米，70 米绳按长度算也不够，得把两条绳都用上，降法看 Risky Business 的下撤。",
+        "en": "Above pitch 4, a gully leads up to the ledge where pitch 8 of Dark Shadows (Full) ends. You can finish that route and take its descent. To turn around, rappel, and bring two 60 m ropes to get all the way down:\n① Rappel these 4 pitches to the starting ledge, one drop per pitch by the lengths. If you use one rope here, make it a 70 m. Pitches 2 and 3 are about 30 m (98 ft) each, which leaves a doubled 60 m nothing spare, and in 2024 one party was right at the knots.\n② The whole Risky Business wall is still below you. Its pitch 3 is about 37 m (120 ft), too long by the numbers even for a 70 m, so use both ropes. See the descent under Risky Business."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "PG13，这是原线。往左上到一片小岩片，那里能放保护，再往右回到挂片处歇一下。有两个人更喜欢从站往右走斜缝，到明显的横缝再往左横回来。挂片护不住最难的几步，先在横缝里放好 2 号和 3 号，再靠小岩塞沿细缝爬到左边的平台，中间也放得进 0.3 或 0.4 号。沿斜缝一直爬到头是 5.10- R 的变线，停在 Heart of Darkness 的站，再往左上爬一截 5.10 R 才能回来。",
+            "en": "Original line, PG13. Go up left to a flake with some gear, then back right to a bolt. Two climbers prefer the leaning crack on the right, moving left again at an obvious horizontal. The bolt does not cover the crux, so load the horizontal first with a #2 and a #3. Protect the thin crack with small nuts, and a #0.3 or #0.4 fits too. Finish on the left ledge. Staying in the leaning crack is a 5.10- R variation to Heart of Darkness, with 5.10 R back up left to rejoin."
+          }
+        },
+        {
+          "t": {
+            "zh": "R 级。往右跨进细缝，沿陡壁往上，过 2 个挂片后转到屋檐下的石板。石板上要靠一个 0.5 号保护，再到左边小台上的站。空鼓的岩片多，2024 年有人踩断过脚点，手脚往下压，别往外拽。",
+            "en": "R rated; step right to a seam and steep wall. Pass two bolts and protect the slab to the small left ledge with a #0.5. There are many hollow flakes, and a foothold broke in 2024. Press down on holds and do not pull out on them."
+          }
+        },
+        {
+          "t": {
+            "zh": "朝屋檐的缺口爬，在挂片处往左翻过去，再沿缓石板到顶站。岩石比下面差，2024 年有一队爬完第 3 段就不往上了。",
+            "en": "Aim for the roof break, pull left by a bolt and follow low-angle slab to the anchor. The rock is worse than below, and a party in 2024 skipped it."
+          }
+        }
+      ]
+    },
+    "105732677": {
+      "loc": {
+        "zh": "和 Dark Shadows 从同一块巨石起步，沿水潭上方的岩台往左横过去。水潭边四条线里从右数第二条，石板上有自己的两个挂片。有本指南书画成和 Excellent Adventure 共用头两个，别认错。",
+        "en": "Traverse left above the pool from the Dark Shadows boulder to the second line from the right. It has two slab bolts of its own. One guidebook draws it up the first two bolts of Excellent Adventure instead."
+      },
+      "gear": {
+        "zh": "快挂多带，塞子少带几个就行，具体几号没人细说。2018 年有人说有些挂片是新的。顶站就是 Excellent Adventure 的第 1 站。",
+        "en": "Plenty of draws and a small rack, though nobody gives sizes. Some bolts were reported as new in 2018. Shares the first anchor of Excellent Adventure."
+      }
+    },
+    "105732380": {
+      "sun": {
+        "zh": "朝北，又挨着水，天热时来正好。7、8 月早上晒得到，有人说 9 点就阴了，有人说要到中午。9 月底和 10 月有人整天没晒到。冬天也有人爬，但很冷，先看石板干没干。",
+        "en": "North-facing by the water, good in hot weather. In July and August it gets morning sun. Some found shade by 9:00, others only at noon. Parties in late September and October saw no sun all day. Winter ascents happen but are very cold, so check the slab is dry."
+      },
+      "warn": {
+        "zh": "常排队，几条线共用前两段。右边 Chasing Shadows 的宽缝 2023 年 9 月掉过约 20 公斤的石头，落在水潭边，第 2 站也在它下面。只带一条绳的，得爬完第 4 段、换到右边的站才降得下来，见下撤。",
+        "en": "Expect queues, as neighboring lines share pitches 1 and 2. In September 2023 a rock of about 20 kg (45–50 lb) came out of the wide crack on Chasing Shadows, to the right, and landed by the pool. The ledge at station 2 is under it too. With one rope you must finish pitch 4 and switch to an anchor on the right to get down, so read the descent first."
+      },
+      "gear": {
+        "zh": "带一套 0.3 到 3 号的机械塞和一套岩塞，双份用不上，第 3 段岩塞很好放。第 1 段有 2 个挂片，每个站都有挂片。只带一条绳的话最好是 70 米，还得借邻线的站下来。",
+        "en": "Cams #0.3–3 and a set of nuts, which go in well on pitch 3. You do not need doubles. Two bolts on pitch 1 and bolted anchors throughout. If you carry one rope, a 70 m is best, and you still need a neighboring anchor to get down."
+      },
+      "time": {
+        "zh": "没人排队的话，爬完前 4 段再降下来约 3 小时。早上 9 点到中午最容易排队，早点或晚点来。",
+        "en": "About 3 hours to climb the first 4 pitches and rappel if nobody is in the way. Queues are likeliest from 9:00 to noon, so come earlier or later."
+      },
+      "descent": {
+        "zh": "巨大屋檐下有三组站：裂缝正上方一组，往右约 5 米有一高一低两组。从右边低的那组降，绳子不容易卡，60 米绳从高处那组降多半够不到下一站。左右按面朝岩壁算，每次绳尾打结，确认两头到站再降。\n一条绳降四次，最好带 70 米的，50 米的不行：\n① 沿 Edge Dressing 的挂片往下，到它第 3 段顶上的双挂片站，就在 Dark Shadows 主裂缝右边那面墙的右端，被棱挡着，要悬空。60 米绳刚刚够到。\n② 斜着降回第 2 站的大平台。抽左边那股绳，右边的裂缝会卡绳。\n③ 往右斜着降到第 1 站。别从第 2 站直接到地，2026 年有人用 70 米绳差了约 6 米。\n④ 降到地，绳子多半会掉进水潭。\n两条 60 米绳降两次：先到第 2 站，按段长约 58 米，只多出约 2 米，2008、2010 年有人这样降过，够不到就停在第 1 步那个站。再到地，按段长约 52 米。\n只带一条绳的，得爬完第 4 段再下。从第 3 段顶上到第 2 站约 37 米，2024 年有人用 60 米绳差了约 6 米，那道缝也最会卡绳。",
+        "en": "Three sets of bolts sit under the giant roof: one straight above the crack, and two about 5 m (15–20 ft) to the right, one higher and one lower. Rappel from the lower right set. Ropes catch less there, and from the higher one a 60 m mostly falls short of the next station. Left and right are facing the rock. Knot the ends and check both reach every time.\nOne rope, four rappels. Ideally a 70 m, never a 50 m:\n① Follow the Edge Dressing bolts down to the two-bolt station on top of its pitch 3. It hangs on the far right of the wall beyond the main Dark Shadows crack, hidden around a corner. A 60 m only just gets there.\n② Angle back to the big ledge at station 2. Pull the left strand, because the crack on the right grabs ropes.\n③ Angle right to station 1. Do not go straight for the ground from station 2. A 70 m hung about 6 m (20 ft) short in 2026.\n④ Rappel to the ground. Expect the rope to land in the pool.\nTwo 60 m ropes, two rappels: first to station 2, about 58 m (190 ft) by the pitch lengths, with only about 2 m (6 ft) to spare. Parties did this in 2008 and 2010. If the ropes come up short, stop at the station in step 1. Then to the ground, about 52 m (170 ft) by the pitch lengths.\nWith one rope, climb pitch 4 before you go down. From the top of pitch 3 it is about 37 m (120 ft) to station 2, where a 60 m came up about 6 m (20 ft) short in 2024, and that crack is the worst rope trap on the route."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿水磨光的石板往上，过两个挂片到站。全段只有这两个挂片，第一个挂得偏高，脚下又滑。2024 年有两个人说比 5.5 难，刚学领攀的别上，要能稳爬 5.7。",
+            "en": "Climb the polished slab past two bolts to the anchor. Those are the only bolts, the first one is fairly high and the feet are slick. Two climbers in 2024 found it harder than 5.5. It does not suit new leaders, so be solid at 5.7."
+          }
+        },
+        {},
+        {
+          "t": {
+            "zh": "两脚撑在两边，沿主裂缝往上，爬到挂片站。右边那条变线别进去。2011 年 3 月有人领这段时掉下来，重重砸在平台上，起步那截多放几个塞子。留一个 1 号给快到站的几步。",
+            "en": "Stem up the main crack to bolts, avoiding the variation on the right. In March 2011 a leader fell hard onto the ledge, so protect the lower part well. Save a #1 for the last moves below the anchor."
+          }
+        },
+        {
+          "t": {
+            "zh": "出站往右，沿弯曲的裂缝爬到巨大屋檐下。前 4 段到这里结束。那里有三组站，只带一条绳的，直接在右边低的那组做站。左边还有一道内角也能爬，有人说走那边，别人绳降扔下来的绳子砸不到头。",
+            "en": "Break right and follow the curving crack to the giant roof. This is the four-pitch turnaround. There are three sets of bolts, so with one rope belay at the lower set on the right. The corner on the left also goes, and one climber points out that nobody can drop a rope on your head there."
+          }
+        }
+      ]
+    },
+    "109607912": {
+      "sum": {
+        "zh": "过了巨大的屋檐，深色裂缝换成烟囱、小岩塔和一层层长灌木的平台。第 5 到 9 段约 5.7，第 10 段 5.8。第 10 段顶上是大平台，还不是山顶。",
+        "en": "Above the big roof, varnished cracks give way to chimneys, a tower and brushy terraces. Pitches 5 to 9 are around 5.7 and pitch 10 is 5.8. It ends on a big ledge that is not yet the summit."
+      },
+      "sun": {
+        "zh": "前 4 段大多背阴，过了屋檐更晒，风也更大。2013 年 6 月底有人晒得受不了，9 月底和 10 月有人整天都在阴处。",
+        "en": "The first 4 pitches are mostly shady. Above the roof there is more sun and wind. A party in late June 2013 baked up there, while others in late September and October had shade all day."
+      },
+      "warn": {
+        "zh": "一整天的线，水和头灯带够。爬到大平台时至少要剩一个半小时天光，摸黑很难找到下山的沟，2026 年 12 月有人光下山就花了 12 小时。第 6 段最容易走错，第 7 段保护又小又少。前 4 段的单绳降法只管到屋檐下。",
+        "en": "This takes all day, so bring enough water and a headlamp. Reach the big ledge with at least an hour and a half of daylight left. The descent gullies are very hard to find in the dark, and in December 2026 one party spent 12 hours getting down. Pitch 6 is where people get lost, and gear on pitch 7 is small and sparse. The one-rope rappels for the first 4 pitches start below the roof and do not cover the rest."
+      },
+      "gear": {
+        "zh": "每个号带两个机械塞，到 2 号或 3 号（约 5 到 7.6 厘米），另带大号岩塞和细塞子，第 7 段要 0.2 号和更小的。第 6、9 段顶各只有一个好挂片，留 0.3、0.4 号补强，第 7 段顶自己搭站。最好带 70 米绳，再带几条备用扁带。",
+        "en": "Double cams to 5–7.6 cm (2–3 in, #2–3), large nuts and thin gear, with #0.2 and smaller for pitch 7. The belays above pitches 6 and 9 have one good bolt each, so keep a #0.3 and #0.4 to back them up. Build the one above pitch 7 yourself. A 70 m rope is best, and carry spare webbing."
+      },
+      "time": {
+        "zh": "七队人从停车场来回用了 8 到 13 个半小时，前面没人排队的那队是 9 小时。爬到大平台约 5 到 6 小时，登顶另加约 1 小时。从北边下到起步处约 2 小时，从南边下，山顶到车上 1 个半到 3 小时。",
+        "en": "Seven parties took 8 to 13.5 hours car to car. One with nobody ahead needed 9. Allow about 5–6 hours to the big ledge, plus about 1 hour if you go to the summit. The north side takes about 2 hours down to the start. By the south side, count on 1.5–3 hours from the summit to the car."
+      },
+      "descent": {
+        "zh": "到了大平台，不用登顶就能下山，别沿原线绳降。左右按面朝山下算。\n走北边，约 2 小时回到起步处，近几年多数人这样下。2022 年装了新挂片站，一条 60 米绳降四次：\n① 往西（面朝岩壁往右）跟石堆走，到第二个鞍部。半路有一小截容易的 5 级石板，还要从卡住的大石头底下挤过去，背包先推过去。从山顶下来的，往西也到这个鞍部。\n② 往北翻过鞍部，进一大片白色凹地。石堆先往西，再折回东边到凹地底。雨后石板淌水。\n③ 进最右边（最东边）那条长灌木的沟，沟口在 36.12472, -115.49886 附近。左边石板上的石堆通到一道黑缝，别跟。\n④ 爬下约 24 米，快到悬崖边时，左手边墙上有个挂片站，走近才看得见。降到正下方的站，再降进沟里，不停的话 70 米绳也可能不够。\n⑤ 贴着沟的右侧往下爬 30 到 90 米，找一棵套着扁带的树。到地约 40 米，先降 10 到 15 米到挂片站，再降到地。\n⑥ 沿溪床往下游走 15 到 20 分钟，就到起步处。\n走南边，出来在 Cat in the Hat 上游 200 到 300 米，东西得全背着。至少六队走错过或找不到站：\n① 从山顶跟石堆往西南。先碰到的窄沟有脚印也别下，走错的人靠树降了四五次。\n② 穿过一个窄口，进下一条宽沟，沟口在 36.12246, -115.49910，2025 年沟里有固定绳。\n③ 顺白色石脊往下，比你以为的远，到尽头从右边爬下去就是挂片站。降两次到 Pine Creek 南岔，约 10 米和 22 米，绳结容易卡进裂缝。\n都找不到，就沿山脊再往西，翻过下一个小山头，从南侧平台绕进南岔沟尾。4 级地形，不用绳子，从山顶到车上约 2 个半小时。",
+        "en": "You can walk off from the big ledge without going to the summit. Do not rappel the route. Left and right below are facing downhill.\nThe north side takes about 2 hours back to the start, and most recent parties go this way. New bolted stations went in during 2022. It is four rappels on one 60 m rope:\n① Go west (to your right as you face the wall) along the cairns to the second saddle. On the way there is a short, easy fifth-class slab and a tight squeeze under wedged boulders, so push your pack ahead of you. From the summit, going west brings you to the same saddle.\n② Cross the saddle north into a huge white bowl. The cairns go down to the west first, then swing back to the east side of the bottom. After rain, water runs over the slabs.\n③ Take the brushy gully farthest right (east), near 36.12472, -115.49886. Cairns on the slab to the left lead to a dark slot, so ignore them.\n④ Scramble down about 24 m (80 ft) until you are close to the cliff edge. The bolts are on the wall to your left and stay hidden until you are beside them. Rappel to the bolted station straight below, then rappel again into the gully. If you skip that stop, even a 70 m may not reach.\n⑤ Keep to the right side of the gully and scramble down 30–90 m (100–300 ft) to a tree with slings. It is about 40 m (130 ft) above the ground, so first rappel 10–15 m (33–50 ft) to the bolts below it, then to the ground.\n⑥ Follow the creek bed downstream for 15–20 minutes to the start.\nThe south side comes out 200–300 m (660–980 ft) upstream of Cat in the Hat, so carry everything with you. At least six parties have taken the wrong gully or failed to find the bolts:\n① From the summit follow the cairns southwest. Skip the first gully, a narrow one with footprints in it. People who went down it ended up rappelling four or five times off trees.\n② Farther on, pass through a slot into a wide gully, at 36.12246, -115.49910. It had a fixed rope in 2025.\n③ Follow a white rib down, farther than seems right. At its end, climb down on the right to the bolts. Rappel twice, about 10 m (33 ft) and 22 m (72 ft), to the south fork of Pine Creek. Knots tend to jam in the cracks there.\nIf you find neither gully, keep west along the ridge from the saddle and cross the next small summit. Follow the ledges on its south side around into the back of the south fork. It is fourth class with no rappels, about 2.5 hours from the summit to the car."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿水磨光的石板往上，过两个挂片到站。全段只有这两个挂片，第一个挂得偏高，脚下又滑。2024 年有两个人说比 5.5 难，刚学领攀的别上，要能稳爬 5.7。",
+            "en": "Climb the polished slab past two bolts to the anchor. Those are the only bolts, the first one is fairly high and the feet are slick. Two climbers in 2024 found it harder than 5.5. It does not suit new leaders, so be solid at 5.7."
+          }
+        },
+        {},
+        {
+          "t": {
+            "zh": "两脚撑在两边，沿主裂缝往上，爬到挂片站。右边那条变线别进去。2011 年 3 月有人领这段时掉下来，重重砸在平台上，起步那截多放几个塞子。留一个 1 号给快到站的几步。",
+            "en": "Stem up the main crack to bolts, avoiding the variation on the right. In March 2011 a leader fell hard onto the ledge, so protect the lower part well. Save a #1 for the last moves below the anchor."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿往右弯的裂缝爬到巨大屋檐下。那里有三组站，要接着往上，就用最右、最高、靠棱边的那组。和第 3 段连着爬，70 米绳几乎用完，60 米绳别试。",
+            "en": "Follow the curving crack right to the roof. Of the three anchors there, use the highest one, farthest right on the arête, if you are going on. Linking this with pitch 3 uses nearly all of a 70 m rope, so never try it with a 60 m."
+          }
+        },
+        {
+          "t": {
+            "zh": "扣一个挂片往上，翻过一个容易的小屋檐，2017 年有人在这里掰断手点掉下来。沿裂缝往左上，再挤一截窄烟囱，或者爬外面的岩面，到一座独立小塔的顶上，那里有两个胶栓，2023 年有人说是新的。左边那道有挂片和岩钉的细缝不是这条线。",
+            "en": "Pass a bolt and an easy bulge, where a leader broke a hold and fell in 2017. Trend left via squeeze or face to two glue-ins, reported as new in 2023, atop a detached tower. The seam to the left with a bolt and a pin is not this route."
+          }
+        },
+        {
+          "t": {
+            "zh": "对准从下面就看得见的挂片，沿小塔后面的烟囱往上，从右边绕过一个小屋檐。烟囱快收窄时往左跨到岩面，那一步没有保护，再沿手指缝到小平台上的站。站上一新一旧两个挂片，旧的 2026 年还在，靠不住，用 0.3 或 0.4 号补强。没往左就走错了，2009 年有人在这里多花了 2 小时。",
+            "en": "Aim for the bolt you can see from below. Climb behind the tower and pass the small roof on the right. Before the chimney narrows, step left onto the face, an unprotected move, and take a finger crack to a small ledge. The belay has one new bolt and one bad old one (still there in 2026), so back it up with a #0.3 or #0.4. If you have not gone left, you are off route. This pitch cost a party 2 extra hours in 2009."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿细缝往上、略往右，保护又小又少，要 0.2 号和更小的塞子，中间约 6 米的岩片听着是空的。在一道明显的屋檐下方约 6 到 9 米处有个深色平台，没有固定站，用大号岩塞和约 2.5 厘米（0.5、0.75 号）的机械塞自己搭。",
+            "en": "Trend slightly right up the thin crack. Gear is small and sparse, #0.2 and under, and the flakes sound hollow for about 6 m (20 ft). Build a belay on varnish 6–9 m (20–30 ft) below the roof. There are no bolts. It takes big nuts and cams around 2.5 cm (1 in, #0.5–0.75)."
+          }
+        },
+        {
+          "t": {
+            "zh": "从右边绕过屋檐，沿一道往外张开的手缝上到长灌木的平台。好几个人用 70 米绳和第 9 段连着爬，60 米绳可能得在这里分段做站。",
+            "en": "Pass the roof on the right and climb flaring hands to brushy ledges. Several parties link this with pitch 9 on a 70 m rope. On a 60 m you may need to belay here."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿陡裂缝再爬约 9 到 12 米，到一个舒服的深色平台。站上两个螺栓，2024 年 11 月有人看到只有一个带挂片，用 0.4 号上下的塞子补强。",
+            "en": "Climb steep cracks for 9–12 m (30–40 ft) to the varnished ledge. In November 2024 only one of its two bolts had a hanger, so back it up with something near a #0.4."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿朝右的内角往上，它往左拐时别跟着走，直上岩面，抓大把手翻过带裂缝的屋檐。再沿缓下来的手缝爬一长截，到大平台，用大树做站。全段约 46 到 52 米，60 米绳很紧。想直接登顶，往左上还有约两段，61 到 91 米，好几个人碰到 5.6 到 5.8 的几步，石头又松又脏，别解绳。从下撤里的第二个鞍部跟石堆走上去会容易些。",
+            "en": "Go straight up where the right-facing corner bends left, pull the cracked roof on jugs and follow easier hands to trees on the terrace. The pitch is about 46–52 m (150–170 ft), tight on a 60 m rope. Going straight on to the summit takes another 61–91 m (200–300 ft) up and left, about two pitches. Several climbers met moves of 5.6 to 5.8 there on loose, dirty rock, so stay roped. It is easier to follow cairns up from the second saddle in the descent."
+          }
+        }
+      ]
+    },
+    "106053521": {
+      "sum": {
+        "zh": "先和 Chasing Shadows 一起爬过宽缝，再直上黑色岩面。中间一道斜内角有个小难点，快到顶站时脚点更细，那里最难，好几个人觉得有 5.10d。",
+        "en": "Share the Chasing Shadows offwidth, then climb straight up black varnish. A leaning corner leads to the crux, a thin finish at the bolts that several climbers call 5.10d."
+      },
+      "warn": {
+        "zh": "第 3 段的宽缝 2023 年 9 月掉过约 20 公斤的石头，落在水潭边。2024 年以后三个人说松石不多了，但岩石还脆，宽缝里和岩面上的岩片后面都别放塞子。第 4 段第一处难点上方挂片有点远，有人说掉的时候推开岩壁，免得撞到小岩台。",
+        "en": "In September 2023 a rock of about 20 kg (45–50 lb) came out of the wide crack on pitch 3 and landed by the pool. Three climbers since 2024 found little loose rock left, but the surface is still fragile, so put no gear behind the flakes, in the crack or on the face. On pitch 4 the bolt after the first crux is a little far. One climber advises pushing away from the wall if you come off there, to miss the small ledge."
+      },
+      "gear": {
+        "zh": "机械塞一套到 4 号，前 3 段用，4 号要不要带说法不一。第 4 段有 7 个挂片，带快挂就行，三个人都没放塞子。顶站有两个挂片，可以绳降。",
+        "en": "Single cams to #4 for the first 3 pitches, and opinions differ on whether you need the #4. Pitch 4 has 7 bolts and needs only draws. Three climbers placed no gear on it. Two-bolt rappel anchor."
+      },
+      "descent": {
+        "zh": "顶站就是 Dark Shadows 那道巨大屋檐下右边低的那组，下撤和那条线一样。左右按面朝岩壁算，每次绳尾打结，确认两头到站再降。\n一条绳降四次，最好带 70 米的，50 米的不行：\n① 沿 Edge Dressing 的挂片往下，到它第 3 段顶上的双挂片站，就在 Dark Shadows 主裂缝右边那面墙的右端，被棱挡着，要悬空。60 米绳刚刚够到。\n② 斜着降回第 2 站的大平台。抽左边那股绳，右边的裂缝会卡绳。\n③ 往右斜着降到第 1 站。别从第 2 站直接到地，2026 年有人用 70 米绳差了约 6 米。\n④ 降到地，绳子多半会掉进水潭。\n两条 60 米绳降两次：先到第 2 站，按段长约 58 米，只多出约 2 米，2008、2010 年有人这样降过，够不到就停在第 1 步那个站。再到地，按段长约 52 米。",
+        "en": "The top anchor is the lower right set of bolts under the giant roof of Dark Shadows, and the way down is the same. Left and right are facing the rock. Knot the ends and check both reach every time.\nOne rope, four rappels. Ideally a 70 m, never a 50 m:\n① Follow the Edge Dressing bolts down to the two-bolt station on top of its pitch 3. It hangs on the far right of the wall beyond the main Dark Shadows crack, hidden around a corner. A 60 m only just gets there.\n② Angle back to the big ledge at station 2. Pull the left strand, because the crack on the right grabs ropes.\n③ Angle right to station 1. Do not go straight for the ground from station 2. A 70 m hung about 6 m (20 ft) short in 2026.\n④ Rappel to the ground. Expect the rope to land in the pool.\nTwo 60 m ropes, two rappels: first to station 2, about 58 m (190 ft) by the pitch lengths, with only about 2 m (6 ft) to spare. Parties did this in 2008 and 2010. If the ropes come up short, stop at the station in step 1. Then to the ground, about 52 m (170 ft) by the pitch lengths."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿水磨光的石板往上，过两个挂片到站。全段只有这两个挂片，第一个挂得偏高，脚下又滑。2024 年有两个人说比 5.5 难，刚学领攀的别上，要能稳爬 5.7。",
+            "en": "Climb the polished slab past two bolts to the anchor. Those are the only bolts, the first one is fairly high and the feet are slick. Two climbers in 2024 found it harder than 5.5. It does not suit new leaders, so be solid at 5.7."
+          }
+        },
+        {},
+        {
+          "t": {
+            "zh": "走右边那道手缝。往上变宽后，靠旁边岩面上的点爬过去，右边有个双挂片站，可以停下来做站，也可以和第 4 段连着爬，约 58 米。",
+            "en": "The right hand crack widens. Use face holds to pass it and look right for an optional belay at two bolts. Linking with pitch 4 makes about 58 m (190 ft)."
+          }
+        },
+        {
+          "t": {
+            "zh": "跟着挂片直上黑色岩面，经过一道斜内角，快到顶站时还有最后一截小点。往右横出去的那串挂片是 Chasing Shadows，别跟错。",
+            "en": "Follow bolts up dark rock through a leaning corner and thin moves below the anchor. The bolts heading off right belong to Chasing Shadows."
+          }
+        }
+      ]
+    },
+    "106053513": {
+      "warn": {
+        "zh": "第 3 段的宽缝 2023 年 9 月被塞子撬下来约 20 公斤的石头，落在水潭边。2024 年以后三个人说松石不多了，但岩石还脆，宽缝里和岩面上的岩片后面都别放塞子。第 3 段快到站的几步，还有第 4 段横切之后，保护都隔得远。",
+        "en": "In September 2023 a cam pried a rock of about 20 kg (45–50 lb) out of the wide crack on pitch 3, and it landed by the pool. Three climbers since 2024 found little loose rock left, but the surface is still fragile, so put no gear behind the flakes, in the crack or on the face. Expect runouts just below the pitch 3 anchor and after the traverse on pitch 4."
+      },
+      "gear": {
+        "zh": "一套机械塞，从微型到 4 号，其中 3 号和 4 号留给宽缝。带几条长扁带，延长横切处的挂片（第 4 个别延长），最后一截还能套在石角上。每个站都有挂片。",
+        "en": "Single cams from micros to #4. Save #3 and #4 for the wide section. Bring long slings to extend bolts on the traverse (but not the fourth) and to drape over spikes near the end. Bolted belays."
+      },
+      "descent": {
+        "zh": "从 Edge Dressing 的顶站降，也就是 Dark Shadows 那道巨大屋檐下右边低的那组。线顶正上方还有一组更高的，2015 年有人用 60 米绳从那里够不到下一站，要往左下挪。左右按面朝岩壁算，每次绳尾打结，确认两头到站再降。\n一条绳降四次，最好带 70 米的，50 米的不行：\n① 沿 Edge Dressing 的挂片往下，到它第 3 段顶上的双挂片站，就在 Dark Shadows 主裂缝右边那面墙的右端，被棱挡着，要悬空。60 米绳刚刚够到。\n② 斜着降回第 2 站的大平台。抽左边那股绳，右边的裂缝会卡绳。\n③ 往右斜着降到第 1 站。别从第 2 站直接到地，2026 年有人用 70 米绳差了约 6 米。\n④ 降到地，绳子多半会掉进水潭。\n两条 60 米绳降两次：先到第 2 站，按段长约 58 米，只多出约 2 米，2008、2010 年有人这样降过，够不到就停在第 1 步那个站。再到地，按段长约 52 米。",
+        "en": "Rappel from the Edge Dressing anchor, the lower right set of bolts under the giant roof of Dark Shadows. A higher set sits straight above where this route ends. In 2015 a 60 m from there did not reach the next station, so move down and left. Left and right are facing the rock. Knot the ends and check both reach every time.\nOne rope, four rappels. Ideally a 70 m, never a 50 m:\n① Follow the Edge Dressing bolts down to the two-bolt station on top of its pitch 3. It hangs on the far right of the wall beyond the main Dark Shadows crack, hidden around a corner. A 60 m only just gets there.\n② Angle back to the big ledge at station 2. Pull the left strand, because the crack on the right grabs ropes.\n③ Angle right to station 1. Do not go straight for the ground from station 2. A 70 m hung about 6 m (20 ft) short in 2026.\n④ Rappel to the ground. Expect the rope to land in the pool.\nTwo 60 m ropes, two rappels: first to station 2, about 58 m (190 ft) by the pitch lengths, with only about 2 m (6 ft) to spare. Parties did this in 2008 and 2010. If the ropes come up short, stop at the station in step 1. Then to the ground, about 52 m (170 ft) by the pitch lengths."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿水磨光的石板往上，过两个挂片到站。全段只有这两个挂片，第一个挂得偏高，脚下又滑。2024 年有两个人说比 5.5 难，刚学领攀的别上，要能稳爬 5.7。",
+            "en": "Climb the polished slab past two bolts to the anchor. Those are the only bolts, the first one is fairly high and the feet are slick. Two climbers in 2024 found it harder than 5.5. It does not suit new leaders, so be solid at 5.7."
+          }
+        },
+        {},
+        {},
+        {
+          "t": {
+            "zh": "先往上，再往右横切过 3 个挂片。爬到全段第 3 个挂片时，头顶的挂片很乱，往左是 Edge Dressing，这条线往右上。第 3 个旁边有个石角会勾住绳子，离开第 4 个之前看一眼。第 4 个别延长，在那里掉下来可能撞到屋檐边。最后一截容易些，但保护隔得远，爬到 Edge Dressing 的顶站。",
+            "en": "Go up, then right, with 3 bolts along the traverse. At the third bolt of the pitch, the bolts overhead get confusing. Left is Edge Dressing, and this route goes up and right. A horn beside bolt 3 can catch the rope, so look back before you leave bolt 4. Clip bolt 4 short, because a fall there could put you on the lip of the roof. The last stretch to the Edge Dressing anchor is easier but run out."
+          }
+        }
+      ]
+    },
+    "105732722": {
+      "loc": {
+        "zh": "和 Dark Shadows 从同一块巨石起步，就在小瀑布上方。沿石板过两个挂片，到那道往左斜的坡时别跟着走，转到右边。想架顶绳，从 Chasing Shadows 第 3 段的站往下降，中途够得着顶站。",
+        "en": "Start with Dark Shadows on the boulder above the falls. Pass two bolts and turn right where the ramp slants left. For a toprope, you can reach the anchor on the way down from the pitch 3 station of Chasing Shadows."
+      },
+      "warn": {
+        "zh": "最难的几步，脚下是最小号的塞子。有人说塞子一半很牢，一半还算可以，也有人说能放得很密。2023 年有人觉得难度有 5.10c/d。",
+        "en": "The hardest moves come right above the smallest gear. One climber called half the placements solid and the rest fair, while another found plenty. One put the grade at 5.10c/d in 2023."
+      },
+      "descent": {
+        "zh": "两条绳，或者一条 80 米绳，一次降到地，80 米的刚刚够。一条 70 米绳别当够用：2021 到 2023 年三个人说能行，但有人绳尾还差一点才到地，也有人说肯定不够。绳尾打结。顶站 2017 年换了新挂片，2023 年加了下降钩。也可以往左横过去，接着爬 Dark Shadows。",
+        "en": "One rappel to the ground on two ropes or a single 80 m. The 80 m only just reaches. Do not plan on a single 70 m. Three climbers between 2021 and 2023 said it works, though for one the ends stopped barely short, and another said it would never reach. Knot the ends. The anchor got new bolts in 2017 and lowering hooks in 2023. You can also traverse left and continue up Dark Shadows instead."
+      }
+    }
+  }
+}

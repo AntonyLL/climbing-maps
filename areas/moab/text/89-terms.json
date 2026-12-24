@@ -1,0 +1,46 @@
+{
+  "routes": {
+    "108154588": {
+      "warn": {
+        "zh": "这一段标的约 66 米，领攀就得用 70 米绳，下来还要两条 70 米绳接起来降。有人觉得两条 60 米绳也许能到地，但没人验证过，按标的长度算不够。",
+        "en": "The pitch is listed at 66 m (215 ft), so lead on a 70 m rope and bring a second 70 m rope to get down. One party thought two 60 m ropes might reach, but nobody has confirmed it, and by the listed length they would fall short."
+      }
+    },
+    "201065422": {
+      "descent": {
+        "zh": "要到这条线的顶站，可以从 Seize The Day 的顶站绳降下来。那条线在同一块大石头的西面，顶站是两枚挂片，藏得不显眼，扁带也要自己带。怎么上到那个站没有写明。Seize The Day 标的是 X，领攀一个保护都没有，别为了架绳去爬它。",
+        "en": "You can reach this anchor by rappelling from the Seize The Day anchor. That route is on the west face of the same block. Its anchor is two bolts, tucked out of sight, and also needs your own slings. How to get up there is not explained. Seize The Day is rated X with no lead protection at all, so do not lead it just to set up a rope."
+      }
+    },
+    "201065507": {
+      "warn": {
+        "zh": "X 级，领攀一个保护都没有。刚开始往左横移就不能掉，后面直上那截也已经是掉不起的高度。用顶绳也别大意，横移刚开始时掉下来会荡出去。",
+        "en": "X with no lead gear. A fall on the left traverse is serious from the very first moves, and the straight-up section is well into no-fall height. Take care even on top-rope, since a slip early in the traverse means a swing."
+      }
+    },
+    "115189015": {
+      "descent": {
+        "zh": "有人用一条 70 米绳一站一站安全降了下来，降几次没有写明。\n别为了省时间跳站。那队人跳了一次，绳子差点卡死，险些要把最难的那段重新领攀一遍。\n第 1 段标的约 35 米，正好是 70 米绳的一半，一点余量都没有，未必够，绳尾一定打结。",
+        "en": "One party got down safely on a single 70 m rope using the rappel stations; the number of rappels is not given.\nDo not skip stations to save time. That party did, nearly stuck the rope and came close to re-leading the crux pitch.\nP1 is listed at 35 m (115 ft), exactly half of a 70 m rope, so there is no margin and it may not reach. Knot the ends."
+      }
+    },
+    "120238976": {
+      "warn": {
+        "zh": "墙上可能掉石头，戴好头盔。保护员别站在大石头上，要站到下面去，不然领攀的人冲坠时会把人从石头上拽下来。",
+        "en": "Wear a helmet for loose rock. Belay from below the block to avoid being pulled off it in a fall."
+      }
+    },
+    "105717289": {
+      "sum": {
+        "zh": "南壁上的四段线，宽缝和烟囱多。第 2 段两道裂缝并排，一路都费劲。第 3 段最难，要贴着磨滑的方解石爬宽缝。5.9 要爬得稳，头一次领攀 5.9 的人别选它。",
+        "en": "Four pitches of wide cracks and chimneys on the south face. Pitch 2 is a pair of parallel cracks that never lets up. The crux is the offwidth on pitch 3, beside polished calcite. Be solid at 5.9 and do not make this your first 5.9 lead."
+      }
+    },
+    "105717307": {
+      "sum": {
+        "zh": "大多是手缝和两脚撑开的动作，一共四段。最考验领攀的有两处：第 1 段快到头的鼓包，还有第 2 段那截短宽缝。",
+        "en": "Four pitches of hand jams and stemming. The two tests for the leader are the bulge near the top of pitch 1 and a short offwidth low on pitch 2."
+      }
+    }
+  }
+}

@@ -1,0 +1,960 @@
+{
+  "crags": {
+    "namaste-wall": {
+      "walk": {
+        "zh": "约 45 分钟",
+        "en": "about 45 min"
+      },
+      "sun": {
+        "zh": "进谷右侧的北向仰壁，常年背阴。砂岩上的洞点边缘薄，雨后比附近的岩壁干得慢。",
+        "en": "This north-facing overhang on the right as you hike in gets little sun. The sandstone dries slowly here and the rims of the pockets are fragile."
+      },
+      "way": {
+        "zh": "从 South Fork 停车点到发卡弯东侧的 South Fork of Taylor Creek Trail 入口，从旱厕一侧出发要先过公路。沿小路向东进谷，刚下到冲沟时往左找台阶似的土坎，登上沙路，别顺沟底走。沿主谷上行，翻过旧泥石坝，穿过开阔的河滩。走到约 2.2 公里处，峡谷收窄，左边是灰色缓斜板，右边是带黑色条纹和成排岩洞的红色仰壁。在需要手脚并用之前向右到墙脚。",
+        "en": "From South Fork parking, pick up the South Fork of Taylor Creek Trail on the east side of the hairpin. Cross the road if starting by the pit toilet. Head east into the canyon. As you drop into the wash, look left for a step up onto a sandy path and leave the wash there. Stay in the main canyon over the old debris dam and across the flats. About 2.2 km (1.4 mi) in, the walls close in. Look for a gray slab on the left and a steep red wall with black streaks and rows of pockets on the right. Turn right to the base before the first scramble."
+      },
+      "warn": {
+        "zh": "地图末段只示方向。砂岩未干透就别爬。长线下降用 70 米绳余量很小，Huecos Rancheros 需 80 米，其他线路也要逐条核对。",
+        "en": "The last map segment shows direction only. Wait for fully dry rock. A 70 m rope leaves little margin on long lowers. Huecos Rancheros needs 80 m. Check each line separately."
+      },
+      "src": [
+        "https://www.mountainproject.com/area/110382881/namaste-wall",
+        "https://www.mountainproject.com/area/105948443/south-fork-of-taylor",
+        "https://www.openstreetmap.org/way/1096394564",
+        "https://www.nps.gov/zion/planyourvisit/goodclimbingpractices.htm",
+        "https://www.mountainproject.com/route/105718117/huecos-rancheros",
+        "https://www.mountainproject.com/route/105796256/last-rites",
+        "https://www.mountainproject.com/route/105718120/pins-and-needles"
+      ],
+      "checked": "2026-12-12"
+    },
+    "south-fork": {
+      "walk": {
+        "zh": "30–45 分钟（到峡谷深处，部分线路在入口附近）",
+        "en": "30–45 min (inner canyon, some routes near the entrance)"
+      },
+      "sun": {
+        "zh": "两侧岩壁日照不同，北侧朝南的斜板能晒到太阳，南侧的仰壁更阴凉。砂岩从坚硬的深色岩面到松散的砂层都有。",
+        "en": "South-facing slabs on the north side catch sun while overhangs on the south side stay cooler. The sandstone ranges from dark varnish to crumbly bands."
+      },
+      "way": {
+        "zh": "从 South Fork 停车点往发卡弯东侧走，从旱厕一侧出发先过公路，沿 South Fork of Taylor Creek Trail 向东进谷。先看线路的起步说明，Rooster Pinnacle 在谷口，Spiderfinger 要左转进第二条支沟。去峡谷深处，刚下到冲沟就向左登上沙路，沿主谷翻过旧泥石坝，穿过河滩。约 2.2 公里处，左边的灰色斜板是 Marmot Slab，右边是 Namaste Wall。",
+        "en": "From South Fork parking, walk to the east side of the hairpin, crossing the road if you start by the pit toilet. Head east on the South Fork of Taylor Creek Trail. Check the route start first. Rooster Pinnacle is near the mouth and Spiderfinger branches left up the second gully. For the inner canyon, step up left onto the sandy path as you enter the wash. Follow the main canyon over the old debris dam and across the flats. At about 2.2 km (1.4 mi), Marmot Slab is the gray face on the left opposite Namaste Wall on the right."
+      },
+      "warn": {
+        "zh": "一个图钉代表峡谷两侧多处岩壁，地图末段只示方向。按各线地标找起点，别照编号沿墙找。湿砂岩不要爬。",
+        "en": "One pin covers scattered walls on both sides. The last segment only indicates direction. Use each route’s landmarks, as the numbers do not follow a single cliff. Stay off wet sandstone."
+      },
+      "src": [
+        "https://www.mountainproject.com/area/110382884/south-fork",
+        "https://www.mountainproject.com/area/105948443/south-fork-of-taylor",
+        "https://www.mountainproject.com/area/110382881/namaste-wall",
+        "https://www.openstreetmap.org/way/1096394564",
+        "https://www.nps.gov/zion/planyourvisit/goodclimbingpractices.htm",
+        "https://www.mountainproject.com/route/106050183/spiderfinger",
+        "https://www.mountainproject.com/route/107892472/arete-sport-climb",
+        "https://www.mountainproject.com/route/105796256/last-rites",
+        "https://www.mountainproject.com/route/105718120/pins-and-needles",
+        "https://www.mountainproject.com/route/105796262/high-noon",
+        "https://www.mountainproject.com/route/105796269/altered-states"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "routes": {
+    "105717892": {
+      "sum": {
+        "zh": "大洞一个接一个，单步不算难，难在仰角一路不停，快到顶时最耗前臂。",
+        "en": "Big pockets keep the individual moves manageable, but the relentless overhang makes the final stretch a test of endurance."
+      },
+      "loc": {
+        "zh": "面向岩壁从左数第 5 个起点，在 Dost Mitra 右边。找最陡处的细黑纹，沿黑纹上那一窄列岩洞起步。",
+        "en": "Take the fifth start from the left, just right of Dost Mitra. Look for a narrow row of pockets running up a thin black streak on the steepest part of the wall."
+      },
+      "warn": {
+        "zh": "70 米绳放回地面只勉强够，下降前核对实际绳长和落点。",
+        "en": "A 70 m rope barely reaches the ground on the lower. Check the actual rope length and landing before lowering."
+      },
+      "gear": {
+        "zh": "15 个挂片，另有配 Mussy 钩的双点站。",
+        "en": "15 bolts plus a two-bolt anchor with Mussy hooks."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105717892/namaste",
+        "https://www.mountainproject.com/area/110382881/namaste-wall",
+        "https://www.mountainproject.com/route/107312510/dost-mitra"
+      ],
+      "status": "verified"
+    },
+    "105717895": {
+      "sum": {
+        "zh": "像爬梯子一样起步，接着在仰角上连抓大洞，难在一直撑到中间站。",
+        "en": "Horizontal rails give way to big pockets on an overhang that keeps you working all the way to the first anchor."
+      },
+      "loc": {
+        "zh": "面向岩壁最左边，两道黑纹之间有一大片岩洞，从底下成排的横棱起步。",
+        "en": "At the far left, look for a broad patch of pockets between two black streaks. Start on the horizontal rails below."
+      },
+      "warn": {
+        "zh": "岩壁页建议带 70 米绳，未单列到中间站的最低绳长。站点的固定点数量也有两种说法。",
+        "en": "The wall guide suggests a 70 m rope. The minimum for the first anchor is unclear, and the anchor bolt counts disagree."
+      },
+      "gear": {
+        "zh": "7 个挂片到中间站。",
+        "en": "7 bolts to the first anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105717895/12-route",
+        "https://www.mountainproject.com/area/110382881/namaste-wall"
+      ],
+      "status": "unverified"
+    },
+    "105718117": {
+      "sum": {
+        "zh": "到第 11 个挂片附近的大洞先歇一歇，第 12、13 个挂片附近洞点骤然变小，得提前看好出手顺序。",
+        "en": "Rest in the big pocket by bolt 11 and read the sequence through bolts 12 and 13, where the holds shrink abruptly."
+      },
+      "loc": {
+        "zh": "面向岩壁从左数第 2 个起点。宽黑纹里两条挂片线，选左边那条。",
+        "en": "Take the second start from the left, the left of the two bolt lines in the wide black streak."
+      },
+      "warn": {
+        "zh": "单绳下降需 80 米，单根 70 米绳不够。仰角很大，绳降落点离起步约 15 米。",
+        "en": "A single-rope descent needs an 80 m rope. A single 70 m rope falls short. The rappel lands about 15 m (50 ft) out from the start."
+      },
+      "gear": {
+        "zh": "15 个挂片，另有保护站。",
+        "en": "15 bolts plus the anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105718117/huecos-rancheros",
+        "https://www.mountainproject.com/area/110382881/namaste-wall"
+      ],
+      "status": "verified"
+    },
+    "105718120": {
+      "sum": {
+        "zh": "缓斜板上手点很少，第 4 个挂片附近几乎全靠鞋底摩擦。",
+        "en": "The slab offers few handholds, especially around bolt 4 where foot friction does most of the work."
+      },
+      "loc": {
+        "zh": "进谷左侧，正对 Namaste Wall 的灰色 Marmot Slab。找浅褐色挂片，右边约 23 米是 Pulp Friction。",
+        "en": "On the left as you hike in, find the tan hangers on gray Marmot Slab opposite Namaste Wall. Pulp Friction is about 23 m (75 ft) to the right."
+      },
+      "gear": {
+        "zh": "9 个挂片，另有双点绳降站。",
+        "en": "9 bolts plus a two-bolt rappel anchor."
+      },
+      "warn": {
+        "zh": "线路长度估计不一，未核实下撤所需绳长。",
+        "en": "Length estimates differ and the rope length needed to descend is unconfirmed."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105718120/pins-and-needles",
+        "https://www.mountainproject.com/route/105718123/pulp-friction"
+      ],
+      "status": "unverified"
+    },
+    "105718123": {
+      "sum": {
+        "zh": "在第 4 个挂片旁用摩擦步过光板，摸到浅洞后地形变缓。",
+        "en": "Smear through the blank section by bolt 4 to a shallow pocket and easier ground."
+      },
+      "loc": {
+        "zh": "进谷左侧的 Marmot Slab，正对 Namaste Wall。面向岩壁，在 Pins and Needles 右约 23 米、一片朝左开口的岩片左约 2 米。",
+        "en": "On Marmot Slab on the left opposite Namaste Wall, start about 23 m (75 ft) right of Pins and Needles and 2 m (5 ft) left of a left-facing flake."
+      },
+      "gear": {
+        "zh": "8 个挂片到链站。",
+        "en": "8 bolts to chains."
+      },
+      "warn": {
+        "zh": "有人报告用 70 米绳仍下不到地面，但不确定是否认对线路。先核实起点、站点和绳长。",
+        "en": "A climber reported coming up short with a 70 m rope but was unsure of the line. Verify the start, anchor and rope length."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105718123/pulp-friction"
+      ],
+      "status": "unverified"
+    },
+    "105718126": {
+      "sum": {
+        "zh": "沿斜板直上，经过 Self Abuse 向左分出的地方后继续沿原线爬。",
+        "en": "Stay on the main slab line where Self Abuse breaks left."
+      },
+      "loc": {
+        "zh": "进谷左侧，正对 Namaste Wall 的 Marmot Slab。比 Pulp Friction 更靠上游，起点右边的岩片带一个小屋檐。",
+        "en": "On Marmot Slab on the left opposite Namaste Wall, look upcanyon of Pulp Friction for a flake with a small roof just right of the start."
+      },
+      "warn": {
+        "zh": "Sand Surfin' 的第 2 个挂片曾被报告开裂，后来又有人没找到它。现状未核实，这一段有坠地风险。",
+        "en": "Reports describe a cracked and possibly missing second hanger on Sand Surfin'. Its current condition is unknown. A fall here could reach the ground."
+      },
+      "gear": {
+        "zh": "原记录为 7 个挂片，现存数量未核实。",
+        "en": "Originally listed with 7 bolts. Current count unconfirmed."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105718126/sand-surfin",
+        "https://www.mountainproject.com/route/105718123/pulp-friction"
+      ],
+      "status": "unverified"
+    },
+    "105718129": {
+      "sum": {
+        "zh": "与 Sand Surfin' 共用下段，在第 3 个挂片处向左横移到另一排挂片。",
+        "en": "Share the lower slab with Sand Surfin' and traverse left at bolt 3 to a separate bolt line."
+      },
+      "loc": {
+        "zh": "进谷左侧，正对 Namaste Wall 的 Marmot Slab。找右侧带小屋檐的岩片，从岩片左边的 Sand Surfin' 起步。",
+        "en": "On Marmot Slab on the left opposite Namaste Wall, find the flake with a small roof. Start on Sand Surfin' just left of it."
+      },
+      "warn": {
+        "zh": "Sand Surfin' 的第 2 个挂片曾被报告开裂，后来又有人没找到它。现状未核实，这一段有坠地风险。",
+        "en": "Reports describe a cracked and possibly missing second hanger on Sand Surfin'. Its current condition is unknown. A fall here could reach the ground."
+      },
+      "gear": {
+        "zh": "变线页列出 6 个挂片，未注明是否包含共用段。",
+        "en": "The variation lists 6 bolts. It is unclear whether that includes the shared start."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105718129/self-abuse",
+        "https://www.mountainproject.com/route/105718126/sand-surfin",
+        "https://www.mountainproject.com/route/105718123/pulp-friction"
+      ],
+      "status": "unverified"
+    },
+    "105796256": {
+      "sum": {
+        "zh": "起步像抱石，沿岩片向左上爬，横移进弧形裂缝时最费劲，随后指缝逐渐宽成手缝。",
+        "en": "A bouldery start leads up a left-leaning flake to a tricky traverse into an arcing crack that widens from fingers to hands."
+      },
+      "loc": {
+        "zh": "在 Namaste Wall 下游约 61 米。越过旧泥石坝和河滩后看右侧南壁，找大拱门左边的岩片。",
+        "en": "About 61 m (200 ft) downcanyon of Namaste Wall, past the old debris dam and flats. Look right on the south wall for a flake left of a large arch."
+      },
+      "gear": {
+        "zh": "2 把快挂，机械塞覆盖约 13–51 毫米。大号塞的用量有分歧。",
+        "en": "2 draws and cams covering about 13–51 mm (½–2 in). Reports differ on how useful the larger sizes are."
+      },
+      "descent": {
+        "zh": "顶端有绳降链站。",
+        "en": "Chain rappel anchor at the top."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105796256/last-rites"
+      ],
+      "status": "unverified"
+    },
+    "105796262": {
+      "sum": {
+        "zh": "正线上下各有一道斜板难关，右边浅角里的变线能绕过下方难段。",
+        "en": "The direct slab has a low crux and a high one. The shallow corner on the right bypasses the lower difficulty."
+      },
+      "loc": {
+        "zh": "在 Namaste Wall 下游、旧泥石坝大沙阶之前，沿进谷左手第 5 条冲沟向北，找大黄松背后的斜板。",
+        "en": "Downcanyon of Namaste Wall, turn north up the fifth wash on the left before the big sandy steps at the debris dam. Start on the slab behind a large ponderosa pine."
+      },
+      "gear": {
+        "zh": "线路页估计用 8 把快挂。",
+        "en": "The route author suggests 8 draws."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105796262/high-noon"
+      ],
+      "status": "verified"
+    },
+    "105796265": {
+      "sum": {
+        "zh": "先翻上小台接侧拉，再靠单脚摩擦高踩去捏点，上下两处都考验平衡。",
+        "en": "A mantle into sidepulls and a high smear to a pinch make for two distinct balance cruxes."
+      },
+      "loc": {
+        "zh": "进谷右手的南壁，沿 Last Rites 所在一侧继续上游走约 60 米，在 Namaste Wall 附近找缓斜板。",
+        "en": "On the south wall to your right as you hike in, continue about 60 m (200 ft) upcanyon from Last Rites and look for a slab near Namaste Wall."
+      },
+      "gear": {
+        "zh": "9 个挂片。",
+        "en": "9 bolts."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105796265/hall-of-smears",
+        "https://www.mountainproject.com/route/105796256/last-rites"
+      ],
+      "status": "verified"
+    },
+    "105796269": {
+      "sum": {
+        "zh": "低处裂缝的岩面坚硬光滑，往上很快变得松碎。",
+        "en": "Dark varnish at the start of the crack soon gives way to crumbling rock."
+      },
+      "loc": {
+        "zh": "在 Namaste Wall 下游，过旧泥石坝后找常被草覆盖的季节性水塘。进谷左侧、塘北的小岩壁上有条明显裂缝。",
+        "en": "Downcanyon of Namaste Wall just above the old debris dam, find the seasonal pond, often grassy. Look left for a crack on the small formation north of the pond."
+      },
+      "gear": {
+        "zh": "保护到约 38 毫米。",
+        "en": "Gear to about 38 mm (1½ in)."
+      },
+      "warn": {
+        "zh": "有人报告顶部难找可靠的建站点，现状未核实。",
+        "en": "A climber reported no reliable anchor placements at the top. Current conditions are unconfirmed."
+      },
+      "descent": {
+        "zh": "从顶部步行下撤，具体路径未核实。",
+        "en": "Walk off the top. Exact path unconfirmed."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105796269/altered-states"
+      ],
+      "status": "unverified"
+    },
+    "105950201": {
+      "sum": {
+        "zh": "从松散裂缝绕到屋檐右侧，最后往左钻出，靠斜坡手点翻顶。",
+        "en": "The crack leads right around a roof before a difficult exit left on slopers."
+      },
+      "loc": {
+        "zh": "在 Namaste Wall 下游的公路旁。线路页写从停车点沿路约 61 米，经滑坡上到岩壁，再手脚并用上平台起步，未明确公路方向。",
+        "en": "By the road downcanyon of Namaste Wall. The page places it about 61 m (200 ft) along the road from parking, up a slide and a scramble to a ledge. Road direction is unclear."
+      },
+      "warn": {
+        "zh": "接近坡面松滑，屋檐有落石危险，松砂岩里的保护和顶部建站条件未核实。",
+        "en": "Loose approach slope and rockfall hazard at the roof. Protection in weak sandstone and the top belay are unconfirmed."
+      },
+      "gear": {
+        "zh": "常规传统攀装备，记录提到约 25–76 毫米的机械塞。",
+        "en": "Standard rack including cams around 25–76 mm (1–3 in)."
+      },
+      "descent": {
+        "zh": "从顶部步行回停车点，具体路径未核实。",
+        "en": "Walk off toward parking. Exact path unconfirmed."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105950201/shotgun"
+      ],
+      "status": "unverified"
+    },
+    "106050183": {
+      "sum": {
+        "zh": "深色岩面上的指缝左右折转，约三分之二高度最难。",
+        "en": "A zigzag finger crack splits dark varnish, with the crux about two-thirds of the way up."
+      },
+      "loc": {
+        "zh": "在 Namaste Wall 下游，进谷左手第 2 条支沟往北走。绕到洞状凹壁右边的沙坡，往北找黄松背后的小岩壁。",
+        "en": "Downcanyon of Namaste Wall, take the second gully on the left as you hike in. Go north up the sandy slope right of the alcove to a small buttress behind ponderosa pines."
+      },
+      "gear": {
+        "zh": "小号机械塞和岩塞。",
+        "en": "Small cams and nuts."
+      },
+      "descent": {
+        "zh": "顶端有三点绳降站。",
+        "en": "Rappel from the three-bolt station at the top."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106050183/spiderfinger"
+      ],
+      "status": "verified"
+    },
+    "107312510": {
+      "sum": {
+        "zh": "一路侧拉大洞，能坐进洞里休息，难处是远伸够一个带砂的斜坡手点。",
+        "en": "Deep pockets offer sit-down rests between sidepulls and a long reach to a sandy sloper."
+      },
+      "loc": {
+        "zh": "在 Namaste 左边约 3 米的沙台起步，沿宽橙色岩带上的一列洞点走。",
+        "en": "Start on the sandy ledge about 3 m (10 ft) left of Namaste, below a row of pockets in a broad orange band."
+      },
+      "warn": {
+        "zh": "线路页建议 70 米绳。薄岩片易断，有的挂片相距约 5 米。",
+        "en": "The route page recommends a 70 m rope. Watch for fragile flakes and bolt gaps of about 5 m (15 ft)."
+      },
+      "gear": {
+        "zh": "约 10 个挂片，原作者也没确定数量。",
+        "en": "About 10 bolts. The author gives only an estimate."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107312510/dost-mitra",
+        "https://www.mountainproject.com/route/105717892/namaste",
+        "https://www.mountainproject.com/area/110382881/namaste-wall"
+      ],
+      "status": "unverified"
+    },
+    "107476507": {
+      "sum": {
+        "zh": "挂片间距大，到倒数第 2 个挂片向左切入带砂的洞点，避开直上变体的难段。",
+        "en": "Expect spaced bolts and a sandy exit left at the penultimate bolt, bypassing the hard direct finish."
+      },
+      "loc": {
+        "zh": "宽黑纹里靠右的挂片线，紧挨 Huecos Rancheros 右侧，和 Twin Paradox Direct 共用起步。",
+        "en": "Look for the right bolt line in the wide black streak, just right of Huecos Rancheros. It shares a start with Twin Paradox Direct."
+      },
+      "warn": {
+        "zh": "线路页写 80 米绳可下撤。岩壁总述提到的 70 米绳能否用于这条线未核实。",
+        "en": "The route page describes descending on an 80 m rope. The wall overview mentions 70 m, but that length is unconfirmed for this line."
+      },
+      "gear": {
+        "zh": "11 个挂片，站上有 Mussy 钩。",
+        "en": "11 bolts and Mussy hooks at the anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107476507/twins-paradox",
+        "https://www.mountainproject.com/area/110382881/namaste-wall",
+        "https://www.mountainproject.com/route/121487478/twin-paradox-direct"
+      ],
+      "status": "unverified"
+    },
+    "107648418": {
+      "sum": {
+        "zh": "脚点很浅的摩擦斜板，第 4 个挂片附近只有细小凸起可踩。",
+        "en": "A friction slab with barely perceptible bumps for feet near the crux at bolt 4."
+      },
+      "loc": {
+        "zh": "进谷左侧，正对 Namaste Wall 的 Marmot Slab。面向斜板，在 Pins and Needles 左边找这条线。",
+        "en": "On Marmot Slab to your left as you hike in, opposite Namaste Wall. Face the slab and look left of Pins and Needles."
+      },
+      "warn": {
+        "zh": "据评论，前 3 个挂片间距较大。正文没写清起点和绳长，需现场核对。",
+        "en": "Climbers report wide spacing between the first 3 bolts. Confirm the start and rope length, both unclear in the description."
+      },
+      "gear": {
+        "zh": "挂片线到链站，挂片总数未核实。",
+        "en": "Bolted to chains. Bolt count unconfirmed."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107648418/et-extremely-tough-slab",
+        "https://www.mountainproject.com/route/105718120/pins-and-needles"
+      ],
+      "status": "unverified"
+    },
+    "107648428": {
+      "sum": {
+        "zh": "略带仰角的砂岩短线，顺洞点爬到站。",
+        "en": "A short succession of pockets on gently overhanging sandstone."
+      },
+      "loc": {
+        "zh": "在 Namaste Wall 下游，从停车点步行约 7 分钟，在低处岩突找有洞点的仰壁。未注明峡谷哪一侧。",
+        "en": "About 7 min from parking, downcanyon of Namaste Wall, look for a pocketed overhang on a low buttress. The canyon side is unspecified."
+      },
+      "gear": {
+        "zh": "6 个挂片到站。",
+        "en": "6 bolts to the anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107648428/i-stab-ourselves",
+        "https://www.mountainproject.com/area/110382881/namaste-wall"
+      ],
+      "status": "verified"
+    },
+    "107648440": {
+      "sum": {
+        "zh": "约 9 米的短直裂缝，难度 5.6。",
+        "en": "A short 5.6 splitter about 9 m (30 ft) long."
+      },
+      "loc": {
+        "zh": "只有直裂缝这一特征，未查到所在侧、起步地标或与 Namaste Wall 的相对位置。",
+        "en": "Only the splitter is described. The canyon side, nearby landmarks and position relative to Namaste Wall are unknown."
+      },
+      "gear": {
+        "zh": "线路页提到几枚机械塞，尺寸及下撤方式未核实。",
+        "en": "The page mentions a few cams. Sizes and descent are unconfirmed."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107648440/fred-beckey"
+      ],
+      "status": "unverified"
+    },
+    "107648455": {
+      "sum": {
+        "zh": "传统攀，线路页列 4 段，从保护稀疏的斜板进入岩面和烟囱，保护评级 R。",
+        "en": "Listed as a 4-pitch R-rated trad route, with runout slab leading to face and chimney climbing."
+      },
+      "loc": {
+        "zh": "只查到从斜板起步、上方有烟囱。相对 Namaste Wall 的位置和具体起点均未核实。",
+        "en": "Look for a slab below a chimney. Neither the exact start nor its position relative to Namaste Wall is documented."
+      },
+      "warn": {
+        "zh": "另有 5 段的记录，难度也有分歧。分段、保护站和下撤方式都未核实。",
+        "en": "Another account describes 5 pitches and different difficulties. Pitch breaks, belays and descent remain unconfirmed."
+      },
+      "gear": {
+        "zh": "记录提到岩钉、挂片和烟囱里的大号机械塞及被动保护，具体尺寸不详。",
+        "en": "Reports mention a piton, a bolt, and large cams and passive gear in the chimney. Sizes unspecified."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107648455/expecting"
+      ],
+      "status": "unverified"
+    },
+    "107892400": {
+      "sum": {
+        "zh": "内角缝中段最难，越接近塔顶岩石越松，可分成 2 段爬。",
+        "en": "The corner crack, hardest at mid-height and loose near the summit, can be split into 2 pitches."
+      },
+      "loc": {
+        "zh": "在 Namaste Wall 下游的谷口，从公路能望见 Rooster Pinnacle。面向尖塔，走左边贯通塔顶的内角缝。",
+        "en": "Look for Rooster Pinnacle from the road near the mouth, downcanyon of Namaste Wall. Facing the pinnacle, take the continuous left-hand corner crack."
+      },
+      "gear": {
+        "zh": "常规传统攀装备。",
+        "en": "Standard trad rack."
+      },
+      "descent": {
+        "zh": "从塔顶站用两条绳绳降约 43 米到地面。",
+        "en": "Use two ropes for the 43 m (140 ft) rappel from the summit anchor to the ground."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107892400/tail-of-the-cock",
+        "https://www.mountainproject.com/route/107892472/arete-sport-climb",
+        "https://www.mountainproject.com/route/107892433/center-route"
+      ],
+      "status": "verified"
+    },
+    "107892433": {
+      "sum": {
+        "zh": "顺塔身正中的裂缝向上，接近塔顶时得离开缝改用岩面上的点。",
+        "en": "Follow the central crack until face moves take over near the summit."
+      },
+      "loc": {
+        "zh": "在 Namaste Wall 下游的谷口，找从公路可见的 Rooster Pinnacle。正中央的裂缝起步有一个挂片。",
+        "en": "Near the mouth downcanyon of Namaste Wall, find Rooster Pinnacle in view of the road. A bolt marks the start of the central crack."
+      },
+      "gear": {
+        "zh": "常规传统攀装备，另带 BD 4 号机械塞。",
+        "en": "Standard rack plus a BD #4 cam."
+      },
+      "descent": {
+        "zh": "用两条绳绳降约 43 米到地面。",
+        "en": "Use two ropes for the 43 m (140 ft) rappel to the ground."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107892433/center-route",
+        "https://www.mountainproject.com/route/107892472/arete-sport-climb"
+      ],
+      "status": "verified"
+    },
+    "107892439": {
+      "sum": {
+        "zh": "最难的动作紧接首挂，越往塔顶越容易。",
+        "en": "The hardest move comes just past the first bolt, with easier climbing toward the top."
+      },
+      "loc": {
+        "zh": "在 Namaste Wall 下游谷口附近，面向 Rooster Pinnacle，从塔身右侧起步。",
+        "en": "Near the canyon mouth downcanyon of Namaste Wall, face Rooster Pinnacle and start on its right side."
+      },
+      "gear": {
+        "zh": "常规传统攀装备，保护到约 8 厘米。",
+        "en": "Standard rack to about 8 cm (3 in)."
+      },
+      "descent": {
+        "zh": "站点距地面约 43 米，下撤用两条绳。",
+        "en": "The ground is about 43 m (140 ft) below. Use two ropes to descend."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107892439/southern-comfort",
+        "https://www.mountainproject.com/route/107892472/arete-sport-climb"
+      ],
+      "status": "verified"
+    },
+    "107892472": {
+      "sum": {
+        "zh": "沿塔棱一路向上，斜板段有岩点脱落的报告。",
+        "en": "Follow the arête to the top, with reports of broken holds on the slab."
+      },
+      "loc": {
+        "zh": "在 Namaste Wall 下游谷口附近的 Rooster Pinnacle。面向尖塔，找 Tail Of The Cock 和 Center Route 之间的棱。",
+        "en": "Near the mouth downcanyon of Namaste Wall, face Rooster Pinnacle and find the edge between Tail Of The Cock and Center Route."
+      },
+      "gear": {
+        "zh": "正文写 10 个挂片，算上邻线首挂为 11 个，评论报 14 个，未核实。",
+        "en": "The description counts 10 bolts or 11 with the neighboring start. A climber counted 14. Verify on site."
+      },
+      "warn": {
+        "zh": "站点至地面约 43 米，站点偏离棱线，下降方式及绳长未核实。",
+        "en": "The anchor is about 43 m (140 ft) up and reportedly offset from the edge. Descent and rope length are unconfirmed."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107892472/arete-sport-climb"
+      ],
+      "status": "unverified"
+    },
+    "107892503": {
+      "sum": {
+        "zh": "越过起步挂片后要横移进裂缝，接下来在塞手和反拉之间切换。",
+        "en": "The crux is the traverse off the bolted start into a crack that alternates jams and liebacks."
+      },
+      "loc": {
+        "zh": "在 Namaste Wall 下游，靠近谷口的 Pillar of Salt。面向岩壁，在 Tail Of The Cock 左约 46 米找起步的两个挂片。",
+        "en": "Downcanyon of Namaste Wall on Pillar of Salt near the mouth. Facing the rock, look for 2 starting bolts about 46 m (150 ft) left of Tail Of The Cock."
+      },
+      "warn": {
+        "zh": "有攀爬者报告第 2 个挂片上方翻台时坠落险些触地。下撤绳长未核实。",
+        "en": "A climber reported near-ground falls on the mantle above bolt 2. Rope length for the rappel is unconfirmed."
+      },
+      "gear": {
+        "zh": "起步 2 个挂片，Friends 2、2.5、3、3.5、4 号各两个或同等尺寸，另带多根扁带。",
+        "en": "2 start bolts, doubles in Friends sizes 2, 2.5, 3, 3.5 and 4 or equivalent, and plenty of slings."
+      },
+      "descent": {
+        "zh": "沿原线绳降。",
+        "en": "Rappel the route."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107892503/touch-me-fall",
+        "https://www.mountainproject.com/route/107892400/tail-of-the-cock",
+        "https://www.mountainproject.com/route/107892472/arete-sport-climb"
+      ],
+      "status": "unverified"
+    },
+    "107892519": {
+      "sum": {
+        "zh": "传统攀起步有一个挂片，到站后可接上方的运动攀。",
+        "en": "A single bolt protects the start of this trad pitch, which leads to a bolted continuation."
+      },
+      "loc": {
+        "zh": "在 Namaste Wall 下游，面向谷口附近的 Rooster Pinnacle，紧挨 Tail Of The Cock 左侧起步。",
+        "en": "Downcanyon of Namaste Wall, face Rooster Pinnacle near the canyon mouth. Start immediately left of Tail Of The Cock."
+      },
+      "gear": {
+        "zh": "常规传统攀装备，起步有 1 个挂片。",
+        "en": "Standard rack and 1 bolt at the start."
+      },
+      "descent": {
+        "zh": "可从本段顶站绳降。",
+        "en": "Rappel from the anchor at the top of this pitch."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107892519/hueco-direct-start",
+        "https://www.mountainproject.com/route/107892400/tail-of-the-cock",
+        "https://www.mountainproject.com/route/107892472/arete-sport-climb"
+      ],
+      "status": "verified"
+    },
+    "107892545": {
+      "sum": {
+        "zh": "全程按 2 段计，第 2 段是运动攀，沿大洞向上到站。",
+        "en": "A 2-pitch outing with a bolted second pitch following large pockets to the anchor."
+      },
+      "loc": {
+        "zh": "Namaste Wall 下游的 Rooster Pinnacle。先爬 Hueco Direct Start 或 Tail Of The Cock 下段，在 Hueco Direct Start 正上方接这段。",
+        "en": "On Rooster Pinnacle downcanyon of Namaste Wall, climb Hueco Direct Start or the lower part of Tail Of The Cock. Pick up this pitch above Hueco Direct Start."
+      },
+      "gear": {
+        "zh": "第 2 段有 10 个挂片和双点站。接近这段需传统攀装备。",
+        "en": "Pitch 2 has 10 bolts and a two-bolt anchor. Bring trad gear for the approach pitch."
+      },
+      "descent": {
+        "zh": "沿原线绳降。",
+        "en": "Rappel the route."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107892545/hueco-2nd-pitch",
+        "https://www.mountainproject.com/route/107892519/hueco-direct-start",
+        "https://www.mountainproject.com/route/107892400/tail-of-the-cock",
+        "https://www.mountainproject.com/route/107892472/arete-sport-climb"
+      ],
+      "status": "verified",
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿 Hueco Direct Start 或 Tail Of The Cock 下段接近。",
+            "en": "Approach via Hueco Direct Start or the lower section of Tail Of The Cock."
+          }
+        },
+        {
+          "t": {
+            "zh": "从 Hueco Direct Start 正上方沿洞点爬到双点站。",
+            "en": "Climb pockets above Hueco Direct Start to the two-bolt anchor."
+          }
+        }
+      ]
+    },
+    "107892587": {
+      "sum": {
+        "zh": "按 2 段计，先登上尖塔，再沿挂片向左横移。",
+        "en": "A 2-pitch climb with a bolted traverse left from the top of the pinnacle."
+      },
+      "loc": {
+        "zh": "在 Namaste Wall 下游，先沿谷口的 Rooster Pinnacle 登顶线爬到塔顶，第 2 段从那里开始。",
+        "en": "Downcanyon of Namaste Wall, take a route to the top of Rooster Pinnacle near the canyon mouth. The traverse starts there on pitch 2."
+      },
+      "gear": {
+        "zh": "横移段有 9 个挂片，终点为双点链站。首段装备按所选线路准备。",
+        "en": "9 bolts on the traverse to a two-bolt chain anchor. Gear for pitch 1 depends on your approach route."
+      },
+      "descent": {
+        "zh": "从链站绳降。",
+        "en": "Rappel from the chains."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107892587/hueco-traverse",
+        "https://www.mountainproject.com/route/107892400/tail-of-the-cock",
+        "https://www.mountainproject.com/route/107892472/arete-sport-climb"
+      ],
+      "status": "verified",
+      "pitches": [
+        {
+          "t": {
+            "zh": "选一条通往 Rooster Pinnacle 塔顶的线路。",
+            "en": "Take a line to the summit of Rooster Pinnacle."
+          }
+        },
+        {
+          "t": {
+            "zh": "从塔顶沿挂片向左横移至链站。",
+            "en": "Follow bolts left from the summit to the chains."
+          }
+        }
+      ]
+    },
+    "108429771": {
+      "sum": {
+        "zh": "2 段传统攀，由 Rooster Pinnacle 向左转上 Pillar of Salt，第 2 段几次变向，脚点细小。",
+        "en": "A 2-pitch trad line linking Rooster Pinnacle to Pillar of Salt with several changes of direction on thin face holds in pitch 2."
+      },
+      "loc": {
+        "zh": "在 Namaste Wall 下游谷口附近，面向 Rooster Pinnacle，从 Tail Of The Cock 紧左边起步。",
+        "en": "Near the mouth downcanyon of Namaste Wall, face Rooster Pinnacle and start just left of Tail Of The Cock."
+      },
+      "gear": {
+        "zh": "0–3 号三凸轮机械塞、到 3.5 号的机械塞、中小岩塞和多根长扁带。线上有 2 个挂片。",
+        "en": "TCUs #0–3, cams to #3.5, small to medium nuts and plenty of runners. There are 2 bolts."
+      },
+      "warn": {
+        "zh": "未查到从 Pillar of Salt 顶站下撤的具体走法。",
+        "en": "The descent from the Pillar of Salt anchor is unconfirmed."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "起步用小岩塞保护，接着反拉和塞手到宽平台。",
+            "en": "Protect the opening moves with small nuts, then lieback and jam to a broad belay ledge."
+          }
+        },
+        {
+          "t": {
+            "zh": "先上再沿平台左移进主缝。过首挂后上小台，折回右上方的岩洞，最后过第 2 挂向左到站。",
+            "en": "Move up and left across the shelf into the main crack. Gain a ledge past the first bolt, angle back right to pockets, then pass the second bolt and finish left."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/108429771/tango",
+        "https://www.mountainproject.com/route/107892472/arete-sport-climb"
+      ],
+      "status": "unverified"
+    },
+    "108620113": {
+      "sum": {
+        "zh": "9 段传统攀与器械攀，难度 5.10a A3+，据攀爬者描述，首段有很长的连续用钩路段。",
+        "en": "A 9-pitch 5.10a A3+ trad and aid route with a reported long stretch of hooking on pitch 1."
+      },
+      "loc": {
+        "zh": "去 Namaste Wall 途中约走到峡谷三分之二处。右侧找底下有单个挂片的弧形裂缝，再看正对面的左侧东北壁。Last Rites 正对面还有一条相似的线，位置更靠上游。",
+        "en": "About two-thirds of the way up the canyon toward Namaste Wall, look right for an arcing crack with a single bolt at its base. Xanadu is opposite on the northeast wall to your left. A look-alike farther upcanyon faces Last Rites."
+      },
+      "gear": {
+        "zh": "线路页仅列钩、鸟嘴钉和 2 号机械塞，完整器械清单未核实。",
+        "en": "Only hooks, beaks and #2 cams are listed. The full rack is unconfirmed."
+      },
+      "warn": {
+        "zh": "首段保护情况仅见于评论。未查到完整分段、下撤路线或耗时。",
+        "en": "Pitch 1 protection is described only in comments. Full pitch details, descent and timing are unknown."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/108620113/xanadu"
+      ],
+      "status": "unverified"
+    },
+    "109225021": {
+      "sum": {
+        "zh": "窄手缝到顶端又收细，最后要从缝里发力远够平台。",
+        "en": "A thin hand crack pinches down at the top, forcing a long reach to a ledge."
+      },
+      "loc": {
+        "zh": "在 Namaste Wall 下游，进谷右侧南壁。按评论，沿步道约 805 米到旧泥石坝长坡近顶处，向右斜上到大斜板底，路上看不见这条缝。",
+        "en": "Downcanyon of Namaste Wall on the south wall to your right. Climbers describe hiking about 805 m (2,640 ft) to near the top of the long dam slope, then angling right and uphill to the base of a large slab. The crack is hidden from the trail."
+      },
+      "gear": {
+        "zh": "手缝尺寸的保护，具体数量和下撤方式未核实。",
+        "en": "Hand-size gear. Quantities and descent unconfirmed."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/109225021/yahweh"
+      ],
+      "status": "unverified"
+    },
+    "116778347": {
+      "sum": {
+        "zh": "4 段传统攀夹 A0 器械段，从缓斜板转入裂缝和塔身，器械段左侧另有自由攀走法。",
+        "en": "This 4-pitch trad climb links slab and cracks on a tower with an A0 section and a free variation to its left."
+      },
+      "loc": {
+        "zh": "在 Namaste Wall 下游的谷口一带。面向 Rooster Pinnacle，往左约 183 米找平顶塔 Suzie’s，起步在塔底斜板上。",
+        "en": "Near the canyon mouth downcanyon of Namaste Wall, face Rooster Pinnacle and look about 183 m (600 ft) left for the flat-topped tower called Suzie’s. Start on the slab at its base."
+      },
+      "gear": {
+        "zh": "自由攀段的保护范围写到约 10 厘米或更宽。A0 段所需器械和下撤方式未核实。",
+        "en": "The free sections call for trad gear to about 10 cm (4 in) or larger. The A0 rack and descent are unconfirmed."
+      },
+      "time": {
+        "zh": "线路页估计走到塔底需 7–10 分钟，未写明从哪起算。",
+        "en": "The page estimates 7–10 min to the tower base without specifying the starting point."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116778347/special-sauce",
+        "https://www.mountainproject.com/route/107892472/arete-sport-climb"
+      ],
+      "status": "unverified"
+    },
+    "120555289": {
+      "sum": {
+        "zh": "单段 C1 器械裂缝，有自由攀记录，自由攀难点在顶端。",
+        "en": "A single-pitch C1 aid crack with a reported free ascent and a high crux when climbed free."
+      },
+      "loc": {
+        "zh": "在 Namaste Wall 下游，进谷右侧南壁，面向岩壁找 Last Rites 右边的内角缝。",
+        "en": "Downcanyon of Namaste Wall on the south wall to your right as you hike in. Face the cliff and look for the corner crack right of Last Rites."
+      },
+      "warn": {
+        "zh": "未查到具体器械清单和下撤方式。",
+        "en": "The aid rack and descent are undocumented."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120555289/fat-lip",
+        "https://www.mountainproject.com/route/105796256/last-rites"
+      ],
+      "status": "unverified"
+    },
+    "121487478": {
+      "sum": {
+        "zh": "在上部休息点恢复好再直上，最后是一串约 V6 的抱石动作。",
+        "en": "Recover at the high rest before taking on a V6 boulder sequence straight up the headwall."
+      },
+      "loc": {
+        "zh": "从 Huecos Rancheros 右边的 Twins Paradox 起步。上方原线往左进沙洞时，沿正上方走。",
+        "en": "Start up Twins Paradox just right of Huecos Rancheros. Go straight where the original line breaks left into sandy pockets."
+      },
+      "warn": {
+        "zh": "挂片间距大。直上终点的下撤绳长未核实，不能套用岩壁总述的 70 米或左出线的 80 米。",
+        "en": "Bolts are widely spaced. Rope length for the direct finish is unconfirmed. Do not assume the wall’s 70 m guidance or the left finish’s 80 m applies."
+      },
+      "gear": {
+        "zh": "同一页分别写了 10 和 11 个挂片，数量待核实。站上标有 Mussy 钩。",
+        "en": "The page lists both 10 and 11 bolts. Verify the count. Mussy hooks are listed at the anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/121487478/twin-paradox-direct",
+        "https://www.mountainproject.com/route/107476507/twins-paradox",
+        "https://www.mountainproject.com/area/110382881/namaste-wall"
+      ],
+      "status": "unverified"
+    },
+    "123158567": {
+      "sum": {
+        "zh": "过中间站后，大洞之间夹着两次远伸，难点是从较小的手点发力。",
+        "en": "Above the first anchor, two long moves off smaller holds break up the big pockets."
+      },
+      "loc": {
+        "zh": "从最左侧的 1/2 Route 起步，过中间站沿同一排岩洞再爬 3 个挂片。",
+        "en": "Start on 1/2 Route at the far left. Stay on the same line of pockets for 3 more bolts above its anchor."
+      },
+      "warn": {
+        "zh": "有攀爬者用 70 米绳从上站放回地面，线路正文没写最低绳长。下降前核实实际余量。",
+        "en": "A climber reports lowering from the upper anchor on a 70 m rope. The route description gives no minimum. Check the available rope before lowering."
+      },
+      "gear": {
+        "zh": "下段 7 个挂片，延长段 3 个，共 10 个，另有双点站。",
+        "en": "7 bolts below and 3 above, 10 in all plus a two-bolt anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/123158567/12-route-extension",
+        "https://www.mountainproject.com/route/105717895/12-route",
+        "https://www.mountainproject.com/area/110382881/namaste-wall"
+      ],
+      "status": "unverified"
+    },
+    "202832123": {
+      "sum": {
+        "zh": "起步在带砂的岩面上做抱石动作，中间大点能缓一缓，切入仰角裂缝时又难起来。",
+        "en": "A sandy boulder start eases onto jugs before another tricky move into an overhanging crack."
+      },
+      "loc": {
+        "zh": "离 Namaste Wall 还差约 91 米时，在转角前找一道醒目的弧形裂缝，底下有岩钉。",
+        "en": "About 91 m (300 ft) downcanyon of Namaste Wall, look just before the bend for a prominent arcing crack with pitons below it."
+      },
+      "gear": {
+        "zh": "2 把快挂，0.3–3 号机械塞。",
+        "en": "2 draws and cams #0.3–3."
+      },
+      "warn": {
+        "zh": "起步靠岩钉保护，岩钉现状和下撤方式未核实。",
+        "en": "Pitons protect the opening moves. Their condition and the descent are unconfirmed."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/202832123/unknown-falling-arches"
+      ],
+      "status": "unverified"
+    },
+    "203737714": {
+      "sum": {
+        "zh": "约 5 米高的短宽缝抱石，挤过宽缝后摸到后壁结束。",
+        "en": "Squeeze through this short offwidth boulder, about 5 m (15 ft) high, and touch the back wall to finish."
+      },
+      "loc": {
+        "zh": "进谷后峡谷刚开始收窄时靠右走，在到达拱形岩壁前找右手边的宽缝。",
+        "en": "Keep right as the canyon first narrows. Look for the offwidth on your right before reaching the arch."
+      },
+      "warn": {
+        "zh": "落地区不易摆垫，具体下法未核实。",
+        "en": "Pad placement may be awkward. The way down is unconfirmed."
+      },
+      "gear": {
+        "zh": "原作者建议有人在下方保护，未确定抱石垫摆在哪里。",
+        "en": "The author suggests a spotter and gives no definite pad placement."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/203737714/preg-check"
+      ],
+      "status": "unverified"
+    },
+    "203881336": {
+      "sum": {
+        "zh": "反拉宽岩片，缝宽到拉不住时转进宽缝，换姿势最别扭。",
+        "en": "Lieback a widening flake until an awkward transition forces you into the offwidth."
+      },
+      "loc": {
+        "zh": "在 Namaste Wall 下游，进谷左手第 2 条支沟通往 Spiderfinger。进沟后看右侧东壁，高灌木后藏着起点。",
+        "en": "Downcanyon of Namaste Wall, turn left up the second gully toward Spiderfinger. Look behind tall bushes on the east wall, on your right as you go up the gully."
+      },
+      "gear": {
+        "zh": "4 个挂片到链站，首挂前可考虑 3 或 4 号机械塞。",
+        "en": "4 bolts to chains. The author suggests a #3 or #4 cam before the first bolt."
+      },
+      "warn": {
+        "zh": "这里只收录第 1 段，关于上面还有第 2 段的说法未核实。",
+        "en": "Only pitch 1 is listed here. Reports of a second pitch are unconfirmed."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/203881336/time-for-living",
+        "https://www.mountainproject.com/route/106050183/spiderfinger"
+      ],
+      "status": "unverified"
+    }
+  },
+  "sectors": {
+    "110382881": {
+      "note": {
+        "zh": "7 条线路共用 5 个起点。面向岩壁，最左边两条同起步，Twins Paradox 和 Twin Paradox Direct 也同起步。",
+        "en": "There are 5 starts for 7 routes. Facing the wall, the two leftmost routes share a start, as do Twins Paradox and Twin Paradox Direct."
+      }
+    },
+    "110382884": {
+      "note": {
+        "zh": "左右以进谷方向为准，找同一面墙上的相邻线路时则面向岩壁。编号跨越多面岩壁。",
+        "en": "Left and right in the canyon are as you hike in. On an individual wall, face the rock. Route numbers span several cliffs."
+      }
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "crags": {
+    "sorcerer": {
+      "warn": {
+        "zh": "这两座并排的塔，石头都是有好有坏，线路也偏险。",
+        "en": "Rock on both towers ranges from good to bad, and the climbing is spicy."
+      }
+    },
+    "chaos-boulder": {
+      "warn": {
+        "zh": "好几条线都很高，上去之前先看好落地，也看好怎么下来。已知的一条下来的路，是在 Circus Trick 和 Death Flakes 中间倒攀。营地能否日间停车未核实。雨后等砂岩干透再爬。",
+        "en": "Several highballs here; inspect the landings and the way down first. One known way down is the downclimb between Circus Trick and Death Flakes. Day parking at the campground is unconfirmed. After rain, wait until the sandstone is completely dry."
+      }
+    }
+  },
+  "routes": {
+    "125629878": {
+      "descent": {
+        "zh": "用一条 70 米绳，沿原线逐站往下降。山脊顶上还有另一个站，不知道是哪条线的，别认错，从你爬上来的那个站降。第 2、3 段都标 35 米，正好是 70 米绳对折的长度，一点余量都没有。绳尾一定要打结，确认两头都够到下一站再降。",
+        "en": "Rappel the route station to station with one 70 m rope. There is another anchor on top that nobody has identified, so start from the one you climbed to. Pitches 2 and 3 are each listed at 35 m (115 ft), exactly half of a 70 m rope, so there is nothing to spare. Knot the ends and make sure both reach the station."
+      }
+    },
+    "106758611": {
+      "descent": {
+        "zh": "沿线分 3 次绳降到地。每一降多长、要几条绳都没有写明，先核实。按标的总长算，平均一降约 30 米，一条 60 米绳对折也只有 30 米，没有余量。也有人说，不管从塔的哪一侧上来，都是沿 Sorcerer’s Crossing 降更好。那边的绳长有疑问，先看那条的下撤。各站 2010 年换过。",
+        "en": "Three rappels down the route. Neither the lengths nor the number of ropes is given, so check first. By the listed length they average about 30 m (100 ft), which is all a doubled 60 m rope covers. One climber prefers to rappel Sorcerer’s Crossing whichever side you climb; see the rope warning there. The belay anchors were replaced in 2010."
+      }
+    },
+    "106060687": {
+      "descent": {
+        "zh": "用两条 60 米绳沿线绳降，每一降多长没人说过，先核实。爬最后一段之前，先把一条牵引绳扣在第 3 站上。\n① 从顶上降到第 3 站。这里人会悬空，靠牵引绳把自己拉回站上。\n② 从第 3 站往下，有人建议别去第 2 站，而是直直往下，降到第 3 站正下方的另一个站。\n③ 接着沿线往下降，到地。可用的站不止一套，每个都先看牢不牢。",
+        "en": "Rap the line on two 60 m ropes. Rappel lengths are not given, so check first. Before climbing the last pitch, clip a tag line to the third belay.\n① Rap from the top to the third belay. You hang in space here, so use the tag line to pull back in.\n② From there, one climber advises skipping the second belay for a station directly below the third.\n③ Keep rappelling down the line to the ground. There is a choice of stations; inspect each one."
+      },
+      "pitches": [
+        {},
+        {},
+        {},
+        {
+          "t": {
+            "zh": "先挤约 11 米的烟囱。离站约 5 米高的深处，能放一个不太牢的机械塞，横缝里还有一枚岩钉，可以加个塞子备份。出了烟囱上平台，剩下是 4 级地形，手脚并用爬到顶。有人建议把多余的器材留在第 3 站，只带一个指缝大小的塞子放半路的洞点，再带绿色或红色 Camalot 加固顶上的站。",
+            "en": "Squeeze for about 11 m (35 ft). About 5 m (15 ft) up there is a marginal cam deep inside, and a horizontal crack holds a pin you can back up. Exit to a ledge and scramble 4th class to the summit. One climber suggests leaving spare gear at the third belay and taking one finger-size piece for the pocket midway, plus a green or red Camalot to back up the top anchor."
+          }
+        }
+      ]
+    },
+    "112869159": {
+      "warn": {
+        "zh": "全线松石多，保护放得勉强，有人评 R。第 2 段横移前有几块石头，在那里放塞子绳阻会很大，不放就是一长截没保护。横移处卡着一条旧绳，已经好多年了，有人抓着它过去，但别指望它拉住冲坠。右边那道看着像 5.8 的手缝别走，上去只能倒攀回来。站都很小，超过 2 个人不合适。",
+        "en": "Loose rock and marginal gear throughout; one climber rates it R. On pitch 2, gear in the blocks before the traverse adds heavy drag, and skipping it leaves a long runout. An old rope has been stuck at the traverse for years. One climber used it for hands, but do not count on it in a fall. Stay off the hand crack to the right that looks 5.8; you would have to downclimb it. The belay ledges are too small for more than 2 people."
+      },
+      "gear": {
+        "zh": "机械塞从小号的 C3 到 BD 6 号各一个。想把几段连着爬，指缝和手缝大小的各带两个。岩塞和三向塞都有人说好用，第 3 段用上过一个红色三向塞。",
+        "en": "Singles from small C3s to BD #6, with doubles in finger and hand sizes if linking pitches. Nuts and tricams both proved useful, including a red tricam on pitch 3."
+      },
+      "descent": {
+        "zh": "用两条绳降两次，绳子要多长没有写明。全线标约 122 米，平均一降约 61 米，第一降还要一口气跨过第 4、3、2 三段，两条 60 米绳不一定够，先核实。中间那两站指望不上：第 3 站只有 1 枚岩钉，第 2 站要自己搭。\n① 从顶站降到第 1 站。绳尾打结，抽绳时当心第 2 段那道爱卡绳的裂缝。\n② 从第 1 站降到地面，落在台地背面。\n③ 从 Lighthouse Tower 缺口过来的，走回缺口，再降约 15 米，回到公路那一侧。",
+        "en": "Two rappels on two ropes; no rope length is given. The route is listed at 122 m (400 ft), so each would average about 61 m (200 ft), and the first spans pitches 4, 3 and 2. Two 60 m ropes may not reach, so check first. Do not count on the belays in between: belay 3 is a single pin and belay 2 is gear only.\n① From the top station to belay 1. Knot the ends, and watch the rope-eating crack on pitch 2 when you pull.\n② From belay 1 to the ground behind the butte.\n③ If you came over the Lighthouse Tower notch, walk back to it and rap about 15 m (50 ft) to the road side."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "先爬约 3 米的烟囱，到一个平台。头顶那道宽缝看着就难爬，在它底下往右走，爬上一块石头，再用手抓着边往左横移，回到主裂缝。横移要经过一块岩片，有人爬得心里没底，说这种岩片在沙漠砂岩上一般都躲着走。翻过一个鼓包到平台，用大号机械塞自己搭站。",
+            "en": "Climb a chimney of about 3 m (10 ft) to a ledge. Go right below the ugly offwidth, climb a block and hand-traverse left to regain the main crack. The traverse crosses a flake that worried one climber, who says such flakes are usually avoided in desert sandstone. Pull a bulge to a ledge and belay on large cams."
+          }
+        }
+      ]
+    },
+    "105718174": {
+      "descent": {
+        "zh": "走到塔顶另一头，用那边的站绳降。两条 60 米绳一次就能下来，但最后约 3 米要倒攀，可见绳子没有余量，绳尾打结。落在塔的哪一侧没有写明，先核实。要是落在背后，还得走回 Lighthouse Tower 南边的缺口再降一次，看 Lonely Vigil 的下撤。绳子短的话，可以先停在 Dolomite Spire 和 Big Bend Butte 之间的高缺口，但从那里再怎么下也没有写明。",
+        "en": "Use the station on the far side of the summit. One rappel on two 60 m ropes gets you down, but the last 3 m (10 ft) or so is a downclimb, so the ropes have nothing to spare. Knot the ends. Nobody says which side of the tower you land on, so check first. If it is the back, you still have to walk to the south notch of Lighthouse Tower and rap again; see Lonely Vigil. With shorter ropes, break the rappel at the upper notch shared with Big Bend Butte, but nobody says how to continue from there either."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "一起步就难。沿仰起的鼓包往右上爬，过 3 枚岩钉，扣一枚挂片，再顺一条水平缝往左移到棱上。又过 2 枚挂片，到能站稳的地方，上面就是难点，抓两个侧拉点过。扣第 4 枚挂片，再用手压着边把自己撑上去，这一下很难。再沿棱往上一长截，只能靠喇叭口里的两个黄色 Alien，手点也让人发怵，过了才又有挂片。这段有好几处 5.11。",
+            "en": "Hard from the first move. Go up right past 3 pins, clip a bolt and move left along a horizontal to the arête. Two more bolts lead to a stance below the crux, done on two sidepulls. Clip bolt 4, pull a hard mantle and run it out up the arête on scary holds, with only two yellow Aliens in a flare before the next bolts. Several sections are 5.11."
+          }
+        }
+      ]
+    },
+    "106024105": {
+      "warn": {
+        "zh": "第 1 段撑着往上那一截约 5.10+ 到 5.11−，保护只在脚边甚至更低。有人往旧钉孔里放一个约 2 号的岩塞，能把保护提到膝盖高，塞子很细，但还算管用。塔顶那块石头上多半没有站。也有人说有挂片和链条，别指望，上去就要准备倒攀下来。",
+        "en": "The stemming on pitch 1 is about 5.10+ to 5.11−, with gear only at your feet or lower. One climber got thin but decent gear at knee height, a nut of about #2 in a pin scar. Most accounts say the summit block has no anchor, though one mentions bolts and chains. Do not count on it, and be ready to downclimb."
+      }
+    },
+    "105717754": {
+      "descent": {
+        "zh": "① 从塔顶倒攀，回到横台旁边那个较低的站。别用最后一段半路上的那个。\n② 用两条 60 米绳，降到塔东侧、南边缺口的地上。\n③ 再降约 15 米，到塔西侧的地上。\n有人说一条 70 米绳也行，但没说中间停哪些站，还是带两条 60 米绳。同一座塔的 Lonely Vigil 写了一种用一条 70 米绳的降法，可以对照着看。",
+        "en": "① Downclimb from the summit to the lower station near the shelf, not the one midway up the last pitch.\n② Rappel on two 60 m ropes to the south notch on the east side.\n③ Rap about 15 m (50 ft) down the west side.\nOne climber says a single 70 m rope works but names no stations, so bring two 60 m ropes. Lonely Vigil on the same tower describes one way down on a single 70 m rope; compare the two."
+      },
+      "pitches": [
+        {},
+        {},
+        {},
+        {},
+        {
+          "t": {
+            "zh": "路过半路那个站，扣一下就行，接着爬到塔顶。有本指南给这一截标 5.9 S，意思是保护差，也有人说没什么可担心的。上去时记住每一步，待会儿要倒着爬回来。",
+            "en": "Clip the intermediate station and continue to the summit. One guidebook gives this 5.9 S for poor protection, though a climber who did it was not worried. Remember the moves, since you must reverse them on the way down."
+          }
+        }
+      ]
+    },
+    "110653400": {
+      "descent": {
+        "zh": "用一条 70 米绳降两次，绳尾打结。有人说 70 米绳肯定够，60 米绳也许够，但两降各有多长没有写明。按标的总长算，平均一降约 32 米，70 米绳对折 35 米，余量不大。60 米绳对折只有 30 米，按这个算不够，别冒这个险。\n① 从塔顶沿第 2 段降下来。\n② 走回灌木站，先看清站还牢不牢，再从那里降到地面。",
+        "en": "Two rappels on one 70 m rope; knot the ends. One climber is sure a 70 m reaches and thinks a 60 m might, but the rappel lengths are not given. By the listed length they average about 32 m (105 ft). A doubled 70 m rope covers 35 m (115 ft), which leaves little to spare. A doubled 60 m covers only 30 m (98 ft), so do not rely on it.\n① Rap the summit pitch.\n② Walk back to the bush anchor, inspect it and rap to the ground."
+      }
+    },
+    "106379808": {
+      "sum": {
+        "zh": "从低处坐着起步，两条胳膊夹紧往外突的棱，全身一直绷着往上，接到 Hell Belly Stand 那几个很小的手点。",
+        "en": "Sit low and squeeze the prow hard, keeping tension into the tiny holds of the stand start."
+      }
+    },
+    "109990741": {
+      "sum": {
+        "zh": "这是站着起步的版本，先抓住约 2.7 米高的岩片大把手，再一下扑得非常远。臂展够长，左手能留在原处，会容易很多。不然整个人会荡出去。",
+        "en": "The stand version launches from a flake jug about 2.7 m (9 ft) up. With arms long enough to leave the left hand on, the dyno is much easier. Otherwise expect a big swing."
+      }
+    }
+  }
+}

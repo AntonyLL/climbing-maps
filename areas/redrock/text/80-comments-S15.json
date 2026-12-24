@@ -1,0 +1,349 @@
+{
+  "crags": {
+    "solar-slab-lower-tier": {
+      "warn": {
+        "zh": "从 Terrace 下来走 Solar Slab Gully 短降，步骤看那条线的下撤。别沿 Johnny Vegas 降，绳子很容易卡在墙上。下雨时沟里会集中排水，绳降危险。也可从环线出口以南约 800 米的 159 号公路旁穿小门向西走，路更长，车停环线外不受关门时间限制。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "From the Terrace come down Solar Slab Gully in short rappels, as described under that route. Do not rappel Johnny Vegas, where ropes often get stuck. Rain funnels into the gully and can cut off the rappels. For a longer walk without the loop deadline, start on SR 159 about 800 m (0.5 mi) south of the exit and hike west through the pedestrian gate. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "solar-slab-upper-tier": {
+      "warn": {
+        "zh": "步行时间只算到下层墙脚。下来多半沿 Solar Slab 的站绳降，怎么走看那条线的下撤。走 Painted Bowl 下撤也要绳降，还要横过几段又陡又空的石板，天黑了很难找路。顶上有雪时，上午一化水，Solar Slab 头三段会淌水。下雨时 Solar Slab Gully 会汇水，从那里绳降很危险。也可从环线出口以南约 800 米的 159 号公路旁穿小门向西走，路更长但不受关门时间限制。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "The hike ends at the lower wall. Most parties come down the Solar Slab stations, described under that route. Painted Bowl still involves rappels and exposed slab traverses that are hard to follow in darkness. With snow on top, meltwater runs down the first three pitches of Solar Slab from mid-morning. Rain funnels into Solar Slab Gully and makes rappelling there dangerous. For a longer walk without the loop deadline, start on SR 159 about 800 m (0.5 mi) south of the exit and hike west through the pedestrian gate. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    },
+    "rainbow-mountain-east-face": {
+      "warn": {
+        "zh": "地图最后一截只画了大致方向。路上的石堆指的方向不一样，有人说有些根本不该跟着走。上层的大平台离地约 60 米：沿一道又宽又陡的 4 级斜坡往左上爬，最后一截要么爬约 5.8 的烂岩石，要么上固定绳。那条绳压着岩沿，2021 年初就在磨损，先检查，有人建议带上升器和备用绳套。也可从环线出口以南约 800 米的 159 号公路旁穿小门向西走，路更长但不受关门时间限制。环线冬季通常 17:00 关门，预计赶不上须提前办晚归许可。",
+        "en": "The final map segment shows direction only. Cairns diverge, and one climber says some should not be followed at all. The upper shelf is about 60 m (200 ft) up. A wide, steep fourth-class ramp leads up and left toward it, and the last bit is either poor rock at about 5.8 or a fixed rope. That rope runs over an edge and was wearing in early 2021, so inspect it. Climbers suggest ascenders and spare slings. For a longer walk without the loop deadline, start on SR 159 about 800 m (0.5 mi) south of the exit and hike west through the pedestrian gate. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      }
+    }
+  },
+  "routes": {
+    "105732257": {
+      "gear": {
+        "zh": "0.3 到 3 号机械塞各两个，长扁带快挂至少 8 把，岩塞可带可不带。要沿线绳降，绳子至少一条足长的 70 米，段长只是大概数，别照它算。头灯要带。前六段有固定站，再往上要自己搭站。下层走哪条线，器材另外算。",
+        "en": "Double cams #0.3–3, at least eight alpine draws and optional nuts. To rappel the route you need at least one full-length 70 m rope. Pitch lengths are approximate, so do not plan rappels from them. Fixed anchors reach pitch six; bring gear for upper belays and a headlamp. Check the lower route separately."
+      },
+      "warn": {
+        "zh": "旺季和周末常排长队，想排在前头，6:00 开门就得进。2015 年有一支慢队压着后面，别人晚上 9 点半才回到车上。人多就从左边的 Going Nuts 绕到第 2 站。抽绳很容易卡，绳子理好挂在身上，边降边放。顶上有雪的话，上午一化水，头三段就跟着淌水，冬天第 2 站附近还结过冰。变天要早撤，雨水全往 Solar Slab Gully 里汇，那里很难绳降。",
+        "en": "Expect long queues in season and on weekends, and drive in when the gate opens at 6:00 if you want to be near the front. In 2015 one slow party held everyone up, and a team behind them got back to the car at 21:30. If it is busy, go around on Going Nuts to the left, which joins at belay two. Ropes snag easily here, so carry the rope in coils and feed it out as you rappel. When there is snow on top, meltwater starts running down the first three pitches by mid-morning, and there has been winter ice around belay two. Retreat early if the weather turns, because rain funnels into Solar Slab Gully and makes it very hard to rappel."
+      },
+      "descent": {
+        "zh": "多数人沿原线绳降，八降到 Terrace，再从 Solar Slab Gully 五降到地。一条 70 米绳能走完，2017 年起好几队这样下来，但第 1、5 步几乎没有余量，拿不准就带 80 米绳或两条绳。只有一条 60 米绳的，翻过顶走 Painted Bowl。绳尾打结，天黑前降完，有的站很难找。左右按面朝岩壁说。\n最高的下降站在第 7 段那道缓裂缝里，也有人把它算作第 6 段的顶。登了顶先退回这里：从第 9 段右边的 3 级石板倒攀，横回黑色内角底下，再倒攀下去。\n① 从最高的站往右下降 35 米，或从第 6 段柱顶往右下短降，都到右边平台上第 6 段起点的站。别从柱顶沿裂缝直降，下一个站有 40 米远，2013 年还卡过绳子。\n② 往左下，到第 5 段中间偏右的站。\n③ 短降到第 5 段起点的大平台。\n④ 直降 30 米，到第 3 段右边约 8 米的站。\n⑤ 长降到第 2 段中途靠上的悬空站，绳子快用完。别停第 3 段起点，往下有块卡石，2024 和 2026 年都卡过绳子。\n⑥ 往右下，到第 1 段顶。\n⑦ 到裂缝底下偏右的站，2025 年底新装的，再短降到 Terrace。\n⑧ 到 Johnny Vegas 顶上大石的北面，从朝沟的大环站进 Solar Slab Gully，步骤看那条线的下撤。别沿 Johnny Vegas 降，容易卡绳。\n翻顶走 Painted Bowl，天黑、风大、带新手都别走：\n① 出了第 9 段一直往上，到大墙脚下再背朝拉斯维加斯，跟石堆往西。最后跨过一道很空的缝，落到一块脱开的大石柱上，挂片站在柱子边沿。\n② 一路直着往下降，全是挂片站，别往西横移去旧岩塞和扁带那边。70 米绳短降两次、长降一次，80 米绳或两条绳长降两次。60 米绳要三到四次，2025 年有队最后离平台还差约 1.5 米。\n③ 再倒攀一小截石板。面朝山下，往右下方一块孤零零的大石走，然后跟石堆往右横到溪床，几处脚下很空。快到底有约 6 米的光滑斜板，2021 年有人滑下去摔断脚踝。水大就从 Plate of Fate 旁绳降出去。\n东边两道沟又长又脏，别走。",
+        "en": "Most parties rappel the route: eight drops to the Terrace, then five more down Solar Slab Gully. One 70 m rope gets you all the way, and several parties have done it since 2017, but steps 1 and 5 leave almost nothing spare. If in doubt, bring an 80 m or two ropes. If all you have is a single 60 m, do not rappel the route. Go over the top to Painted Bowl instead. Knot the ends and finish before dark because a few stations are hard to spot. Left and right are as you face the wall.\nThe highest station is in the low-angle crack on pitch seven. Some count it as the top of six. From the summit, first get back there: downclimb the third-class slabs right of pitch nine, traverse back below the black corner, then reverse the climbing below it.\n① Rappel 35 m (115 ft) down and right from the highest station, or make a short drop down and right from the pillar top on pitch six. Both land at the station on the ledge to the right, where pitch six begins. Do not go straight down the crack from the pillar. The next station is 40 m (130 ft) away, and one party had a rope jam in that crack in 2013.\n② Down and left to the anchor partway up pitch five, slightly right of the crack.\n③ A short drop to the big ledge at the base of five.\n④ Straight down 30 m (98 ft) to the station about 8 m (25 ft) right of pitch three.\n⑤ A long one to the hanging station partway up pitch two, the upper of the two there, using nearly all the rope. Do not stop at the base of pitch three, because a wedged chockstone below it caught ropes in 2024 and 2026.\n⑥ Down right to the top of pitch one.\n⑦ To the station low on the right, under the crack, which was new in late 2025. One more short drop reaches the Terrace.\n⑧ Walk to the big boulder above Johnny Vegas and go around to its north side. Drop into Solar Slab Gully from the large rings above it, and follow the steps in that route’s descent. Do not follow the Johnny Vegas line, which snags ropes.\nOver the top by Painted Bowl. Stay off it in the dark, in strong wind or with beginners:\n① From the end of pitch nine keep going up to the foot of the big headwall, then turn your back on Las Vegas and follow cairns west. The way ends with an airy step across a gap onto a huge detached block. The bolts are at its edge.\n② Rappel straight down, on bolts all the way. Do not traverse west to the old nut and slings. A single 70 m takes two short drops, then a long one. Two ropes or an 80 m take two long ones. A single 60 m takes three or four, and in 2025 one party still ended up about 1.5 m (5 ft) above the ledge on the last.\n③ Downclimb a short slab. Facing downhill, head down and right toward a lone boulder, then follow cairns across right to the creek. Parts are very exposed. Near the bottom is a polished slab about 6 m (20 ft) long, where one climber slid out of control in 2021 and broke an ankle. If the creek is high, rappel out from the bolts near Plate of Fate.\nThe two gullies to the east are long and dirty, so skip them."
+      },
+      "time": {
+        "zh": "走进来 45 到 60 分钟，从墙脚爬到顶多半要 4 到 6 小时。2017 年有队沿线降到地用了约两个半小时。翻顶走 Painted Bowl，快的两三小时到车上，慢的五六小时。九队人从停车场来回用了 7 到 17.5 小时，多半在 8.5 到 11 小时。冬天想赶在环线 17:00 关门前出来，6:00 一开门就得进：2020 年 12 月有队 6:20 停好车，15:12 回到车上；2021 年 11 月另一队 7:30 才到，回到车上已经 20:40。估计赶不上，就提前办好晚归许可。",
+        "en": "Allow 45–60 min to walk in, and usually 4–6 hours from the base to the top. In 2017 one party rappelled back to the ground in about 2.5 hours. By Painted Bowl quick parties reach the car in 2–3 hours, slow ones in 5–6. Nine parties reported 7–17.5 hours car to car, most of them 8.5–11. To beat the 17:00 winter closing, drive in when the gate opens at 6:00. In December 2020 one party parked at 6:20 and was back at 15:12. In November 2021 another arrived at 7:30 and got back at 20:40. If you may run late, get a Late Exit Pass first."
+      },
+      "sun": {
+        "zh": "墙朝南到东南，冬天也晒得到太阳。2023 年 2 月初有人说，下午 1 点左右太阳就落到山脊后面了。从背面下山的话，天色一晚就很难认路。",
+        "en": "South to southeast exposure gets winter sun, though one climber in early February 2023 lost it behind the ridge at about 13:00. The back descent is hard to follow in fading light."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "从裂缝正下方偏右一点上金色石板，头 18 米左右没什么保护，裂缝右下方能放到一两个。太靠左就会走到更难、更没保护的地方。进手缝那一步最难，要伸长了够。之后沿裂缝爬到平台，上面有两组双挂片站，用哪组都行。",
+            "en": "Start up the golden slab a little right of the crack. There is not much gear for the first 18 m (60 ft), but you can place a piece or two below and right of the crack. Too far left is harder and even more runout. The move into the hand crack is the crux and a long reach. Follow the crack to a ledge and belay at either pair of bolts."
+          }
+        },
+        {
+          "t": {
+            "zh": "走左边那道多沙的烟囱，横移多，扁带放长，不然绳子拖得很重。中途有上下两个站，高低差约 8 米，绳降用靠上的那个，先记住位置。它上面的指缝是 Arch Enemy，难到 5.9，2019 和 2021 年都有人错爬上去。要走的是石板或左边的烟囱，一直到长着灌木的平台。有几截保护少。经过 Arch Enemy 钻出来的洞口时当心，2014 年有人说那里松石很多。",
+            "en": "Take the sandy chimney left. The pitch wanders, so extend your gear or the rope drags badly. Note the two stations about 8 m (25 ft) apart vertically, as the rappel uses the upper one. The finger crack above it, up and right, is Arch Enemy. Parties climbed it by mistake in 2019 and 2021 and found it closer to 5.9. Your way is up the slab or the left chimney to a ledge with bushes. Some runouts here too. Take care by the hole where Arch Enemy comes out, where one climber in 2014 found a lot of loose rock."
+          }
+        },
+        {
+          "t": {
+            "zh": "要爬的裂缝差不多就在站的正上方，略偏右，被一个小鼓包挡着，从下面看不见。平台那头显眼的小内角是 5.8 到 5.9 的变线，别认错。开头约 6 米没有保护，上去以后接指缝，再往右横切进一道内角，爬到半悬空的小站，三个人挤不下。留意右边的下降站，下来时要用。好几个人用 70 米绳把第 3、4 段连着爬。",
+            "en": "The crack you want is almost directly above the belay, a touch to the right, hidden from below by a small bulge. The obvious little corner across the ledge is a 5.8–5.9 variation, so do not confuse the two. The first 6 m (20 ft) or so have no gear. Follow fingers, traverse right into a corner and climb to a small semi-hanging stance with no room for three. Note the rappel station off right for later. Several climbers link pitches three and four on a 70 m rope."
+          }
+        },
+        {
+          "t": {
+            "zh": "往右上进一道朝左的深色内角，再往右横出去，到一个大平台，上面有好几组固定站。全线最难就在内角里，能放的保护不多，踩着右边的岩面走更容易。",
+            "en": "Aim up right into a dark left-facing corner and traverse right to a broad ledge with several anchors. The corner is the crux of the route and takes little gear. Stepping onto the face on its right is easier."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿手缝往上，约 18 米高处的右边有个中间站，绳降要用，先记住。再绕过一个鼓包，到斜坡道下面的站。要是一直爬到柱顶，全长约 67 到 70 米，好几队用 70 米绳连着爬，绳子刚好用完。别拿 60 米绳把第 4、5 段连着爬，2021 年有队差了约 3 米。",
+            "en": "Jam past an intermediate anchor on the right about 18 m (60 ft) up and round a bulge to the ramp. Extending to the pillar makes about 67–70 m (220–230 ft). Several parties have linked it on a 70 m rope, using every bit. Do not try to link four and five on a 60 m. One party in 2021 came up about 3 m (10 ft) short."
+          }
+        },
+        {},
+        {
+          "t": {
+            "zh": "沿一道平缓的裂缝往上，会经过一个挂片站，有人就把第 6 段停在这里。它是最高的下降站，再往上就没有了，记住位置，下来时要用。想登顶就接着往右横，爬一道简单的内角上到大平台。",
+            "en": "Follow a low-angle crack past a bolted anchor, where some parties end pitch six. It is the highest rappel station on the route, so remember where it is. For the top, move right and climb an easy corner to the terrace."
+          }
+        }
+      ]
+    },
+    "105732227": {
+      "sum": {
+        "zh": "这条宽沟主要是用来上 Terrace 的，绳降下来的队伍也走这里。标的难点在上部那道常常是湿的烟囱，不过好几个人觉得第 1 段更难。",
+        "en": "A broad approach gully to the Terrace that doubles as a rappel line. On paper the often damp upper chimney is the crux, but several climbers found the first pitch harder."
+      },
+      "loc": {
+        "zh": "沿 Oak Creek 进谷，右手边那条很深的大沟就是，Johnny Vegas 在它左边。从中间有条大宽缝的宽斜坡起步，它在一根岩柱右边约 6 米。别进靠 Johnny Vegas 那边的窄沟，2022 年有队走错，那里难得多。",
+        "en": "Look right for the deep gully as you enter Oak Creek, just right of Johnny Vegas. Start on a wide ramp split by a big crack, about 6 m (20 ft) right of a pillar. Stay out of the narrow slot on the Johnny Vegas side. A party took it by mistake in 2022, and it was much harder."
+      },
+      "gear": {
+        "zh": "按常规传统攀带就行，没给具体尺寸。绳子带一条 60 或 70 米的，要绳降就每个站都停。2023 年以后好几个人说下降站已经全是挂片，中间另有一个穿着绳环的石洞，用之前还是检查一下。",
+        "en": "Standard rack, no sizes given. Bring one 60 m or 70 m rope and stop at every station on the way down. Since 2023 several climbers have said the rappel stations are all bolts. There is also a hole in the rock with slings and a ring along the way. Still inspect each one."
+      },
+      "warn": {
+        "zh": "第 1 段标 5.1，可十来个人说有 5.3 到 5.7 的动作，掉下来会摔到平台或地上，有两队本来想不挂绳爬，半路又绑上了绳子。绳降要排队，有人等过 45 分钟，爬上去的时候就把每个站的位置记住。下雨时水全往沟里汇，变天就早点下来。环线冬天通常 17:00 关门，估计赶不上，就提前办好晚归许可。",
+        "en": "Pitch one is listed at 5.1, but about ten climbers found moves of 5.3 to 5.7, and a fall can put you on a ledge or the ground. Two parties set off without a rope and stopped to tie in. Rappels can queue, up to 45 minutes for one group, so note every station on the way up. Rain funnels into the gully. Head down early if the weather turns. The loop normally closes at 17:00 in winter. Arrange a Late Exit Pass ahead of time if you may run late."
+      },
+      "descent": {
+        "zh": "从 Terrace 往沟里短降五次到地，近几年多数人这样下。一条 70 米绳就行。60 米绳 2010 年以来也有七八个人用过，站一个都别跳，2022 年还是有一队差了一截，倒攀约 7.6 米才到平台。左右按面朝岩壁说。\n① 到 Johnny Vegas 顶上那块大石的北面，也就是靠山那侧，离石头约 3 米，脚下就是沟，那里有带大环的站。大石朝谷那一侧也有站，那是沿 Johnny Vegas 下去的，别用。从大环降约 9 米到一个小平台，左边有一组胶栓。别错过它，70 米绳从大环到不了沟底。右边远处的站也别去。\n② 降到沟底的大平台，顺着沟底往外走 9 到 15 米。下一个下降站在右边一棵细树旁，挂在崖角外侧，脚下很空，没爬过这条沟的人常常找不到。走过去要有人保护着。\n③ 短短一降，到大橡树平台，下降站在树的右边。2023 年有人看到站上有颗打了叉的松挂片，别用，用它下面那颗新的。这一降中途的左边有个穿着绳环的石洞，绳子不够长就在那里停一次。\n④ 直着往下，到稍偏左的站。别错过它，从大橡树平台一条 70 米绳到不了地。2021 年有队摸黑在这里走进旁边另一道沟，停在一个平台上，离地还有 20 米以上，也没有站。\n⑤ 降到地。\n绳尾打结，下降器加抓结备份，2016 年初有人说，有位攀岩者就是从大石往沟里降时摔死的。绳子理好挂在身上，边降边放，别往下抛，沟里凸点和岩缝多，绳结也会卡住。2023 年有人在第一降磨破过绳皮，当心岩沿。下雨时水全往沟里汇，很难绳降，变天就早点下来。\n一条 80 米绳：三降，从大环到沟底、到大橡树平台、再到地。第一降和最后一降绳子都用完，末了还要倒攀约 1.5 米。\n两条绳：也是三降，最后从大橡树平台一次到地。这一降标约 43 米，可 2014 年有人说两条 60 米绳也只是刚够。快是快，绳结却很容易卡，2021 和 2023 年都有人吃过苦头。\n只爬这条沟的，也可以从烟囱出口左边的站起降，先到细树旁那个站，再接第 3 步。70 米绳第一降可能够不到下面的平地，差 3 到 4 米要倒攀。",
+        "en": "Five short rappels from the Terrace into the gully reach the ground, and most parties now come down this way. One 70 m rope does it. Since 2010 seven or eight people have also used a 60 m. If you do, stop at every station. Even then, one party in 2022 ran out of rope and downclimbed about 7.6 m (25 ft) to a ledge. Left and right are as you face the wall.\n① Go to the north (mountain) side of the big boulder at the top of Johnny Vegas. The station with large rings is about 3 m (10 ft) from the rock, right above the gully. There is another station on the valley side of the boulder, but that one leads down Johnny Vegas, so leave it alone. Rappel about 9 m (30 ft) to a small ledge with glue-in bolts on the left. Do not miss them, because a 70 m rope will not reach the gully floor from the rings. Ignore the stations far out to the right.\n② Rappel to the big ledge on the gully floor, then walk 9–15 m (30–50 ft) down the gully. The next station is on the right beside a thin tree, out on the edge with a lot of air below. People who did not climb the gully often fail to find it. Have someone belay you over to it.\n③ A short drop to the ledge with the big oak. The station is right of the tree. In 2023 it had a loose bolt marked with an X, so ignore that one and use the new bolt below it. If your rope is short, stop partway at the hole in the rock on the left, which has slings and a ring.\n④ Straight down to a station slightly left. Do not miss it either, because a 70 m rope will not reach the ground from the oak ledge. In 2021 a party in the dark went into another slot beside this one and ended up on a ledge with no station, still more than 20 m (66 ft) off the ground.\n⑤ Rappel to the ground.\nKnot the ends and back yourself up with a friction hitch. According to a report from early 2016, a climber fell to their death on the way from the boulder into the gully. Carry the rope in coils and feed it out as you go instead of throwing it, because horns and cracks in the gully catch ropes and even the end knots. In 2023 one climber damaged a rope sheath on the first drop, so watch the edges. Rain funnels into the gully and makes it very hard to rappel, so head down early if the weather turns.\nOne 80 m rope: three rappels, from the rings to the gully floor, to the oak ledge, then to the ground. The first and last use the whole rope and end with about 1.5 m (5 ft) of downclimbing.\nTwo ropes: also three rappels, the last from the oak ledge straight to the ground. That drop is listed at about 43 m (140 ft), but in 2014 one climber found two 60 m ropes only just enough. It is quick, but the knot jams easily, and parties had trouble in 2021 and 2023.\nIf you only climbed the gully, you can also start from the station left of the chimney exit. Go to the one by the thin tree, then pick up at step 3. On a 70 m rope that first drop may stop 3–4 m (10–12 ft) above the flat ground, and you downclimb the rest."
+      },
+      "time": {
+        "zh": "走进来 45 到 60 分钟。2022 年有人带着 14 岁的孩子，爬上去用了两个半小时，绳降一个半小时。动作快的一个到一个半小时就到 Terrace。要是还爬上层，就留出一整天，冬天可能摸黑回来。",
+        "en": "Approach 45–60 min. In 2022 one climber with a 14-year-old took 2.5 hours up and 1.5 hours to rappel. Quick parties reach the Terrace in 1–1.5 hours. Allow a full day with the upper tier, and in winter you may walk out in the dark."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "中间的宽缝和右边的小缝都能上，三个人建议靠右贴着墙走，左边的裂缝更难。最后往左绕，到固定站，站底下那几步脚点少，最难。这是绳降用的中间站，两个人建议别停，直接爬到大橡树平台。",
+            "en": "Take the central wide crack or thinner right crack. Three climbers suggest staying right against the wall, as the crack on the left is harder. Round left to a fixed belay. The moves just below it have poor feet and are the hardest. It is a halfway station for rappelling, and two climbers suggest skipping it and carrying on to the big oak ledge."
+          }
+        },
+        {},
+        {
+          "t": {
+            "zh": "爬过一片被水磨光的岩面，经过一个穿着扁带的洞，再往上找个舒服的地方搭站。上面一棵细树旁有个半悬空的挂片站，绳降第 2 步要找的就是它，先认好位置。",
+            "en": "Climb water-polished rock past a thread and choose a stance above. The half-hanging bolted station beside a thin tree up there is the one you look for in step 2 of the descent, so note where it is."
+          }
+        }
+      ]
+    },
+    "105732251": {
+      "loc": {
+        "zh": "面朝 Solar Slab Gully，就在沟的左边，离沟口不到 10 米。起步藏在一块架在矮石座上的大石后面，不好认。可以在沟口穿好装备、把包留下，再往左手脚并用爬上去，绳降下来正好回到包旁边。",
+        "en": "Just left of Solar Slab Gully, less than 10 m (33 ft) from its mouth. Look for a boulder on a low pedestal of rock. The start hides behind it and is easy to miss. You can gear up and leave your pack at the foot of the gully, then scramble up left. The rappels bring you back to it."
+      },
+      "gear": {
+        "zh": "一套机械塞到 3 号就够，再多带几个小号塞子和岩塞，横缝里用得上。长扁带多带几条，好几个人在第 3 段套凸点当保护，也能减轻绳阻。2023 年有人说保护站全是挂片，都带降环，随时能撤。",
+        "en": "A single rack to #3 is plenty, with a few extra small cams and nuts for the horizontal cracks. Bring extra long slings. Several climbers looped them over horns for protection on pitch three, and they cut rope drag. In 2023 one climber found bolts with rappel rings at every belay, so you can retreat from any of them."
+      },
+      "warn": {
+        "zh": "这里最常排队，2012 年有人说，别的线都空着，这条还排着长队。前三段都有容易碎的点，上面的队伍也会踩落石头。第 3 段离站往右走，别沿朝右的内角去够那颗挂片，那是 5.9 变线，2007 年有人错上去滑落过。绕过棱以后很容易爬过头，错过左边的站。环线冬天通常 17:00 关门，估计赶不上，就提前办好晚归许可。",
+        "en": "This is the line that queues most. In 2012 one climber found people waiting here when every other route was empty. Watch for brittle holds on the first three pitches and for rock knocked down by parties above. On pitch three go right from the belay. The bolt in the right-facing corner belongs to a 5.9 variation, and in 2007 a climber went that way by mistake and fell. Past the arête it is easy to go too high and miss the anchor on the left. The loop normally closes at 17:00 in winter. Arrange a Late Exit Pass ahead of time if you may run late."
+      },
+      "descent": {
+        "zh": "爬上 Terrace，走 Solar Slab Gully 短降五次到地，一条 70 米绳就行，60 米绳也有七八个人用过，每个站都要停。别沿原线降：好几队也顺利降下来过，可绳子很容易挂在凸点上，2025 年 12 月有人说，已经从这面墙上收下来四条卡死的绳子，底下还常有人在爬。左右按面朝岩壁说。\n① 到 Johnny Vegas 顶上那块大石的北面，也就是靠山那侧，离石头约 3 米，脚下就是沟，那里有带大环的站。大石朝谷那一侧也有站，那是沿 Johnny Vegas 下去的，别用。从大环降约 9 米到一个小平台，左边有一组胶栓。别错过它，70 米绳从大环到不了沟底。右边远处的站也别去。\n② 降到沟底的大平台，顺着沟底往外走 9 到 15 米。下一个下降站在右边一棵细树旁，挂在崖角外侧，脚下很空，没爬过这条沟的人常常找不到。走过去要有人保护着。\n③ 短短一降，到大橡树平台，下降站在树的右边。2023 年有人看到站上有颗打了叉的松挂片，别用，用它下面那颗新的。这一降中途的左边有个穿着绳环的石洞，绳子不够长就在那里停一次。\n④ 直着往下，到稍偏左的站。别错过它，从大橡树平台一条 70 米绳到不了地。2021 年有队摸黑在这里走进旁边另一道沟，停在一个平台上，离地还有 20 米以上，也没有站。\n⑤ 降到地。\n绳尾打结，下降器加抓结备份，2016 年初有人说，有位攀岩者就是从大石往沟里降时摔死的。绳子理好挂在身上，边降边放，别往下抛，沟里凸点和岩缝多，绳结也会卡住。2023 年有人在第一降磨破过绳皮，当心岩沿。下雨时水全往沟里汇，很难绳降，变天就早点下来。\n沟里淌水、非沿原线降不可的话：先从大石朝谷那侧的站短降约 15 米，到第 3 站，再降过屋檐。按段长算，往下三降约 40 米、46 米、46 米，一条 70 米或 80 米绳都不够，要带两条，绳结还容易卡。2019 年有两个人说一条 70 米绳也下得来，最后一降要在一个绑着绳套的大凸点再停一次，可照段长差 5 到 11 米，别指望。2021 年有队用一条 80 米绳四降到了地，最后一降直着落到 Beulah’s Book 的起步。别往自己的起步那边荡，绳子会卡。",
+        "en": "Climb to the Terrace and make five short rappels down Solar Slab Gully. One 70 m rope does it. Seven or eight people have used a 60 m, stopping at every station. Do not rappel the route itself. Several parties have managed it without trouble, but ropes catch easily on the horns, and by December 2025 one climber had collected four abandoned ropes from this wall. There are often parties below you too. Left and right are as you face the wall.\n① Go to the north (mountain) side of the big boulder at the top of Johnny Vegas. The station with large rings is about 3 m (10 ft) from the rock, right above the gully. There is another station on the valley side of the boulder, but that one leads down Johnny Vegas, so leave it alone. Rappel about 9 m (30 ft) to a small ledge with glue-in bolts on the left. Do not miss them, because a 70 m rope will not reach the gully floor from the rings. Ignore the stations far out to the right.\n② Rappel to the big ledge on the gully floor, then walk 9–15 m (30–50 ft) down the gully. The next station is on the right beside a thin tree, out on the edge with a lot of air below. People who did not climb the gully often fail to find it. Have someone belay you over to it.\n③ A short drop to the ledge with the big oak. The station is right of the tree. In 2023 it had a loose bolt marked with an X, so ignore that one and use the new bolt below it. If your rope is short, stop partway at the hole in the rock on the left, which has slings and a ring.\n④ Straight down to a station slightly left. Do not miss it either, because a 70 m rope will not reach the ground from the oak ledge. In 2021 a party in the dark went into another slot beside this one and ended up on a ledge with no station, still more than 20 m (66 ft) off the ground.\n⑤ Rappel to the ground.\nKnot the ends and back yourself up with a friction hitch. According to a report from early 2016, a climber fell to their death on the way from the boulder into the gully. Carry the rope in coils and feed it out as you go instead of throwing it, because horns and cracks in the gully catch ropes and even the end knots. In 2023 one climber damaged a rope sheath on the first drop, so watch the edges. Rain funnels into the gully and makes it very hard to rappel, so head down early if the weather turns.\nIf the gully is running with water and you have to use the route: from the station on the valley side of the boulder, a short drop of about 15 m (50 ft) gets you to belay three, then go down over the roof. By pitch length the next three drops are about 40 m (130 ft), 46 m (150 ft) and 46 m (150 ft), too long for a single 70 m or 80 m. Bring two ropes, though the knot tends to jam. In 2019 two climbers said a single 70 m works, with an extra stop at a big horn tied with cord on the last drop, but by pitch length it is 5–11 m (16–35 ft) short, so do not count on it. In 2021 one party got down in four on an 80 m. Their last drop went straight to the foot of Beulah’s Book. Do not swing over toward your own start, where the rope will likely stick."
+      },
+      "time": {
+        "zh": "走进来 45 到 60 分钟，从沟里绳降留出约一个半小时。接着爬 Solar Slab 的话，从停车场来回多半要 8.5 到 11 小时，冬天可能摸黑才走得出来。",
+        "en": "Approach 45–60 min, and allow about 1.5 hours to rappel the gully. If you carry on up Solar Slab, most parties take 8.5–11 hours car to car, and in winter you may walk out in the dark."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "撑着内角往上，爬过一片不太牢靠的岩面，稍微往右，到一道朝右的内角底下，内角顶上压着屋檐。快到站的那截浅色岩面，保护看着少，其实横缝里塞得进小号岩塞。",
+            "en": "Stem the corner and ease right across suspect rock to the roof-capped corner. The pale section just before the belay looks runout, but the horizontal cracks take small nuts."
+          }
+        },
+        {
+          "t": {
+            "zh": "往右上爬过石板到棱上，这一截保护很少，刚离站那几步尤其不好放，好在点大，能套住凸点当保护。绕过屋檐右边以后有两道裂缝。要停第 3 站，就走左上那道，往左的时机比你以为的早。要直接上 Terrace，就走右上那道，好几个人用 60 米绳把下一段连着爬了，只是绳子拖得很重。爬过了头也不用倒攀，接着上就行。",
+            "en": "Angle up right across the slab to the arête. Gear is scarce, especially just off the belay, but the holds are big and you can sling horns. Around the right side of the roof you meet two cracks. For belay three take the one that goes up left, sooner than you would expect. To go straight to the Terrace take the one up right. Several climbers have linked the next pitch this way on a 60 m rope, with heavy drag. If you overshoot the belay, just keep going instead of downclimbing."
+          }
+        }
+      ]
+    },
+    "105732413": {
+      "sum": {
+        "zh": "全线最难的是第 2 段，先爬烟囱，再沿一道往右弯的指缝往上。最后一段容易得多，但有一长截横移很难放保护。",
+        "en": "A chimney feeds into a curving finger crack on pitch two. Easier slab above brings a long traverse with little protection."
+      },
+      "gear": {
+        "zh": "0.3 到 3 号机械塞各两个，0.3 到 0.5 号可以各再加一个。烟囱里两个人说一个 4 号就够，另两个人觉得 5 号更合适，放心不下就都带。带岩塞、两把快挂和长扁带。第 1 站要自己搭，后两站有挂片。",
+        "en": "Doubles #0.3–3, optional triples #0.3–0.5. For the chimney two climbers were happy with one #4 and two others preferred a #5, so take both if you want to be sure. Nuts, two draws and alpine slings. Gear first belay, then bolted stations."
+      },
+      "warn": {
+        "zh": "第 3 段过了挂片往右横移，有 9 到 12 米很难放保护，仔细找，横缝里能塞几个岩塞。跟攀掉了也会荡出去。这一段有人用足了 60 米绳，绳阻也重。标的总长和三段加起来对不上，别照总长算绳子。周末会排队，2022 年 11 月有队周六 10:30 到，等了两小时才开爬。环线冬天通常 17:00 关门，估计赶不上，就提前办好晚归许可。",
+        "en": "Above the third-pitch bolt you move right for 9–12 m (30–40 ft) with little protection, though a careful search turns up a few nuts in horizontal cracks. The second can swing too. One party used a full 60 m rope here, and the drag is bad. Pitch lengths do not add up to the listed total, so do not plan rope from it. Weekends queue. One party arrived at 10:30 on a Saturday in November 2022 and started climbing two hours later. The loop normally closes at 17:00 in winter. Arrange a Late Exit Pass ahead of time if you may run late."
+      },
+      "descent": {
+        "zh": "爬到 Terrace 以后，可以接着爬 Solar Slab，也可以从 Solar Slab Gully 短降五次到地，一条 70 米绳就行，60 米绳也有七八个人用过，每个站都要停。别沿 Johnny Vegas 降，很容易卡绳。左右按面朝岩壁说。\n① 到 Johnny Vegas 顶上那块大石的北面，也就是靠山那侧，离石头约 3 米，脚下就是沟，那里有带大环的站。大石朝谷那一侧也有站，那是沿 Johnny Vegas 下去的，别用。从大环降约 9 米到一个小平台，左边有一组胶栓。别错过它，70 米绳从大环到不了沟底。右边远处的站也别去。\n② 降到沟底的大平台，顺着沟底往外走 9 到 15 米。下一个下降站在右边一棵细树旁，挂在崖角外侧，脚下很空，没爬过这条沟的人常常找不到。走过去要有人保护着。\n③ 短短一降，到大橡树平台，下降站在树的右边。2023 年有人看到站上有颗打了叉的松挂片，别用，用它下面那颗新的。这一降中途的左边有个穿着绳环的石洞，绳子不够长就在那里停一次。\n④ 直着往下，到稍偏左的站。别错过它，从大橡树平台一条 70 米绳到不了地。2021 年有队摸黑在这里走进旁边另一道沟，停在一个平台上，离地还有 20 米以上，也没有站。\n⑤ 降到地。\n绳尾打结，下降器加抓结备份，2016 年初有人说，有位攀岩者就是从大石往沟里降时摔死的。绳子理好挂在身上，边降边放，别往下抛，沟里凸点和岩缝多，绳结也会卡住。2023 年有人在第一降磨破过绳皮，当心岩沿。下雨时水全往沟里汇，很难绳降，变天就早点下来。\n想半路撤：2022 年有队从第 2 站用一条 70 米绳降两次到地，两次绳子都快用完。中间停在右边墙上那组挂片，就是 Walking on Sunshine 的第 1 站，从那里到地约 35 米，70 米绳没有余量。它下面的烟囱里有卡石，很难躲开，容易卡绳。",
+        "en": "From the Terrace, continue onto Solar Slab or make five short rappels down Solar Slab Gully. One 70 m rope does it. Seven or eight people have used a 60 m, stopping at every station. Do not rappel Johnny Vegas, which snags ropes. Left and right are as you face the wall.\n① Go to the north (mountain) side of the big boulder at the top of Johnny Vegas. The station with large rings is about 3 m (10 ft) from the rock, right above the gully. There is another station on the valley side of the boulder, but that one leads down Johnny Vegas, so leave it alone. Rappel about 9 m (30 ft) to a small ledge with glue-in bolts on the left. Do not miss them, because a 70 m rope will not reach the gully floor from the rings. Ignore the stations far out to the right.\n② Rappel to the big ledge on the gully floor, then walk 9–15 m (30–50 ft) down the gully. The next station is on the right beside a thin tree, out on the edge with a lot of air below. People who did not climb the gully often fail to find it. Have someone belay you over to it.\n③ A short drop to the ledge with the big oak. The station is right of the tree. In 2023 it had a loose bolt marked with an X, so ignore that one and use the new bolt below it. If your rope is short, stop partway at the hole in the rock on the left, which has slings and a ring.\n④ Straight down to a station slightly left. Do not miss it either, because a 70 m rope will not reach the ground from the oak ledge. In 2021 a party in the dark went into another slot beside this one and ended up on a ledge with no station, still more than 20 m (66 ft) off the ground.\n⑤ Rappel to the ground.\nKnot the ends and back yourself up with a friction hitch. According to a report from early 2016, a climber fell to their death on the way from the boulder into the gully. Carry the rope in coils and feed it out as you go instead of throwing it, because horns and cracks in the gully catch ropes and even the end knots. In 2023 one climber damaged a rope sheath on the first drop, so watch the edges. Rain funnels into the gully and makes it very hard to rappel, so head down early if the weather turns.\nTo bail partway: in 2022 one party got from the second belay to the ground in two rappels on a single 70 m rope, with only a little left each time. Stop at the bolts on the right wall, the first anchor of Walking on Sunshine. From there it is about 35 m (115 ft) to the ground, which leaves a 70 m rope nothing spare. Chockstones in the chimney below are hard to avoid and catch ropes."
+      },
+      "time": {
+        "zh": "走进来 45 到 60 分钟。接着爬 Solar Slab、再翻顶走下来的，有两队从停车场来回用了 7 到 8.5 小时。第一次来就按一整天安排，冬天可能要摸黑走回来。",
+        "en": "Approach 45–60 min. Two parties who continued up Solar Slab and walked off the top took 7–8.5 hours car to car. On a first visit allow a full day, and in winter you may walk out in the dark."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "进烟囱，过一个挂片。出来以后沿往右弯的指缝内角爬，到浅色岩柱顶上往左跨，就是双挂片站。左边棱上还有一条带挂片的变线，难度差不多，四个人爬过都说好，有人说连 4 号都不用带。",
+            "en": "Pass a bolt in the chimney. Follow the finger corner rightward and step left off the pale pedestal to two bolts. A bolted variation climbs the arête on the left at about the same grade. Four climbers liked it, and one said you can leave the #4 behind."
+          }
+        },
+        {
+          "t": {
+            "zh": "过了挂片往右横过石板，再沿断断续续的裂缝往上，到 Terrace 边的大石旁。先碰到的那组挂片可以不停，绳子够的话，再往上约 15 米还有一个更舒服的挂片站。",
+            "en": "Traverse right on slab above a bolt. Follow broken cracks to the Terrace boulder. If you have the rope, pass the first set of anchors you meet. A more comfortable bolted belay is about 15 m (50 ft) higher."
+          }
+        }
+      ]
+    },
+    "125589931": {
+      "warn": {
+        "zh": "第 2 段在第 1 和第 2 颗挂片之间掉下来，可能摔到平台上，2025 年有人提醒过。不少挂片装得太深，第 3 段屋檐底下那颗尤其深，宽厚的锁扣不进去，备一把薄锁的快挂。",
+        "en": "On pitch two a fall between the first and second bolts could put you on the ledge, as one climber warned in 2025. Several bolts are set too deep. The one below the roof on pitch three is the worst and only takes a thin carabiner, so carry a draw that fits."
+      },
+      "descent": {
+        "zh": "用单条 70 米绳，从第 3 站沿原线分三次降。下面的长度是按段长算的。\n① 从第 3 站降到第 2 站，约 30 米。\n② 从第 2 站降到第 1 站，约 20 米。\n③ 从第 1 站降到地，约 35 米。70 米绳对折正好 35 米，没有余量，盯住两边的绳尾。\n也可以不降，接着爬 Beulah’s Book 的最后一段，上到 Terrace，有人提醒到顶要准备自己搭站。再从 Solar Slab Gully 短降五次到地，步骤看 Beulah’s Book 的下撤。别沿 Johnny Vegas 降，2025 年 12 月有人说，那面墙上已经卡死过四条绳子。",
+        "en": "Three rappels on a single 70 m rope from the third anchor. Lengths below are the pitch lengths.\n① To the second anchor, about 30 m (98 ft).\n② To the first anchor, about 20 m (66 ft).\n③ To the ground, about 35 m (115 ft). A doubled 70 m gives exactly 35 m (115 ft) with nothing spare, so watch both ends.\nAlternatively finish on Beulah’s Book to the Terrace, where one party says to be ready to build an anchor. Then make five short rappels down Solar Slab Gully, as described under Beulah’s Book. Do not rappel Johnny Vegas. By December 2025 one climber had found four ropes stuck and abandoned on it."
+      }
+    },
+    "105732425": {
+      "gear": {
+        "zh": "从细指缝到手缝的机械塞带两套，宽指缝到窄手缝的尺寸再多带两个，有人建议 0.5 和 0.75 号各带三个。第 2 段鼓包那里的缝介于 0.75 和 1 号之间，两个人推荐 Friend 2 号。过了鼓包到顶站前，还用得上几个指缝尺寸的。另带中小号岩塞。两段顶上都有下降站。",
+        "en": "Double cams from thin fingers to hands, with a couple extra in off-finger and thin-hand sizes. One climber suggests three each of #0.5 and #0.75. The crack at the pitch two bulge falls between #0.75 and #1, and two climbers recommend a #2 Friend. Save a few finger sizes for the stretch above it. Small and medium nuts. Rappel stations on both pitches."
+      },
+      "warn": {
+        "zh": "第 2 段过鼓包时掉下来，绳子一拉长就可能砸到底下的大平台，2022 年有人只差一点。没把握就分两段爬，别从地上一口气连上去。",
+        "en": "If you fall at the pitch two bulge, rope stretch can drop you onto the big ledge. One climber only just missed it in 2022. Unless you are solid at the grade, climb it as two pitches instead of one long one."
+      },
+      "descent": {
+        "zh": "分两次绳降最稳。下面的长度是按段长算的。\n① 从屋檐下的第 2 站降到大平台，约 11 米。这个站装得很高，2025 年有个约 1.52 米高的人伸手够不着，先想好怎么挂。\n② 从大平台上的第 1 站降到地，约 23 米。\n2022 年 2 月有人把站上的旧绳套换成新辅绳，还说两把锁也该换了，没说是哪个站，两个站都检查一下。\n想一次降到地：两段加起来约 34 米，60 米绳对折只有 30 米，不够。70 米绳只多出约 1.5 米，2015 年有人这样下来过，绳尾打结。",
+        "en": "Two rappels are safest. Lengths below are the pitch lengths.\n① From the anchor under the roof to the big ledge, about 11 m (35 ft). This anchor sits very high. In 2025 a climber about 1.52 m (5 ft) tall could not reach it, so plan how you will clip in.\n② From the ledge anchor to the ground, about 23 m (75 ft).\nIn February 2022 one climber replaced the old slings on an anchor here with new cord and said its two carabiners were due as well. They did not say which anchor, so inspect both.\nTo reach the ground in one: the pitches add up to 34 m (110 ft), and a doubled 60 m covers only 30 m (100 ft), so it will not reach. A 70 m has about 1.5 m (5 ft) to spare. One climber did it in 2015. Knot the ends."
+      }
+    },
+    "105813007": {
+      "gear": {
+        "zh": "机械塞 0.3 到 3 号各两个，4 号一个，再带小号岩塞。两个人说带一套、指缝尺寸多几个就够。第 2 段可以加一个 5 号，第 3 段想多放保护的话，指缝尺寸带三套。",
+        "en": "Doubles #0.3–3, one #4 and small nuts. Two climbers were fine with singles plus a few extra finger sizes. Optional #5 for pitch two and a third set of finger sizes for pitch three."
+      },
+      "warn": {
+        "zh": "第 1 段四个人说保护又少又不牢，2023 年有队爬完这段就撤了。第 2 段挂片下面靠右有两道并排的裂缝，外侧那道看着正好放 1 号，可形成它的大岩片是松的，2007 年有人一靠它就动了，别碰。后来又有三个人说拱里的岩片发空。个子大的人钻拱底更费劲，2018 年有个 1.83 米以上的人没能整个挤进去。",
+        "en": "Four climbers call the gear on pitch one sparse and poor, and in 2023 one party bailed from the top of it. On pitch two, twin cracks below the bolts on the right include an outer one that looks perfect for a #1. The huge flake forming it is loose and moved when someone leaned on it in 2007, so stay off. Three others have since found flakes under the arch hollow. The tunnel is harder for big people. In 2018 a climber over 1.83 m (6 ft) could not quite fit inside."
+      },
+      "descent": {
+        "zh": "从 Solar Slab 的第 3 站起，走它的下降站回 Terrace。一条 70 米绳很紧，两条更稳，绳尾都打结。左右按面朝岩壁说。\n① 往左下降到 Solar Slab 第 2 段中途的站，就在拱洞出来的平台右侧，它上方约 8 米、指缝底下还有一个悬空站，够得到哪个用哪个。这一降有人说 33.5 米，有人说 35 米，照段长算约 37 米。70 米绳对折 35 米，刚刚够到，也可能差一点。60 米绳不够。\n② 往右下，到 Solar Slab 第 1 段顶。\n③ 接着照 Solar Slab 下撤的第 7、8 步走。裂缝底下 2025 年底新装了站，不用再倒攀石板。\n别从自己的第 1 站直接降，2020 年有人说到 Terrace 约 50 米，一条 70 米绳远远不够。也可以接着爬 Solar Slab 到顶。",
+        "en": "Start from Solar Slab’s third belay and use its stations back to the Terrace. One 70 m rope is tight and two are safer. Knot the ends either way. Left and right are as you face the wall.\n① Down and left to the station partway up Solar Slab’s second pitch, on the right side of the ledge where the tunnel comes out. A hanging one sits about 8 m (25 ft) above it, at the foot of the finger crack. Use whichever you can reach. Climbers put this drop at 33.5 m (110 ft) and 35 m (115 ft), and the pitch length gives about 37 m (120 ft). A doubled 70 m covers 35 m (115 ft), so it just reaches or comes up slightly short. A 60 m is not enough.\n② Down right to the top of Solar Slab’s first pitch.\n③ Then follow steps 7 and 8 of the Solar Slab descent. A station went in under the crack in late 2025, so the slab downclimb is no longer needed.\nDo not rappel straight down from your own first anchor. One party in 2020 put it at about 50 m (164 ft) above the Terrace, far too long for a single 70 m. You can also carry on up Solar Slab."
+      },
+      "sun": {
+        "zh": "墙朝南到东南，冬天有太阳，但落得早。2023 年 2 月初有人说，下午 1 点左右太阳就到山脊后面了，衣服没带够，只好撤下来。",
+        "en": "South to southeast exposure gets winter sun, but it goes early. In early February 2023 one party lost it behind the ridge at about 13:00 and bailed for lack of warm layers."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "过两个挂片，从拱底下钻过去，到一个宽平台上自己搭站。洞很窄，别背着包钻。",
+            "en": "Pass two bolts and tunnel under the arch to a gear belay. The tunnel is tight, so do not wear a pack."
+          }
+        }
+      ]
+    },
+    "105733172": {
+      "sum": {
+        "zh": "深色内角里有两种爬法可以选。第 2 段绕过屋檐，接一片浅色的缓石板，不难爬，但不好放保护。Solar Slab 头两段排长队或者淌水时，好几个人改从这里上，正好接到它的第 2 站。",
+        "en": "Choose between two corner lines, then skirt a roof to easy pale slab with sparse gear. Several climbers use it to get around a queue or running water on the first two pitches of Solar Slab, because it joins that route at belay two."
+      },
+      "gear": {
+        "zh": "常规一套，最大到 3 号（约 7.6 厘米）。保护站全要自己搭，多带几个岩塞和小号机械塞。",
+        "en": "Standard rack to #3 (7.6 cm / 3 in). You build every belay, so bring extra nuts and small cams."
+      },
+      "descent": {
+        "zh": "① 从拱顶的大平台往右走。可以贴着墙脚钻灌木，也可以踩着平台外沿走，脚下很空。\n② 灌木后面有条小沟，看着像走不通。下去以后，面朝山下的左手边藏着挂片站，那是 Solar Slab 的第 2 站。\n③ 从这里绳降，或者接着往上爬 Solar Slab。一条 70 米绳到第 2 段中间的站停一次，再降到第 1 段顶。头一降最容易卡绳：大岩片里夹着一块卡石，2024 和 2026 年都有队卡在这里。落地平台上方 6 到 9 米有组挂片，2026 年那队就是靠它把绳子解下来的。\n④ 接着照 Solar Slab 下撤的第 7、8 步走。",
+        "en": "① Go right along the big ledge above the arch, either through the brush against the wall or along the exposed lip.\n② Behind the bushes is a small gully that looks like a dead end. Drop into it and find the hidden bolts on your left as you face downhill, the anchor atop Solar Slab pitch two.\n③ Rappel from there or carry on up Solar Slab. With one 70 m rope, stop at the station partway down pitch two, then go to the top of pitch one. The first drop snags most. A big flake there holds a chockstone, and it caught ropes in 2024 and again in 2026. Bolts 6–9 m (20–30 ft) above the landing ledge helped the 2026 party free theirs.\n④ Then follow steps 7 and 8 of the Solar Slab descent."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿裂缝爬进一条破碎的黑色岩带。可以撑着左边的内角往上，也可以走右边的裂缝，再往左横回来。裂缝到头以后，再往左上爬约 6 米岩面，到下一条深色岩带上找个能站脚的地方搭站。这一截脚下很空，横缝里只放得下很小的塞子。",
+            "en": "Follow the crack into dark rock. Stem left or take the right crack back left. Where the crack ends, keep going up and slightly left for about 6 m (20 ft) of face to a stance in the next dark band. That bit is airy, and the horizontal cracks only take very small cams."
+          }
+        }
+      ]
+    },
+    "105732791": {
+      "sum": {
+        "zh": "裂缝爬着爬着就没了，要走过一大片光石板，才接得上高处的另一道裂缝。第 4 段脚点很细，好在挂片 2018 年换了新的，隔得也不太远。",
+        "en": "A long blank slab interrupts the cracks. Pitch four needs delicate footwork, but its bolts were replaced in 2018 and are reasonably close together."
+      },
+      "gear": {
+        "zh": "常规一套，最大到 3 号（约 7.6 厘米），可以加一个 4 号（约 10 厘米）。第 2 站只有一颗挂片，自己再补几个保护。",
+        "en": "Standard rack to #3 (7.6 cm / 3 in), optional #4 (10 cm / 4 in). Belay two has a single bolt, so back it up with gear."
+      },
+      "warn": {
+        "zh": "标的还是 R，那是老挂片时候的说法。2018 年换上新挂片以后，三个人说第 4 段不再算 R，也有一个人说是 PG。挂片隔得最远处约 4.5 米，石板上有沙，滑下去还是会擦伤。第 5 段末尾往左斜着去接 Solar Slab，不难，保护却很稀。第 3 段末尾的松石会掉到底下的平台上，2005 年有人提醒过，不过 2017 年有人说没遇到。",
+        "en": "It is still listed as R, but that dates from the old bolts. Since new ones went in in 2018, three climbers say pitch four is no longer R and one calls it PG. The widest gaps are about 4.5 m (15 ft), and the slab is sandy, so a slip can still hurt. The easy diagonal left to Solar Slab at the end of pitch five has very little gear. In 2005 a climber warned that loose rock at the end of pitch three could hit people on the ledges below, though another in 2017 did not find any."
+      },
+      "descent": {
+        "zh": "第 5 段末尾往左斜着爬，就到 Solar Slab 上部那道缓裂缝里的下降站，应该就是它第 7 段那个。降环藏在裂缝里，比你以为的更靠左。从那里照 Solar Slab 的下撤绳降，一条 70 米绳能走完，但余量很小，两条更稳。也可以爬到顶，走 Painted Bowl。\n中途想撤：2005 年有人说，带两条绳最高能从第 3 站降下去。两个挂片站都没有绳降用的环，扁带和降环要自己带、自己留下。",
+        "en": "At the end of pitch five a diagonal left brings you to the rappel station in the low-angle crack on upper Solar Slab, most likely the one on its seventh pitch. The rings hide in the crack, farther left than you would expect. From there follow the Solar Slab rappels. One 70 m rope gets you down with very little spare, and two are safer. You can also top out and take Painted Bowl.\nTo bail partway, one climber in 2005 said two ropes will get you down from belay three at the highest. Neither bolted belay has rappel rings, so bring slings and rings to leave behind."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "先爬一片很缓的石板，不难。也有三个人改从 Solar Slab 或 Heliotrope 的第 1 段上来，再往右接进裂缝，都觉得这样更好。",
+            "en": "Start on easy slab. Three climbers instead came up the first pitch of Solar Slab or Heliotrope and moved right into the crack, and preferred it."
+          }
+        },
+        {
+          "t": {
+            "zh": "继续往上，到一个好平台，头顶是一道朝右的小内角。从 Solar Slab 那边过来的话，这一段是手缝接指缝，5.8 到 5.9，两个人说比上面的石板还难。",
+            "en": "Gain the ledge below a small right-facing corner. Coming from Solar Slab, this pitch is a hand and finger crack at 5.8–5.9, and two climbers found it harder than the slab above."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿内角直着往上，爬到双挂片站。这个站 2018 年往下挪到了更结实的岩石上，略微悬空，还没碰到老指南说的那颗单独的挂片就到了，别再往上找藏起来的站。",
+            "en": "Follow the corner to a two-bolt anchor. It was moved down onto better rock in 2018 and is slightly hanging. You reach it before the lone protection bolt in older guides, so do not climb on looking for a hidden anchor."
+          }
+        },
+        {
+          "t": {
+            "zh": "跟着挂片往上。过了最后一颗挂片，有个凸点能套扁带，再接进头顶的裂缝。尽量爬到高处的凹处再搭站，下一段绳子会好拖得多，这样几乎要用满 60 米绳。",
+            "en": "Follow bolts and commit across the slab. Above the last bolt you can sling a horn before the crack. Belay as high as you can, in a recess, to cut drag on the next pitch. That uses nearly a full 60 m rope."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿裂缝继续往上，到大屋檐下方约 6 米处就往左横上岩面，扁带放长，再一路往左斜，去接 Solar Slab 的下降站。用 60 米绳很紧，够不到就在半路的凹处搭站。",
+            "en": "Continue up the crack. About 6 m (20 ft) below the big roof, move left onto the face with long slings, then keep working diagonally left to the Solar Slab station. It is a stretch on a 60 m rope. If you cannot reach it, belay in the alcove on the way."
+          }
+        },
+        {
+          "t": {
+            "zh": "轻松的一段，爬到 Solar Slab 最后几段的底下。第 5 段已经接到它的下降站，就用不着爬这一段。",
+            "en": "Join upper Solar Slab. You can skip this if pitch five already took you to its station."
+          }
+        }
+      ]
+    },
+    "113240381": {
+      "gear": {
+        "zh": "两个 6 号加一个 5 号就能爬，三个人都这么带，6 号一路推着往上走，缝窄到推不动了再放 5 号。其中两个人另带一个 3 号 Big Bro。标的配置是三个 6 号、一个 5 号。",
+        "en": "Two #6 cams and one #5 will do it, as three climbers found. Push the #6s along with you until the crack gets too tight, then finish with the #5. Two of them also carried a #3 Big Bro. The suggested rack is three #6s and one #5."
+      },
+      "descent": {
+        "zh": "顶上有结实的挂片站（2020 年），标长约 18 米，一条 60 米绳就能降回大平台。\n从大平台下地，先找挂片线 B’east Face 的站，它就在 Beelzebub 和 Wise Guys Off Size 正下方。沿它降两次，按段长约 27 米和 26 米。60 米绳对折 30 米，只多出不到 3 米，先核实。\n找不到的话还有个老站，在平台右侧、Wise Guys Off Size 正下方。2020 年那里只有一颗挂片和一个固定岩塞，中间隔着一道尖棱，受力不好，先检查。从它降约 30 米到长灌木的平台，60 米绳没有余量，再从一棵不好够到的树上降约 24 米到地。",
+        "en": "There is a solid bolted anchor on top, reported in 2020. At about 18 m (60 ft), the route is short enough for a single 60 m rope to get you back to the shelf.\nTo reach the ground, first look for the anchor of the bolted line B’east Face, directly below Beelzebub and Wise Guys Off Size. Rappel it in two drops of about 27 m (90 ft) and 26 m (85 ft) by pitch length. A doubled 60 m covers 30 m (98 ft), under 3 m (10 ft) to spare, so check first.\nIf you cannot find it, there is an older station on the right side of the shelf, right under Wise Guys Off Size. In 2020 it was just one bolt and a fixed nut on either side of a sharp corner, a poor pairing, so inspect it. From there it is about 30 m (100 ft) to a brushy ledge, with nothing spare on a 60 m rope, then about 24 m (80 ft) to the ground from a tree that is hard to get to."
+      },
+      "warn": {
+        "zh": "上平台的坡很陡，浮土和松石多。最后一截要么爬约 5.8 的烂岩石，要么上固定绳。那条绳压在岩沿上，2021 年初已经在磨损，上之前先检查，背着重包得用上升器。下过雨，裂缝左壁会积沙，爬起来更不踏实。",
+        "en": "The slope to the shelf is steep, with loose dirt and blocks. The last bit is either poor rock at about 5.8 or a fixed rope. That rope runs over an edge and was already wearing in early 2021, so inspect it first. With heavy packs you need ascenders. Rain leaves sand on the left wall of the crack, which makes it less secure."
+      }
+    },
+    "201181427": {
+      "descent": {
+        "zh": "从树上绳降，要带两条 60 米绳，每一降多长没有写明。\n① 先倒攀一道短烟囱，再走到一棵松树旁。面朝岩壁时，松树在线路顶端的右边。去树的路上要横走一小截，底下是烟囱，失手可能掉下去约 6 米，每一步都踩稳。\n② 从松树降到下面一层岩台，那里有一棵大树。\n③ 从大树降到地。这一降只用单条绳够不够没核实过，有人猜 80 米绳也许行，70 米绳说不准。\n路上要倒退着穿过一沟灌木，绳子挂在身上容易缠成一团。树上的绳套用之前先检查，2025 年 12 月有人说，再过一年左右就该自己带绳带去换了。",
+        "en": "Rappel from trees with two 60 m ropes. No drop lengths are given.\n① Downclimb a short chimney and work over to a pine, climber’s right of the top. On the way you cross a short stretch above a chimney, where a slip could mean a fall of about 6 m (20 ft), so take each step with care.\n② Rappel to a lower ledge with a large tree.\n③ Rappel from that tree to the ground. No one has confirmed a single rope here. One climber guessed an 80 m might reach and was unsure about a 70 m, so check first.\nYou back through a gully full of scrub oak on the way, and ropes carried in coils tangle there. Inspect the slings on the trees. In December 2025 one climber thought they would need replacing within a year or so, so bring cord."
+      }
+    }
+  }
+}

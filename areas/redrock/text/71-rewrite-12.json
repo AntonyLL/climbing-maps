@@ -1,0 +1,1282 @@
+{
+  "crags": {
+    "black-velvet-wall": {
+      "way": {
+        "zh": "从 Black Velvet 停车处沿旧自行车道往西走，大路往左拐时别跟着拐，继续沿步道往西。左边会分出一条去 Frogland 的岔路，别走那条，往前略微上坡，再下到右边的深沟里。沿沟往上游走，碰到岩坎拦路，就从左侧的陡坡爬上去。上去后往南走，是 Dream of Wild Turkeys 一带的深色大墙；要去 Epinephrine，就下回沟底，再往上游走一小段，找大烟囱。"
+      }
+    },
+    "breezy-wall": {
+      "way": {
+        "zh": "从 Windy Peak 南壁停车处沿去 Jubilant Song 的步道往西进谷，走到那段很陡的上坡脚下先停住，别往上走。往右隔着小沟看，对面是一片白色斜板，正中有一道明显的黑色水痕，那就是 Breezy Wall。"
+      }
+    },
+    "windy-south": {
+      "way": {
+        "zh": "从 Windy Peak 南壁停车处往西进谷，沿主沟北侧，朝右前方的那个缺口走。走约 20–30 分钟，能隔着沟看到右边 Breezy Wall 上的黑色水痕。再往前，右边会岔出一条支沟，在它靠下游的那一头横过去，沿对面的陡坡往右上爬到 Football Field 平台。从平台西端走斜板和断断续续的小路到南壁，找大屋檐底下的两道裂缝。"
+      }
+    }
+  },
+  "routes": {
+    "118814619": {
+      "sum": {
+        "zh": "前两段各有一道底下宽、上面窄、脚下悬空的烟囱，第二道出来那一下最别扭。宽缝旁边的岩面好爬一些，但保护很稀。"
+      },
+      "loc": {
+        "zh": "从 Spark Plug 沿一条窄窄的平台往左走约 46 米。"
+      },
+      "gear": {
+        "zh": "机械塞带到 4 号，0.5–2 号各两个，再带一套岩塞和很多扁带。几个站都要自己搭。下撤有一降长 55 米，要带两条 60 米绳。"
+      },
+      "descent": {
+        "zh": "① 从顶上的灌木台面朝岩壁往左攀行约 30 米，找到一块套着扁带的大石头。\n② 用两条 60 米绳降一次，长 55 米，落到沟里。\n③ 顺着沟往下倒攀。中间有一道 5.4 的烟囱，不想倒攀可以再降一次。\n④ 转进右边的沟，接上 Only the Good Die Young 的下撤路，走到 Wholesome Fullback 的进山路。\n左边的沟也能回到起点，但要钻灌木，还要多走不少路。",
+        "en": "Scramble 30 m (100 ft) climber’s left to a slung boulder and make one 55 m (180 ft) rappel into the gully with two 60 m ropes. Downclimb with an optional rappel at a 5.4 chimney. Take the right gully down the Only the Good Die Young walk-off to the Wholesome Fullback approach. The left gully goes back to the base, but it is brushy and a longer walk."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "先爬几条零零碎碎的裂缝，到那道脚下悬空的烟囱。从旁边的岩面爬出来，再沿一条好爬的裂缝上到大平台。"
+          }
+        },
+        {
+          "t": {
+            "zh": "往右跨进一道喇叭口，两脚撑开往上，进第二道悬空的烟囱，出来时很别扭。再往上，留在宽缝里能放保护，难度 5.9；往右绕到陡岩面上是 5.7，但保护很稀。到一道横缝处回到主裂缝，沿岩片上的指缝往上，缝宽到能塞手的地方设站，人半悬着。",
+            "en": "Step right into a flare and stem up into a second bottomless chimney with an awkward exit. Above, the wide crack takes gear at 5.9, or move right onto a runout 5.7 face. Cut back at a horizontal to a flake with a finger crack and set a semi-hanging belay where it widens to hands."
+          }
+        },
+        {
+          "t": {
+            "zh": "往右横过一片不难但保护偏稀的石板，到一道朝右的内角。爬内角右边的岩面，够得着时就把保护放进内角里。再往上是一道又宽又好爬的烟囱，到大平台设站，平台上有一道笔直的手缝。",
+            "en": "Cross an easy, slightly runout slab right to a right-facing corner. Climb the face just right of it and reach into the corner for gear. A broad, easy chimney leads to a huge ledge with a hand crack."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿手缝往上。带了 4 号机械塞，就接着爬变宽的那截；没带就往右切到一道浅槽，稍微容易一点，但保护稀，爬着也不踏实。两种走法都到一个长满灌木的大平台。",
+            "en": "Jam the hand crack. With a #4, stay in the wide section above. Without one, move right into a groove that is slightly easier but runout and insecure. Both end on a large brushy ledge."
+          }
+        }
+      ]
+    },
+    "125336903": {
+      "sum": {
+        "zh": "最难的是第 4 段那道深色内角，要抠小边、两脚撑开，偶尔塞手。爬出来还要往右横过一片岩点发脆的岩面。"
+      },
+      "loc": {
+        "zh": "和 Spark Plug 同一个起点，第 1 段就是爬它。"
+      },
+      "gear": {
+        "zh": "机械塞 0–4 号各一个，其中 0.3–0.75 号带两个，0.3–0.5 号带三个。第 3 站要自己搭。没人提到第 4 站有挂片，也按自己搭准备。",
+        "en": "Singles #0–4, doubles #0.3–0.75 with triples #0.3–0.5. Gear belay after pitch 3. Nobody mentions bolts after pitch 4, so save gear for that belay too."
+      },
+      "warn": {
+        "zh": "第 5 段标 5.9 R。保护放得牢，但隔得远，岩点又脆，横切时掉下来会荡出去很远。",
+        "en": "Pitch 5 is 5.9 R. The gear is solid but far apart and the holds are brittle, so a fall on the traverse means a long swing."
+      },
+      "descent": {
+        "zh": "第 5 段最后往右略微倒攀，就到岩面上的固定站，从那里沿 Hybrid Drive 绳降，要降几次没有写明。有人说一条 60 米绳就行，但最下面一降是 Spark Plug 那一段，标的有 30 米和 37 米两种，60 米绳对折只有 30 米，按标的长度算不够。先核实，绳尾打结。",
+        "en": "Downclimb slightly right to a fixed station on the face, then rappel Hybrid Drive. The number of rappels is not given. One account uses a single 60 m rope, but the lowest rappel is the Spark Plug pitch, given as 30 m (100 ft) or 37 m (120 ft), and a doubled 60 m covers only 30 m. On these numbers it falls short. Check first and knot the ends."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "爬 Spark Plug，到它顶上的站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿裂缝继续往上，过一个很大的平台，再从上方岩柱的右侧爬到一个舒服的平台，那里有固定站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "从岩面往左上爬进一道裂缝，沿缝往上，再往左移，爬岩面和内角，到深色大内角脚下的平台。"
+          }
+        },
+        {
+          "t": {
+            "zh": "两脚撑开爬那道深色内角，要抠很小的边，偶尔塞一下手。第 4 站设在一道松碎的烟囱裂缝脚下，待着很局促。"
+          }
+        },
+        {
+          "t": {
+            "zh": "往右爬出来上到岩面，岩点脆，保护隔得远。最后略微倒攀，到固定站。",
+            "en": "Traverse right onto a brittle face with spaced gear, then downclimb slightly to the anchor."
+          }
+        }
+      ]
+    },
+    "106145798": {
+      "sum": {
+        "zh": "一道手指宽的裂缝，起步最难，越往上越容易。爬上大平台后还有一步要往上撑，得留个小号保护。"
+      },
+      "loc": {
+        "zh": "在大墙最左边，沿墙脚往上坡走，离 Whiskey Peak 那条分界的沟还有约 14 米。找一道指缝，它最下面约 9 米是朝右的内角。",
+        "en": "Far left and uphill, about 14 m (45 ft) short of the Whiskey Peak gully. Look for a finger crack whose first 9 m (30 ft) is a right-facing corner."
+      },
+      "gear": {
+        "zh": "机械塞到 2 号（约 5 厘米）各一个，手指宽的尺寸带两到三个，其中一个 0.4 号留到大平台以后用。顶站有降环。"
+      },
+      "warn": {
+        "zh": "大平台上方往上撑的那一步，有人说头顶没放好 0.4 号的话，掉下来会砸到平台。快到顶时有些岩石可能不牢。",
+        "en": "On the mantle above the big ledge, one climber warns that without a #0.4 overhead a fall would land you on the ledge. Some rock near the top may be loose."
+      },
+      "descent": {
+        "zh": "从顶站的降环绳降，或者放下来。这条线标约 30 米，但 Old Fashioned 和 Hybrid Drive 都把同一段写成约 37 米。60 米绳对折只有 30 米，按标的长度算不够；真有 37 米的话，70 米绳对折 35 米也不够。先核实，绳尾一定打结。",
+        "en": "Rappel or lower from the rings. This route is listed at 30 m (100 ft), but Old Fashioned and Hybrid Drive both give the same pitch as 37 m (120 ft). A doubled 60 m rope covers only 30 m, which is too short on these numbers. If it really is 37 m, a 70 m rope, which covers 35 m doubled, falls short too. Check first and always knot the ends."
+      }
+    },
+    "125337282": {
+      "sum": {
+        "zh": "从 Spark Plug 那道笔直的裂缝开始，爬大墙左侧的深色岩柱。最要留神的是第 3 段的横移，到岩钉之前没什么保护；还有第 6 段，要赶在细缝合拢前放好微型机械塞。"
+      },
+      "loc": {
+        "zh": "在大墙主区左侧，沿墙脚往上坡走一两百米，深色岩柱底下的 Spark Plug 就是起点。",
+        "en": "Start at Spark Plug below the dark pillar, a couple hundred meters uphill and left of the main wall."
+      },
+      "gear": {
+        "zh": "机械塞从 0.1 到 4 号，0.3–2 号各两个，0.4 和 0.5 号各三个，再带一整套岩塞和一条 70 米绳。前 3 站有挂片。"
+      },
+      "descent": {
+        "zh": "爬完第 5 段想撤，可以从第 5 站沿线绳降。有人说一条 60 米绳就行，但最下面一降是第 1 段，标约 37 米，60 米绳对折只有 30 米，按标的长度算不够，先核实。\n爬到塔顶的话：\n① 走到平台后方，在靠山的一侧找绳降站，用 70 米绳降一次 35 米，进到峡谷。绳子对折正好 35 米，没有余量，绳尾打结。\n② 峡谷是一条现成的溪降路线，沿沟往下，该倒攀就倒攀，该绳降就绳降，要降几次没有写明。\n③ 到沟底后，贴着墙脚攀行一小段回起点，这一截脚下很空。要是没把包留在起点，也可以过沟接 Only the Good Die Young 的下撤路，出去能少走一些。",
+        "en": "To retreat after pitch 5, rappel the route from station 5. One account uses a single 60 m rope, but the lowest rappel is pitch 1, listed at 37 m (120 ft), and a doubled 60 m covers only 30 m, so check first. From the tower, find the anchor on the uphill side at the back of the ledge and make one 35 m (115 ft) rappel into the canyon. A 70 m rope covers exactly 35 m doubled, with nothing spare, so knot the ends. Head down the canyon, an established canyoneering route, downclimbing and rappelling as needed (the number is not given). At the bottom, scramble a short exposed stretch along the wall to the base, or cross the gully to the Only the Good Die Young descent, which saves some walking if you left nothing at the base."
+      },
+      "warn": {
+        "zh": "第 3、6 段标 PG-13。第 3 段横移到岩钉之前没什么保护，有人担心掉下来会撞到下面的内角，也有人说没保护的只有约 6 米，底下没有平台可撞。还有人觉得岩石不如主墙牢。各段加起来约 256 米，标的总长约 305 米。",
+        "en": "Pitches 3 and 6 are PG-13. The pitch 3 traverse has little gear before the pin. One climber worried about hitting the corner below, another found only about 6 m (20 ft) unprotected and no ledge to hit. One party also thought the rock was poorer than on the main wall. Pitches total about 256 m (840 ft) versus the listed 305 m (1,000 ft)."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "爬 Spark Plug 那道笔直的裂缝，到挂片站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "继续沿裂缝往上，过一小截宽缝，到一个很大的平台。再爬上方岩柱右侧的裂缝到柱顶，那里有挂片站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿岩面往右上爬，到岩钉之前保护很少。过了岩钉继续往右横，接一道好裂缝，沿缝爬到挂片站。",
+            "en": "Climb up right with little gear to a fixed pin. Keep going right to a good crack and follow it to bolts."
+          }
+        },
+        {
+          "t": {
+            "zh": "先沿站上方的裂缝直上，再往右换到第二道裂缝，沿它爬过稍陡的一截，到一个很好的平台。"
+          }
+        },
+        {
+          "t": {
+            "zh": "从朝右的内角起步，爬一小截就往左横上岩面，这几步 5.8 没有保护。再往左上爬到一道裂缝，沿缝到一个悬空的站。想给横移加个保护，可以先沿内角再往上爬一点，放好塞子并接长，倒攀回来再横。"
+          }
+        },
+        {
+          "t": {
+            "zh": "从站上直爬一道细缝，放保护的地方藏得深，但很牢。细缝合拢前那个微型机械塞很关键，别漏放。到横缝后一路横到屋檐底下，翻过屋檐，沿喇叭口裂缝到一个很挤的小平台。",
+            "en": "Climb the seam on hidden but good gear, and do not miss the key microcam before it pinches shut. Follow a horizontal all the way to the roof, pull it and take the flare to a cramped stance."
+          }
+        },
+        {
+          "t": {
+            "zh": "两脚撑开继续爬喇叭口。没多久它就收窄了，转到岩面直上，沿几道好裂缝到大平台。"
+          }
+        },
+        {
+          "t": {
+            "zh": "把站往右上挪到一个更大的平台。有人不把这段算进去，所以也有全线 8 段的说法。从这里很容易横到 Refried Brains 的上半部，但那边不好绳降，打算登顶才去。",
+            "en": "Move the belay up right to a larger shelf. Some do not count this, which makes eight pitches. Crossing to upper Refried Brains is easy from here, but only go if you plan to summit, as that line is poorly set up for rappelling."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿一道往右上的斜坡和凹槽，爬到塔顶。"
+          }
+        }
+      ]
+    },
+    "105957640": {
+      "sum": {
+        "zh": "先塞手指爬到一个能完全松手的平台，再抓着一道往右上斜的岩脉横移很长一段。横移时要勾脚，绳子就在腿底下，越到后面小臂越酸。"
+      },
+      "loc": {
+        "zh": "沿墙脚往上爬，过了 Refried Brains 的起点，再过一大一小两块靠在墙上的石头。从内角指缝底下一个约 0.6 米高的小石台起步。"
+      },
+      "gear": {
+        "zh": "指缝那段用黄色 TCU 大小的机械塞 3–4 个、0.5 号 2–3 个，留 1–2 个给横移最后一处放点。再带一个微型塞、一个 3 号和 3 把快挂。"
+      },
+      "warn": {
+        "zh": "横移的最后一截只有 3 颗老挂片，隔得很远。有人说挂片都在打转，顶站也该换了；还有人说顶站有一颗会晃。另一个人在第 2 颗挂片前掉过，说挂片没事。",
+        "en": "The end of the traverse has three old bolts, far apart. One climber found every bolt spinning and the anchor due for replacement, and another found a wobbly anchor bolt. Someone who fell just before the second bolt said the bolts were fine."
+      },
+      "descent": {
+        "zh": "怎么下来没人说过，绳长也没有写明。这条线标约 38 米，70 米绳对折 35 米不够，80 米绳对折只多出约 2 米，未必够。按两条绳准备，先核实。",
+        "en": "Nobody describes the descent or gives a rope length. The route is listed at 38 m (125 ft). A doubled 70 m rope covers 35 m, which is too short, and a doubled 80 m leaves only about 2 m spare, which may not be enough. Plan on two ropes and check first."
+      }
+    },
+    "108672691": {
+      "sum": {
+        "zh": "起步是一道细缝，放的保护不太让人放心，到了平台才有第一个牢靠的机械塞。第 2 段从抠小边一直爬到塞拳头。"
+      },
+      "loc": {
+        "zh": "在大墙最左端，Spark Plug 和 Refried Brains 之间。找一根斜着的尖石柱，线就在它紧右边。"
+      },
+      "gear": {
+        "zh": "机械塞带到 3 号，0.4–1 号各两个，再带一套微型铜岩塞。"
+      },
+      "descent": {
+        "zh": "沿线绳降两次，每次都要两条绳。每降多长没有写明，两段分别标约 49 米和 55 米，按这个长度准备，先核实。",
+        "en": "Two rappels down the line, each on two ropes. Rappel lengths are not given. The pitches are listed at 49 m (160 ft) and 55 m (180 ft), so plan for that and check first."
+      },
+      "warn": {
+        "zh": "第 1 段爬到平台之前，掉下来可能会冲很远。第 2 段少有人爬，石头偏松，快到第 2 站时尤其要小心。",
+        "en": "Potential for a long fall before the first ledge. Pitch 2 sees little traffic and feels loose, especially near the second anchor."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿细缝爬到平台，再进上面的内角。第 1 站在右手边，正好是下一段那道裂缝的脚下。",
+            "en": "Take the seam to a ledge, then the corner above. The anchor is on the right, at the foot of the next crack."
+          }
+        },
+        {
+          "t": {
+            "zh": "爬右边那道手缝。到大约四分之三的地方，左右两道裂缝开始一起用，再往左上爬到站。"
+          }
+        }
+      ]
+    },
+    "105732389": {
+      "sum": {
+        "zh": "第 3 段是一道长裂缝，偶尔变宽。第 4 段到大内角前要往左拐上一片陡壁，多数人爬到这段顶上的挂片站，就绳降下去。"
+      },
+      "loc": {
+        "zh": "在大墙靠近左边缘的地方。墙根斜靠着一块巨石，起点在它左边约 12 米。"
+      },
+      "gear": {
+        "zh": "常规一套，机械塞带到 4 号，不过有人说不记得用上过 4 号。绳子要两条。",
+        "en": "Standard rack to #4, though one climber does not remember placing the #4. Bring two ropes."
+      },
+      "warn": {
+        "zh": "要靠地形认折返点，别数段数。老路线图把这四段画成六段，有人因此爬过了头。再往上的站不能放心绳降，只能一路爬到山顶。有人说 50 米绳也够，可第 4 段标约 55 米，按标的长度算不够。各段加起来约 192 米，标的总长约 244 米。",
+        "en": "Find the turnaround by terrain, not by counting pitches. An older topo draws these four pitches as six, and parties have climbed past it. Anchors above are not safe to rappel from, so the only way on is to the top. One account says a 50 m rope is enough, but pitch 4 is listed at 55 m (180 ft), which is longer. Pitches total about 192 m (630 ft) versus the listed 244 m (800 ft)."
+      },
+      "descent": {
+        "zh": "折返点在大内角左边那排挂片的顶上，从那里的挂片站沿线绳降，要两条绳。降几次、每降多长没有写明，各段标约 46–55 米，先核实。",
+        "en": "Turn around at the bolts above the face left of the big corner and rappel the route on two ropes. The number and length of rappels are not given. Pitches are listed at 46–55 m (150–180 ft), so check first."
+      },
+      "sun": {
+        "zh": "几乎晒不到太阳，适合天热的时候来。",
+        "en": "Little if any sun, so it suits a warm day."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "先沿一小段裂缝往右上爬，过一颗挂片，再接着爬裂缝和岩面，到平台上的双挂片站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "先往左跨进内角往上爬，到右边一根岩柱的顶上，柱顶有棵树。挂片站还在右上方约 9 米，一口气爬过去绳阻很大，可以先在柱顶设站，再把站挪过去。"
+          }
+        },
+        {
+          "t": {
+            "zh": "往右跨到岩面上，沿一道明显的裂缝往上。缝宽多在 2.5–7.6 厘米（约 0.75–3 号），有几小截更宽，但不用整个人挤进去。爬到一棵树旁设站。",
+            "en": "Move right and climb a clear crack, mostly 2.5–7.6 cm (1–3 in, #0.75–3) wide. A few short parts are wider, but you never have to get inside. Belay at a tree."
+          }
+        },
+        {
+          "t": {
+            "zh": "先过一段较缓、有松块的地形，到一道巨大的朝右内角底下。别进内角，往左移到旁边的陡壁上，沿至少 4 颗挂片爬到挂片站。转过棱之后绳阻很大，最好在棱上加一站。有人误进了内角，里面又松又碎，尽头只有一个很不可靠的站。",
+            "en": "Pass loose blocks on easier ground to the foot of a huge right-facing corner. Stay out of it and move left onto the steep face, past at least four bolts to the station. Belay partway at the arête to cut heavy drag. One party went up the corner and found crumbly rock and a poor anchor."
+          }
+        }
+      ]
+    },
+    "107149327": {
+      "sum": {
+        "zh": "从 Refried Brains 起步，绕开 American Ghost Dance 那段 5.12a 的开头。最考验人的是第 4 段，挂片隔得很远，离挂片老远还得抓着圆边做 5.10 的动作。",
+        "en": "Start up Refried Brains to skip the 5.12a opening of American Ghost Dance. Rounded edges and long gaps between bolts make pitch 4 a serious 5.10 lead."
+      },
+      "loc": {
+        "zh": "到大墙后沿墙脚往左走，从一块巨石底下穿过去，就是 Refried Brains 起步的裂缝。"
+      },
+      "gear": {
+        "zh": "机械塞从微型到约 3 号各一个，再带一套岩塞。第 2、3 站要自己搭，留够塞子。有人说第 3 站后来装了新的绳降站，先核实。",
+        "en": "One set of cams from micros to about #3, plus nuts. Save gear to build belays after pitches 2 and 3. One climber reports new rappel bolts at station 3, so check first."
+      },
+      "descent": {
+        "zh": "比较稳妥的是爬完第 4 段，往左爬进 Refried Brains，用两条绳降下来。降几次、每降多长没有写明，先核实。\n也可以一直爬到山顶再走下来，但第 4 段以上的情况没人说得清，下山怎么走也没核实过。",
+        "en": "The safer way is to climb left into Refried Brains after pitch 4 and rappel it on two ropes. The number and length of rappels are not given, so check first. You can also climb to the top and walk off, but little is known about the ground above pitch 4 and the walk-off has not been checked."
+      },
+      "warn": {
+        "zh": "第 4 段从平台往上约 9 米才有第一颗挂片，全段只有 5、6 颗生锈的老挂片，除了第一颗附近能放个岩塞，再没有别的保护。第 5 段有人爬了近 70 米也没找到站，再往上有几段、站牢不牢都说不准。",
+        "en": "On pitch 4 the first bolt is about 9 m (30 ft) up, and there are only five or six rusty old bolts, with no other gear except a nut near the first. On pitch 5 one party climbed nearly 70 m (230 ft) without finding an anchor, so nobody can say how many pitches lie above or how good the anchors are."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿 Refried Brains 第 1 段的裂缝爬到链条站。可以在这里设站，也可以接着爬到第 2 站。",
+            "en": "Follow the Refried Brains crack to chains. Belay here or link into pitch 2."
+          }
+        },
+        {
+          "t": {
+            "zh": "从小屋檐下往右跨，从右边绕过去。沿裂缝和岩面往上，过一颗挂片，到一个弧形平台，用中小号机械塞搭站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "往右移，先在一道小的朝左内角里放好保护，再往右横过岩面，扣上 American Ghost Dance 第 2 段的第 3 颗挂片。接着是最难的几步小边，过下一颗挂片后变容易，自己放保护直上，到大内角右边的大平台搭站。",
+            "en": "Protect in a small left-facing corner, then traverse right to bolt three on the second pitch of American Ghost Dance. Thin crimps to the next bolt are the crux. Easier ground on your own gear leads to a big ledge right of the huge corner."
+          }
+        },
+        {
+          "t": {
+            "zh": "先往上略偏右爬约 9 米到第一颗挂片，不难，但要小心。再跟着隔得很远的挂片先往右、后折回左边，到一个老挂片站，用两个岩塞加固。",
+            "en": "Climb about 9 m (30 ft) up and slightly right to the first bolt, easy but careful going. Follow sparse bolts right, then back left to an old belay, and back it up with two nuts."
+          }
+        }
+      ]
+    },
+    "108382264": {
+      "sum": {
+        "zh": "深色的陡岩面，挂片很少，要靠极小的机械塞和岩塞来补。就算爬到容易的地方，保护也常常隔得很远。"
+      },
+      "loc": {
+        "zh": "有人说起点在 Rock Warrior 左边很远的地方，一根斜靠着墙的小石柱右边。也有人本想爬 Rock Warrior，走得太靠左，误上了这条线。",
+        "en": "Reported well left of Rock Warrior, just right of a small leaning pillar. One party aiming for Rock Warrior went too far left and climbed this by mistake."
+      },
+      "gear": {
+        "zh": "机械塞从 000 C3 到 0.75 号各一个，指尖到手指宽的尺寸多带几个。微型铜岩塞和普通岩塞各一套，约 10 把快挂或扁带，绳子两条。有些放岩塞的缝要先掏一掏，带上取塞钩。",
+        "en": "000 C3 through #0.75 with extra tips to fingers, brass and regular nuts, about ten draws or slings, nut tool and two ropes. Some nut slots need cleaning out first."
+      },
+      "warn": {
+        "zh": "标的是 X，每一段掉下来都可能重伤。第 2 段老挂片之间、第 5 段翻上岩台以后，掉下来可能送命。有人估计挂片已经用了约 25 年，怀疑扛不住大冲坠。分段细节来自爬过的人，第 1 段也有人说有 5.11a。",
+        "en": "X. A fall on any pitch could injure you badly, and one between the old bolts on pitch 2 or above the mantle on pitch 5 could be fatal. One climber puts the hardware at about 25 years old and doubts it would hold a big fall. Pitch details come from climbers, and some rate the first 5.11a."
+      },
+      "descent": {
+        "zh": "这条线上没有连续的绳降站。有人说要斜着降到 Rock Warrior 那边去，每降多长没有核实。带两条绳，先问清楚再上。",
+        "en": "This line has no continuous set of rappel stations. Climbers report angling across to Rock Warrior on rappel. Rappel lengths have not been checked, so bring two ropes and ask first."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "先爬约 15 米平缓的白色岩面，靠上面有个小缝能放一两个机械塞。有人说这里不放，这一段很快就成了 X。岩面开始变陡、颜色变深的地方有第一颗挂片，扣它之前要先过一步不稳当的 5.8。之后沿挂片往左上爬。",
+            "en": "Climb about 15 m (50 ft) of low-angle white rock. A slot near its top takes a cam or two, and one climber warns the pitch turns X if you skip it. The first bolt sits where the rock steepens and darkens, after an insecure 5.8 move. Trend up left past bolts."
+          }
+        },
+        {
+          "t": {
+            "zh": "先在站上方把机械塞放好，再爬老挂片那一截，挂片之间隔得很远。"
+          }
+        },
+        {
+          "t": {
+            "zh": "基本直着往上爬，刚离开站那一截保护很差。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿一道深色的细缝往左上爬到陡壁，最难的几步就在进站前。"
+          }
+        },
+        {
+          "t": {
+            "zh": "一离站就很难。往左移，翻上一个岩台，再爬到一道朝右的大内角。"
+          }
+        }
+      ]
+    },
+    "105883684": {
+      "sum": {
+        "zh": "一大片深色岩面，挂片隔得很远，要边爬边找下一颗。能补小保护的地方少，还很隐蔽。"
+      },
+      "warn": {
+        "zh": "标的是 R。第 1 段要往右横很远，几乎没有保护，有人说爬到高处掉下来会直接落地。直上碰到的第一颗挂片，有人认为是 X 级的 Sandstone Samurai 的，别跟着它一直往上。第 3、4 段掉下来也可能冲很远。",
+        "en": "R. The first pitch traverses far right across a slab with almost no gear, and one climber says a fall high up would hit the ground. One climber thinks the first bolt straight above belongs to the X-rated Sandstone Samurai, so do not keep climbing up from it. Long falls are possible on pitches 3 and 4."
+      },
+      "gear": {
+        "zh": "岩塞和微型铜岩塞各一套，机械塞从蓝色 Alien 大小到 2 号各一个。保护站都有挂片。"
+      },
+      "descent": {
+        "zh": "多数人爬到第 6 站就绳降。有人建议转到 Prince of Darkness 那边降，那片岩面最干净，绳子不容易卡，但怎么转过去、每降多长都没有写明，这条线每段多长也没有写明。Prince of Darkness 沿原线降要一条 80 米或两条 60 米绳，走专用的新降线用一条 70 米绳。先核实。",
+        "en": "Most parties rappel from station 6. One climber advises going down Prince of Darkness, the cleanest part of the wall, to avoid stuck ropes. Nobody says how to get across, how long the rappels are or how long the pitches on this route are. Prince of Darkness takes one 80 m or two 60 m ropes on the route itself, or one 70 m on the newer dedicated line. Check first."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "先爬容易的白色岩面到一片斜板，再往右横。难度不算高，但几乎没有保护。要横得比你以为的远很多，直到那排明显的挂片正下方，再往上爬到挂片站。也有人记的是先直上到两颗挂片，再往右下横很远，两种说法对不上。",
+            "en": "Climb easy white rock to a slab and traverse right with very little gear, much farther than seems right, until you are directly below the obvious bolts. Follow them to the anchor. Another climber remembers going straight up to two bolts first, then far down and right, so accounts differ."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿深色岩面往上，隔一段才有一颗挂片，中间要自己找地方放小号保护。跟着挂片走最不容易走错，后面几段也一样。",
+            "en": "Supplement bolts with small gear on varnish. Following the bolts is the best way to stay on route, here and above."
+          }
+        },
+        {
+          "t": {
+            "zh": "挂片还是隔得很远，中间要找细缝放塞子。"
+          }
+        },
+        {
+          "t": {
+            "zh": "跟前面一样，沿着稀稀拉拉的挂片往上，标的是 5.9 R。",
+            "en": "Continue up the runout face, rated 5.9 R."
+          }
+        },
+        {
+          "t": {
+            "zh": "跟上一段差不多，爬之前先看准下一组挂片往哪边走。"
+          }
+        },
+        {
+          "t": {
+            "zh": "从站的左上方翻过一个明显的鼓包，到双挂片站。再往上还有几段 5.8–5.9，多数人不去了。",
+            "en": "Pull the bulge up left to a two-bolt belay. Several 5.8–5.9 pitches go on above, but most parties stop here."
+          }
+        }
+      ]
+    },
+    "105732458": {
+      "sum": {
+        "zh": "从头到尾都在踩小边，保护站又几乎全是悬空的，脚会很疼。最难的是最后一段，一离站就是光滑的石板，只能沿一道浅缝抓薄点、蹭着脚往上。"
+      },
+      "loc": {
+        "zh": "第 1 段和 Dream of Wild Turkeys 共用，之后沿大墙正中间直上。"
+      },
+      "gear": {
+        "zh": "至少 15 把快挂，再带几个小号机械塞或中号岩塞。保护站都有挂片。"
+      },
+      "descent": {
+        "zh": "从第 6 站绳降，走哪条线看你带的绳子。要降几次、每降多长都没有写明，先核实。\n一条 70 米绳：走右边那条专用的新降线，认准又大又亮的降环。每降都刚好够到下一站，误入锈色的老站就够不到了。绳尾一定打结，最后一降落在好走的三级地形上，再倒攀约 3 米到地。\n一条 80 米绳或两条 60 米绳：可以沿原线降，也可以沿 Yellow Brick Road 降。\n不想绳降，也可以接着爬 Dream of Wild Turkeys，从山顶走下来，不过上面还有很长一截。",
+        "en": "Rappel from station 6. The number and length of rappels are not given, so check first. With one 70 m rope, use the newer dedicated line just to the right, marked by large shiny rings. Each rappel only just reaches the next station, and from the old rust-colored anchors you will come up short. Knot both ends. The last one lands on easy class 3 ground with a 3 m (10 ft) downclimb to the base. With one 80 m or two 60 m ropes, you can rappel the route itself or Yellow Brick Road. If you would rather walk, keep climbing Dream of Wild Turkeys to the summit, which is still a long way up."
+      },
+      "warn": {
+        "zh": "来的人很多，常要排队。最后一段扣上第一颗挂片前就不好爬，这时候掉下来可能撞到保护员。"
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "先爬几道浅浅的朝右内角，再接上面的裂缝，到挂片站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "跟着挂片直上。大多是好踩好抠的小边，中间夹着几步找平衡的动作和圆点。"
+          }
+        },
+        {
+          "t": {
+            "zh": "开头那截裂缝能放几个保护，往上还是跟着挂片，踩着小边直上。"
+          }
+        },
+        {
+          "t": {
+            "zh": "跟上一段差不多，接着踩小边，稍微容易一点。"
+          }
+        },
+        {
+          "t": {
+            "zh": "坡度慢慢变缓，有几处挂片隔得更远。"
+          }
+        },
+        {
+          "t": {
+            "zh": "一离站就是全线最难的地方，岩面又光又滑，沿一道浅缝蹭着脚过前两颗挂片。过了这截又有好边，一直爬到一个舒服的大平台。"
+          }
+        }
+      ]
+    },
+    "105732716": {
+      "sum": {
+        "zh": "前面跟着 Dream of Wild Turkeys 爬，到它往右横切的地方不跟过去，直上两段陡壁。一路都踩小脚点，小腿会很累。"
+      },
+      "loc": {
+        "zh": "和 Dream of Wild Turkeys 同一个起点。两条线在第 3 段分开，岩壁上钉着一块金属牌指路。"
+      },
+      "gear": {
+        "zh": "常规一套，机械塞带到 1 号，再带些快挂爬有挂片的那几段。要绳降就带两条绳。",
+        "en": "Standard rack to #1 plus draws for the bolted sections. Bring two ropes to rappel."
+      },
+      "warn": {
+        "zh": "第 2 段在这里标 5.8，Dream of Wild Turkeys 里同一段标 5.9，按 5.9 准备。",
+        "en": "Pitch 2 is rated 5.8 here but 5.9 on Dream of Wild Turkeys, so be ready for 5.9."
+      },
+      "descent": {
+        "zh": "爬完第 5 段，可以用两条绳沿 Dream of Wild Turkeys 和 The Gobbler 的站降下来，每降多长没有写明，先核实。有人提醒，Dream of Wild Turkeys 第 4 段那道裂缝里卡着不少旧绳子，别顺着它降。也可以接着往上爬 Dream of Wild Turkeys。",
+        "en": "After pitch 5, rappel on two ropes using the anchors of Dream of Wild Turkeys and The Gobbler. Rappel lengths are not given, so check first. One climber warns against rappelling the pitch 4 crack of Dream of Wild Turkeys, which is full of old stuck ropes. Or keep climbing Dream of Wild Turkeys."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿岩面爬到那道往右斜的裂缝底下。"
+          }
+        },
+        {
+          "t": {
+            "zh": "顺着斜缝一路爬到站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "开头还和 Dream of Wild Turkeys 一样，爬约 9 米后它往右横切，你别跟过去。先沿裂缝直上，再跟着一排挂片爬到一个悬空的站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "继续跟着挂片往上，到一个小平台，保护站和 Dream of Wild Turkeys 共用。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿一片朝左的岩片爬到头，往左横切进一道裂缝，再爬约 6 米，到左边一个凹进去的平台。岩片和横切那里都有挂片。",
+            "en": "Climb the left-facing flake past bolts and traverse left, also bolted, to a crack. Follow it 6 m (20 ft) to a scoop on the left."
+          }
+        }
+      ]
+    },
+    "108501405": {
+      "sum": {
+        "zh": "从右往左把四条线串起来爬完大墙：先爬 The Gobbler 三段，再爬 Yellow Brick Road 两段，往左移约 3 米接 Prince of Darkness 最后两段，最后是 Dream of Wild Turkeys 上部四段。"
+      },
+      "loc": {
+        "zh": "从 The Gobbler 的起点开始爬。"
+      },
+      "gear": {
+        "zh": "多带快挂，再带一套岩塞和几个中号机械塞。有人怀疑，光靠这些保护不好 The Gobbler 的第 2 段。",
+        "en": "Many draws, nuts and several mid-size cams. One climber doubts this is enough for pitch 2 of The Gobbler."
+      },
+      "warn": {
+        "zh": "从 The Gobbler 顶上往左上爬，去接 Yellow Brick Road 的挂片。这一截为了减少绳阻要少放保护，千万小心。全线有人算 11 段，也有人算 12 段。",
+        "en": "Moving up left from The Gobbler to the Yellow Brick Road bolts, you run it out to cut rope drag, so take care. Some count 11 pitches, some 12."
+      },
+      "descent": {
+        "zh": "这条串连线怎么下来没有写明。Dream of Wild Turkeys 第 11 站有人说不牢，也有人说后来换过，到了先检查。有人建议退到它的第 10 站再绳降，绳长先看那条线的下撤。从第 11 站到山顶还有很长一截要爬，至少约 305 米。",
+        "en": "No descent is given for the linkup. One climber distrusted station 11 of Dream of Wild Turkeys, another says it has since been replaced, so inspect it. One suggests rappelling from station 10 of that route instead, but read its descent for rope lengths first. The summit is still at least 305 m (1,000 ft) of climbing above station 11."
+      }
+    },
+    "105732275": {
+      "sum": {
+        "zh": "先是一道很长的斜缝，再往右横切，脚下很空。第 4 段的裂缝越来越细，最后没了，要靠小边往左，过全线最难的几步。第 5 段还是踩小边，考验脚法。"
+      },
+      "loc": {
+        "zh": "沿沟走到被大岩壁挡住的地方，正对着墙右下方的大拱。顺左上方不太明显的小路爬过四级地形，到大拱左边的岩台。上方约一段高的地方有道往右斜的裂缝，朝它的底端爬。",
+        "en": "Where a big wall blocks the wash, across from the large arch, take a faint path up left over class 4 ground to the terrace left of the arch. Aim for the right-slanting crack a pitch up."
+      },
+      "gear": {
+        "zh": "常规一套，机械塞带到 3 号（约 7.6 厘米），再带快挂、普通扁带和几条长扁带。多数站有挂片。"
+      },
+      "warn": {
+        "zh": "第 1 段和 Prince of Darkness 共用，人多，要早来；排队太长，可以改从 The Gobbler 上。多数人爬 7 段就下，上面还有 4 段。第 11 段石头变松，顶上的站有人说不牢，也有人说后来换过，到了先检查。从那里到山顶至少还有约 305 米。各段加起来约 396 米，标的总长约 213 米。",
+        "en": "Pitch 1 is shared with Prince of Darkness, so start early to beat the queue, or start up The Gobbler instead. Most stop after seven pitches, with four more above. Rock gets loose on pitch 11. One climber distrusted the anchor there, another says it has since been replaced, so inspect it. The summit is at least 305 m (1,000 ft) farther. Pitches total about 396 m (1,300 ft) versus the listed 213 m (700 ft)."
+      },
+      "descent": {
+        "zh": "从第 7 站绳降，走专用的新降线（这是 2026 年春天的情况）：\n① 认准又大又亮的新挂片和降环。一条 70 米绳每降都刚好够到下一站，没有余量，绳尾一定打结。\n② 别降到锈色的老站去，从那里 70 米绳够不到下一站，要 80 米绳。\n③ 最后一降落在好走的三级地形上，再倒攀约 3 米到地。\n第 4 段的裂缝很会卡绳，别顺着它降。\n要是从更高处下来，有人说一条 80 米绳能一路降到底，下半部改用 Prince of Darkness 的站。可是第 9、10 段标约 43 米和 46 米，80 米绳对折只有 40 米，按标的长度算不够，先核实。第 9 段还有人降完抽不动绳。\n想登顶，过了第 11 站沿山脊往上，别拐进左边的沟。下山走 Epinephrine 的下撤路，过鞍部到另一道山脊，再往 Whiskey Peak 那边下，约 2 小时。",
+        "en": "From station 7 rappel the newer dedicated line, as of spring 2026. Look for large shiny bolts and rings. One 70 m rope only just reaches each station, so knot the ends. Keep off the old rust-colored anchors, where a 70 m falls short and you need an 80 m. The last rappel lands on easy class 3 ground, then downclimb 3 m (10 ft). Do not rappel the pitch 4 crack, which is known for eating ropes. From higher up, one 80 m rope is said to reach all the way if you switch to the Prince of Darkness anchors lower down. But pitches 9 and 10 are listed at 43 m (140 ft) and 46 m (150 ft), and a doubled 80 m covers only 40 m, so on these numbers it falls short. Check first. One party also could not pull its rope after rappelling pitch 9. To summit from station 11, follow the ridge and keep out of the gully on the left. Then take the Epinephrine descent over the saddle to the next ridge and down toward Whiskey Peak, about 2 hours."
+      },
+      "sun": {
+        "zh": "很少晒到太阳。有人三月里刮风天来爬，差点冻坏。",
+        "en": "Little sun. One party nearly froze here on a windy day in March."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "朝斜缝的底端爬，路线不太明显，保护也少。到双挂片站。",
+            "en": "Climb vague, sparsely protected rock to bolts below the diagonal."
+          }
+        },
+        {
+          "t": {
+            "zh": "离站先往右上过几步小点，进那道往右斜的裂缝，沿缝爬到双挂片站。这道缝很好放岩塞。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿裂缝往上，看到一排往右的挂片，就跟着 5 颗挂片往右横，岩面很陡但岩点大。继续直上会爬进 Yellow Brick Road。到大裂缝后再爬约 9 米宽缝，难度 5.8，双挂片站在右边，不容易看见。",
+            "en": "Traverse right past five bolts on steep rock with big holds (straight up is Yellow Brick Road). Climb 9 m (30 ft) of 5.8 wide crack to a two-bolt station on the right, which is easy to miss."
+          }
+        },
+        {
+          "t": {
+            "zh": "裂缝越往上越细，最后没了。顶上有两颗挂片，位置有点怪，在那里踩着小点往左走几步到挂片站，这就是全线最难的地方。",
+            "en": "Follow the narrowing crack to two bolts and traverse left on small holds to the anchor. This is the crux of the route."
+          }
+        },
+        {
+          "t": {
+            "zh": "跟着挂片往左上爬，手脚都是很小的边，到一道月牙形内角底下的挂片站。",
+            "en": "Edge up left past bolts to an anchor below a crescent corner."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿月牙形内角往右上爬，开头容易，越到顶越陡越难。再跨到岩面上，往左上接一道细缝，沿缝到挂片站。",
+            "en": "Climb the curving corner up right, easy at first and harder toward the top, then step left into a seam."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿细缝直上，快到顶时变缓，到一个大平台，保护站和 Prince of Darkness 共用。有人记的是 5.9、约 34 米。",
+            "en": "Take the seam to the broad ledge shared with Prince of Darkness. One party logged it as 5.9 and 34 m (110 ft)."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿缓斜板先往右上走约 12 米，再折回左边，到平台上的挂片站。上半段没什么地方放保护。",
+            "en": "Angle right for about 12 m (40 ft), then back left on slab to bolts on a ledge. Gear is sparse high up."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿一道细缝往上，旁边岩面上有很多点可以用，过 7 颗挂片到站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "坡度很缓，脚点很多，沿途至少 4 颗挂片，爬到挂片站。有人建议到这里就绳降，别爬下一段。",
+            "en": "Plentiful footholds past at least four bolts to the stance. One climber advises rappelling from here and skipping the next pitch."
+          }
+        },
+        {
+          "t": {
+            "zh": "石头从这里开始变松，抓之前先试一试。左边的裂缝里全是碎石，有人走了往右斜的那道，快到顶有一颗很老的挂片。第 11 站设在斜板上，待着很不舒服。长度是估的。",
+            "en": "Rock gets loose, so test your holds. The left crack is full of debris. One party took the right-leaning crack, with a very old bolt near the top. The belay is on a slab and awkward. Length approximate."
+          }
+        }
+      ]
+    },
+    "126294367": {
+      "sum": {
+        "zh": "先爬完整条 Dream of Wild Turkeys，上面再接两段 5.10b/c，一段是断断续续的细缝，一段要在悬空的内角里两脚撑开。最后两段不陡，但保护很稀。"
+      },
+      "loc": {
+        "zh": "爬完 Dream of Wild Turkeys，从顶上的灌木台再往上约 6 米，到一道短短的朝右内角底下。"
+      },
+      "gear": {
+        "zh": "下半部按 Dream of Wild Turkeys 带。上半部另带 3 个窄头的 0.3 号机械塞（普通 0.3 号可能偏大），0.4–1 号各一个。短内角底下那一站只有一颗挂片，要补一个 2.5–5 厘米（0.75–2 号）的机械塞。绳降有人只带一条 80 米绳，够不够先看下撤。",
+        "en": "Rack for Dream of Wild Turkeys below. Above, take three narrow #0.3 cams (standard #0.3s may be too big) and singles #0.4–1. Back up the single bolt at the transition with a 2.5–5 cm (1–2 in, #0.75–2) cam. One 80 m rope has been suggested for rappelling, but read the descent first."
+      },
+      "descent": {
+        "zh": "到第 15 站就得决定，是绳降还是登顶。\n绳降：有人说一条 80 米绳能从这里一路降到底。但第 12 段标约 40 米，80 米绳对折也只有 40 米，没有余量；Dream of Wild Turkeys 自己的第 9、10 段标约 43 米和 46 米，按标的长度算不够。先核实，绳尾打结。下半部改用 Prince of Darkness 的站，避开 Dream of Wild Turkeys 那道很容易卡绳的内角。\n走下山：有人说比绳降快。爬完第 17 段，再走约 2 分钟三级地形到副峰，然后沿 Epinephrine 的下撤路走。",
+        "en": "Decide at station 15. One 80 m rope is said to rappel the whole line from here. But pitch 12 is listed at 40 m (130 ft) and a doubled 80 m covers only 40 m, with nothing spare. On Dream of Wild Turkeys itself, pitches 9 and 10 are listed at 43 m (140 ft) and 46 m (150 ft), too long on these numbers. Check first and knot the ends. Lower down, switch to the Prince of Darkness anchors to stay clear of the rope-snagging corner on Dream of Wild Turkeys. Topping out is said to be quicker. After pitch 17, scramble two minutes on class 3 to the subpeak and follow the Epinephrine descent."
+      },
+      "warn": {
+        "zh": "下半部这里拆成 10 段，和 Dream of Wild Turkeys 自己的分法不一样，别对着段数找。第 16–17 段标 5.0–5.2 R，不难，但石头松、保护稀，掉下来后果严重。两段合起来约 70 米，在哪里设站看各人。",
+        "en": "The lower part is split into ten pitches here, unlike on Dream of Wild Turkeys itself, so do not match by number. Pitches 16–17 are 5.0–5.2 R, easy but with loose rock, sparse gear and serious falls. Together they run about 70 m (230 ft), and you choose where to belay."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "短短一段，很容易，到能站稳的地方设站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿那道长长的斜缝爬到下一站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "跟着挂片往右横一小段，到一道大的朝左内角底下。"
+          }
+        },
+        {
+          "t": {
+            "zh": "先爬那道宽宽的内角，再过一截石板，难点在石板上。"
+          }
+        },
+        {
+          "t": {
+            "zh": "陡岩面，两种走法都行：先往左再往上，或者先往上再往左。"
+          }
+        },
+        {
+          "t": {
+            "zh": "还是陡岩面，爬到一个平台。有些爬 Dream of Wild Turkeys 的人到这里就绳降了。",
+            "en": "Climb steep face to a ledge. Some Dream of Wild Turkeys parties rappel from here."
+          }
+        },
+        {
+          "t": {
+            "zh": "在几层平台之间先往右、再折回左边，走到上面那片岩壁脚下。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿一片陡岩面直上。"
+          }
+        },
+        {
+          "t": {
+            "zh": "又是一段陡岩面。爬 Dream of Wild Turkeys 的人大多到这里就绳降。"
+          }
+        },
+        {
+          "t": {
+            "zh": "岩面有点脆，全靠自己放保护，爬到灌木台。不打算绳降就别停在这里，再往上穿过灌木到短内角底下设站。",
+            "en": "Protect brittle face climbing to scrub, then move up to the short corner. Stop at the bushy ledge only if you are rappelling."
+          }
+        },
+        {
+          "t": {
+            "zh": "先用几步抱石动作爬上短内角，往右走过平台，再折回左上方，到一片窄窄的深色岩面脚下。贴着它的底边往右走，小心脚下有个洞，到右边的短烟囱里设站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "踩上那片深色岩面，沿断断续续的细缝往上，挂片之间要补小号机械塞，爬到一个不错的平台。"
+          }
+        },
+        {
+          "t": {
+            "zh": "往左跨进一道朝左的内角往上爬，留意右边棱上的挂片，看到它就从那里出内角，再沿岩面到站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "往右横过石板，进一道悬空的内角，两脚撑开爬过又陡又难的一截，接一道往右斜的浅内角。内角到头后，爬岩面过两颗挂片到站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "从站的右边绕上去，爬一片又脏、偶尔有松石的岩面，再往左到一个脚下很空的三角形平台。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿缓缓的石板慢慢往左走，穿过一个明显的豁口。豁口上方有个站，要不要停都行。"
+          }
+        },
+        {
+          "t": {
+            "zh": "继续往左，横过一小片光滑的石板，进一道烟囱，爬到大平台。再直上一小段岩壁，到另一个大平台上的挂片站。"
+          }
+        }
+      ]
+    },
+    "105732347": {
+      "sum": {
+        "zh": "三段爬法全不一样：第 1 段是光滑的石板，第 2 段是窄烟囱，第 3 段是一直很陡的岩面，快到顶有一步 5.10b，要靠脚底摩擦过去。"
+      },
+      "loc": {
+        "zh": "从 Prince of Darkness 的共用起点往右走约 12 米，抬头找浅色岩面上的两颗挂片。"
+      },
+      "gear": {
+        "zh": "轻便的一套，机械塞从小号到约 3 号，再带快挂和长扁带。每一站都有挂片和降环。"
+      },
+      "descent": {
+        "zh": "有两种下法。\n只带一条 70 米绳：逐站降 3 次，第 2 降抽绳时要小心，容易卡。最后一降就是第 1 段，这里标约 30 米，Fiddler on the Roof 却标约 37 米，70 米绳对折 35 米，先核实，绳尾打结。\n带了两条 60 米绳：先降到第 2 站，再从大屋檐外面悬空直降约 60 米到地，绳子不容易卡。这一降几乎用完整条绳，绳尾一定打结。",
+        "en": "With one 70 m rope, make three rappels from station to station, and take care pulling the second. The last one is pitch 1, given as 30 m (100 ft) here but 37 m (120 ft) on Fiddler on the Roof. A doubled 70 m covers 35 m, so check first and knot the ends. With two 60 m ropes, rappel to station 2, then drop about 60 m (197 ft) free of the big roof to the ground. The rope is less likely to stick that way, but this uses nearly all of it, so knot the ends."
+      },
+      "warn": {
+        "zh": "第 2 段过了难点，绳子很容易卡进屋檐上的窄缝，好几个人都得降下去解绳。烟囱里的保护用长扁带接长。第 3 段别跟着右边颜色深的挂片走，那是一条 5.11d。各段加起来约 82 米，标的总长约 61 米。",
+        "en": "Just past the pitch 2 crux the rope easily jams in a slot in the roof, and several climbers have had to go back down to free it. Extend pieces in the chimney. On pitch 3 avoid the dark bolts on the right, which belong to a 5.11d. Pitch lengths total about 82 m (270 ft), exceeding the listed 61 m (200 ft)."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿 7 颗挂片往右横着爬，石板格外光滑，中间有几步难。到一道往右斜的烟囱底下，平台上有挂片站。",
+            "en": "Traverse right across the very smooth slab past seven bolts, with a few hard moves, to a ledge below the leaning chimney."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿裂缝爬进烟囱。难点不缺保护，但有人觉得远不止 5.9，在挂片上方放了一个 0 号（紫色）Alien。过了难点留意绳子别卡进窄缝。出烟囱后沿棱爬到一个小挂片站，Fiddler on the Roof 从这里往右分出去。",
+            "en": "Follow the crack into the chimney. The crux is well protected, though one climber found it much harder than 5.9 and placed a purple (0) Alien just above the bolt. Keep the rope out of the slot, then climb the arête to a small stance where Fiddler on the Roof breaks right."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿一道细缝直上，跟着缝两边 7 颗发亮的挂片，又陡又持续。到正上方的大平台，那里就是 Dream of Wild Turkeys 的第 3 站。右边颜色深的挂片别跟。",
+            "en": "Follow seven shiny bolts along the seam to the ledge directly above, shared with station 3 of Dream of Wild Turkeys. Ignore the dark hangers right."
+          }
+        }
+      ]
+    },
+    "105732248": {
+      "sum": {
+        "zh": "沿大屋檐的上缘往右横切，脚下全空，接着直上深色的陡岩面。最难的是第 4 段，难点要靠很小的保护。"
+      },
+      "loc": {
+        "zh": "从 Prince of Darkness 往右走约 15 米，找岩面上几处浅浅的凹坑。前两段和 The Gobbler 共用。"
+      },
+      "gear": {
+        "zh": "以小号为主，机械塞带到 2 号（约 5 厘米），再带快挂。不少站有挂片。在这条线上绳降要两条绳。",
+        "en": "Mostly small gear up to 5 cm (2 in, #2) and draws. Many bolted stations. Bring two ropes to rappel this line."
+      },
+      "warn": {
+        "zh": "第 3 段领爬和跟攀掉下来都可能荡到屋檐外，要会沿绳子爬回来。有人觉得该标 R，因为第 3、4 段扣上第一颗挂片前掉下来，冲坠系数是 2；也有人觉得只算 PG。第 6 段高处保护隔得远，有人抓断岩点，冲坠了 9 米多。各段加起来约 253 米，标的总长约 152 米。",
+        "en": "On pitch 3 both leader and second can fall clear of the roof, so know how to climb the rope. One climber would rate the route R, because a fall before the first bolt on pitches 3 and 4 is factor two. Another calls it PG. Pitch 6 is runout high up, and one leader fell more than 9 m (30 ft) when a hold broke. Pitches total about 253 m (830 ft) versus the listed 152 m (500 ft)."
+      },
+      "descent": {
+        "zh": "沿这条线绳降，从哪一站降都要两条绳，降第 3 段时要靠大屋檐的左侧下。\n也可以从顶站往左横到 Prince of Darkness 顶上再降：沿它的原线用一条 80 米绳，走它右边的专用新降线用一条 70 米绳。新降线每降都只是刚好够，绳尾打结。",
+        "en": "Rappelling this line takes two ropes from any station. Stay left of the big roof on pitch 3. Or traverse left from the top anchor to the top of Prince of Darkness. Rappel that route on one 80 m rope, or the newer dedicated line just to its right on one 70 m, which only just reaches each station, so knot the ends."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿光滑的斜板往上过 3 颗挂片，再往右横，过 2 颗挂片，到烟囱底下的站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿主内角右边一道平缓的裂缝进烟囱，往上爬一点，再往左跨回主内角，这一步有些别扭。继续沿裂缝往上，第 2 站在右手边的小平台上。",
+            "en": "Take the low-angle right crack into a chimney. Step left into the main corner, an awkward move. The crack then leads to a station on the right."
+          }
+        },
+        {
+          "t": {
+            "zh": "往右出去，沿裂缝爬约 6 米，再贴着大屋檐上缘往右横一长段，岩点好抓，有 3 颗挂片。最难的在横切刚开始那里。跟攀的人比领爬的人更缺保护。",
+            "en": "Climb a crack on the right for 6 m (20 ft), then traverse far right above the lip past three bolts, with the crux early. The second is less protected than the leader here."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿深色岩面直上。第一处难点靠很小的保护，更高处最后一颗挂片旁还有一步难的。从下面看不出哪里有岩点、哪里能放保护，爬到跟前才有。这段有 3 颗还是 4 颗挂片，说法不一。第 4 站是悬空的。",
+            "en": "Climb straight up varnish. The first crux relies on thin gear, and another tricky move waits at the last bolt. Holds and gear are hard to see from below. Accounts differ on three or four bolts. Hanging belay."
+          }
+        },
+        {
+          "t": {
+            "zh": "跟着挂片爬一大片岩面，有几处隔得挺远，中间几乎没地方补保护。第 5 站在一处微微鼓起的岩面底下。",
+            "en": "Follow bolts up a long face, runout in places, with little extra gear to below a swell."
+          }
+        },
+        {
+          "t": {
+            "zh": "往左翻过鼓起的地方，上到一个平台，再接着爬岩面。快到站前有一步小点，离下面的保护很远。"
+          }
+        },
+        {
+          "t": {
+            "zh": "短一些，挂片还是隔得远，爬到 Turkey Ledge 结束。"
+          }
+        }
+      ]
+    },
+    "107959290": {
+      "sum": {
+        "zh": "第 1 段沿宽缝爬上去，翻过一道屋檐。第 2 段的缝也很宽，但主要靠反拉，不用一直挤在缝里。"
+      },
+      "loc": {
+        "zh": "在 Fiddler on the Roof 和 Overhanging Hangover 之间。先沿三、四级的斜坡爬上去，起点平台在一根深色岩柱的左侧。"
+      },
+      "warn": {
+        "zh": "绳降不会回到起步的平台，背包别留在那里，在墙脚就穿好装备。这条线有时标成一段 5.10，实际是两段，都是 5.10+。",
+        "en": "Rappels do not bring you back to the starting ledge, so rack up at the base and leave nothing on the ledge. Sometimes listed as one pitch of 5.10, but it is two at 5.10+."
+      },
+      "gear": {
+        "zh": "机械塞 0.3–3 号各一个，4 号和 5 号各 2–3 个，第 2 段最好各有 3 个。两个站都有挂片。"
+      },
+      "descent": {
+        "zh": "① 用一条 70 米绳，从顶站先降到 Overhanging Hangover 的第 1 站。\n② 再从那里降到地面。\n每降多长没有写明，先核实，绳尾打结。",
+        "en": "Two rappels on a single 70 m via the first anchor of Overhanging Hangover. Rappel lengths are not given, so check first and knot the ends."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿一道干净的宽缝往上，旁边有小边可以抠。在屋檐上方的左侧放一两个手指宽的机械塞，再翻过去，这里最难。之后塞手爬到挂片站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "反拉着宽缝往上，用大号机械塞保护，放得很牢。越容易的地方，保护隔得越远。"
+          }
+        }
+      ]
+    },
+    "105732587": {
+      "sum": {
+        "zh": "第 1 段一直踩着小边找平衡。第 2 段从巨大屋檐的右侧翻出去，脚下全空。"
+      },
+      "loc": {
+        "zh": "从 Sour Mash 的起点往左上爬一段三级地形，到一丛灌木处起步。",
+        "en": "Scramble up left from Sour Mash on class 3 ground to a bush."
+      },
+      "gear": {
+        "zh": "大多靠挂片，带上快挂和一套到 1 号的机械塞。两个站各有两颗挂片。绳降要两条 60 米绳。",
+        "en": "Mostly bolts, so bring draws plus cams to #1. Two bolts at each stance. Two 60 m ropes for the rappel."
+      },
+      "descent": {
+        "zh": "从顶站用两条 60 米绳降一次，回到灌木旁的平台，下面就是那段三级地形。这一降标约 61 米，比绳子还长约 1 米，按标的长度算不够，先核实。绳尾一定打结，看清两头都到了平台再降。一条绳能不能下来，没人说得准。",
+        "en": "From the top, make one rappel on two 60 m ropes to the bushy shelf above the class 3 ground. It is listed at 61 m (200 ft), about 1 m longer than the ropes, so check first. Knot the ends and see that both reach the shelf before you go. Nobody is sure a single rope works."
+      },
+      "warn": {
+        "zh": "下来那一降，两条 60 米绳按标的长度还差约 1 米，动身前先看下撤怎么写。有人把最后的翻檐单独分成一段。",
+        "en": "On paper the rappel is about 1 m longer than two 60 m ropes, so read the descent before you start. Some split off the roof as a third pitch."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "从灌木处往右上，跟着一排挂片爬，中间自己补些保护。"
+          }
+        },
+        {
+          "t": {
+            "zh": "继续往右上，沿裂缝到大屋檐，过 3 颗挂片翻出去。"
+          }
+        }
+      ]
+    },
+    "105732806": {
+      "sum": {
+        "zh": "大屋檐正下方的一片小边岩面。到最后那截陡壁前的挂片，要先往右横一大截再往上。有人觉得直上偏左更顺，结果爬进了 5.11+ 的地形。",
+        "en": "Small edges beneath the big roof. At the bolt before the last headwall, traverse hard right before going up. One climber went up and slightly left, which looked more natural, and ended up on 5.11+ ground."
+      },
+      "loc": {
+        "zh": "先手脚并用爬一段四级地形上平台，线就在 Overhanging Hangover 第 1 段的紧右边。",
+        "en": "Scramble up class 4 ground to the ledge. The first pitch of Overhanging Hangover is immediately to the left."
+      },
+      "gear": {
+        "zh": "约 12 把快挂，再带几条扁带。"
+      },
+      "descent": {
+        "zh": "从顶站绳降约 35 米。有人用一条 70 米绳，但它对折正好 35 米，这条线又标约 37 米，按标的长度算不够。带两条绳更稳妥，绳尾打结。",
+        "en": "Rappel about 35 m (115 ft). One account uses a single 70 m rope, but doubled that covers exactly 35 m, and the route is listed at 37 m (120 ft), so on these numbers it falls short. Two ropes are safer. Knot the ends."
+      },
+      "warn": {
+        "zh": "有人说一路都要胆子，但不算危险。往右横移的位置，只是两个爬过的人说的，其中一个觉得那里有 5.11b。有的年份和季节，燕子粪会盖住岩点。",
+        "en": "Climbers call it bold but not dangerous. The traverse right comes from two climbers, one of whom thought it felt 5.11b. In some years and seasons swallow droppings cover the holds."
+      }
+    },
+    "105732407": {
+      "sum": {
+        "zh": "有挂片的地方和自己放保护的地方交替着来，难的几处多半有挂片，主要在第 1 段和第 5 段。第 5 段最难，动作很细。",
+        "en": "Mixed protection with bolts through the hard sequences on pitches 1 and 5. Pitch 5 is the crux and rewards precise movement."
+      },
+      "loc": {
+        "zh": "在大墙脚下的平台上，就在 Fiddler on the Roof 那个大屋檐右侧的正下方。",
+        "en": "On the terrace at the foot of the wall, directly below the right side of the big roof of Fiddler on the Roof."
+      },
+      "warn": {
+        "zh": "这里没有逐段的走法，上去之前先找一份路线图。",
+        "en": "There is no pitch-by-pitch beta here, so get a topo before you go."
+      },
+      "gear": {
+        "zh": "机械塞从小号到 3 号，快挂多带些，别当运动线爬。第 1 站有人说要 3 号 Friend 那么大的塞子，也有人说最大一个金色 Camalot（2 号）就行。",
+        "en": "Small cams to #3 and plenty of draws. Do not treat it as a sport route. For the first belay an older guidebook wants a #3 Friend, while one climber says a single gold (#2) Camalot is the biggest you need."
+      },
+      "descent": {
+        "zh": "标的是 7 段，多数人爬完第 6 段，就往东转到 Fiddler on the Roof 的降线，其中一降要悬空越过大屋檐。降几次没有写明。\n带两条绳。也有人用一条 80 米绳，但有一降几乎到绳尾，而且 Fiddler on the Roof 那边说，从那条线的任何一处降都要两条绳。绳尾一定打结。",
+        "en": "Listed as seven pitches. Most parties stop after six and head east to the Fiddler on the Roof rappels, including a free drop over the big roof. The number of rappels is not given. Bring two ropes. One 80 m rope has also been used, but one rappel ends very near the rope ends, and Fiddler on the Roof calls for two ropes from anywhere on that line. Always knot the ends."
+      }
+    },
+    "107443433": {
+      "sum": {
+        "zh": "上方有两道朝左的内角，这条线走左边那道。第 5 段最难，在唯一一颗挂片旁边两脚撑开过去。第 6 段还要翻一道很陡的屋檐。",
+        "en": "Take the left of two left-facing corners. Stem past a lone bolt at the pitch 5 crux and pull a steep roof on pitch 6."
+      },
+      "loc": {
+        "zh": "从 Sour Mash 起步，先爬它的前 3 段。"
+      },
+      "gear": {
+        "zh": "机械塞从蓝色 Alien 大小到 3 号各一个，岩塞里要有几个偏心的和较大号的微型铜岩塞。第 5 站用什么搭的说不清，只知道不太理想，留些塞子给它。",
+        "en": "One each from blue Alien to #3, nuts including offsets and larger brass micros. Nobody is sure what station 5 consists of, only that it is not great, so save gear for it."
+      },
+      "descent": {
+        "zh": "① 爬完第 7 段，横到 Epinephrine 那边。\n② 用两条绳沿 Epinephrine 降下来，降几次没有写明。\n也可以用一条 70 米绳沿原线退，不过每降多长没有写明。要自己带连接环（quicklink）补在挂片站上，再带扁带补第 5 站。有人说这条线的挂片该换了，先核实。",
+        "en": "After pitch 7 traverse to Epinephrine and rappel it on two ropes. The number of rappels is not given. You can also go back down this route on a single 70 m, though rappel lengths are not given. Bring quicklinks for the bolted station and spare webbing for station 5. One climber thinks the bolts need updating, so check first."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "和 Sour Mash 的第 1 段一样。"
+          }
+        },
+        {
+          "t": {
+            "zh": "接着爬 Sour Mash 的第 2 段。"
+          }
+        },
+        {
+          "t": {
+            "zh": "还是 Sour Mash 的第 3 段，但别去平时用的那个平台。在它下面一点往右转，到另一个一样宽敞的平台设站，那里只有一颗挂片，带开口下降环。",
+            "en": "Break right below the usual ledge to another roomy shelf with a single cold-shut bolt."
+          }
+        },
+        {
+          "t": {
+            "zh": "很长一段，往右上爬，保护还算可靠，但隔得远，到左边那道内角底下的平台。右边那道内角是 Velveeta，别走错。",
+            "en": "A long pitch up right with spaced gear reaches the left corner. The right corner is Velveeta."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿深色内角两脚撑开往上，最难的几步就在那颗挂片旁边。第 5 站设在右边岩壁上，待着很局促。",
+            "en": "Stem the dark corner, with the crux at the lone bolt, to a cramped belay on the right wall."
+          }
+        },
+        {
+          "t": {
+            "zh": "继续沿内角往上，翻过屋檐和很陡的岩面，再过一截脚下很空的地方，到窄平台上的双挂片站。这段有些石头不结实。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿一道长裂缝往上，旁边岩面上到处有点，爬到 Black Tower 左上方的平台。"
+          }
+        }
+      ]
+    },
+    "118738634": {
+      "sum": {
+        "zh": "翻过一道屋檐，再往左横，接回 Sour Mash 的第 2 站。往左横的这一截比翻檐更难保护。",
+        "en": "Pull a roof, then make a committing traverse left to the second belay of Sour Mash. The traverse is harder to protect than the roof."
+      },
+      "loc": {
+        "zh": "从 Sour Mash 的起点往右约 8 米，有一道内角，从那里起步。"
+      },
+      "gear": {
+        "zh": "常规一套，再加几个偏心岩塞。第 1 站的灌木上缠着撤退时留下的旧扁带，牢不牢不清楚，先检查。",
+        "en": "Standard rack plus offsets. The first belay bush has old bail webbing in unknown condition, so inspect it."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿内角爬到一丛缠着旧扁带的灌木。"
+          }
+        },
+        {
+          "t": {
+            "zh": "翻过屋檐，再往左横到 Sour Mash 的第 2 站。"
+          }
+        }
+      ],
+      "descent": {
+        "zh": "到了 Sour Mash 第 2 站，怎么从那里退下来没人说过，先核实。接着往上爬的话，就按 Sour Mash 的下撤走。",
+        "en": "Nobody describes how to get down from station 2 of Sour Mash, so check first. If you keep climbing, use the Sour Mash descent."
+      },
+      "warn": {
+        "zh": "别把两段连着爬，有人带 70 米绳试过，绳子不够长。这条线是那个人走错路时爬出来的，难度也只是一个人的说法。",
+        "en": "Do not link the two pitches. One climber tried on a 70 m rope and ran short. That climber found this line by going off route, and the grade is one person’s opinion."
+      }
+    },
+    "113719993": {
+      "sum": {
+        "zh": "前两段几乎和 Epinephrine 一样，之后不进大烟囱，走烟囱左边脚下很空的棱，连着四段 5.10 爬到 Black Tower。大烟囱里堵着人时，可以从这边绕过去。",
+        "en": "Two pitches near Epinephrine lead to four pitches of exposed 5.10 on the arête left of the chimneys to Black Tower. A way around when the chimneys are jammed with parties."
+      },
+      "loc": {
+        "zh": "和 Epinephrine 同一个起点。"
+      },
+      "gear": {
+        "zh": "机械塞从小号到 1 号，再带一套岩塞。每个站都有挂片。第 1 段标约 61 米，比 60 米绳还长。",
+        "en": "Small cams through #1 and nuts. Bolted stations. Pitch 1 is listed at 61 m (200 ft), longer than a 60 m rope."
+      },
+      "warn": {
+        "zh": "第 3、6 段有些岩石是空的，抓之前先敲一敲。第 6 段标 PG13，岩面还在一片片剥落。有人从烟囱那边绳降时卡了绳，折腾到天黑。",
+        "en": "Some rock on pitches 3 and 6 is hollow, so tap holds before you pull. Pitch 6 is PG13 on flaking rock. One party got a rope stuck on the chimney rappel and finished mostly in the dark."
+      },
+      "descent": {
+        "zh": "到 Black Tower 后，可以接着爬 Epinephrine，也可以绳降。\n有人说一条 70 米绳就能降，但第 1、3 段标约 61 米和 37 米，70 米绳对折只有 35 米，按标的长度算不够，中间有没有别的站也没人说。Epinephrine 沿线绳降说的是两条绳，这里也带两条更稳妥，先核实。\n降第 3 段时，先往下，再往右绕过棱，荡到 Epinephrine 大烟囱底下的挂片站，从那里接着降。这条线自己的第 2 站，别降到那里，也别从那里降。",
+        "en": "From Black Tower continue on Epinephrine or rappel. One account uses a single 70 m rope, but pitches 1 and 3 are listed at 61 m (200 ft) and 37 m (120 ft). A doubled 70 m covers only 35 m, so on these numbers it falls short, and nobody says whether there are stations in between. Epinephrine calls for two ropes, so bring two here as well and check first. On pitch 3 go down, then swing right around the arête to the bolts below the Epinephrine chimneys and carry on from there. Do not rappel to or from station 2 of this route."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿洞点和斜板爬到一个灌木平台，进朝左的内角往上，翻过小屋檐，再过一片斜板，沿一道斜着的朝右内角到挂片站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿深烟囱往上爬。到一半时 Epinephrine 会往右出到岩面上，你别跟着，留在烟囱里往左上，到大棱正下方的挂片站。绳降时别用这个站。",
+            "en": "Climb the deep chimney. Epinephrine breaks out right halfway up, but stay in and move up left to bolts below the arête. Do not use this station when rappelling."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿棱爬到屋檐下的挂片，翻过屋檐，小心上面有几个点是空的。再往上过了最难的一处，就到一片岩片，塞它背后的手缝往上，到平台上的挂片站。全段 6 颗挂片。",
+            "en": "Pull the roof on the arête, watching for hollow holds just above, and pass a high crux to hands behind a flake. Six bolts."
+          }
+        },
+        {
+          "t": {
+            "zh": "很短，可以和下一段连着爬。沿站上方的内角往上，到第 2 颗挂片往左回到棱上，再爬到大平台。",
+            "en": "Climb the corner and return left to the edge at bolt two. Short enough to link with the next pitch."
+          }
+        },
+        {
+          "t": {
+            "zh": "先爬棱右边几处光滑的鼓包，过两颗挂片，再往左回到棱上。转过棱之前，在横缝里放好小号机械塞，这个很关键。之后再过两颗挂片到站。",
+            "en": "Climb smooth bulges on the right past two bolts. Before you turn the edge, protect a horizontal crack with small cams, a key placement. Two more bolts lead to the anchor."
+          }
+        },
+        {
+          "t": {
+            "zh": "上到棱上，沿有些剥落的岩面往上，有 5 颗挂片，也能自己放些保护。可以停在 Black Tower 的塔肩，也可以直接爬到塔顶，那样全段约 40 米。",
+            "en": "Follow exfoliating rock past five bolts and some gear to the shoulder, or continue to the tower top, about 40 m (130 ft) in all."
+          }
+        }
+      ]
+    },
+    "105732422": {
+      "sum": {
+        "zh": "标 16 段、约 488 米，体力要求比入门多段线高得多。Black Tower 一带要在又宽又滑的 5.9 烟囱里一直撑着往上爬，出了烟囱还有很长的裂缝和斜板。"
+      },
+      "loc": {
+        "zh": "绕过卡在沟里的大石头后回到溪床，再往上游走一两分钟，左边岩壁上能看到第 1 段的挂片。"
+      },
+      "warn": {
+        "zh": "不适合初学者，救援队说这里的救援明显变多了。早点出发，带头灯和能过夜的东西，也要有中途撤退的本事。烟囱里背包容易卡，人一慢就得摸黑找下山的路。走下山不会回到墙脚，别把包留在起点。顶上大松树附近有个应急箱，里面不一定有东西，别指望它。",
+        "en": "Unsuitable for beginners. Search and rescue reports a sharp rise in calls here. Start early with lights and overnight gear, and be able to retreat. Packs jam in the chimneys, and delays can leave you route-finding in the dark. The walk-off does not return to the base, so leave no packs there. An emergency box near the big pine at the top may hold some supplies, but do not rely on it."
+      },
+      "gear": {
+        "zh": "机械塞从手指宽到 4 号，约 2.5–7.6 厘米（0.75–3 号）的带两套。再带一套岩塞、至少 8 把快挂，和一条把背包吊在身下的长扁带。沿途多是挂片站，照着挂片站爬，原来的 18 段能并成 11–12 段，最后一截要自己搭站。沿线绳降撤退要两条绳。",
+        "en": "Cams from fingers to #4 with doubles for 2.5–7.6 cm (1–3 in, #0.75–3), nuts, at least eight draws and a long sling to trail a pack. Using the bolted belays turns the original 18 pitches into 11–12. Build your own anchors on the exit. Bring two ropes if you plan to rappel the route."
+      },
+      "descent": {
+        "zh": "正常是走下山，不用绳降，也不会回到墙脚。\n① 裂缝爬完后，到顶还有约 183 米四级到 5.2 的斜板。沿往右上的斜坡一直爬，尽头是一道朝右的内角，爬出来到一个大平台。\n② 平台正上方有堵带沙、有时还湿的墙，约 4 米高，别爬。往右走约 9 米，绕过棱，沿岩台走，再上一道往右的斜坡，到大松树。\n③ 绕过松树往上，登上 Black Velvet Peak。跟着石堆沿山脊往东，下到鞍部，再上对面的大山头。\n④ 从这座山头转到通往 160 号公路的山脊，尽量走在高处，依次经过三四个小山头。\n⑤ 看到四五个挨得很近的大石堆，才往左下。下早了会被逼得要绳降；往下走看不到石堆，就是走错了。\n⑥ 进 Whiskey Peak 的下撤沟，遇到岔口往右，从 Frogland 后面下来。出沟后跟着小路往左绕过 Whiskey Peak，还没到 Frogland 时，有块大石头上堆着个大石堆，从那里拐回停车场。\n中途想沿线退下来，要两条绳。按 11–12 段的分法，第 11 段顶上没有绳降站。",
+        "en": "The normal way down is a walk with no rappels, and it does not return to the base. Above the last crack there is still about 183 m (600 ft) of class 4 to 5.2 slab. Follow the ramp up right to its end in a right-facing corner with a large ledge on top. Do not climb the sandy, sometimes wet wall straight above, about 4 m (12 ft) high. Go right about 9 m (30 ft), round the rib, follow the ledge and take the next ramp right to the big pine. Pass the pine and scramble up to Black Velvet Peak. Follow cairns east along the ridge, over a saddle and up the next big peak. From there take the ridge toward Highway 160, staying high over three or four smaller summits. Drop left only where four or five large cairns stand close together. Go down too soon and you will need to rappel. No cairns on the way down means you are off route. Enter the Whiskey Peak gully, go right at the fork and come down behind Frogland. Below the gully the trail bends left around Whiskey Peak. Shortly before Frogland, a big cairn on a large boulder marks the turn for the parking lot. Retreating down the route takes two ropes, and there is no rappel station on top of pitch 11 if you link pitches."
+      },
+      "time": {
+        "zh": "走进来 30–60 分钟，手脚快的队伍约 8 小时爬完，从峰顶走回车边约 1.5–3 小时。烟囱那几段可能要排队，天黑以后找下山的路也难得多。",
+        "en": "Approach 30–60 minutes, about 8 hours up for an efficient team and 1.5–3 hours from summit to car. Parties can queue in the chimneys, and the way down is far harder to follow in the dark."
+      },
+      "sun": {
+        "zh": "几乎整天晒不到太阳。"
+      }
+    },
+    "125510627": {
+      "sum": {
+        "zh": "第 1 段很长，翻过鼓包后先偏左、再偏右，快到站时又折回左边，绳阻容易变大。上面两段是石板，基本直着往上爬。"
+      },
+      "gear": {
+        "zh": "14 把快挂，保护站都有挂片。第一颗挂片很高，有人建议带预挂杆。也有人说，起步那几步或许能放一个黑色或蓝色的 Totem 机械塞。",
+        "en": "14 draws and bolted belays. The first bolt is high, so one climber suggests a stick clip. A black or blue Totem cam might protect the opening moves."
+      },
+      "warn": {
+        "zh": "别指望它像一般运动线那样保护周全。有人说一离地就是很吃力的几步，第一颗挂片又高，扣上第二颗之前掉下来也可能落地。各段加起来约 101 米，标的总长约 98 米。",
+        "en": "Do not expect a safely bolted sport route. One climber found committing moves off the ground and a high first bolt, and thought you could still hit the ground before the second. Pitches total about 101 m (330 ft) versus 98 m (320 ft) listed."
+      },
+      "descent": {
+        "zh": "沿那道黑色水痕，用一条 60 米绳降 4 次。第 1 段标约 55 米，60 米绳对折只有 30 米，一次降不完，中间那个降站千万别漏掉。每次绳尾都打结。",
+        "en": "Make four rappels down the dark water streak on one 60 m rope. Pitch 1 is listed at 55 m (180 ft) and a doubled 60 m covers only 30 m, so do not miss the station partway down it. Knot the ends every time."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "直上翻过鼓包，稍微偏左一点，再往右上爬，最后折回左边到挂片站。一共 14 颗挂片。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿石板直上，过 7 颗挂片，到一个斜平台。"
+          }
+        },
+        {
+          "t": {
+            "zh": "继续直上，过 4 颗挂片到顶。"
+          }
+        }
+      ]
+    },
+    "125511294": {
+      "sum": {
+        "zh": "线从大拱的右边往上绕。第 1 段要跨过一道裂口，第 2 段一直往左横，再翻过一道屋檐，最后沿棱爬到顶。"
+      },
+      "loc": {
+        "zh": "从大拱往右走约 9–12 米，找一组裂缝，抬头能看到上面高处有两颗挂片。"
+      },
+      "gear": {
+        "zh": "常规一套，一定要有 0.1–0.3 号的微型机械塞。第 1 站用中号机械塞搭，第 2 站也要自己搭。"
+      },
+      "warn": {
+        "zh": "第 1 段有一截碎岩，关键的几个保护只能用 0.1–0.3 号的微型机械塞，放仔细了再往上爬。",
+        "en": "Pitch 1 crosses loose rock where the key placements only take tiny cams (#0.1–0.3). Set them with care."
+      },
+      "descent": {
+        "zh": "先转到 Huevos Rancheros 的顶上，怎么走过去没有写明。再沿黑色水痕用一条 60 米绳降 4 次。它的第 1 段很长，中间的降站别漏掉，绳尾打结。",
+        "en": "Get across to the top of Huevos Rancheros, though nobody says how. Then make four rappels down the black streak on one 60 m rope. Its first pitch is long, so do not miss the station partway down it, and knot the ends."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿裂缝直上，过一小截宽缝，也可以爬它左边的大把手点。扣上一颗挂片后往左斜，进一段碎岩，直上时用微型机械塞保护好。再往左跨，扣第 2 颗挂片，跨过裂口，到一个有些碎的小平台。",
+            "en": "Climb the slot or jugs left, pass a bolt and angle left. Protect the brittle section with tiny cams, then step left past a second bolt and across the gap to a small, loose ledge."
+          }
+        },
+        {
+          "t": {
+            "zh": "往左上爬，接着一直往左横，从 The Nasty Gash 的挂片站上方擦过。翻过屋檐后再往左挪一点，直上到左手边有一面朝东岩壁的地方设站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "往左跨到那面朝东的岩壁上，爬过一道短横缝，再沿棱和好爬的岩面到顶。"
+          }
+        }
+      ]
+    },
+    "105732725": {
+      "sum": {
+        "zh": "8 段里最显眼的，是沿大屋檐底下往右横切的那一长段。真正难的是翻过屋檐后的几步小点，还有第 7 段的水磨槽。下面那道宽烟囱也很费体力。"
+      },
+      "loc": {
+        "zh": "上到 Football Field 平台后，继续往上坡走到南壁脚下。墙上有两道很显眼的裂缝，从左边那道起步，它在一个内角里。"
+      },
+      "warn": {
+        "zh": "第 2 段的烟囱里堆着松动的石块，别处偶尔也有碎石。第 7 段的保护隔得远。有人说，平时领爬 5.7 的人来爬会有些吃不消。土路从哪里拐进去说法不一，地图上的停车点也没核实过。各段加起来约 235 米，比标的 244 米略短。",
+        "en": "Loose blocks fill the pitch 2 chimney, with a little loose rock elsewhere. Gear on pitch 7 is spaced. One climber thinks most 5.7 leaders will find it a bit much. Directions for the dirt road differ, and the parking pin is unverified. Pitches total about 235 m (770 ft), slightly short of the listed 244 m (800 ft)."
+      },
+      "gear": {
+        "zh": "常规一套，机械塞带到 3 号。第 2 段有宽缝，没把握就多带一个 4 号，再大的用不上。没人提到有挂片站，按自己搭站准备。",
+        "en": "Standard rack through #3. One #4 helps on the wide part of pitch 2, and nothing bigger is needed. Nobody mentions bolted belays, so plan to build your own."
+      },
+      "descent": {
+        "zh": "走路下来，不用绳降。\n① 从峰顶沿山脊往西走，跟着石堆下到一条往南的沟里。\n② 顺沟往下走一段，留意左边的一个小鞍部。\n③ 从那里横切出去，沿一层层岩台下到墙脚，就回到起点了。\n沟里可能要钻一截灌木。",
+        "en": "Walk off, no rappels. From the summit head west along the ridge and follow cairns into a gully that runs south. Partway down, look for a small saddle on the left. Cut across to it and follow ledges back to the base. Expect some brush in the gully."
+      },
+      "time": {
+        "zh": "走进来很累，有人说要一个多小时，按 90–120 分钟算更稳妥。爬完和走下来各要多久，没有写明。",
+        "en": "The approach is strenuous. One account says an hour or more, but allow 90–120 minutes. No times are given for the climb or the walk down."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿内角里的裂缝往上爬，翻过一个小屋檐，到长着灌木的平台设站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "顺着同一道裂缝继续往上，难度一直不松，然后进一道宽烟囱。里面堆着松动的石块，爬到石块上面再设站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "从烟囱往右爬出来，进大屋檐下面那道朝右的内角。沿裂缝往上，在离屋檐不远的小平台设站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "爬到大屋檐底下，再往右横切。屋檐右端下方有一道小的朝左内角，顶上压着个三角形小檐，就在那里设站。虽然得悬着，不太舒服，但能少很多绳阻。"
+          }
+        },
+        {
+          "t": {
+            "zh": "翻过站上方的小檐往右移，在一道小内角里过一步小点。之后坡度变缓，往右走进沟里，在灌木旁设站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿沟继续往上，爬过一道烟囱，到灌木处往右移，上到被水磨圆的槽里。走槽的左边也行。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿水磨槽往上爬，保护还可以，但隔得远。到能往左出去的地方上平台，再沿大内角爬到更高的一个平台。不想走槽，可以从站往左上爬深色岩面绕过去。",
+            "en": "Follow the groove, where gear is decent but spaced, to a ledge on the left. Climb the big corner to another ledge. The black face up left from the belay bypasses the groove."
+          }
+        },
+        {
+          "t": {
+            "zh": "先过一步五级的动作，后面就是四级斜板，一直爬到 Windy Peak 峰顶。"
+          }
+        }
+      ]
+    }
+  }
+}

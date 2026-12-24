@@ -1,0 +1,428 @@
+[
+  {
+    "key": "altitude-stasis",
+    "mp": "122035224",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Altitude Stasis",
+    "group": "Altitude Stasis"
+  },
+  {
+    "key": "backhoe",
+    "mp": "112499379",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Backhoe",
+    "group": "Backhoe"
+  },
+  {
+    "key": "beach-meatbag",
+    "mp": "116385604",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Beach/Meatbag",
+    "group": "Beach/Meatbag"
+  },
+  {
+    "key": "big-boy-area",
+    "mp": "112524619",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Big Boy Area",
+    "group": "Big Boy Area"
+  },
+  {
+    "key": "blueballs",
+    "mp": "122032276",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Blueballs",
+    "group": "Blueballs"
+  },
+  {
+    "key": "device-ignitor-boulder",
+    "mp": "106676113",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Device Ignitor Boulder",
+    "group": "Device Ignitor Boulder"
+  },
+  {
+    "key": "force-of-nature",
+    "mp": "120173596",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Force of Nature",
+    "group": "Force of Nature"
+  },
+  {
+    "key": "lich",
+    "mp": "121771414",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Lich",
+    "group": "Force of Nature"
+  },
+  {
+    "key": "the-nasty-boulder-aka-nut-house",
+    "mp": "120172651",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "The Nasty Boulder (AKA Nut House)",
+    "group": "Force of Nature"
+  },
+  {
+    "key": "jabberwock-boulder",
+    "mp": "112354384",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Jabberwock Boulder",
+    "group": "Jabberwock Boulder"
+  },
+  {
+    "key": "chai-kingdom",
+    "mp": "121983753",
+    "zone": "zen",
+    "kind": "boulder",
+    "zh": "Chai Kingdom",
+    "group": "Mario Land",
+    "offOk": true
+  },
+  {
+    "key": "habitat-for-humanity",
+    "mp": "112517676",
+    "zone": "zen",
+    "kind": "boulder",
+    "zh": "Habitat for Humanity",
+    "group": "Mario Land",
+    "famous": true,
+    "offOk": true
+  },
+  {
+    "key": "hot-dog-boulder",
+    "mp": "120322452",
+    "zone": "zen",
+    "kind": "boulder",
+    "zh": "Hot Dog Boulder",
+    "group": "Mario Land",
+    "offOk": true
+  },
+  {
+    "key": "lemonberry",
+    "mp": "118007088",
+    "zone": "zen",
+    "kind": "boulder",
+    "zh": "Lemonberry",
+    "group": "Mario Land",
+    "offOk": true
+  },
+  {
+    "key": "plantain-paradise",
+    "mp": "124905669",
+    "zone": "zen",
+    "kind": "boulder",
+    "zh": "Plantain Paradise",
+    "group": "Mario Land",
+    "offOk": true
+  },
+  {
+    "key": "power-up-boulder",
+    "mp": "112849668",
+    "zone": "zen",
+    "kind": "boulder",
+    "zh": "Power Up Boulder",
+    "group": "Mario Land",
+    "offOk": true
+  },
+  {
+    "key": "record-deal-boulder",
+    "mp": "123603817",
+    "zone": "zen",
+    "kind": "boulder",
+    "zh": "Record Deal Boulder",
+    "group": "Mario Land",
+    "offOk": true
+  },
+  {
+    "key": "saucerful-of-secrets",
+    "mp": "112524358",
+    "zone": "zen",
+    "kind": "boulder",
+    "zh": "Saucerful of Secrets",
+    "group": "Mario Land",
+    "offOk": true
+  },
+  {
+    "key": "shell-rock",
+    "mp": "113677346",
+    "zone": "zen",
+    "kind": "boulder",
+    "zh": "Shell Rock",
+    "group": "Mario Land"
+  },
+  {
+    "key": "skinny-love",
+    "mp": "116524447",
+    "zone": "zen",
+    "kind": "boulder",
+    "zh": "Skinny Love",
+    "group": "Mario Land",
+    "offOk": true
+  },
+  {
+    "key": "toadstool",
+    "mp": "112517473",
+    "zone": "zen",
+    "kind": "boulder",
+    "zh": "Toadstool",
+    "group": "Mario Land",
+    "famous": true,
+    "offOk": true
+  },
+  {
+    "key": "turtle-boulder",
+    "mp": "112517407",
+    "zone": "zen",
+    "kind": "boulder",
+    "zh": "Turtle Boulder",
+    "group": "Mario Land",
+    "offOk": true
+  },
+  {
+    "key": "wave-boulder",
+    "mp": "125368372",
+    "zone": "zen",
+    "kind": "boulder",
+    "zh": "Wave Boulder",
+    "group": "Mario Land",
+    "offOk": true
+  },
+  {
+    "key": "monkey-boy-area",
+    "mp": "107884300",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Monkey Boy Area",
+    "group": "Monkey Boy Area",
+    "famous": true
+  },
+  {
+    "key": "the-padded-room-area",
+    "mp": "108718459",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "The Padded Room Area",
+    "group": "The Padded Room Area"
+  },
+  {
+    "key": "paradise-lost-area",
+    "mp": "116835651",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Paradise Lost Area",
+    "group": "Paradise Lost Area"
+  },
+  {
+    "key": "seagull",
+    "mp": "120772340",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Seagull",
+    "group": "Seagull"
+  },
+  {
+    "key": "anvil",
+    "mp": "118268452",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Anvil",
+    "group": "Sentinel Area"
+  },
+  {
+    "key": "the-beast",
+    "mp": "112450844",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "The Beast",
+    "group": "Sentinel Area"
+  },
+  {
+    "key": "black-slab",
+    "mp": "121780301",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Black Slab",
+    "group": "Sentinel Area"
+  },
+  {
+    "key": "double-dab-boulder",
+    "mp": "120121843",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Double Dab Boulder",
+    "group": "Sentinel Area"
+  },
+  {
+    "key": "duality",
+    "mp": "106806917",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Duality",
+    "group": "Sentinel Area"
+  },
+  {
+    "key": "the-fang-boulder",
+    "mp": "112200820",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "The Fang Boulder",
+    "group": "Sentinel Area"
+  },
+  {
+    "key": "fools-gold",
+    "mp": "118284909",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Fool's Gold",
+    "group": "Sentinel Area"
+  },
+  {
+    "key": "guns-and-peanut-butter-boulder",
+    "mp": "118607346",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Guns and Peanut Butter Boulder",
+    "group": "Sentinel Area"
+  },
+  {
+    "key": "pack-rat-boulder",
+    "mp": "110504314",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Pack Rat Boulder",
+    "group": "Sentinel Area"
+  },
+  {
+    "key": "sandstone-boulder",
+    "mp": "123770941",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Sandstone Boulder",
+    "group": "Sentinel Area"
+  },
+  {
+    "key": "sentinel-boulder",
+    "mp": "106325153",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Sentinel Boulder",
+    "group": "Sentinel Area",
+    "famous": true
+  },
+  {
+    "key": "shot-hole-boulder",
+    "mp": "107017517",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Shot Hole Boulder",
+    "group": "Sentinel Area"
+  },
+  {
+    "key": "the-tic-tac",
+    "mp": "112200878",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "The Tic Tac",
+    "group": "Sentinel Area"
+  },
+  {
+    "key": "waipio-boulder",
+    "mp": "123770928",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Waipio Boulder",
+    "group": "Sentinel Area"
+  },
+  {
+    "key": "south-end",
+    "mp": "106705976",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "South End",
+    "group": "South End"
+  },
+  {
+    "key": "south-west-end-pink-lady-area",
+    "mp": "108139520",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "South-West End/Pink Lady Area",
+    "group": "South-West End/Pink Lady Area",
+    "famous": true
+  },
+  {
+    "key": "stone-loner",
+    "mp": "122032315",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Stone Loner",
+    "group": "Stone Loner"
+  },
+  {
+    "key": "ripple",
+    "mp": "107900290",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Ripple",
+    "group": "Tee Pee Area"
+  },
+  {
+    "key": "tee-pee-boulder",
+    "mp": "106322240",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Tee Pee Boulder",
+    "group": "Tee Pee Area"
+  },
+  {
+    "key": "the-crackity-project",
+    "mp": "118590546",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "The Crackity Project",
+    "group": "Upper Jones Valley"
+  },
+  {
+    "key": "loose-boulders",
+    "mp": "118590717",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Loose Boulders",
+    "group": "Upper Jones Valley"
+  },
+  {
+    "key": "metallic-medusa",
+    "mp": "118590509",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Metallic Medusa",
+    "group": "Upper Jones Valley",
+    "offOk": true
+  },
+  {
+    "key": "the-overlooker",
+    "mp": "118590425",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "The Overlooker",
+    "group": "Upper Jones Valley"
+  },
+  {
+    "key": "fire-pit-cave",
+    "mp": "120685082",
+    "zone": "south",
+    "kind": "boulder",
+    "zh": "Fire Pit Cave",
+    "group": "Valley Entrance"
+  }
+]

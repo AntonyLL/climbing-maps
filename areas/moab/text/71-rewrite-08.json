@@ -1,0 +1,1350 @@
+{
+  "crags": {
+    "the-rectory": {
+      "warn": {
+        "zh": "地图上最后那截直线只指个大方向，不是真的路，别照着走。",
+        "en": "The last straight line on the map only shows the direction. It is not a trail, so do not follow it."
+      }
+    },
+    "the-priest": {
+      "warn": {
+        "zh": "地图上最后那截直线只指个大方向，不是真的路，别照着走。",
+        "en": "The last straight line on the map only shows the direction. It is not a trail, so do not follow it."
+      }
+    },
+    "the-nuns": {
+      "warn": {
+        "zh": "地图上最后那截直线只指个大方向，不是真的路，别照着走。",
+        "en": "The last straight line on the map only shows the direction. It is not a trail, so do not follow it."
+      }
+    }
+  },
+  "routes": {
+    "105717817": {
+      "sum": {
+        "zh": "第 1 段和 Kor-Ingalls 共用，之后在它左边另走一串宽缝，一共四段。最难的是第 3 段，要侧身挤一道往外张开的烟囱，再从卡石背后钻出去。",
+        "en": "Shares pitch 1 with Kor-Ingalls, then takes a line of wide cracks to its left, four pitches in all. The crux is pitch 3, a flaring chimney you squeeze up sideways before tunneling behind a chockstone."
+      },
+      "loc": {
+        "zh": "和 Kor-Ingalls 同一个起步。爬过它的大平台再往上，裂缝分成两道，走左边那道直上的宽缝，Kor-Ingalls 走右边。",
+        "en": "Same start as Kor-Ingalls. Above its big ledge the crack splits. Take the wide crack straight up on the left; Kor-Ingalls goes right."
+      },
+      "gear": {
+        "zh": "小号岩塞一套，小号机械塞两个，Friend 1 到 4 号各两个，旧款 BD 4、4.5、5 号各一个。第 3 段那道张开的缝全靠旧 4.5 号，在下面别用掉，能带两个更好。5 号和 3 号 Big Bro 可带可不带。",
+        "en": "Small nuts, two small cams, double Friends #1–4, and singles in old BD #4, #4.5 and #5. The flare on pitch 3 depends on the #4.5, so do not use it lower down, and a second one helps. The #5 and a #3 Big Bro are optional."
+      },
+      "descent": {
+        "zh": "从塔顶走北壁绳降，步骤看 North Face：一条 70 米绳分四次降到平台，再倒攀约 6 米到地面。从这条线上怎么退下来，没人说过。",
+        "en": "From the summit rappel the north face. See North Face for the steps: four rappels with one 70 m rope to a platform, then a 6 m (20 ft) downclimb. Nobody says how to retreat down this line itself."
+      },
+      "warn": {
+        "zh": "第 2、4 段标 5.8，有人觉得够 5.9。第 3 段的烟囱最后约 3 米变宽，旧 4.5 号太小，不带 5 号可能放不了保护，好在那里容易些。顶上的洞很窄，有人先把器材卸下来递过去才钻。",
+        "en": "Pitches 2 and 4 are rated 5.8, but one climber calls them 5.9. The last 3 m (10 ft) of the pitch 3 flare are too wide for the #4.5. Without a #5 you may get nothing there, though it is easier. The tunnel is tight: one climber took off the rack and passed it through first."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿 Kor-Ingalls 往上，过一个大绳降站，再手脚并用爬 6 到 9 米容易的地形，到裂缝分岔的地方。",
+            "en": "Follow Kor-Ingalls past a big rappel station, then scramble 6–9 m (20–30 ft) to where the crack splits."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿宽缝往上，旁边岩面上有些点能借力，大小塞子都放得下。爬到裂缝左边的平台搭站，从下面就能看到。",
+            "en": "Climb the wide crack with help from face holds. It takes all sizes of gear. Build a belay on the ledge left of the crack, visible from below."
+          }
+        },
+        {
+          "t": {
+            "zh": "离站约 6 米有一小截难的，很费大号塞子，有人觉得这里才最难。过一段手缝，到约 9 米往外张开的烟囱：左半身朝里挤着上，旧 4.5 号边爬边往上挪。最后从卡石背后钻出去，站上平台。",
+            "en": "A hard section about 6 m (20 ft) up eats big gear, and one climber found it the real crux. Hand jams lead to a flaring chimney 9 m (30 ft) long: go in left side first and walk the old #4.5 up with you. Tunnel behind the chockstone to a good ledge."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿拳缝爬约 5 米，从几块大石头中间挤过去，到一个能站稳的地方，可以在这里加一站。再往上，要么沿宽缝直上，要么往右横切，接 Kor-Ingalls 的岩面到顶。",
+            "en": "Jam fists for 5 m (15 ft) and squirm between some blocks to a stance, an optional belay. Then stay in the wide crack or traverse right to the Kor-Ingalls face finish."
+          }
+        }
+      ]
+    },
+    "105717289": {
+      "sum": {
+        "zh": "南壁上的四段线，宽缝和烟囱多。第 2 段两道裂缝并排，一路都费劲。第 3 段最难，要贴着磨滑的方解石爬宽缝。5.9 要爬得稳，头一次先锋 5.9 的人别选它。",
+        "en": "Four pitches of wide cracks and chimneys on the south face. Pitch 2 is a pair of parallel cracks that never lets up. The crux is the offwidth on pitch 3, beside polished calcite. Be solid at 5.9 and do not make this your first 5.9 lead."
+      },
+      "loc": {
+        "zh": "快到塔脚有一道短岩坎，从左边（北侧）绕过去，手脚并用爬一小段，脚下很空。上去后往左走，找南壁上那道又宽又大的内角。"
+      },
+      "gear": {
+        "zh": "机械塞从小号到 BD 4 号各一个，第 2 段最好有两个 4 号，轮流往上挪。再带中号和大号岩塞，留几个给第 2 段末尾，还有快挂和长扁带。第 3 段有三枚挂片，小号机械塞能放在烟囱深处和卡石背后。第 1 站自己搭，其余是挂片站，每站都该加备份。"
+      },
+      "descent": {
+        "zh": "从北壁绳降，别沿原路下。有人说原路用一条 70 米绳也降得了，但很容易卡绳，还会挡住下面爬上来的人。\n先在塔顶朝 The Rectory 的方向往高处走，到北边缘较高的那一侧。两块大石头中间有一组长链条，挂着约 10 厘米的大环，就是第一个绳降站。下面的左右都按面朝岩壁算。\n用一条 70 米绳，分四次降：\n① 往左斜得很厉害，降约 12 米，顺着 Sacred Ground 最后一段的挂片走，到链条站。可能要在岩台上往左走几步，或者把自己拽过去，才够得到链条。别直着往下：直降到大平台约 38 米，70 米绳对折只有 35 米。\n② 略往右降约 27 米，到一个大平台。下降用的环在左边，右边有块大石头。\n③ 降约 27 米，到下一个平台。绳降站设在平台的右端。\n④ 降约 34 米，到 North Face 起步的平台。70 米绳对折只多出约 1 米，盯住绳尾。再从平台右侧的烟囱倒攀约 6 米，就到地面。\n用一条 80 米绳可以分三次：第一降直着往下约 40 米到大平台，绳子正好用完，一点余量都没有。后面照上面第 3、第 4 步走。\n用两条 70 米绳可以直着降两次：先约 38 米到大平台，再约 69 米到地面，绳子也只多出约 1 米。\n有人说两条 60 米绳也能两次降完，可第二降光到起步平台就有约 61 米，比绳子还长。别照这个跳站，在上面第 3 步那个平台停一下，分三次降。",
+        "en": "Rappel the north face, not the route. Some say one 70 m rope also gets you down the route, but ropes stick there and you block parties below.\nOn top, walk uphill toward The Rectory to the higher side of the north rim. Between two boulders is a station of long chains with 10 cm (4 in) rings. Left and right below are as you face the rock.\nWith one 70 m rope, make four rappels:\n① Angle hard left 12 m (40 ft) along the last bolts of Sacred Ground to a chain station. You may have to walk or haul yourself along the ledge to reach it. Do not go straight down: the big ledge is 38 m (125 ft) below and half of a 70 m rope is only 35 m.\n② Go slightly right 27 m (90 ft) to a big ledge, with rings on the left and a boulder on the right.\n③ Drop 27 m (90 ft) to the next ledge. The station is at its right end.\n④ Drop 34 m (110 ft) to the platform where North Face starts. Half of a 70 m rope leaves only about 1 m (3 ft), so watch the ends. Then downclimb the chimney on the right side 6 m (20 ft) to the ground.\nWith one 80 m rope, make three: the first goes straight down 40 m (130 ft) to the big ledge and uses up the rope with nothing to spare. Then follow steps 3 and 4 above.\nWith two 70 m ropes, make two straight rappels: 38 m (125 ft) to the big ledge, then 69 m (225 ft) to the ground, again with only about 1 m (3 ft) to spare.\nSome say two 60 m ropes also do it in two, but the second drop is 61 m (200 ft) just to the start platform, longer than the rope. Do not skip a station: stop at the ledge in step 3 above and make it three."
+      },
+      "warn": {
+        "zh": "第 2 段最后约 8 米有几块大石头是松的，会晃，走旁边岩面绕开，千万别拉。春秋常排队。下午过半就转阴，一起风会突然很冷。带绳有两种说法：有说要两条，也有说一条 70 米绳分四次降就能从北壁下来。",
+        "en": "Big blocks in the last 8 m (25 ft) of pitch 2 shift. Climb around them on the face and never pull on them. Expect queues in spring and fall. Shade comes by mid to late afternoon, and wind can turn it cold fast. Accounts differ on ropes: one says bring two, others get down the north face in four rappels with one 70 m."
+      },
+      "time": {
+        "zh": "走进来约 60 分钟。爬完和下来各要多久，还没核实。",
+        "en": "About 60 min to walk in. How long the climb and descent take has not been checked."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿宽缝往上约 6 米，到第一个大平台。过一个鼓包，偏左挤上一道宽内角，又是一个大平台，右边有两枚挂片的绳降站。别在这里停，再爬一小段烟囱，到下一个大平台自己搭站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "两道裂缝并排，约 6 米后走右边那道，左边有挂片的通往 Black Sun。两个 4 号可以轮流往上挪。最后约 8 米从旁边岩面绕开松动的大石头，到挂片站。有人觉得这段比第 3 段还难。",
+            "en": "Take the right crack after 6 m (20 ft); the bolt on the left leads to Black Sun. Leapfrog two #4s. In the last 8 m (25 ft) pass the loose blocks on the face to a bolted stance. Some find this harder than pitch 3."
+          }
+        },
+        {
+          "t": {
+            "zh": "大多是宽缝，难点在第三枚挂片附近。过了难点，个子小的能挤进烟囱，踏实得多；不然就走外面磨滑的岩面。爬到有三枚挂片的站。",
+            "en": "Mostly wide, with the crux near bolt three. After it, small climbers can squeeze into the chimney and feel safer; others stay outside on polished holds. Belay at three bolts."
+          }
+        },
+        {
+          "t": {
+            "zh": "有两种走法：走左边的烟囱，或者往右横切走岩面，约 5.7。保护站在塔顶下面不远，有两枚挂片。从那里到塔顶还有一小段，别急着解绳。",
+            "en": "Take the left chimney, or traverse right on the face at about 5.7, to two bolts just below the rim. Stay on belay to the summit."
+          }
+        }
+      ]
+    },
+    "106403367": {
+      "sum": {
+        "zh": "Black Sun 的另一种起步，两段，爬完接回 Black Sun。第 1 段是陡墙上的大把手和横缝，第 2 段绕过屋檐，沿脚下很空的外角往上，挂片隔得远。",
+        "en": "A two-pitch alternative start that rejoins Black Sun. Pitch 1 is steep jugs and horizontal cracks. Pitch 2 traverses above a roof and climbs an exposed arête with widely spaced bolts."
+      },
+      "loc": {
+        "zh": "Kor-Ingalls 起步那道内角的右边，紧挨着的那面直墙。"
+      },
+      "gear": {
+        "zh": "机械塞从最小号到 BD 3 号。0.75、1、2 号留给第 2 段屋檐上方的横缝，大号留着搭站。每段两枚挂片，两个保护站都要自己搭。"
+      },
+      "descent": {
+        "zh": "到大平台以后，去 Kor-Ingalls 第 1 段的绳降站。有人说，只有从这个站下，一条 70 米绳才回得到放包的地方。两段标长合计约 34 米，70 米绳对折只多出约 1 米，未必够，盯住绳尾。",
+        "en": "From the big ledge go to the Kor-Ingalls pitch 1 rappel station. One climber says it is the only one from which a 70 m rope gets you back to the packs. The two pitches add up to 34 m (110 ft), so half of a 70 m rope leaves only about 1 m (3 ft) and may not reach. Watch the ends."
+      },
+      "warn": {
+        "zh": "标的是 R。第 2 段到第一枚挂片之前、过了最后一枚挂片之后，都有一长段没有保护，掉下来会飞很远。最后一枚挂片往上什么塞子都放不了，抓的点又小。",
+        "en": "Rated R. On pitch 2 there is a long unprotected stretch before the first bolt and another above the last one, so falls can be long. Above the last bolt there is no gear at all and the holds are small."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "先抓陡墙上的大把手，过两枚挨得很近的挂片，再往上靠横缝放塞子，胳膊会很胀。到大屋檐底下搭站。",
+            "en": "Steep jugs past two close bolts, then tiring climbing with cams in horizontals to a belay under a big roof."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿旁边的烟囱往上约 6 米，过了屋檐就顺着一道横缝横切，缝里能放塞子。在棱上站稳后，沿棱过两枚挂片爬到大平台。右边那道很开的内角看着诱人，其实更难。站搭在 Kor-Ingalls 右边，能躲开落石。",
+            "en": "Climb the chimney 6 m (20 ft) past the roof, then traverse a horizontal crack that takes cams. From a stance on the edge, follow the arête past two bolts to the big ledge. The open corner on the right looks inviting but is harder. Belay right of Kor-Ingalls, out of the rockfall."
+          }
+        }
+      ]
+    },
+    "105718309": {
+      "sum": {
+        "zh": "两段。第 2 段最难，先过一道往外张开的仰角缝，再爬仰角手缝，最后挤一截约 3 米的烟囱。有人觉得标低了。",
+        "en": "Two pitches. The hard one is pitch 2: an overhanging flare, steep hand jams and a 3 m (10 ft) squeeze. One party thought the grade was too low."
+      },
+      "loc": {
+        "zh": "Burning Inside 右边一点的内角裂缝，头顶约 6 米处有一道屋檐。"
+      },
+      "gear": {
+        "zh": "岩塞一套，Friend 0 到 1.5 号各一个，2 和 2.5 号各两个，3 和 3.5 号各三个，4 号一两个，另带一个 BD 4 号。3 到 3.5 号最费，别少带。",
+        "en": "Nuts, single Friends 0–1.5, doubles 2–2.5, triples 3–3.5, one or two #4 Friends and a BD #4. The 3–3.5 sizes go fastest, so do not skimp on them."
+      },
+      "descent": {
+        "zh": "爬完第 2 段可以从这里绳降：\n① 从顶站降约 30 米，到第 1 段顶上的平台。按标的长度算，60 米绳对折不够，绳子要更长，先核实。\n② 换到 Kor-Ingalls 的绳降站，再降约 15 米到起步的平台。\n顶站很旧，只有一枚约 0.6 厘米粗的细挂片、一枚钻孔打进去的岩钉和旧扁带，用之前仔细检查。\n也可以接 Stardust Cowboy 上塔顶：一长串同样细的旧挂片，挂耳是自制的，要带细一点的锁扣，最后接上 North Chimney 的末段。有人说挂片到头的地方没有固定站，要自己搭，再往左绕过去的石头很松。",
+        "en": "You can rappel after pitch 2:\n① Rap 30 m (100 ft) from the top anchor to the ledge above pitch 1. On paper half of a 60 m rope is slightly too short, so bring a longer one and check first.\n② Move to the Kor-Ingalls station and rap another 15 m (50 ft) to the start ledge.\nThe top anchor is old: one thin 0.6 cm (1/4 in) bolt, a drilled pin and worn slings. Inspect it before you trust it.\nYou can also go on to the summit by Stardust Cowboy: a long ladder of equally thin old bolts with homemade hangers (carry slim carabiners) that joins the end of North Chimney. One climber found no fixed anchor where the bolts end, and loose rock on the way around to the left."
+      },
+      "warn": {
+        "zh": "第 2 段的难点可以从左边岩片绕，稍容易但很危险：那里堆着松石，正对着下面的保护员，千万别碰。烟囱要老老实实挤过去，在外面反拉的话算 R，掉下来会撞到斜板上。",
+        "en": "On pitch 2 the flake left of the crux is a bit easier but dangerous: stacked loose rock sits right above the belayer, so do not touch it. Squeeze inside the chimney. Laybacking the outside is R, and a fall would hit the slab."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "前面容易，从右边绕过屋檐。再往上约 6 米，换到左边的手缝，接约 3 米的宽缝，到 Kor-Ingalls 第 1 段顶上的平台。保护站设在右边的凹处。",
+            "en": "Easy climbing goes around the right side of the roof. After 6 m (20 ft) take the hand crack on the left, then 3 m (10 ft) of offwidth to the ledges above Kor-Ingalls pitch 1. Belay in the alcove on the right."
+          }
+        },
+        {
+          "t": {
+            "zh": "先爬约 5 米碎石头，再进一道往外张开的仰角缝，这里最难，好在保护和石头都好。到平台后往左上接仰角手缝，再挤约 3 米烟囱。4 号放在烟囱最里面，比那枚旧岩钉可靠，出来以后把绳子从它上面摘掉，不然绳阻很大。最后约 5 米手缝到站。",
+            "en": "After 5 m (15 ft) of broken rock comes the overhanging flare, the crux, with good rock and gear. From a ledge go up left to steep hands and a 3 m (10 ft) squeeze. A #4 deep inside is better than the old pin. Unclip it once you are out or rope drag gets terrible. Another 5 m (15 ft) of hands reaches the anchor."
+          }
+        }
+      ]
+    },
+    "105718357": {
+      "sum": {
+        "zh": "离地不远就是难点，几步动作很讲技术。过后一路是费力的指缝，到第二个大屋檐底下往左绕出去，人悬着换进一道手缝。"
+      },
+      "loc": {
+        "zh": "在 Stardust Cowboy 和 Little White Lieback 之间，从离地约 6 米的小屋檐底下起步。屋檐上面是一道长内角，再往上还有个大得多的屋檐。",
+        "en": "Between Stardust Cowboy and Little White Lieback. Start below a small roof 6 m (20 ft) up, with a long corner and a much bigger roof above it."
+      },
+      "gear": {
+        "zh": "岩塞一套，最小的 00 号机械塞用在离地的难点。指缝大小的各带两三个，手缝大小的各两个，Friend 3 和 3.5 号各一个，另带几把快挂和 2 到 4 条长扁带。",
+        "en": "00 microcam for the low crux, nuts, doubles to triples in finger sizes, doubles in hand sizes with single #3 and #3.5 Friends, a few draws and 2–4 long slings."
+      },
+      "descent": {
+        "zh": "从 Stardust Cowboy 的绳降站下。一条 70 米绳不够：标的约 43 米，对折只有 35 米。80 米绳对折 40 米，也短一点。从那个站到地面到底多少米没有写明，按两条绳准备，先核实。也可以接着往上爬 Stardust Cowboy。",
+        "en": "Rappel from a station on Stardust Cowboy. One 70 m rope is not enough: the pitch is listed at 43 m (140 ft) and half the rope is 35 m. Half of an 80 m rope is 40 m, also short. The exact drop from that station is not given, so plan on two ropes and check first. You can also carry on up Stardust Cowboy."
+      },
+      "warn": {
+        "zh": "爬的人不多，有些松碎的石头还没清干净。",
+        "en": "It sees few climbers, so some loose rock has not cleaned up yet."
+      }
+    },
+    "113802134": {
+      "sum": {
+        "zh": "四段，大多沿着脚下很空的外角往上。第 2 段最难，低处和高处各有一处难点。有些地方非得真爬到 5.12 才过得去。"
+      },
+      "loc": {
+        "zh": "North Chimney 往左约 12 米，从一道碎裂的内角起步。"
+      },
+      "gear": {
+        "zh": "BD 0.3 到 3 号各一个，第 1 段容易的那截可以多带一个 5 号。快挂 16 把。第 1 站是挂片站，后面几站什么样没有写明。",
+        "en": "Single BD #0.3–3, an optional #5 for easy ground on pitch 1, and 16 draws. The first belay is bolted. Nobody says what the later belays are like."
+      },
+      "descent": {
+        "zh": "第 4 段爬到的是 Arrow 的顶上，从南面绳降下来。分几次降、要多长的绳子都没有写明，先核实。",
+        "en": "Pitch 4 ends on top of the Arrow. Rappel the south side. The number of rappels and the rope length are not given, so check first."
+      },
+      "warn": {
+        "zh": "第 2 段晒得到太阳，保护它的站却在阴里，又迎着风，保护的人要带厚衣服。挑风小的日子来，要么趁早，要么等它转阴再爬，秋天大约下午过半就转阴。",
+        "en": "Pitch 2 gets sun, but its belay sits in shade and wind, so the belayer needs warm clothes. Pick a calm day. Go early, or wait for shade, which in fall arrives mid-afternoon."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "先爬一道容易的碎内角，接着在内角里反拉，约 6c，自己放塞子。然后顺着明显的走法往右横切到棱上，沿棱过几枚挂片，动作很刁，到挂片站。头一次来不好爬，岩面上没有粉印时更难。",
+            "en": "An easy broken corner leads to a 6c layback on gear. Take the obvious traverse right to the arête and climb it on tricky moves past a few bolts to a bolted belay. Hard to onsight, more so without chalk marks."
+          }
+        },
+        {
+          "t": {
+            "zh": "一直沿棱往上，脚下非常空。低处有一处难点，高处还有一处。",
+            "en": "A very exposed arête with one crux low and another high."
+          }
+        },
+        {
+          "t": {
+            "zh": "一离站就是几步抱石式的难动作，过后沿一道斜着的裂缝往上，在一个舒服的平台上设站。",
+            "en": "Bouldery moves lead to a leaning splitter and a comfortable ledge."
+          }
+        },
+        {
+          "t": {
+            "zh": "两小截抱石式的难动作，爬到 Arrow 的顶上。"
+          }
+        }
+      ]
+    },
+    "105717307": {
+      "sum": {
+        "zh": "四段，大多是手缝和两脚撑开的动作。最考验先锋的有两处：第 1 段快到头的鼓包，还有第 2 段那截短宽缝。",
+        "en": "Four pitches of hand jams and stemming. The two tests for the leader are the bulge near the top of pitch 1 and a short offwidth low on pitch 2."
+      },
+      "loc": {
+        "zh": "沿塔脚绕到北端，顺着一道岩台横着走到北壁左角的烟囱。内角里有两道并排的手缝，从这里起步。"
+      },
+      "gear": {
+        "zh": "机械塞到 BD 3 号带三套，岩塞一套，再带一个 5 号，专门保护第 2 段的宽缝。给第 2 站留几个手缝号。第 3 段撑开跨过去以后，膝盖高的地方能放一个 0.1 号。有人觉得带一套，再加几个手缝号就行，还猜 4 号能代替 5 号，但没试过。5 号还是要带。",
+        "en": "Triples through BD #3, a set of nuts, and one #5 for the pitch 2 offwidth. Save hand sizes for the second belay. A #0.1 fits at knee height after the stem on pitch 3. One climber suggests a single set plus a few extra hand sizes, and guesses that a #4 could replace the #5 but had not tried it. Bring the #5."
+      },
+      "descent": {
+        "zh": "从北壁绳降。\n先在塔顶朝 The Rectory 的方向往高处走，到北边缘较高的那一侧。两块大石头中间有一组长链条，挂着约 10 厘米的大环，就是第一个绳降站。下面的左右都按面朝岩壁算。\n用一条 70 米绳，分四次降：\n① 往左斜得很厉害，降约 12 米，顺着 Sacred Ground 最后一段的挂片走，到链条站。可能要在岩台上往左走几步，或者把自己拽过去，才够得到链条。别直着往下：直降到大平台约 38 米，70 米绳对折只有 35 米。\n② 略往右降约 27 米，到一个大平台。下降用的环在左边，右边有块大石头。\n③ 降约 27 米，到下一个平台。绳降站设在平台的右端。\n④ 降约 34 米，到 North Face 起步的平台。70 米绳对折只多出约 1 米，盯住绳尾。再从平台右侧的烟囱倒攀约 6 米，就到地面。\n用一条 80 米绳可以分三次：第一降直着往下约 40 米到大平台，绳子正好用完，一点余量都没有。后面照上面第 3、第 4 步走。\n用两条 70 米绳可以直着降两次：先约 38 米到大平台，再约 69 米到地面，绳子也只多出约 1 米。\n有人说两条 60 米绳也能两次降完，可第二降光到起步平台就有约 61 米，比绳子还长。别照这个跳站，在上面第 3 步那个平台停一下，分三次降。",
+        "en": "Rappel the north face.\nOn top, walk uphill toward The Rectory to the higher side of the north rim. Between two boulders is a station of long chains with 10 cm (4 in) rings. Left and right below are as you face the rock.\nWith one 70 m rope, make four rappels:\n① Angle hard left 12 m (40 ft) along the last bolts of Sacred Ground to a chain station. You may have to walk or haul yourself along the ledge to reach it. Do not go straight down: the big ledge is 38 m (125 ft) below and half of a 70 m rope is only 35 m.\n② Go slightly right 27 m (90 ft) to a big ledge, with rings on the left and a boulder on the right.\n③ Drop 27 m (90 ft) to the next ledge. The station is at its right end.\n④ Drop 34 m (110 ft) to the platform where North Face starts. Half of a 70 m rope leaves only about 1 m (3 ft), so watch the ends. Then downclimb the chimney on the right side 6 m (20 ft) to the ground.\nWith one 80 m rope, make three: the first goes straight down 40 m (130 ft) to the big ledge and uses up the rope with nothing to spare. Then follow steps 3 and 4 above.\nWith two 70 m ropes, make two straight rappels: 38 m (125 ft) to the big ledge, then 69 m (225 ft) to the ground, again with only about 1 m (3 ft) to spare.\nSome say two 60 m ropes also do it in two, but the second drop is 61 m (200 ft) just to the start platform, longer than the rope. Do not skip a station: stop at the ledge in step 3 above and make it three."
+      },
+      "warn": {
+        "zh": "第 2 段宽缝旁有一枚旧挂片，别指望它，要放大号塞子。在这里掉下来可能撞上岩台，还会砸到保护员。第 3 段到处是松石，绳子一拖就掉，线上人又多，戴好头盔。按 5.9 准备，早年标的是 5.8。",
+        "en": "Do not trust the old bolt at the pitch 2 offwidth. Place a big cam instead. A fall there could hit the ledge and your belayer. Pitch 3 is covered in loose rock that a dragging rope knocks off, and the route is busy, so wear a helmet. Expect 5.9 even though it was first rated 5.8."
+      },
+      "time": {
+        "zh": "走进来约 60 分钟。爬完和下来各要多久，还没核实。",
+        "en": "About 60 min to walk in. How long the climb and descent take has not been checked."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿内角里两道并排的手缝往上，看着吓人，其实能歇的地方很多。最难的在快到头的地方，翻过一个小鼓包，再往上到站，平台很窄。",
+            "en": "Twin hand cracks in the corner look scary but offer plenty of rests. The crux is a short bulge near the top, just below a small belay ledge."
+          }
+        },
+        {
+          "t": {
+            "zh": "先过一截宽缝，很短但难缠，放大号塞子。接着进烟囱，翻过几块卡石，上面的裂缝有宽有窄，爬到一个小平台，用手缝大小的塞子搭站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿手缝爬到烟囱顶，两脚撑开跨上平台，有人说要从那块大卡石的右边（面朝岩壁算）出去。再往上都容易，不过约 6 米以后保护就稀了，一直爬到和 Kor-Ingalls 会合的平台。",
+            "en": "Follow the hand crack, then stem out at the top of the chimney onto a ledge. One climber exits right of the huge chockstone as you face the rock. Above is easy, but gear thins after about 6 m (20 ft). Go to the ledge where Kor-Ingalls joins."
+          }
+        },
+        {
+          "t": {
+            "zh": "这段就是 Kor-Ingalls 的第 4 段。走左边的烟囱，或者往右横切走岩面，到塔顶下面的双挂片站。从那里到塔顶还有一小段，别急着解绳。",
+            "en": "This is pitch 4 of Kor-Ingalls. Take the left chimney or traverse right on the face to the two-bolt anchor below the rim. Stay roped up to the summit."
+          }
+        }
+      ]
+    },
+    "113750720": {
+      "sum": {
+        "zh": "一道裂缝，从很紧的手缝一路变宽，到最后是大拳缝。",
+        "en": "Tight hands widen to big fists."
+      },
+      "loc": {
+        "zh": "北壁下面大家歇脚、理器材的那块大石头，往下绕到它的背面。",
+        "en": "Beneath the north face. Walk down around to the back of the boulder where people sort gear."
+      },
+      "warn": {
+        "zh": "落地的地方是陡坡，摔下来会顺坡滚出很远。"
+      }
+    },
+    "105717319": {
+      "sum": {
+        "zh": "三段，从指缝一直爬到宽缝。第 1 段又长又累人，先是宽手缝，上半截裂缝变细，要在很滑的白色方解石上反拉。",
+        "en": "Three pitches from fingers to offwidth. Long, sustained wide hands lead to a slick calcite layback high on pitch 1."
+      },
+      "loc": {
+        "zh": "从塔脚往左横着走到北壁正下方，找一道朝右的内角。它从一个离地约 6 米的平台左端起步，平台右侧有烟囱能上下。",
+        "en": "Go left around the base until you are under the north face and look for a right-facing corner. It begins at the left end of a platform 6 m (20 ft) up, with a chimney on the platform’s right side."
+      },
+      "gear": {
+        "zh": "机械塞两套，BD 3 号多带几个：有人带了三个，说多数人在第 1 段还想要更多。岩塞一套，约 60 厘米的扁带多带几条。第 3 段的宽缝想带大号塞子就带 5 号，旧款 4.5 号正好小一点。"
+      },
+      "descent": {
+        "zh": "从北壁绳降。\n先在塔顶朝 The Rectory 的方向往高处走，到北边缘较高的那一侧。两块大石头中间有一组长链条，挂着约 10 厘米的大环，就是第一个绳降站。下面的左右都按面朝岩壁算。\n用一条 70 米绳，分四次降：\n① 往左斜得很厉害，降约 12 米，顺着 Sacred Ground 最后一段的挂片走，到链条站。可能要在岩台上往左走几步，或者把自己拽过去，才够得到链条。别直着往下：直降到大平台约 38 米，70 米绳对折只有 35 米。\n② 略往右降约 27 米，到一个大平台。下降用的环在左边，右边有块大石头。\n③ 降约 27 米，到下一个平台。绳降站设在平台的右端。\n④ 降约 34 米，到 North Face 起步的平台。70 米绳对折只多出约 1 米，盯住绳尾。再从平台右侧的烟囱倒攀约 6 米，就到地面。\n用一条 80 米绳可以分三次：第一降直着往下约 40 米到大平台，绳子正好用完，一点余量都没有。后面照上面第 3、第 4 步走。\n用两条 70 米绳可以直着降两次：先约 38 米到大平台，再约 69 米到地面，绳子也只多出约 1 米。\n有人说两条 60 米绳也能两次降完，可第二降光到起步平台就有约 61 米，比绳子还长。别照这个跳站，在上面第 3 步那个平台停一下，分三次降。",
+        "en": "Rappel the north face.\nOn top, walk uphill toward The Rectory to the higher side of the north rim. Between two boulders is a station of long chains with 10 cm (4 in) rings. Left and right below are as you face the rock.\nWith one 70 m rope, make four rappels:\n① Angle hard left 12 m (40 ft) along the last bolts of Sacred Ground to a chain station. You may have to walk or haul yourself along the ledge to reach it. Do not go straight down: the big ledge is 38 m (125 ft) below and half of a 70 m rope is only 35 m.\n② Go slightly right 27 m (90 ft) to a big ledge, with rings on the left and a boulder on the right.\n③ Drop 27 m (90 ft) to the next ledge. The station is at its right end.\n④ Drop 34 m (110 ft) to the platform where North Face starts. Half of a 70 m rope leaves only about 1 m (3 ft), so watch the ends. Then downclimb the chimney on the right side 6 m (20 ft) to the ground.\nWith one 80 m rope, make three: the first goes straight down 40 m (130 ft) to the big ledge and uses up the rope with nothing to spare. Then follow steps 3 and 4 above.\nWith two 70 m ropes, make two straight rappels: 38 m (125 ft) to the big ledge, then 69 m (225 ft) to the ground, again with only about 1 m (3 ft) to spare.\nSome say two 60 m ropes also do it in two, but the second drop is 61 m (200 ft) just to the start platform, longer than the rope. Do not skip a station: stop at the ledge in step 3 above and make it three."
+      },
+      "warn": {
+        "zh": "第 3 段宽缝里保护稀疏，快到塔顶时，宽缝里面另有一道细缝能放岩塞。北壁整天晒不到，春秋来要穿得很厚。",
+        "en": "Gear is spaced in the wide crack on pitch 3, but near the top a thin crack inside it takes nuts. The face stays in shade all day, so dress very warmly in spring and fall."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿内角里的宽手缝往上，后来裂缝变细，在白色方解石上反拉。难的过完，再爬几级岩台到站。",
+            "en": "Wide hands in the corner give way to a thin layback on white calcite. Climb ledges to the belay."
+          }
+        },
+        {
+          "t": {
+            "zh": "一道手缝，中间有一小截变宽，爬到一个舒服的平台，上面有保护站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "沿更宽一些的裂缝爬到塔顶。这一段多难没有写明。",
+            "en": "Follow wider cracks to the rim. No grade is given for this pitch."
+          }
+        }
+      ]
+    },
+    "105717517": {
+      "sum": {
+        "zh": "四段。第 1 段先是指缝，再换到岩面上爬，5.11 的动作一个接一个。第 4 段最难，全是挂片，抓着方解石上的侧拉点和捏点过两处难点。",
+        "en": "Four pitches. Pitch 1 goes from a finger crack to face climbing, one 5.11 move after another. Pitch 4 is the hardest: all bolts, with two cruxes on calcite sidepulls and pinches."
+      },
+      "loc": {
+        "zh": "North Face 往右约 6 米。"
+      },
+      "gear": {
+        "zh": "紫色 TCU 到 BD 2 号各两三个，3 号一个，再带几个岩塞、快挂和扁带。保护站都有挂片。第 4 段不用塞子，有人说带五把快挂就行。",
+        "en": "Two or three each from purple TCU to BD #2, one #3, a few nuts, draws and slings. Bolted stances. Pitch 4 takes no gear; one climber used five draws."
+      },
+      "descent": {
+        "zh": "从塔顶走北壁绳降，步骤看 North Face：一条 70 米绳分四次降到平台，再倒攀约 6 米到地面。第一降就是沿这条线第 4 段的挂片斜着下。",
+        "en": "From the summit rappel the north face. See North Face for the steps: four rappels with one 70 m rope to a platform, then a 6 m (20 ft) downclimb. The first one follows the bolts of this route’s pitch 4."
+      },
+      "warn": {
+        "zh": "第 1 段快到站时要穿过一片松碎的石头，当心碰下去砸到人。",
+        "en": "Near the end of pitch 1 you pass loose, broken rock just below the belay. Take care not to knock any onto people below."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿指缝往上，脚下的岩面很有变化。裂缝断了就往右，走一截考技术的岩面，再进另一道裂缝，那里最难。往后是缓坡和松碎的石头，到一个窄平台，挂片站和 North Face 共用。",
+            "en": "Climb the finger crack. Where it ends, move right over technical face climbing into a second crack, the crux. A slabby ramp and loose rock lead to a narrow ledge. North Face uses the same bolted belay."
+          }
+        },
+        {
+          "t": {
+            "zh": "和 North Face 共用。沿裂缝爬过一片方解石岩面，难点在屋檐，顺着一道往左斜的裂缝翻出去，再往左上到平台上的挂片站。",
+            "en": "Shared with North Face. Follow the crack to a roof, the crux, and turn it on a left-leaning crack. Go up left to a bolted ledge."
+          }
+        },
+        {
+          "t": {
+            "zh": "先往右上到挂片，再往左走几步刁钻的岩面，进一道朝右的内角，沿它到挂片站。和第 2 段连着爬，60 米绳要用到头，容易的地方还得少放保护，也有人用 70 米绳连。",
+            "en": "Go up right to a bolt, then climb tricky face back left into a corner that faces right and follow it to a bolted stance. Linking this with pitch 2 takes a full 60 m rope and long gaps between gear on easy ground. One climber says a 70 m links them."
+          }
+        },
+        {
+          "t": {
+            "zh": "往右上过一个小鼓包，接一段很考技术的方解石，到横缝好好歇一下。第二处难点还是侧拉和捏点，过后又有一道横缝。在屋檐底下往右横切，再往上、往左回到站。",
+            "en": "Go up right over a small bulge to technical calcite and a good rest at a horizontal. The second crux is more sidepulls and pinches to another horizontal. Under the roof traverse right, then climb back left to the anchor."
+          }
+        }
+      ]
+    },
+    "105718360": {
+      "sum": {
+        "zh": "北壁有三种起步，这是最右边那条。先爬约 18 米又陡又有趣的手缝和反拉，中间能歇。难点在一道短内角的顶上，反拉着翻上一块斜板。",
+        "en": "The rightmost of three north-face starts. About 18 m (60 ft) of steep hands and laybacks with rests leads to the crux, a technical layback out of a short corner onto a slab."
+      },
+      "loc": {
+        "zh": "北壁几道起步里最靠右的那道陡手缝。"
+      },
+      "gear": {
+        "zh": "岩塞一套，TCU 两套，机械塞到 BD 2 号（约 5 厘米）各三个，再带几条长扁带。"
+      },
+      "descent": {
+        "zh": "先往左横切到共用的保护站，从那里绳降。有人说一条 70 米绳勉强能到地，但标的约 40 米，对折只有 35 米，按这个算不够，先核实。还有人第一降就发现绳子短，要往下探身才扣得到站。绳尾一定打结。",
+        "en": "Traverse left to the shared anchor and rappel from there. One account says a single 70 m rope just makes the ground, but the pitch is listed at 40 m (130 ft) and half the rope is only 35 m, so check first. Another party came up short on their first rappel and had to lean down to reach the station. Knot the ends."
+      },
+      "warn": {
+        "zh": "斜板顶上的内角里有一枚挂片。挂上它以后，先有一步看着过不去的动作才进得了内角，再往上容易但站不稳，滑下来会摔到斜板上。有人说要先离开平台站上去才够得着那枚挂片，个子很高的除外。",
+        "en": "A bolt sits in the corner above the slab. After clipping it, one unlikely-looking move gets you into the corner. The climbing above is easy but insecure, and a slip lands you on the slab. One climber says you must leave the ledge before that bolt is in reach, unless you are very tall."
+      }
+    },
+    "105717826": {
+      "sum": {
+        "zh": "四段几乎全是宽缝，想躲太阳、躲人可以来这里。第 3 段最难：先挤一截烟囱，翻出屋檐，后面还有一道约 13 厘米宽的缝。",
+        "en": "Four mostly wide pitches, a good escape from heat and crowds. Pitch 3 is the hardest: a squeeze chimney and a roof, then a 13 cm (5 in) crack."
+      },
+      "loc": {
+        "zh": "先到 North Face 起步的平台，再沿平台往右走约 15 米。"
+      },
+      "gear": {
+        "zh": "有人建议这样带：岩塞一套，机械塞到 BD 0.4 号各一个，0.5 到 1 号各两个，2 到 3 号各三个，Friend 4 号两个，BD 4、5、6 号各一个。也有人用旧款 4.5 号保护第 3 段那道宽缝，还嫌 3 号上下带少了。第 4 段横切那里 Tricam 好用。",
+        "en": "One climber suggests nuts, singles to BD #0.4, doubles #0.5–1, triples #2–3, two #4 Friends and single BD #4–6. Another used an old #4.5 for the wide crack on pitch 3 and wanted more around #3. Tricams help on the pitch 4 traverse."
+      },
+      "descent": {
+        "zh": "从塔顶走北壁绳降，步骤看 North Face：一条 70 米绳分四次降到平台，再倒攀约 6 米到地面。从这条线上怎么退下来，没人说过。",
+        "en": "From the summit rappel the north face. See North Face for the steps: four rappels with one 70 m rope to a platform, then a 6 m (20 ft) downclimb. Nobody says how to retreat down this line itself."
+      },
+      "warn": {
+        "zh": "第 1、3 段都有松动的大石头。第 1 段保护员要躲在有遮挡的地方。第 3 段的平台上搁着一块面包箱大小的松石头，放保护时想好绳子怎么走，别让绳子把它撬下来。",
+        "en": "There are big loose blocks on pitches 1 and 3. On pitch 1 the belayer needs shelter. On pitch 3 a loose block the size of a breadbox sits on a ledge. Plan your gear so the rope cannot pry it off."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿裂缝往上，多数地方比手掌宽，有时要两脚撑开。有一处仰角夹着几块松石头，小心绕过去，再到一个舒服的站位。这段很费塞子，标 5.9+ 也偏紧。",
+            "en": "Cups and some stemming up the crack. Edge past loose blocks in an overhang to a good stance. It eats gear and is stout for 5.9+."
+          }
+        },
+        {
+          "t": {
+            "zh": "接着沿裂缝往上，到一个挂片较新的保护站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "先挤一截 5.9 的烟囱，卡着手缝翻出屋檐。容易一小段后就是那道约 13 厘米宽的缝，放旧 4.5 号，头一步最难，过后用力反拉上去。再往右横切，过一小截很空的手缝上平台，那块松石头就在这里。然后往左爬一段 5.9 手缝，最后又往右，在朝左的内角里设站。",
+            "en": "Squeeze up a 5.9 chimney and jam out through a roof. Easier ground leads to the 13 cm (5 in) crack, protected by an old #4.5. The first move is the hardest, then layback hard. Traverse right past exposed hands to the ledge with the loose block, go back left on 5.9 hands, then right again on easy ground and belay in a left-facing corner."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿宽缝往上，能借旁边岩面上的点，有两三步要硬挤。然后往左横切过一片发酥的岩面，再撑上塔顶。也有人不往左，直接翻上面的仰角到顶，约 5.10。",
+            "en": "Follow the wide crack, using holds on the face, with two or three offwidth moves. Traverse left on friable rock and pull onto the summit. A direct finish up the overhang instead is about 5.10."
+          }
+        }
+      ]
+    },
+    "105717859": {
+      "sum": {
+        "zh": "横着绕塔一圈，九段，其中四段借用旧线，五段是新开的。有器械横移，有倒攀，还要从高处放人下去再荡过去。"
+      },
+      "loc": {
+        "zh": "从 Kor-Ingalls 第 1 段起步。",
+        "en": "Start on pitch 1 of Kor-Ingalls."
+      },
+      "gear": {
+        "zh": "机械塞从 Metolius 00 号到 Friend 4 号带两套，再带一些岩塞。第 3 段要爬很长一串挂片，锁扣多带。",
+        "en": "Two full sets of cams, 00 Metolius up to #4 Friend, plus some nuts. Carry plenty of carabiners for the long bolt ladder on pitch 3."
+      },
+      "descent": {
+        "zh": "第 9 段沿一道横缝横移，再从那里放人下到 Kor-Ingalls，一圈就结束了。往后从哪个站下、分几次降、绳子要多长都没有写明，先核实。有人说沿 Kor-Ingalls 用一条 70 米绳也降得了，但很容易卡绳，还会挡住下面爬上来的人。",
+        "en": "Pitch 9 follows a horizontal crack, then lowers you into Kor-Ingalls, closing the loop. Which stations to use from there, how many rappels and what rope length are not given, so check first. Some say one 70 m rope gets you down Kor-Ingalls, but ropes stick there and you block parties below."
+      },
+      "warn": {
+        "zh": "第 5 段有些螺栓缺挂片、螺母和垫片，要自己带齐，再带一把 13 毫米的扳手，或者改用钢丝岩塞。第 4 段要倒攀约 6 米，第 5 段要倒攀约 4 米。第 4、6、9 段都要把人放下去，第 6 段约 15 米。",
+        "en": "Some bolts on pitch 5 lack hangers, nuts and washers. Bring spares and a 13 mm (1/2 in) wrench, or use wired nuts. Expect to downclimb 6 m (20 ft) on pitch 4 and 4 m (12 ft) on pitch 5. You are lowered on pitches 4, 6 and 9, about 15 m (50 ft) on pitch 6."
+      },
+      "time": {
+        "zh": "按一整天准备，有一队只用了约五小时。",
+        "en": "Plan on a full day, though one party took about five hours."
+      },
+      "pitches": [
+        {
+          "g": "5.6",
+          "ft": 140,
+          "t": {
+            "zh": "就是 Kor-Ingalls 的第 1 段。",
+            "en": "Pitch 1 of Kor-Ingalls."
+          }
+        },
+        {
+          "g": "5.10",
+          "ft": 100,
+          "t": {
+            "zh": "把站往右挪，接 Arrowhead Left 的第 2 段，爬到 Arrowhead 顶上，和 Stardust Cowboy 在那里会合。",
+            "en": "Move the belay right and climb pitch 2 of Arrowhead Left to the top of the Arrowhead, where Stardust Cowboy joins."
+          }
+        },
+        {
+          "ft": 110,
+          "t": {
+            "zh": "沿 Stardust Cowboy 那一长串挂片往上，再往右上，在能俯看 North Chimney 的地方设站。",
+            "en": "Follow the long bolt ladder of Stardust Cowboy, then go up right to a belay looking down on North Chimney."
+          }
+        },
+        {
+          "ft": 110,
+          "t": {
+            "zh": "先倒攀约 6 米，翻过 North Chimney 第 2 段顶附近那块巨大的卡石，再往右横切一块斜板，到尽头的挂片。从这枚挂片把人放下去，往右荡到平台上。保护站就是 North Face 第 2 段顶的站，有三枚挂片。",
+            "en": "Downclimb 6 m (20 ft), cross the huge chockstone near the top of North Chimney pitch 2 and traverse a slab right to a bolt at its far end. Lower from that bolt and swing right to ledges and the three-bolt belay above North Face pitch 2."
+          }
+        },
+        {
+          "g": "5.9+ C1",
+          "ft": 110,
+          "t": {
+            "zh": "沿平台往右上，再倒攀约 4 米，踩着一道又窄又空的斜板横切，越过 Sun, Moon, and Stars，到能俯看 West Face 的站。缺挂片的就是这一段。有人说保护都装好的话，应该能全程自由爬。",
+            "en": "Go up ledges to the right, downclimb 4 m (12 ft) and traverse a narrow, exposed slab past Sun, Moon, and Stars to an anchor looking down on West Face. This is the pitch with missing hangers. With everything in place it may go free."
+          }
+        },
+        {
+          "ft": 50,
+          "t": {
+            "zh": "把人放下去约 15 米，到 West Face 上的一个站。",
+            "en": "Lower 15 m (50 ft) to a station on West Face."
+          }
+        },
+        {
+          "g": "5.3 C1",
+          "t": {
+            "zh": "沿一道细缝往右上，绕过转角到站。",
+            "en": "Thin crack going up right, then around the corner to the belay."
+          }
+        },
+        {
+          "g": "5.9 C1",
+          "ft": 80,
+          "t": {
+            "zh": "沿一道又长又空的裂缝横穿西壁，到能俯看 Kor-Ingalls 的站。",
+            "en": "Cross the west face on a long, very exposed crack to a belay looking down on Kor-Ingalls."
+          }
+        },
+        {
+          "g": "C1",
+          "ft": 170,
+          "t": {
+            "zh": "从站的右上方放下去一点，到一道横缝，沿它横移，最后把人放下去，进 Kor-Ingalls。",
+            "en": "From just above and right of the belay lower a short way to a horizontal crack. Follow it, then lower into Kor-Ingalls."
+          }
+        }
+      ]
+    },
+    "106616784": {
+      "sum": {
+        "zh": "前两段在内角里爬，岩面裹着厚厚一层方解石，很滑，烟囱和裂缝换着来。第 3 段转到北面，沿松碎的砂岩爬到顶。",
+        "en": "Two pitches in corners coated with slick calcite, switching between chimney and crack, then rotten sandstone on the north side to the top."
+      },
+      "loc": {
+        "zh": "西壁最左端，The Rectory 和 The Nuns 交界处那道朝右的内角。左边紧挨着的是 Where have the Wild Things Gone。",
+        "en": "Far left end of the west face, in the right-facing corner where The Rectory meets The Nuns. Where have the Wild Things Gone is the next route to its left."
+      },
+      "gear": {
+        "zh": "机械塞到 BD 3 号带两套，岩塞一套。"
+      },
+      "descent": {
+        "zh": "有人说顶上有挂片站，但从那里往哪边降、绳子要多长都没有写明，上去之前先核实。同样爬到 The Rectory 顶上的线，有的走到南端从 Fine Jade 绳降（步骤看那条线），两条绳分三次，或一条 70 米绳分四次。北侧也能绳降，有人说两条绳分两次，或一条 80 米绳分三次。",
+        "en": "One climber found bolts on top, but which way they lead and what rope they need is not given, so find out before you go up. Other climbers on top of The Rectory walk to the south end and rappel Fine Jade (see that route), three rappels with two ropes or four with one 70 m. You can also rappel the north side, reportedly two rappels with two ropes or three with one 80 m."
+      },
+      "warn": {
+        "zh": "标的是 R。越往上石头越烂，下面两段也有松石头，碰掉会砸到保护员，戴好头盔。有人说爬到最后一道约 6 米长的方解石裂缝底下就要搭站，再往上一长段既没有固定站，也没有缝能放塞子。",
+        "en": "Rated R. The rock is rotten higher up, and loose blocks on the lower pitches can hit the belayer, so wear a helmet. One climber says to belay at the base of the last 6 m (20 ft) calcite crack: above it there is a long way with no anchor and no crack for gear."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "烟囱、裂缝和内角换着爬，中间有松石头要绕开。",
+            "en": "Switch between chimney, crack and corner, and climb around the loose blocks."
+          }
+        },
+        {
+          "t": {
+            "zh": "接着沿裹着白色方解石的内角往上，到最后那道由手缝收成指缝的裂缝底下搭站。",
+            "en": "Continue up the calcite-coated corner. Belay at the base of the last crack, which narrows from hands to fingers."
+          }
+        },
+        {
+          "t": {
+            "zh": "转到北面，石头又松又碎。有人的走法是：先爬那道裂缝，约 5.10-，再撑上一片松石头，横切到一道松烟囱，最后约 6 米硬挤到顶，顶上有挂片。",
+            "en": "Move to the north side on friable sandstone. One party climbed the crack at 5.10-, mantled onto loose rock and traversed to a loose chimney, with a 6 m (20 ft) squeeze at the end and bolts on top."
+          }
+        }
+      ]
+    },
+    "202171425": {
+      "sum": {
+        "zh": "四段，靠方解石的小边、捏点和砂岩洞往上爬。第 3 段最难，离站就在极锋利的小边上横移。第 4 段石头烂，保护也差，爬过的人说很糟。",
+        "en": "Four pitches on calcite edges, pinches and sandstone pockets. The crux is pitch 3, which starts with a traverse on very sharp edges. Pitch 4 has bad rock and poor gear."
+      },
+      "loc": {
+        "zh": "在 Crack Wars 和 Crack Whores 的左边。"
+      },
+      "gear": {
+        "zh": "机械塞到 BD 4 号各一个，其中 0.4 和 1 号各两个，0.75 号三个，再加三个黑色 Totem、约三个微型机械塞和约十把快挂。4 号只有第 1 段用得上，第 4 段也许也要。0.5 和 1 号留给第 1 站，另一个 1 号和两个 0.75 号留给第 2 段末尾。",
+        "en": "Singles to BD #4 with doubles in #0.4 and #1, triples in #0.75, three black Totems, about three microcams and ten draws. The #4 is only for pitch 1 and maybe pitch 4. Keep a #0.5 and a #1 for the first belay, and the other #1 and two #0.75s for the end of pitch 2."
+      },
+      "descent": {
+        "zh": "从第 3 站可以直接沿线下来，用一条 70 米绳，中间借用 Crack Whores 的站。第 2 段约 40 米，70 米绳对折只有 35 米，别跳过这个站。\n爬到顶再下，有两个方向：\n往南走到 Fine Jade，沿那条线绳降，两条绳分三次，或一条 70 米绳分四次。用一条绳时，第一降不在 Fine Jade 第 5 段底下的站停，直接到再下面的那个站。\n从北侧绳降，两条绳分两次，或一条 80 米绳分三次。用 80 米绳时，第一降要先倒攀一小段，最后一降的站只有两枚岩钉，不太可靠，在一个大平台上，面朝岩壁的右边。",
+        "en": "From the top of pitch 3 you can rappel the line with one 70 m rope by using the Crack Whores anchor. Pitch 2 is 40 m (131 ft) and half of that rope is 35 m, so do not skip it.\nFrom the summit there are two ways:\nSouth: walk to Fine Jade and rappel it, three rappels with two ropes or four with one 70 m. With one rope, the first rappel passes the belay below the final pitch and goes to the next one.\nNorth: two rappels with two ropes, or three with one 80 m. With the 80 m, the first starts with a short downclimb and the final station is just two shaky pins on a big ledge, on the right as you face the rock."
+      },
+      "warn": {
+        "zh": "标的 PG13 说的是第 2 段，中间那截石头要当心。第 3 段横移过后石头也变差，好在有挂片。第 4 段有人给 R：石头好的地方能放塞子，烂的地方什么都放不了。",
+        "en": "The PG13 is for pitch 2, where the rock in the middle needs care. On pitch 3 the rock gets worse after the traverse, but there are bolts. Pitch 4 has been called R: gear goes in where the rock is good, and nothing where it is bad."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿朝右的宽内角爬到平台，自己搭站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "岩面上到处是奇形怪状的方解石点和砂岩洞，挂片和塞子都要用。中间一截石头要当心。到头是两枚挂片的悬空站。",
+            "en": "Weave up odd calcite holds and sandstone pockets on bolts and gear. Take care with the rock in the middle. Hanging belay at two bolts."
+          }
+        },
+        {
+          "t": {
+            "zh": "离站就横移，抓的是极锋利的方解石小边和捏点。接着沿一道细缝往上到一道岩片，再到双挂片站。",
+            "en": "Traverse off the belay on very sharp calcite edges, then follow a seam to a flake and two bolts."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿那道明显的直缝爬到顶。在崖边自己搭站，或者往后走一小段找挂片。"
+          }
+        }
+      ]
+    },
+    "106552165": {
+      "sum": {
+        "zh": "四段，从窄手缝开始，裂缝越往上越宽，宽缝比想的多。最后一段最难，要卡着拳缝翻出屋檐。",
+        "en": "Four pitches. Thin hands keep widening, with more offwidth than you might expect. The last pitch is the hardest: a fist crack through a roof."
+      },
+      "loc": {
+        "zh": "西壁上，从 The Rectory 和 The Nuns 相接的地方往右约 24 米。白色方解石岩面上有一道明显的裂缝，从步道上方约 6 米的岩台上起步。"
+      },
+      "gear": {
+        "zh": "机械塞到 BD 0.4 号各一个，0.5 到 2 号各两个，3 号三个，旧款 3.5 号和 4 号各两个，5 和 6 号各一个，再带岩塞和长快挂。只有第 1 站是全固定的，后面几站要留塞子。"
+      },
+      "descent": {
+        "zh": "走到 The Rectory 南端，从 Fine Jade 绳降，那条线正对 Castleton，常有人在爬。两条绳分三次降，或者一条 70 米绳分四次降。用一条绳时，第一降不在 Fine Jade 第 5 段底下的站停，直接到再下面的那个站。每一降多长、两条绳各要多长都没有写明，先核实。也有人说第 4 段顶上偏左（面朝岩壁）另有保护站，往哪里降没有写明。",
+        "en": "Rappel Fine Jade, at the south end facing Castleton, often with climbers on it. Make three rappels with two ropes, or four with one 70 m. With one rope, the first rappel passes the belay below the final pitch and goes to the next one. Neither the length of each drop nor the length of the two ropes is given, so check first. There are also said to be anchors left of the last pitch as you face the rock, but where they lead is not given."
+      },
+      "warn": {
+        "zh": "翻过屋檐以后，石头又空又松，一直到顶下面那截烟囱，爬着都让人心里没底。第 4 段有没有一道 5.9 的指缝、在哪里，几种说法对不上。",
+        "en": "Above the roof the rock is loose and hollow, and the climbing is unnerving all the way to the chimney below the top. Accounts differ on whether the last pitch has a 5.9 finger crack and where it is."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "先卡窄手缝，慢慢变宽到手缝、拳缝，爬到左边平台上的挂片站。",
+            "en": "Thin hands widen to fists. Bolted belay on a ledge to the left."
+          }
+        },
+        {
+          "t": {
+            "zh": "先是拳缝和宽缝，往左短短横切，过一个小屋檐，再爬约 5 米宽缝，到一个舒服的平台自己搭站。",
+            "en": "Fists and offwidth, a short traverse left past a small roof, then 5 m (15 ft) more of wide crack to a ledge. Build a gear belay."
+          }
+        },
+        {
+          "t": {
+            "zh": "接着沿拳缝和宽缝往大屋檐爬，在屋檐底下设站。那里只有一枚挂片，要再放 3 号或旧 3.5 号的塞子加固。",
+            "en": "More fists and offwidth to the big roof. Belay beneath it on a single bolt backed up with #3 or old #3.5 cams."
+          }
+        },
+        {
+          "t": {
+            "zh": "卡着拳缝翻出屋檐，手小的人、够不到屋檐外右边脚点的人会很吃力。上面石头松，往上直爬，中间往左短短横切进内角，最后挤一截短烟囱到顶。有人说这一截反拉更容易。",
+            "en": "Jam fists out the roof, hard with small hands or if you cannot reach the foothold out right. Climb straight up on loose rock with a short move left into a corner, then a squeeze chimney to the top. Some find the chimney easier to layback."
+          }
+        }
+      ]
+    },
+    "115004650": {
+      "sum": {
+        "zh": "西壁上的四段线。第 2 段的宽缝最难，第 3 段爬到一半，要从烟囱跨到左边墙上的另一道裂缝。"
+      },
+      "loc": {
+        "zh": "走到西壁正中，找一大道白色方解石流痕，旁边那道朝右的内角就是。内角顶上压着一道大屋檐，离崖顶约 15 米。",
+        "en": "Middle of the west wall, beside a big streak of white calcite. Look for the right-facing corner under a large roof, about 15 m (50 ft) below the top."
+      },
+      "gear": {
+        "zh": "BD 0.3 到 4 号带两套，5 和 6 号各一个，3 号可以再多带两个。第 1、2 站是挂片站。第 2 段的宽缝后来被人加了挂片，开线的人希望拆掉。现在还在不在没有写明，大号塞子照带。",
+        "en": "Double BD #0.3–4, single #5 and #6, plus two optional extra #3s. First two belays bolted. Someone later added bolts to the pitch 2 offwidth, and the first ascensionist wants them gone. Do not count on them; bring the big cams."
+      },
+      "descent": {
+        "zh": "这条线怎么下来没人说过，上去之前先核实。同样爬到 The Rectory 顶上的线，有的走到南端从 Fine Jade 绳降（步骤看那条线），两条绳分三次，或一条 70 米绳分四次。北侧也能绳降，有人说两条绳分两次，或一条 80 米绳分三次。",
+        "en": "Nobody says how to descend this route, so find out before you go up. Other climbers on top of The Rectory walk to the south end and rappel Fine Jade (see that route), three rappels with two ropes or four with one 70 m. You can also rappel the north side, reportedly two rappels with two ropes or three with one 80 m."
+      },
+      "warn": {
+        "zh": "标的是 PG13。第 3 段上半截石头软，第 4 段要绕过两块松石头。首攀的人在这条线上被雷劈过。",
+        "en": "Rated PG13. Soft rock on the upper part of pitch 3 and two loose blocks on pitch 4. Lightning struck the first ascent team here."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿手缝和烟囱往上，到左边的双挂片站。"
+          }
+        },
+        {
+          "t": {
+            "zh": "先过最难的宽缝，再接一道宽手缝。保护站在裂缝右边，有挂片。"
+          }
+        },
+        {
+          "t": {
+            "zh": "先爬宽手缝到一个老站，那里只有两枚旧岩钉。再沿烟囱往上，跨到左边墙上的窄手缝，爬过一片软岩面，看到一枚胶栓，就在左边的平台设站。",
+            "en": "Wide hands to an old two-pin anchor, then up the chimney. Step left into a thin hand crack and climb soft face rock to a glue-in bolt. Belay on the ledge to the left."
+          }
+        },
+        {
+          "t": {
+            "zh": "从右边出去，绕过两块松石头，斜着往右上到顶。也可以沿朝左的内角直上，但那里只放得下小塞子，石头又脏又软，估计有 5.11+。",
+            "en": "Go out right past two loose blocks and angle right to the rim. Straight up the left-facing corner is also possible, maybe 5.11+, with small gear and dirty, soft rock."
+          }
+        }
+      ]
+    },
+    "108438166": {
+      "sum": {
+        "zh": "三段。第 2 段很长，沿一道大内角往上，到一块发空的岩片处，内角从朝左变成朝右，难点就是这里的指缝。",
+        "en": "Three pitches. The long second one follows a big corner that flips from left-facing to right-facing at a hollow flake, where the finger locks are the crux."
+      },
+      "loc": {
+        "zh": "西壁正中，一大片干净的白色方解石岩面和它南边的深色岩面相接，接缝处形成的那道内角就是。",
+        "en": "Center of the west wall, in the corner formed where clean white calcite joins the darker rock on its south side."
+      },
+      "gear": {
+        "zh": "机械塞从 00 号到 BD 4 号各一个，0.4 到 1 号可能要各三个。第 1、2 站是固定站。第 2 段约 58 米，60 米绳只多出约 2 米，未必够。",
+        "en": "Singles from 00 micro to BD #4, maybe triples in #0.4–1. First two anchors fixed. Pitch 2 is 58 m (190 ft), so a 60 m rope has only about 2 m (6 ft) to spare and may not reach."
+      },
+      "descent": {
+        "zh": "这条线怎么下来没人说过，上去之前先核实。同样爬到 The Rectory 顶上的线，有的走到南端从 Fine Jade 绳降（步骤看那条线），两条绳分三次，或一条 70 米绳分四次。北侧也能绳降，有人说两条绳分两次，或一条 80 米绳分三次。",
+        "en": "Nobody says how to descend this route, so find out before you go up. Other climbers on top of The Rectory walk to the south end and rappel Fine Jade (see that route), three rappels with two ropes or four with one 70 m. You can also rappel the north side, reportedly two rappels with two ropes or three with one 80 m."
+      },
+      "warn": {
+        "zh": "标的是 PG13。有两小截石头很吓人：第 2 段难点那块发空的岩片，还有第 3 段保护站正上方的松岩片，有人已经清掉了大半。有人觉得整条线更像 5.11a。",
+        "en": "Rated PG13. Two short stretches have scary rock: the hollow flake at the pitch 2 crux and the loose flakes right above the belay on pitch 3, most of which one party knocked off. One climber calls the route 5.11a."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "前面约 30 米和 Off To See The Allah 共用，再沿内角里一道干净的裂缝往上，从比手指略宽收到指缝，到右边的固定站。",
+            "en": "Share the first 30 m (100 ft) with Off to See the Allah, then follow a clean corner from off-fingers to fingers and belay at fixed anchors on the right."
+          }
+        },
+        {
+          "t": {
+            "zh": "先往右横切到一道 4 号大小的宽缝，沿它进一道很深的朝左内角。内角越来越陡，到一块发空的岩片处转成朝右，这里的指缝最难。过后石头又好起来，沿舒服的手缝到固定站。",
+            "en": "Traverse right to a wide crack (#4) and follow it into a deep left-facing corner. It steepens and, at a hollow flake, turns to face right with the crux fingers. Good rock and hand jams lead to a fixed anchor."
+          }
+        },
+        {
+          "t": {
+            "zh": "直着往上翻过屋檐，保护站正上方有松岩片。右边那道内角可能更干净、没那么吓人，但没人说爬过。",
+            "en": "Go straight up over the roof, past loose flakes above the belay. The corner on the right may be cleaner, but nobody reports climbing it."
+          }
+        }
+      ]
+    },
+    "124103539": {
+      "sum": {
+        "zh": "标的是六段，但说得清楚的只有前三段。先在细缝里靠指尖反拉，后面是一道笔直的朝右内角，要翻几个小屋檐。",
+        "en": "Counted as six pitches, but only the first three are known. Tips laybacking comes first, then a straight right-facing corner with small roofs."
+      },
+      "loc": {
+        "zh": "从 Fine Jade 绕到西壁，有根大石柱斜靠在墙上，底下像个洞，从洞里起步。两道内角面对面，走朝右的那道，朝左的是 Ministry。"
+      },
+      "gear": {
+        "zh": "机械塞带两套，指缝到窄手缝大小的多带几个。"
+      },
+      "descent": {
+        "zh": "从第 3 站用一条 70 米绳下来：\n① 朝斜柱顶降，绳子差一点够不到，先停在第 2 站。也可以用扁带把第 3 站接长。\n② 第 2 站的固定点只有一枚挂片，从这里短降一次到斜柱顶。\n③ 从斜柱顶降约 30 米到地面。\n爬到更高处要怎么下来，没人说过。",
+        "en": "From the top of pitch 3 with one 70 m rope:\n① Rap toward the top of the leaning pillar. The rope ends just short of it, so stop at the pitch 2 belay. You can also extend the pitch 3 anchor with slings.\n② The only fixed point at the pitch 2 belay is a single bolt. Make a short rappel from it to the pillar top.\n③ Rap 30 m (98 ft) from the pillar to the ground.\nNobody says how to get down from any higher."
+      },
+      "warn": {
+        "zh": "第 4 到 6 段怎么爬没人说过。指南说再往上石头会变差，有队伍爬到第 3 站就下来了。",
+        "en": "Nobody says what pitches 4–6 are like. The guidebook warns that the rock gets worse, and one party turned around at the pitch 3 anchor."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "朝右的内角里先是只塞得进指尖的细缝，要反拉着爬，慢慢变成好塞的指缝，到一个平台能歇。再沿内角往上，钻出来就是斜柱顶，有两枚挂片。",
+            "en": "Tips locks and laybacks in the right-facing corner ease to good fingers and a ledge rest. Keep going up the corner to two bolts on top of the leaning pillar."
+          }
+        },
+        {
+          "t": {
+            "zh": "从斜柱左边出去，沿一串挂片往上，中间放几个塞子，约 9 米到一个大平台。可以在这里设站，只有一枚挂片，要加塞子，也可以直接连着爬第 3 段。",
+            "en": "Leave the pillar on its left side along a line of bolts with a few cams, 9 m (30 ft) to a large ledge. Belay at one bolt plus gear, or link into pitch 3."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿上面那道笔直的朝右内角往上，翻几个小屋檐，到双挂片站。"
+          }
+        }
+      ]
+    },
+    "105717952": {
+      "sum": {
+        "zh": "五段都陡，整体比 Fine Jade 难，人多半也更少。第 2 段最难，要从一个洞里探身够出来。快到顶时还有一小段难的，要两脚撑着凹槽，再反拉出去。",
+        "en": "Five steep pitches, harder overall than Fine Jade and usually quieter. Pitch 2 is the crux, with a reach out of a hole. A short stemming layback guards the top."
+      },
+      "loc": {
+        "zh": "Fine Jade 往左约 46 米，一根巨大的石柱斜靠在西壁上。柱子底下有两道面对面的内角，隔约 5 米，走右边朝左的那道。",
+        "en": "About 46 m (150 ft) left of Fine Jade, where a huge pillar leans on the west wall. Two corners face each other about 5 m (15 ft) apart beneath it. Start in the right one, which faces left."
+      },
+      "gear": {
+        "zh": "岩塞一套，紫色到黄色的 Alien 各两三个，Friend 1 和 1.5 号各三个，2 号四五个，2.5 到 3.5 号各两个，BD 5 号一个，再带长扁带和快挂。",
+        "en": "Nuts, long slings and draws. Two or three each of purple through yellow Aliens, triple Friends #1 and #1.5, four or five #2s, double #2.5–3.5, and one BD #5."
+      },
+      "descent": {
+        "zh": "走到 The Rectory 南端，从 Fine Jade 绳降，那条线正对 Castleton，常有人在爬。两条绳分三次降，或者一条 70 米绳分四次降。用一条绳时，第一降不在 Fine Jade 第 5 段底下的站停，直接到再下面的那个站。每一降多长、两条绳各要多长都没有写明，先核实。",
+        "en": "Rappel Fine Jade, at the south end facing Castleton, often with climbers on it. Make three rappels with two ropes, or four with one 70 m. With one rope, the first rappel passes the belay below the final pitch and goes to the next one. Neither the length of each drop nor the length of the two ropes is given, so check first."
+      },
+      "warn": {
+        "zh": "第 1 段的内角从头到尾都朝左，也有人写成朝右，别找错。第 2 段难点出来的平台很碎。第 4 段屋檐旁有些大石块，抓之前先试稳不稳。",
+        "en": "The pitch 1 corner faces left all the way, though some accounts say right. The ledge after the pitch 2 crux is loose. Test the blocks beside the pitch 4 roof before you pull on them."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "从右边的内角起步，指缝很细，反拉约 9 米到一个平台。接着沿同一道裂缝往上，大多是窄手缝，到平台上的挂片站。",
+            "en": "Start in the right corner. Layback thin fingers for 9 m (30 ft) to a ledge, then climb thin hands in the same crack to bolts."
+          }
+        },
+        {
+          "t": {
+            "zh": "先爬约 5 米烟囱，没带 5 号会觉得更难。然后一长段陡的手缝和指缝，到一个洞里。难点是从洞里探身出去，够到一个很碎的平台。再爬约 6 米容易的手缝到挂片站。有人觉得不止 5.11a。",
+            "en": "Start with 5 m (15 ft) of chimney, harder without a #5. A long steep stretch of hands and fingers ends in a hole. The crux is the reach out of it to a loose ledge. Another 6 m (20 ft) of easy hands leads to bolts. One climber thinks it is harder than 5.11a."
+          }
+        },
+        {
+          "t": {
+            "zh": "容易的手缝过后，有一下意外地难，才上得了平台。再往上裂缝闭死约 3 米，每一下都要够得很远，靠岩塞保护。后面裂缝又变宽，穿过一道往外张开的槽，在屋檐下约 6 米设站。",
+            "en": "After easy hands comes a surprisingly hard pull onto a ledge. The crack then pinches shut for 3 m (10 ft) of long reaches protected by nuts. It widens again through a flare. Belay about 6 m (20 ft) below the roof."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿裂缝爬到屋檐，抓着屋檐侧面横移过去，再两脚撑着一道箱形凹槽往上，在崖顶下约 6 米找地方设站。想和下一段连着爬，屋檐底下要多用长扁带。",
+            "en": "Go up to the roof and hand traverse along its side, then stem a box-shaped groove to a stance about 6 m (20 ft) below the rim. To link the next pitch, use plenty of long slings under the roof."
+          }
+        },
+        {
+          "t": {
+            "zh": "两脚撑着，从凹槽左边反拉出去，再爬几步容易的手缝就到顶。难的那几步可以放微型机械塞，或者一个 4 号。",
+            "en": "Stem and layback out to the left, then a few easy hand jams to the rim. Microcams or a #4 protect the hard moves."
+          }
+        }
+      ]
+    },
+    "109035181": {
+      "sum": {
+        "zh": "就在 Fine Jade 左边，最后两段和它共用。难度差不多，但难点都短，不像它那样一路都难。第 2 段要两次往右换裂缝。",
+        "en": "Next to Fine Jade on its left, sharing the last two pitches. The grade is similar, but the cruxes are short instead of sustained. Pitch 2 switches cracks to the right twice."
+      },
+      "loc": {
+        "zh": "Fine Jade 往左约 9 米，离地约 6 米有一枚挂片。"
+      },
+      "gear": {
+        "zh": "机械塞从小号到 BD 3 号各两三个，打算把几段连着爬就多带。另带 8 到 10 把快挂。"
+      },
+      "descent": {
+        "zh": "走到 The Rectory 南端，从 Fine Jade 绳降，那条线正对 Castleton，常有人在爬。两条绳分三次降，或者一条 70 米绳分四次降。用一条绳时，第一降不在 Fine Jade 第 5 段底下的站停，直接到再下面的那个站。每一降多长、两条绳各要多长都没有写明，先核实。别顺着 Find Shade 自己往下降。",
+        "en": "Rappel Fine Jade, at the south end facing Castleton, often with climbers on it. Make three rappels with two ropes, or four with one 70 m. With one rope, the first rappel passes the belay below the final pitch and goes to the next one. Neither the length of each drop nor the length of the two ropes is given, so check first. Do not rappel Find Shade itself."
+      },
+      "warn": {
+        "zh": "第 3 段难点短，但中间要是不补塞子，掉下来可能砸到岩台，有人说紫色 Totem 正好放得进。第 2 段容易爬过头，有队伍没及时往右换缝，爬进了一道越来越细的死缝。",
+        "en": "The pitch 3 crux is short, but without gear midway a fall could hit the ledge. One climber says a purple Totem fits perfectly. On pitch 2 it is easy to go too high: one party missed a traverse right and ended up in a seam that dies out."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "离地约 6 米过那枚挂片，难点就在这里。再往上坡度变缓，到两道并排的裂缝底下自己搭站。",
+            "en": "The crux is at the bolt 6 m (20 ft) up. Easier-angled rock leads to a gear stance below twin cracks."
+          }
+        },
+        {
+          "t": {
+            "zh": "两道裂缝并排，主要走右边那道。约 8 米处往右跨约 1.5 米，换进另一道裂缝。一直爬到一个斜平台，裂缝在这里没了，放好塞子，再往右横切岩面 3 到 5 米，接最右边的裂缝，到双挂片站。和第 1 段连着爬有 60 多米，60 米绳不够。",
+            "en": "Twin cracks, mostly the right one. At 8 m (25 ft) step 1.5 m (5 ft) right into the next crack. Where it dies at a sloping ledge, place gear and traverse right 3–5 m (10–15 ft) to the last crack and two bolts. Linked with pitch 1 it is over 60 m (200 ft), too long for a 60 m rope."
+          }
+        },
+        {
+          "t": {
+            "zh": "绕过一个小屋檐，再爬 3 到 5 米要动脑子的 5.10+，就到 Fine Jade 的挂片站。可以在这里停，也可以接着爬 Fine Jade 那段有沙的 5.9 到大平台，绳阻不大。",
+            "en": "Round a small roof and climb 3–5 m (10–15 ft) of thoughtful 5.10+ to a bolted belay on Fine Jade. Stop there, or carry on up its sandy 5.9 pitch to the big ledge without much rope drag."
+          }
+        },
+        {
+          "t": {
+            "zh": "就是 Fine Jade 的最后一段，沿挂片爬方解石岩面到顶。",
+            "en": "Same as the last pitch of Fine Jade: bolted calcite face to the top."
+          }
+        }
+      ]
+    },
+    "105718468": {
+      "sum": {
+        "zh": "Fine Jade 的变线，一共算四段，中间两段离开它自己走，头尾都和它共用。绕过棱以后石头明显变差。",
+        "en": "A variation on Fine Jade, counted as four pitches. The two middle ones are separate and the rest is shared. The rock gets much worse around the edge."
+      },
+      "loc": {
+        "zh": "先爬 Fine Jade 第 1 段，翻过那处仰角难点以后，别去它平常的站，往左跨到一个有挂片的平台。",
+        "en": "Climb Fine Jade pitch 1 over its overhanging crux, then step left to a ledge with bolts instead of going to the usual belay."
+      },
+      "gear": {
+        "zh": "照 Fine Jade 带：机械塞到 BD 3 号两三套，岩塞一套，再加几把快挂。"
+      },
+      "descent": {
+        "zh": "走到 The Rectory 南端，从 Fine Jade 绳降，那条线正对 Castleton，常有人在爬。两条绳分三次降，或者一条 70 米绳分四次降。用一条绳时，第一降不在 Fine Jade 第 5 段底下的站停，直接到再下面的那个站。每一降多长、两条绳各要多长都没有写明，先核实。",
+        "en": "Rappel Fine Jade, at the south end facing Castleton, often with climbers on it. Make three rappels with two ropes, or four with one 70 m. With one rope, the first rappel passes the belay below the final pitch and goes to the next one. Neither the length of each drop nor the length of the two ropes is given, so check first."
+      },
+      "warn": {
+        "zh": "标的是 R。三枚挂片隔得远，好在挂片本身可靠。过了第三枚挂片，石头很差。第 3 段顶上接回 Fine Jade 的哪个站，说法含糊，设站前先看清楚。",
+        "en": "Rated R. The three bolts are good but far apart, and the rock is poor above the third. It is unclear which Fine Jade belay pitch 3 rejoins, so look before you set up."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿 Fine Jade 翻过屋檐，马上往左跨到有挂片的平台。"
+          }
+        },
+        {
+          "t": {
+            "zh": "离站就爬岩面，过第二枚挂片后绕过棱，再到第三枚挂片。往上石头变差，爬到一个明显的平台，头顶是一道朝左的长内角。",
+            "en": "Face climb past two bolts, turn the edge and reach a third. Poor rock then leads to a clear ledge under a long corner that faces left."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿这道和 Find Shade 共用的内角往上，难点靠近顶上。到 Fine Jade 的站以后，照 Fine Jade 爬到顶。",
+            "en": "Climb the corner shared with Find Shade, with the crux high up, to a Fine Jade belay. Finish up Fine Jade."
+          }
+        }
+      ]
+    },
+    "105717322": {
+      "sum": {
+        "zh": "五段，沿 The Rectory 南端的棱往上。第 1 段中途要从拳缝换到窄手缝。第 3 段最难，长长一段指缝，从头到尾都难。"
+      },
+      "loc": {
+        "zh": "从 Castleton 沿窄脊往北走过去，迎面就是 The Rectory 的南端，线是正对着你的那道裂缝。"
+      },
+      "gear": {
+        "zh": "机械塞到 BD 3 号带两三套，岩塞一套。第 5 段走挂片线要带快挂。走老线收尾，有人说带一个 4 号，横切时能照顾跟攀的人。",
+        "en": "Doubles or triples to BD #3, nuts, and draws for the bolted finish. For the original finish one climber adds a #4 to protect the second on the traverse."
+      },
+      "descent": {
+        "zh": "沿线往下绳降。两条绳分三次，或者一条 70 米绳分四次。用一条绳时，第一降不在第 5 段底下的站停，直接到再下面的那个站。每一降多长、两条绳各要多长都没有写明，先核实。\n有人用两条约 61 米的绳子只降两次就到地面，但第一降到难点下面的站，绳子只剩约 1.5 米。换成 60 米绳就几乎没有余量，别照着来。",
+        "en": "Rappel the route: three rappels with two ropes, or four with one 70 m. With one rope, the first rappel passes the belay below the final pitch and goes to the next one. Neither the length of each drop nor the length of the two ropes is given, so check first.\nOne party got down in two with a pair of 61 m (200 ft) ropes, but the first drop, to the belay below the crux, had only 1.5 m (5 ft) to spare. With 60 m ropes there would be almost nothing left, so do not copy it."
+      },
+      "warn": {
+        "zh": "人很多，绳降的和往上爬的走同一条线。第 4 段中间有一小截烂石头。第 5 段走老线，往左横切时全靠手，脚没处踩，下面又很空，也放不了几个保护。",
+        "en": "Busy, and people rappel over those climbing. Pitch 4 has a short rotten section. The original finish on pitch 5 traverses left on your hands with no footholds, big exposure and very little gear."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿拳缝往上，过一个凹槽，再往右换进窄手缝，这一步很难。到有保护站的平台。",
+            "en": "Jam fists past a pod, make a hard switch right to thin hands, and reach a ledge with anchors."
+          }
+        },
+        {
+          "t": {
+            "zh": "裂缝从窄手缝收成指缝，翻过一个鼓包，到平台上的挂片站。可以和第 1 段连着爬。",
+            "en": "Thin hands to fingers over a bulge to bolts. Can be linked with pitch 1."
+          }
+        },
+        {
+          "t": {
+            "zh": "往右跨进细缝，爬到一道横缝。再爬一段持续费力的指缝，到一个凹洞。然后往左上，翻两三个鼓包，到平台上的双挂片站。",
+            "en": "Step right into thin cracks and climb to a horizontal. Sustained finger locks lead to a pod. Jam up left over two or three bulges to two bolts on a ledge."
+          }
+        },
+        {
+          "t": {
+            "zh": "先在内角里反拉几步，过一小截烂石头到屋檐，再沿裂缝往上到大平台。约 5.9，石头有沙。",
+            "en": "Layback a corner, pass a short band of rotten rock to a roof, and follow the crack to a big ledge. About 5.9 and sandy."
+          }
+        },
+        {
+          "t": {
+            "zh": "直上是挂片线，5.11。走老线就从大平台往左横切约 8 到 9 米，再爬内角里那道陡缝到顶。老线标 5.7，但有人说比挂片线刺激得多。",
+            "en": "Bolts go straight up at 5.11. For the original finish traverse left 8–9 m (25–30 ft) from the big ledge, then climb a steep crack in a corner. It is graded 5.7, but one climber calls it far more adventurous than the bolts."
+          }
+        }
+      ]
+    },
+    "105819764": {
+      "sum": {
+        "zh": "四段，指缝、窄手缝和点又薄又小的岩面换着来，每段都不轻松。比 Fine Jade 难一点，下午背阴。",
+        "en": "Four sustained pitches of fingers, thin hands and delicate face moves, a bit harder than Fine Jade. Afternoon shade."
+      },
+      "loc": {
+        "zh": "Fine Jade 往右约 30 米，离地约 9 米有一枚挂片。"
+      },
+      "gear": {
+        "zh": "中小号岩塞六个，再带几条长扁带。小机械塞按缝宽带：约 0.8 厘米的两个，约 1.3 厘米的两三个，约 1.9 厘米的三个。BD 0.5 号三四个，0.75 和 1 号各三个，2 和 3 号各两个。"
+      },
+      "descent": {
+        "zh": "没有人单独说过这条线怎么下。它最后接上 Fine Jade 到顶，所以也从 Fine Jade 绳降，那条线常有人在爬。两条绳分三次降，或者一条 70 米绳分四次降。用一条绳时，第一降不在 Fine Jade 第 5 段底下的站停，直接到再下面的那个站。每一降多长、两条绳各要多长都没有写明，先核实。",
+        "en": "Nobody gives a separate descent, but the route finishes on Fine Jade, so go down the same way. Rappel Fine Jade, at the south end facing Castleton, often with climbers on it. Make three rappels with two ropes, or four with one 70 m. With one rope, the first rappel passes the belay below the final pitch and goes to the next one. Neither the length of each drop nor the length of the two ropes is given, so check first."
+      },
+      "warn": {
+        "zh": "第 1 段难点是快到站的鼓包，比从下面看难得多，有人觉得不止 5.11+，好在两个 0 号 TCU 能保护好。第 1 站是悬空站，挂着很难受。第 2 段靠近起步有几块松石头。",
+        "en": "The pitch 1 crux is a bulge just below the anchor, much harder than it looks, and some think 5.11+ is low. Two #0 TCUs protect it well. The first belay hangs and is uncomfortable. There are a few loose bits near the start of pitch 2."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "从朝左浅内角里的指缝起步，到有挂片的平台往左横切，换进一道朝右的内角。裂缝往上变成一道沟槽，最后翻过鼓包出来，到挂片站。",
+            "en": "Climb fingers in a shallow left-facing corner. At a ledge with a bolt traverse left into a right-facing corner that turns into a groove. Pull out over a tricky bulge to bolts."
+          }
+        },
+        {
+          "t": {
+            "zh": "先往左走约 3 米岩面，接一道由细变宽的裂缝，从指缝爬到手缝。难点是翻过一道往外鼓的沟槽，槽底有手缝。到平台有保护站。",
+            "en": "Make face moves left for 3 m (10 ft) into a crack that widens from fingers to hands. The crux is a bulging groove; jam the crack inside it. Belay at a ledge with anchors."
+          }
+        },
+        {
+          "t": {
+            "zh": "还是指缝和窄手缝，鼓包一个接一个，胳膊会胀，好在有像样的休息点。快到站时最难，要把脚抬得很高，踩在有沙的石头上。",
+            "en": "More fingers and thin hands over pumpy bulges with decent rests. The crux is a high step on sandy rock just before the anchors."
+          }
+        },
+        {
+          "t": {
+            "zh": "往左横切 3 到 5 米，点又薄又小但抓得住，要用中小号岩塞和长扁带保护。接一道细缝，慢慢变宽到指缝、手缝，上到 Fine Jade 的大平台，离顶约 8 米。再过三枚挂片到顶。",
+            "en": "Traverse left 3–5 m (10–15 ft) on thin but positive holds, protected by small to medium nuts and long slings. A seam widens to fingers and hands and reaches the big Fine Jade ledge about 8 m (25 ft) below the top. Finish past three bolts."
+          }
+        }
+      ]
+    },
+    "106616766": {
+      "sum": {
+        "zh": "两段陡指缝，中途要换几次内角，第 2 段又窄又别扭。爬完两段就下，有人说再自己找路上顶也行，但不推荐。",
+        "en": "Two steep pitches of fingers and changing corners with an awkward thin finish. Going on to the summit is possible but not advised."
+      },
+      "loc": {
+        "zh": "在东壁最北头。从 Bad Habit 往左走约 60 米，到 The Rectory 东北角底下，找一道断断续续的陡指缝。",
+        "en": "North end of the east face. Walk about 60 m (200 ft) left of Bad Habit until you are below the northeast corner, then look for a steep, broken line of finger cracks."
+      },
+      "gear": {
+        "zh": "指缝到窄手缝大小的带三套，再往上到 BD 3 号带两套。"
+      },
+      "descent": {
+        "zh": "两个站都能绳降，不过从地面看不到。绳子要多长没有写明。第 1 段约 40 米，70 米绳对折只有 35 米，不够，80 米绳也几乎没有余量。按两条绳准备，先核实。",
+        "en": "Both belays are rappel stations, though you cannot see them from the ground. Rope length is not given. Pitch 1 is 40 m (130 ft): half of a 70 m rope is 35 m, too short, and an 80 m rope leaves almost nothing to spare. Plan on two ropes and check first."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "从陡直的指缝起步，脚有地方踩。换两三次内角到一个凹处，再爬一道陡内角到第 1 站。",
+            "en": "Steep splitter fingers with footholds. Change corners two or three times to reach an alcove, then climb a steep corner to the first anchor."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿又细又别扭的内角往上，到第二个绳降站。"
+          }
+        }
+      ]
+    },
+    "105718708": {
+      "sum": {
+        "zh": "北壁五段，先沿一道总有风的外角往上，再转到正面。第 3 段最难，在第六枚挂片附近，要连着几下动态够点。",
+        "en": "Five north-face pitches, first along a windy edge and then onto the face. The crux is pitch 3, a run of deadpoints near bolt six."
+      },
+      "loc": {
+        "zh": "北壁上那道裹着方解石的外角，沿挂片走。"
+      },
+      "gear": {
+        "zh": "快挂约 12 把，机械塞 BD 0.2、0.5、0.75、1、2 号各一个。"
+      },
+      "descent": {
+        "zh": "从塔顶西北角靠边的保护站，沿这条线绳降。有人说用一条 60 米或 70 米绳都行，分四到五次降到地，一路垂直，不容易卡绳，保护站也好。\n每一降多长没有写明。各段里最长的约 27 米，60 米绳对折 30 米，一站一站降，别跳站。",
+        "en": "Rappel this route from the anchors near the edge at the northwest corner of the summit. It takes four or five rappels with one 60 m rope; a 70 m works too. The line is reported as vertical with good anchors and little to snag on.\nThe length of each drop is not given. The longest pitch is 27 m (90 ft) and half of a 60 m rope is 30 m, so stop at every station."
+      },
+      "warn": {
+        "zh": "第 2 段绳子要跨过一道锋利的方解石棱，有人说这段掉下来最吓人。第 5 段标 R，石头很烂，脚只能蹭着踩。北壁整天背阴又一直有风，热天也冷。难的地方拉快挂也过不去，只能真爬。",
+        "en": "On pitch 2 the rope crosses a sharp calcite edge, which makes falling there scary. Pitch 5 is R, with bad rock and smeared feet. The face is shaded all day and always windy, cold even in warm weather. You cannot pull on draws past the hard moves."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "九枚挂片。开头几步又难又薄，过了横缝会松一些。最难的在高处：棱上全靠平衡，还有一枚挂片很不好挂。",
+            "en": "Nine bolts. It starts with thin, hard moves and eases for a while past a horizontal crack. The hardest part is higher, balancing on the edge to make a tough clip."
+          }
+        },
+        {
+          "t": {
+            "zh": "五六枚挂片，只有第一枚在棱的左边，人却大多在左侧爬，所以绳子会跨过棱。约 12 米处棱上的点没了，要换到右边一道内角裂缝里，这里最难。留一个 0.2 号，没有的话 0.5 号也能凑合。缝里的方解石很扎手，爬完是个大平台。",
+            "en": "Five or six bolts. Only the first is left of the edge, yet you climb mostly on the left, so the rope runs across it. About 12 m (40 ft) up the holds run out and you switch right into a corner crack, the crux. Save a #0.2, or get by with a #0.5. Sharp calcite jams lead to a big ledge."
+          }
+        },
+        {
+          "t": {
+            "zh": "九枚挂片。先沿棱过两枚挂片，再上到正面，越往上越难，到第六枚挂片附近最难。过后有一道横缝能好好歇，上面还有几步很难。",
+            "en": "Nine bolts. Pass two on the edge, then move onto the face. It gets harder up to the crux near bolt six. After a good rest at a horizontal come more hard moves."
+          }
+        },
+        {
+          "t": {
+            "zh": "四枚挂片。抓的点没了以后要爬上一块斜板，这里最难。保护站在塔肩上。",
+            "en": "Four bolts. The holds end below a slab, the crux. Belay on the shoulder of the tower."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿一块斜靠着的大岩片旁的裂缝往上，站到岩片顶上，再两脚撑着爬一道石头很烂的内角，那里有两枚挂片。塞子用 0.75 到 2 号。别和第 4 段连着爬，绳阻会很大。",
+            "en": "Climb the crack beside a huge leaning flake. From its top, stem a rotten corner past two bolts. Gear is #0.75–2. Do not link this with pitch 4, as rope drag could be bad."
+          }
+        }
+      ]
+    },
+    "105717292": {
+      "sum": {
+        "zh": "从塔西侧的大平台起步，四段，多是宽缝和烟囱。第 1 段特别宽，保护又旧又稀。第 3 段外角可以自由爬，约 5.11-，也可以拉着挂片爬，5.7 A0。",
+        "en": "Four pitches from a big ledge on the west side, mostly wide cracks and chimneys. Pitch 1 is a very wide corner with sparse, aging gear. The pitch 3 arête goes free at about 5.11- or at 5.7 A0 on bolts."
+      },
+      "loc": {
+        "zh": "顺着 The Rectory 西壁脚下走到最北头，那座独立的塔就是 The Priest。线在塔的西侧，从一个挺大的平台起步，认准那道特别宽的裂缝。",
+        "en": "Follow the foot of The Rectory’s west face to its north end. The Priest is the lone tower there. Start on a sizable ledge on its west side, below the very wide crack."
+      },
+      "gear": {
+        "zh": "机械塞从 2 号 TCU 到 BD 3 号，有人建议 0.4 到 1 号各两个。带几个中号岩塞和很多长扁带，第 3 段特别费，有人带了九条还嫌少，说最好有 12 条。另带一个 BD 5 号，在起步平台上搭站，留在那里。有人带一个 4 号 Big Bro，说第 1 段会踏实不少。",
+        "en": "Cams from about a #2 TCU to BD #3; one climber suggests doubles in #0.4–1. Add medium nuts and lots of long slings: pitch 3 eats them, and a party with nine wished for 12. Bring a BD #5 for the starting belay on the ledge and leave it there. One climber says a #4 Big Bro makes pitch 1 much safer."
+      },
+      "descent": {
+        "zh": "沿原线下要两条绳，分三次降。别贪快并成两次，绳子会很难抽。\n① 从塔顶降到第 2 段顶上的平台，那里有两枚粗大的绳降挂片。\n② 降到第 1 站背后的绳降站。\n③ 降到地面。落地的地方在塔的另一侧，和起步的平台相反，要绕一小段路回去。\n每一降多长没有写明。有人说两条 50 米或 60 米的绳子都行。只有一条绳的话，第一降到不到得了平台说不准，从第 1 站到地面则一定要两条。\n还有一条更省事的路：从塔顶西北角靠边的保护站，沿 Excommunication 用一条 60 米或 70 米绳分四到五次降，一路垂直，不容易卡绳。两条路线的站和绳长不一样，别混着用。",
+        "en": "Rappelling the route takes two ropes and three rappels. Do not combine them into two, or the ropes will be very hard to pull.\n① Rap from the summit to the ledge above pitch 2, which has two fat rappel bolts.\n② Rap to the station behind the first belay.\n③ Rap to the ground. You land on the opposite side of the tower from the starting ledge and walk back around.\nThe length of each drop is not given. One climber says two 50 m or 60 m ropes are fine. With only one rope the first rappel may not reach, and from the first belay to the ground you must have two.\nThere is an easier way: from the anchors near the edge at the northwest corner of the summit, rappel Excommunication with one 60 m or 70 m rope in four or five drops, vertical and with little to snag on. The two systems use different stations and rope lengths, so do not mix them."
+      },
+      "warn": {
+        "zh": "第 1 段最难的地方旁边只有一枚很细的旧挂片。往上挂到一枚旧岩钉以后，还有约 9 到 12 米的 5.9 没有保护。站别设在大卡石后面约 6 米的绳降挂片上，绳阻会大得受不了。下半截一直背阴，挑暖和的日子来。",
+        "en": "The pitch 1 crux has only a thin old bolt beside it. After you clip an old pin above, 9–12 m (30–40 ft) of 5.9 has no protection. Do not belay at the rappel bolts 6 m (20 ft) behind the big wedged boulder, or rope drag will be awful. The lower part stays in shade, so pick a warm day."
+      },
+      "pitches": [
+        {
+          "g": "5.9",
+          "t": {
+            "zh": "扭着身子往那道特别宽的内角里挤，身材越小越好挤。过了难点，在小平台上歇一下，挂上旧岩钉，再爬一长段没有保护的 5.9。过后靠扁带套卡石、在卡石之间放岩塞来保护。快到头能钻进缝里，在一块卡住的大石头背后搭站。",
+            "en": "Squirm up the very wide corner; the smaller you are, the more you can get inside. After the crux rest on a small ledge, clip the old pin and climb a long unprotected stretch of 5.9. Higher up, sling chockstones and set nuts between them. Near the end chimney inside the crack and build a belay behind a big wedged boulder."
+          }
+        },
+        {
+          "g": "5.7",
+          "t": {
+            "zh": "几乎全程爬烟囱，中间有一枚固定岩钉，快到头能放一两个机械塞。保护站设在一个舒服的平台上，有两枚绳降挂片。",
+            "en": "Nearly all chimney, with one fixed pin and a cam or two near the top. Belay on a comfortable ledge with two rappel bolts."
+          }
+        },
+        {
+          "g": "5.11- / 5.7 A0",
+          "t": {
+            "zh": "往右上走，有固定点，也能放塞子，再用身体撑着够到外角。外角上一长串挂片，有的很旧，有的还行。上到平台后往左横切到站，平台后面的裂缝里放一个 2 号，照顾跟攀的人。这一段来回绕，每个点都接长扁带。",
+            "en": "Go up and right on fixed gear and cams, then bridge with your body to reach the arête. Follow a long string of bolts, some very old and some decent, to a ledge. Traverse left to the belay and put a #2 in the crack at the back to protect your second. The pitch wanders, so extend every piece."
+          }
+        },
+        {
+          "g": "5.8",
+          "t": {
+            "zh": "沿一道不长的内角裂缝爬到塔顶。",
+            "en": "A fairly short corner crack to the summit."
+          }
+        }
+      ]
+    },
+    "202235393": {
+      "sum": {
+        "zh": "沿塔东南侧的外角往上，全是方解石的捏点和浅洞。开头一段相当于 V7 到 V8 的抱石，后面还接着 5.13a。",
+        "en": "An arête on the southeast side covered in calcite pinches and shallow pockets. A V7–8 sequence leads into 5.13a climbing."
+      },
+      "loc": {
+        "zh": "在 Honeymoon Chimney 右边。保护员站在地上，爬的人先手脚并用上到平台，从平台起步。",
+        "en": "To the right of Honeymoon Chimney. The belayer stays on the ground while the climber scrambles up to the ledge and starts from there."
+      },
+      "gear": {
+        "zh": "16 枚挂片，顶站两枚。到第一枚挂片那一截容易，不过最好用挂杆先把第一、第二枚挂上。",
+        "en": "16 bolts and a two-bolt anchor. Reaching the first bolt is easy, but it is best to stick clip the first two."
+      },
+      "descent": {
+        "zh": "最好用 80 米绳，绳尾一定打结。标的约 43 米，80 米绳对折只有 40 米。有人说从最后一枚挂片能放到地面，从顶站放下来，还得自己倒攀一截。用 70 米绳的话，爬的人和保护员都得站在平台上。",
+        "en": "Best with an 80 m rope, and knot the end. The route is listed at 43 m (140 ft) and half of that rope is 40 m. Lowering from the last bolt reportedly reaches the ground, but from the anchor you still have to downclimb. With a 70 m, both climber and belayer must be on the ledge."
+      },
+      "warn": {
+        "zh": "这里风很大，方解石又锋利又粗糙，绳子和快挂留在线上会被磨烂，爬完都收走。",
+        "en": "It gets very windy here, and the sharp, rough calcite shreds ropes and draws left hanging. Take everything down when you finish."
+      }
+    },
+    "106587101": {
+      "sum": {
+        "zh": "两段。第 1 段是一道越爬越陡的内角，裂缝从只放得下最小的塞子，一路变宽到宽手缝。",
+        "en": "Two pitches. The first is a corner that steepens as it goes and widens from tiny cams to wide hands."
+      },
+      "loc": {
+        "zh": "在北壁，从 Holier Than Thou 往左数的第一条线：一道带仰角、越往上越宽、朝左的内角。",
+        "en": "On the north face, the first route left of Holier Than Thou: an overhanging, widening corner that faces left."
+      },
+      "gear": {
+        "zh": "机械塞从蓝色 Alien 或紫色 TCU 到 BD 3 号带三套。起步那几步全靠很小的岩塞，有人说几个 RP 少不了。",
+        "en": "Triples from blue Alien or purple TCU to BD #3. The start relies on very small nuts; one climber calls a few RPs essential."
+      },
+      "warn": {
+        "zh": "开头那几步抓的点很小，只放得下很小的岩塞，有人说没带几个 RP 就护不住。",
+        "en": "The first moves are on small holds and only take very small nuts. One climber says you cannot protect them without a few RPs."
+      },
+      "descent": {
+        "zh": "沿原线绳降，要两条绳。每条多长没有写明，按段长算，第 2 段约 30 米，第 1 段约 46 米，先核实。",
+        "en": "Rappel the route. Two ropes are required. Their length is not given; going by the pitches, the drops are about 30 m (100 ft) and 46 m (150 ft), so check first."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "从小点起步，只放得下很小的塞子。内角慢慢变宽、变陡，两脚撑着，手塞进缝里往上，最后是宽手缝。内角顶上往左歪，从那里出来，在一个小站位搭站。",
+            "en": "Start on small holds with tiny gear. Stem and jam as the corner widens and steepens to big hands. It leans left at the top. Exit there and belay at a small stance."
+          }
+        },
+        {
+          "t": {
+            "zh": "先沿几道容易的裂缝直上，再爬一道陡的手缝到塔顶。"
+          }
+        }
+      ]
+    },
+    "105718021": {
+      "sum": {
+        "zh": "沿东面一片垂直的墙往上爬。第 1 段最难，从第三枚挂片起难动作接连来：先硬撑上一道台沿，再远远够一个很小的边，然后又远远够一个反提点。",
+        "en": "A vertical wall on the east face. Pitch 1 is the hardest: from about bolt three come a tough mantel, a long reach to a tiny edge and another to an undercling."
+      },
+      "loc": {
+        "zh": "东面那片垂直的白色方解石岩壁。"
+      },
+      "gear": {
+        "zh": "快挂 12 把，几条长扁带，BD 0.75 到 2 号带几个，用在第 2 段收尾的手缝。",
+        "en": "12 draws, long slings and several BD #0.75–2 cams for the hand crack at the end of pitch 2."
+      },
+      "descent": {
+        "zh": "带两条绳最稳。有人推荐上去时把第二条绳留在第 1 站，然后这样下：\n① 从塔顶用一条绳降到中间的一个站。\n② 再用一条绳降到第 1 站。\n③ 在第 1 站接上第二条绳，两条绳降约 37 米到地面。\n只带一条 70 米绳，也有人分三次降下来过。但最后一降约 37 米，对折只有 35 米，要靠绳子拉长才勉强够到。按标的长度算不够，先核实，绳尾一定打结。",
+        "en": "Two ropes are safest. One climber suggests leaving the second rope at the first belay on the way up, then:\n① Rap from the summit on one rope to an intermediate station.\n② Rap on one rope again to the first belay.\n③ Tie in the second rope there and rap 37 m (120 ft) to the ground on both.\nPeople have also got down in three rappels with a single 70 m, but the last one is 37 m (120 ft) and half the rope is 35 m. It only reaches on rope stretch, so check first and knot the ends."
+      },
+      "warn": {
+        "zh": "挂第二枚挂片时要小心，在这里掉下来可能直接落地。挂片隔得远，难动作常常在挂片上方做，有人说第 1 段内角那里掉下来可能砸到岩台。",
+        "en": "Take care clipping the second bolt: a fall there can reach the ground. Bolts are spaced so that you make hard moves above them, and one climber warns of a ledge fall from the corner on pitch 1."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "11 枚挂片，抓的是捏点、反提点和细小的石钮。第三枚挂片一带最难，反提那一下脚几乎没处踩。再往上往左跨到一道斜坡，还有一步难的，到双挂片站。中间有一两处能歇。",
+            "en": "Eleven bolts on pinches, underclings and small knobs. The hardest moves are around bolt three, and the undercling has terrible feet. Higher up step left onto a ramp for one more tricky move, then twin bolts. There are one or two rests."
+          }
+        },
+        {
+          "t": {
+            "zh": "认准左边的黑色挂片，右边银色的是 The Unforgiven。过四枚挂片，隔得稍远，再往左绕过转角。路过两个中间站，可以停也可以接着爬。最后往左跨进一道往左弯的手缝到塔顶，约 5.10。",
+            "en": "Follow the black hangers on the left; the silver ones on the right are The Unforgiven. Clip four slightly spaced bolts and go left around the corner. You pass two intermediate stations where you can stop or keep going. Finish by stepping left into a left-curving hand crack, about 5.10."
+          }
+        }
+      ]
+    },
+    "105718351": {
+      "sum": {
+        "zh": "接在 Holier Than Thou 第 1 段上面爬，动作讲技术，又费手指，从头到尾都不轻松。过了最后一枚挂片往右横切，接一道斜着的指缝到顶。"
+      },
+      "loc": {
+        "zh": "先爬完 Holier Than Thou 第 1 段，从那一站往上、稍微偏右，认准银色挂片。黑色挂片往左走，是 Holier Than Thou。",
+        "en": "Climb pitch 1 of Holier Than Thou first. From that belay follow the silver bolts up and slightly right. The black ones going left are Holier Than Thou."
+      },
+      "gear": {
+        "zh": "六枚挂片，带六把快挂。机械塞从小号到手缝大小。"
+      },
+      "descent": {
+        "zh": "有人从塔顶用一条 70 米绳分三次降下来过，但最后一降要靠绳子拉长才到地。那一降从 Holier Than Thou 第 1 站下，约 37 米，对折只有 35 米，按标的长度算不够。带两条绳更稳，绳尾一定打结。",
+        "en": "People have got down from the summit in three rappels with one 70 m, but the last one only reaches on rope stretch. It starts at the Holier Than Thou pitch 1 belay, 37 m (120 ft) up, and half the rope is 35 m. Two ropes are safer. Knot the ends."
+      },
+      "warn": {
+        "zh": "有人在这里两次抓断手点掉下来，同伴也这样掉过一次。戴好头盔，怕砸的东西别放在底下。过了最后一枚挂片要往右横切约 5 米，中间没有保护。右边那道裂缝不太看得见，但确实在，别往左走。",
+        "en": "One climber fell twice here when holds broke, and so did a partner once. Wear a helmet and leave nothing fragile at the base. Past the last bolt you traverse about 5 m (15 ft) right with no gear. The crack over there is hard to see, but it is there. Do not go left."
+      }
+    },
+    "105718606": {
+      "sum": {
+        "zh": "西壁三段。第 1 段先是手缝，再在一道陡内角里边塞边反拉。第 2 段接一连串断断续续的细缝和岩片。",
+        "en": "Three pitches on the west face. Pitch 1 is hand jams, then steep jamming and laybacking in a corner. Pitch 2 links broken thin cracks and flakes."
+      },
+      "loc": {
+        "zh": "西壁上一根岩柱，线从它右侧的手缝起步。右边紧挨着的线是 Empirical Route。",
+        "en": "On the west face, start in the hand crack on the right side of a pillar. Empirical Route is the next line to the right."
+      },
+      "gear": {
+        "zh": "TCU 和岩塞各一套，BD 0.5 号两个，0.75 到 2 号各四个，3 号一个。有人建议 0.75 和 1 号再多带，用在第 1 段和第 1 站，第 2 段的小号机械塞和岩塞带三套。也有人说第 2 段一套小号就正好。",
+        "en": "One set each of TCUs and nuts, two BD #0.5s, four each #0.75–2, and one #3. One climber wants extra #0.75s and #1s for pitch 1 and its anchor, and triples of small cams and nuts on pitch 2. Another found a single set just right there."
+      },
+      "descent": {
+        "zh": "从塔顶分两次降：\n① 先短短降一次，到第 3 段起步的站。\n② 从那里降约 60 米到地面。一条绳不够，两条 60 米绳也刚好用完，一点余量都没有。要带几条绳、每条多长没有写明，先核实。",
+        "en": "Two rappels from the top:\n① Make a short one to the anchor at the start of pitch 3.\n② From there rap about 60 m (197 ft) to the ground. One rope is not enough, and two 60 m ropes would be used up with nothing to spare. Nobody says what ropes to bring, so check first."
+      },
+      "warn": {
+        "zh": "第 1 站靠不靠得住要自己看：有说是两枚挂片，也有说是个难受的悬空站，只有卡在缝里的两个岩塞、一枚岩钉和一枚老式挂片，要多带一个 0.75 号加固。第 2 段有人说又松又吓人，也有人说只是石头碎一点，保护很好。",
+        "en": "Judge the first anchor yourself. Some describe two bolts; another climber found an uncomfortable hanging belay on two stuck nuts, a pin and one old-style bolt, and wanted an extra #0.75 to back it up. One party calls pitch 2 loose and scary; another found it broken but well protected."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿岩柱右侧的手缝爬约 6 米，进一道陡内角，边塞手边反拉到第 1 站。墙面稍微往外仰，很费力，有人觉得标低了。",
+            "en": "Hand jams for 6 m (20 ft) up the right side of a pillar lead to a steep corner of jamming and laybacking. It overhangs slightly and is strenuous; one climber found it harder than the grade."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿一道道细缝往上，到缺口处自己搭站。有队伍小号塞子用光了，只好把这段拆成两段爬。",
+            "en": "Follow thin cracks to the notch and build a gear belay. One party ran out of small gear and split it into two pitches."
+          }
+        },
+        {
+          "t": {
+            "zh": "从缺口沿岩台往北走到保护站，再爬一道 5.9 的裂缝到塔顶。"
+          }
+        }
+      ]
+    }
+  }
+}

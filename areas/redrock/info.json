@@ -1,0 +1,320 @@
+{
+  "home": {
+    "warn": {
+      "zh": "环线单行，不能掉头。冬季通常 17:00 关门。",
+      "en": "One-way loop. No U-turns. Winter closing is usually 17:00."
+    }
+  },
+  "sections": [
+    {
+      "title": {
+        "zh": "预约和开放时间",
+        "en": "Reservations and hours"
+      },
+      "when": "before",
+      "items": [
+        {
+          "t": {
+            "zh": "每年 <b>10 月 1 日至次年 5 月 31 日，8:00–17:00</b> 开车进环线，须在 Recreation.gov 或致电 (877) 444-6777 预约。6:00 至 8:00 前入园，或在 6 月至 9 月入园，都不用预约。",
+            "en": "To drive the loop <b>Oct 1–May 31 between 8:00 and 17:00</b>, reserve a time at Recreation.gov or call (877) 444-6777. No reservation is needed from 6:00 until 8:00 or anytime June through September."
+          },
+          "src": [
+            "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "名额分两批开放，分别在入园前 30 天和 2 天的太平洋时间早上 <b>7:00</b> 放出。每个时段为 1 小时，可以早到或晚到 30 分钟。持年卡或已订营地也要预约，骑自行车进入则不用预约。",
+            "en": "Reservations open at <b>7:00 Pacific time</b> in two batches, 30 days and 2 days ahead. Each entry window lasts 1 hour, with 30 minutes of leeway on either side. Pass holders and campers with bookings still need reservations. Cyclists do not."
+          },
+          "src": [
+            "https://www.blm.gov/sites/blm.gov/files/documents/Nevada-Red-Rock-Timed_Entry_Q_and_A.pdf"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "环线每天 6:00 开门。<b>11 月至次年 2 月 17:00 关门</b>，3 月和 10 月 19:00 关门，4 月至 9 月 20:00 关门。感恩节和圣诞节只在 6:00–12:00 开放。",
+            "en": "Scenic Drive opens daily at 6:00. It closes at <b>17:00 from November through February</b>, at 19:00 in March and October, and at 20:00 from April through September. Thanksgiving and Christmas hours are 6:00–12:00."
+          },
+          "src": [
+            "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "日票按出行方式收费。私家车每辆 <b>20 美元</b>，摩托车 10 美元，骑自行车 8 美元，步行 5 美元。红岩年卡 50 美元。按官方合作机构公布的 2026 年价格，联邦年卡对美国居民收费 80 美元，对非居民收费 250 美元。",
+            "en": "Day passes cost <b>$20</b> per car, $10 per motorcycle, $8 by bicycle or $5 on foot. A Red Rock annual pass costs $50. For 2026, Southern Nevada Conservancy lists the America the Beautiful pass at $80 for US residents and $250 for non-residents."
+          },
+          "src": [
+            "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon-national-conservation-area/planning-your-visit",
+            "https://www.redrockcanyonlv.org/fees/"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "要在关门后离开，须提前在 Recreation.gov 申请 <b>Backcountry Late Exit Pass</b>。许可免费，另收 0.50 美元手续费，门票和入园预约需另办。只有指定的 6 面岩壁允许持证过夜，不能在峡谷底露营。",
+            "en": "For a late exit, get a <b>Backcountry Late Exit Pass</b> in advance at Recreation.gov. The pass is free with a $0.50 processing fee. Admission and timed entry are separate. Overnight bivouacs require a permit and are limited to 6 designated walls. No camping on the canyon floor."
+          },
+          "src": [
+            "https://www.blm.gov/nevada/red-rock-canyon-nca/recreation"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "怎么开车进去",
+        "en": "Driving in"
+      },
+      "when": "before",
+      "items": [
+        {
+          "t": {
+            "zh": "从 159 号公路转入 Scenic Drive。环线<b>全程单行</b>，不能掉头，须开完整圈才能出去。进门约 {in1} 公里到第一停车点，再开 {in2} 公里到第二停车点。从这里到出口还有约 {out} 公里。",
+            "en": "Turn off SR 159 onto Scenic Drive. The loop is <b>one-way</b>. No U-turns. Follow the full loop to exit. The First Pullout is {in1} km from the entrance. The Second Pullout is another {in2} km ahead, with {out} km left to the exit."
+          },
+          "src": [],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "接下来依次是 Sandstone Quarry、White Rock、Willow Spring 支路（先到 Lost Creek，再到 Willow Spring）、Icebox Canyon、Pine Creek，最后转土路到 Oak Creek。",
+            "en": "Continue past Sandstone Quarry and White Rock to the Willow Spring turnoff. The spur reaches Lost Creek first, then Willow Spring. Back on the loop, the next stops are Icebox Canyon and Pine Creek, followed by the dirt road to Oak Creek."
+          },
+          "src": [],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "去 <b>Calico Basin</b> 走 Calico Basin Road，不经过收费站。从路口开约 {cbr} 公里到 Red Spring，约 {cbk} 公里到路尽头的 Kraft。",
+            "en": "For <b>Calico Basin</b>, take Calico Basin Road. There is no fee booth. From the turnoff, Red Spring is {cbr} km away and Kraft is {cbk} km away at the end of the road."
+          },
+          "src": [],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "src": [],
+          "checked": "2026-12-12",
+          "status": "verified",
+          "t": {
+            "zh": "<b>环线外</b>的 Middle Oak Creek 和 First Creek 从 159 号公路进入。去 Black Velvet 和 Windy Peak 走 160 号公路，两处停车位置都未经核实。",
+            "en": "<b>Outside the loop</b>, use SR 159 for Middle Oak Creek and First Creek. Take SR 160 for Black Velvet and Windy Peak. Both parking locations off SR 160 are unverified."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "环线外岩场与营地",
+        "en": "Areas outside the loop and camping"
+      },
+      "when": "before",
+      "items": [
+        {
+          "t": {
+            "zh": "去 Calico Basin 的 Kraft 和 Red Spring 不经过收费站，无需买票或预约普通停车位。<b>Red Spring 野餐区</b>与环线同时开放，11 月至次年 2 月为 6:00–17:00。据当地攀岩协会 SNCC 称，增设闸门的规划仍在上诉中。",
+            "en": "Kraft and Red Spring in Calico Basin have no fee booth, entry fee or regular parking reservation. <b>Red Spring Picnic Area</b> follows loop hours, 6:00–17:00 November through February. Local climbing coalition SNCC reports that the gate proposal is under appeal."
+          },
+          "src": [
+            "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon",
+            "https://www.southernnevadaclimbers.org/calico-basin-ramp"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "按 Mountain Project 的指引，去 <b>Black Velvet</b> 从 159 号公路转上 160 号公路，向西约 7.2 公里（4.5 英里），在 Late Night 步道口转土路。这里免费，不用预约。建议开高底盘车，路干时两驱车一般也能慢行通过。两处步道口都禁止露营。",
+            "en": "Mountain Project directs drivers to <b>Black Velvet</b> via SR 159, then west on SR 160 for about 7.2 km (4.5 mi). Turn onto the dirt road at Late Night Trailhead, which is free and requires no reservation. High clearance is recommended. Two-wheel drive usually works at low speed when dry. No camping at either trailhead."
+          },
+          "src": [
+            "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon",
+            "https://www.mountainproject.com/area/105731948/black-velvet-canyon"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "从环线入口到 <b>Oak Creek</b> 停车场约 {oak} 公里，最后 1.3 公里（0.8 英里）是两驱车可通行的砂石路。也可在环线出口以南约 0.8 公里（0.5 英里）的 159 号公路路肩停车，步行进峡谷。",
+            "en": "The <b>Oak Creek</b> lot is about {oak} km from the loop entrance. The last 1.3 km (0.8 mi) is a gravel road suitable for two-wheel drive. You can also park on the shoulder of SR 159 about 0.8 km (0.5 mi) south of the loop exit and walk into the canyon."
+          },
+          "src": [
+            "https://www.mountainproject.com/area/105731965/oak-creek-canyon"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "<b>First Creek</b> 在 159 号公路旁，不用进环线。Pine Creek（距环线入口约 {pine} 公里）和 Icebox Canyon 都在环线内，须留意预约要求和关门时间。",
+            "en": "<b>First Creek</b> is off SR 159 outside the loop. Pine Creek (about {pine} km from the entrance) and Icebox Canyon are inside the loop. Check reservation requirements and closing times."
+          },
+          "src": [
+            "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon",
+            "https://www.mountainproject.com/area/105731962/pine-creek-canyon"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "环线沿途禁止露营。官方营地在游客中心以东 3.2 公里（2 英里）的 159 号公路旁，<b>只在 9 月至次年 5 月开放</b>。须在 Recreation.gov 预订，每晚 25 美元，提供饮用水和旱厕。",
+            "en": "No camping along Scenic Drive. The official campground is on SR 159, 3.2 km (2 mi) east of the visitor center. It opens <b>September through May only</b>. Reserve at Recreation.gov. Sites cost $25 a night, with drinking water and pit toilets available."
+          },
+          "src": [
+            "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon",
+            "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon-national-conservation-area/planning-your-visit"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "冬季日照、气温与饮水",
+        "en": "Winter daylight, weather, and water"
+      },
+      "when": "before",
+      "items": [
+        {
+          "t": {
+            "zh": "12 月 28 日，红岩游客中心的日出时间是 6:52，<b>日落时间是 16:35</b>，民用暮光在 17:04 结束。峡谷西侧的高崖会更早挡住阳光。",
+            "en": "On December 28 at the visitor center, sunrise is at 6:52, <b>sunset at 16:35</b> and the end of civil twilight at 17:04. High cliffs to the west shade the walls earlier."
+          },
+          "src": [
+            "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-28&coords=36.1358,-115.4270&tz=-8"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "游客中心海拔 1,134 米（3,720 英尺），比拉斯维加斯市区冷。12 月和 1 月的平均低温和高温约为 <b>-2°C 和 12°C（29–54°F）</b>。山上常有积雪，游客中心偶尔也会下雪。",
+            "en": "At 1,134 m (3,720 ft), the visitor center is colder than Las Vegas. December and January lows and highs average about <b>-2°C and 12°C (29–54°F)</b>. Snow is common in the mountains and occasional at the visitor center."
+          },
+          "src": [
+            "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon-national-conservation-area/planning-your-visit"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "<b>环线沿途没有饮用水补给点</b>，请先在游客中心把水装满。",
+            "en": "<b>There is no drinking water along the loop.</b> Fill your bottles at the visitor center first."
+          },
+          "src": [
+            "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon-national-conservation-area/planning-your-visit"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "湿砂岩与现场规定",
+        "en": "Wet sandstone and onsite rules"
+      },
+      "when": "onsite",
+      "items": [
+        {
+          "t": {
+            "zh": "<b>没有晚归许可，必须在关门前驶出环线。</b>超时停放的车辆会被开罚单，也可能被拖走，费用由车主承担。官方未公布罚款金额。",
+            "en": "<b>Leave the loop before closing unless you have a Late Exit Pass.</b> Cars left without a pass will be ticketed and may be towed at the owner’s expense. The fine amount has not been published."
+          },
+          "src": [
+            "https://www.blm.gov/nevada/red-rock-canyon-nca/recreation"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "不要攀爬潮湿的砂岩。美国土地管理局建议雨雪后等 24–48 小时。当地攀岩协会 SNCC 提醒，湿砂岩的强度最多会降低 75%，<b>冬季可能要等 3–4 天</b>才能干透。可在 Wet Rock Police 查看降雨量。",
+            "en": "Never climb wet sandstone. The Bureau of Land Management advises waiting 24–48 hours after rain or snow. Local climbing coalition SNCC warns that wet sandstone can lose up to 75% of its strength and <b>may take 3–4 days to dry in winter</b>. Check rainfall on Wet Rock Police."
+          },
+          "src": [
+            "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon-national-conservation-area/planning-your-visit",
+            "https://www.southernnevadaclimbers.org/rain",
+            "https://wetrockpolice.com/redrock"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "排泄物在沙漠里很难分解。SNCC 和 Mountain Project 提醒，不要挖坑掩埋。请用 <b>WAG bag 排泄物袋</b>装好带走，投入垃圾桶，不要丢进旱厕或冲水马桶。",
+            "en": "Human waste breaks down slowly in the desert. SNCC and Mountain Project advise against burying it. Pack it out in a <b>WAG bag</b> and put it in the trash, never in a pit or flush toilet."
+          },
+          "src": [
+            "https://www.southernnevadaclimbers.org/wag-bags",
+            "https://www.mountainproject.com/area/105731948/black-velvet-canyon"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "<b>文化遗址及周边 15 米（50 英尺）内严禁攀爬。</b>主崖壁属于联邦荒野区，禁止打新挂片。带宠物请全程使用不超过 2 米（6 英尺）的牵引绳，不要把宠物独自留在车内。",
+            "en": "<b>No climbing on or within 15 m (50 ft) of cultural sites.</b> New bolts are illegal on the Main Escarpment in the federal wilderness area. Keep pets on a leash no longer than 2 m (6 ft). Never leave them alone in a vehicle."
+          },
+          "src": [
+            "https://www.blm.gov/nevada/red-rock-canyon-nca/recreation",
+            "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon-national-conservation-area/planning-your-visit"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "手机信号与紧急求助",
+        "en": "Cell service and emergencies"
+      },
+      "when": "onsite",
+      "items": [
+        {
+          "t": {
+            "zh": "园区内<b>手机信号不可靠</b>。遇险时，有信号就拨打 911。没有信号时，请其他游客通知游客中心。留下姓名、电话、所在位置、发生了什么事、车型和车牌号。",
+            "en": "<b>Cell coverage is unreliable.</b> In an emergency, dial 911 if you have a signal. Otherwise, ask another visitor to alert the visitor center. Give your name, phone number, location, what happened, vehicle type and license plate."
+          },
+          "src": [
+            "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon-national-conservation-area/planning-your-visit"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "游客中心 <b>(702) 515-5350</b>，预约咨询 (702) 515-5371，攀岩管理 (702) 515-5358。志愿搜救队 Red Rock SAR 的 24 小时热线是 (702) 758-4727。遇到危及生命的情况，请先拨 911。",
+            "en": "Visitor center <b>(702) 515-5350</b> · Reservations (702) 515-5371 · Climbing staff (702) 515-5358. The Red Rock SAR volunteer hotline is available 24/7 at (702) 758-4727. Call 911 first in a life-threatening emergency."
+          },
+          "src": [
+            "https://www.blm.gov/nevada/red-rock-canyon-nca/recreation",
+            "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon",
+            "https://redrocksar.org/contact/"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

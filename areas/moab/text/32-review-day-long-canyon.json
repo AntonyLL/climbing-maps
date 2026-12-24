@@ -1,0 +1,1233 @@
+{
+ "crags": {
+  "boognish-tower": {
+   "way": {
+    "zh": "①从 Day Canyon 谷口河侧下车，过 Potash Road，穿铁路涵洞沿沟往里走。②到斜板旁的空地右切上旧车道，走到能同时看到 Boognish、Raptor 和 Bootleg。③下到群塔左侧长灌木的干沟，沿沟左边上到尽头再右转上碎石坡。④找 Raptor 鸟喙下方左脚独立的小塔。",
+    "en": "① From the river side at Day Canyon, cross Potash Road, pass through the railroad culvert and head up the wash. ② At the slab clearing bear right onto the old road until Boognish, Raptor and Bootleg come into view. ③ Drop into the brushy wash left of the towers, follow its left bank to the headwall and turn right up scree. ④ Look for the detached tower at Raptor’s left toe beneath the beak."
+   }
+  },
+  "physics-department": {
+   "warn": {
+    "zh": "停车位置未核实；图上起点偏约 597 米，末段 523 米只示方向。雨后等砂岩干透再爬，湿砂岩上的机械塞可能失效脱出。",
+    "en": "Parking location unconfirmed; the mapped start is offset by about 597 m (1,959 ft) and the last 523 m (1,716 ft) shows direction only. Wait until the sandstone dries completely after rain, as cams can pull out of wet rock."
+   }
+  },
+  "triple-buttress": {
+   "warn": {
+    "zh": "停车位置未核实，末段 393 米只示方向。Buttress One 有碎石请戴头盔，涵洞右上方碎石坡很松。雨后等砂岩干透再爬，湿砂岩上的机械塞可能失效脱出。",
+    "en": "Parking location unconfirmed, and the final 393 m (1,289 ft) shows direction only. Wear a helmet for loose rock at Buttress One, and watch very loose talus above and right of the culverts. Wait until the sandstone dries completely after rain, as cams can pull out of wet rock."
+   }
+  },
+  "gitche-gumee": {
+   "way": {
+    "zh": "①从 Long Canyon 土路约 2.1 公里处左侧下车，沿石垒上南坡到 Triple Buttress。②进第一、第二面岩壁间的沟，爬过四处短岩阶到台顶。③往南走到崖边找小塔，再去塔东北找能下到塔脚的烟囱槽。",
+    "en": "① From the left side of the dirt road about 2.1 km (1.3 mi) in, follow cairns up the south slope to Triple Buttress. ② Climb four steps in the gully between the first two buttresses to reach the mesa. ③ Walk south to the rim, spot the spire and locate a chimney slot northeast of it leading down to the base."
+   },
+   "warn": {
+    "zh": "停车位置未核实，末段 788 米只示方向。进山沟内有四处五级岩阶（第三处曾有单挂片扶绳），返回需绳降最上一级再倒攀其余；从 Warrior 横切未经证实。找不到烟囱槽可能需绳降到鞍部，绳长未核实。",
+    "en": "Parking location unconfirmed, and the last 788 m (2,585 ft) shows direction only. The gully has four fifth-class steps (a single-bolt handline was once reported on the third; rap the top step and downclimb the rest on return), and a Warrior traverse is speculative. Missing the chimney slot may require a rappel of unknown length into the notch."
+   }
+  },
+  "reptilian-wall": {
+   "warn": {
+    "zh": "停车位置未核实；两个弯道入口易混淆，先核对双沟，两壁间还要走一段。雨后等砂岩干透再爬，湿砂岩上的机械塞可能失效脱出。",
+    "en": "Parking location unconfirmed; confirm the pair of gullies to identify the bend, and allow extra walking between the walls. Wait until the sandstone dries completely after rain, as cams can pull out of wet rock."
+   }
+  },
+  "maverick-buttress": {
+   "warn": {
+    "zh": "停车位置未核实，这段土路建议高底盘（无雪时有两驱通过记录）。部分线路需双绳下撤。雨后等砂岩干透再爬，湿砂岩上的机械塞可能失效脱出。",
+    "en": "Parking location unconfirmed; high clearance is recommended on this rough stretch (2WD reported when snow-free). Some routes require two ropes. Wait until the sandstone dries completely after rain, as cams can pull out of wet rock."
+   }
+  },
+  "pucker-pass": {
+   "way": {
+    "zh": "从 Maverick 沿土路再进谷约 1 公里，到谷顶最后一处急弯附近下车。找横在路上的倒塌石柱，线路在南北两侧。",
+    "en": "Follow the dirt road roughly 1 km (0.6 mi) beyond Maverick and start near the last switchback at the canyon head. Look for the fallen pillar across the road, with climbs on both the north and south sides."
+   }
+  }
+ },
+ "routes": {
+  "106132103": {
+   "gear": {
+    "zh": "常规一套，多带指缝塞（有人建议指缝到 3 号各 3 个），另备 2 把快挂给第二段挂片。首站曾缺一个挂耳，要用机械塞补强。",
+    "en": "Standard rack with extra finger cams (one party suggests triples from fingers to #3), plus 2 draws for P2 bolts. Bring a cam to back up a reported missing hanger at the first belay."
+   }
+  },
+  "117683073": {
+   "gear": {
+    "zh": "最小号到 0.5 号至少各 2 个，0.75 号 1 个，扁带 1–2 条，快挂 3 把。",
+    "en": "At least doubles from micros to #0.5, one #0.75, 1–2 slings and 3 draws."
+   }
+  },
+  "108907261": {
+   "gear": {
+    "zh": "快挂 2 把，红、绿 Camalot 各 2 个，紫 1 个、灰 4 个（对应 BD 1、0.75、0.5、0.4 号）。另带蓝色 1 个（号数未明）和红 C3 2 个。",
+    "en": "Two draws, two red and two green Camalots, one purple and four gray (BD #1, #0.75, #0.5 and #0.4). Also one blue of unspecified size and two red C3s."
+   }
+  },
+  "105718459": {
+   "gear": {
+    "zh": "1–3 号各 2 个，另加 Friend 1.5 和 2 号尺寸的机械塞，起步有 2 枚挂片。",
+    "en": "Doubles #1–#3 plus extra Friend sizes 1.5 and 2. Two bolts low down."
+   }
+  },
+  "126581558": {
+   "gear": {
+    "zh": "黑 Totem 2 个，0.3 号 1 个、0.4 号 4 个、0.5 和 1 号各 2 个，快挂。",
+    "en": "2 black Totems, one #0.3, four #0.4, two each #0.5 and #1, draws."
+   },
+   "sum": {
+    "zh": "过沙质洞点到第 3 个挂片休息，微仰指缝越爬越窄，最难是挂站。",
+    "en": "Rest at bolt three above sandy pockets. A steepening finger sequence pinches down to a crux anchor clip."
+   }
+  },
+  "201159576": {
+   "gear": {
+    "zh": "在原线装备外加 0.4–3 号机械塞和一把快挂，数量未载。",
+    "en": "Add #0.4–#3 cams and a draw for one bolt to the base rack. Counts unspecified."
+   }
+  },
+  "118917465": {
+   "gear": {
+    "zh": "紫 Metolius 或蓝 Alien 尺寸 3 个，0.3 号 2 个，0.4–3 号各 1 个，1 把快挂。可加岩塞、微型塞和一套中号。",
+    "en": "3 purple Metolius or blue Alien equivalents, two #0.3, singles #0.4–#3 and a draw. Optional nuts, micros and extra mids."
+   }
+  },
+  "201065422": {
+   "gear": {
+    "zh": "3 枚挂片，第 1 个挂片务必用扁带加预挂杆预挂，建站另需两条扁带。",
+    "en": "3 bolts. Stick-clip the first with a sling, and take two more slings for the anchor."
+   }
+  },
+  "201065507": {
+   "warn": {
+    "zh": "X 级，先锋无保护，左移一开始就有危险，顶绳也防摆荡。",
+    "en": "X with no lead gear. A fall early in the left traverse is serious even with a top-rope swing."
+   }
+  },
+  "125921558": {
+   "gear": {
+    "zh": "0.4–4 号，留一个 1 号给最后侧拉。",
+    "en": "#0.4–#4, save a #1 for the last lieback."
+   }
+  },
+  "204076273": {
+   "gear": {
+    "zh": "保护约 1.3–7.6 厘米（约 0.2–3 号），数量未载。",
+    "en": "Gear around 1.3–7.6 cm (0.5–3 in), roughly #0.2–#3. Counts unspecified."
+   }
+  },
+  "204076394": {
+   "gear": {
+    "zh": "微型塞到约 7.6 厘米（约至 3 号），多带 0.3 号及以下，备 4 把快挂给烟囱挂片。顶部岩软，留 0.5 号 1–2 个。",
+    "en": "Micros to about 7.6 cm (3 in, roughly #3), heavy on #0.3 and smaller, plus 4 draws for the chimney bolts. Save 1–2 #0.5 cams for soft rock up high."
+   }
+  },
+  "118096764": {
+   "gear": {
+    "zh": "到 1 号各 1 个，指缝尺寸各 2–3 个。",
+    "en": "Singles to #1, doubles or triples in fingers."
+   }
+  },
+  "116135204": {
+   "gear": {
+    "zh": "常规到 3 号，可加 4 号 1 个。",
+    "en": "Standard rack to #3, optional #4."
+   }
+  },
+  "106970898": {
+   "gear": {
+    "zh": "C3 紫 2、绿 4、红 1，0.3、0.4、0.5 号各 3，0.75 号 4，1 号 2，2 和 3 号各 1。",
+    "en": "C3s in purple ×2, green ×4 and red ×1. Triples #0.3–#0.5, four #0.75, two #1, singles #2–#3."
+   },
+   "warn": {
+    "zh": "单段标长约 67 米，先锋至少需要 70 米绳，且下撤方式和绳长未载。",
+    "en": "Listed at 67 m (220 ft) for a single pitch; leading requires at least a 70 m rope, and descent details are undocumented."
+   }
+  },
+  "109573087": {
+   "gear": {
+    "zh": "0.75–3 号各 2，4 号 1，长扁带若干，起步可加微型塞。",
+    "en": "Doubles #0.75–#3, one #4, long slings and optional micros low."
+   },
+   "descent": {
+    "zh": "从缝左保护站下撤，记录用 80 米绳，70 米绳仅为推测。",
+    "en": "Anchor left of the crack. The party used an 80 m rope and only speculated about a 70 m rope."
+   },
+   "warn": {
+    "zh": "标长约 35 米，已达单根 70 米绳一半的极限，单用 70 米绳仅为推测，保守建议用 80 米绳或双绳。起步松，顶站有旧岩钉和螺栓，现状不明。",
+    "en": "Listed at 35 m (115 ft), right at half of a 70 m rope; a single 70 m is only speculated, so take an 80 m or two ropes. Loose start and old pin and bolts at the anchor, condition unknown."
+   }
+  },
+  "106297965": {
+   "loc": {
+    "zh": "进沟约 180 米，右壁显眼的大洞群。",
+    "en": "Big pockets on the right wall about 180 m (600 ft) up the canyon."
+   }
+  },
+  "108214204": {
+   "gear": {
+    "zh": "15 把快挂，可加 Friend 3.5 号 1 个。BD 2 号偏小，3 号偏紧。",
+    "en": "15 draws and an optional 3.5 Friend. BD #2 nearly tips out and #3 fits tightly."
+   },
+   "descent": {
+    "zh": "有从顶端挂片站用单根 70 米绳绳降一次的记录，但标长超过绳长一半，务必核对两端是否着地。",
+    "en": "One rappel with a single 70 m rope from summit bolts is reported, though listed length exceeds half the rope; check that both ends reach."
+   },
+   "warn": {
+    "zh": "标长约 37 米，超过单根 70 米绳的一半（35 米），绳降前务必打绳尾结并确认两端着地。外侧岩石松，难度估计在 5.10- 到 5.10b/c 之间。",
+    "en": "Listed at 37 m (120 ft), exceeding half of a 70 m rope (35 m); knot the ends and confirm both reach before rapping. Loose rock outside; grade estimates range from 5.10- to 5.10b/c."
+   }
+  },
+  "106589600": {
+   "gear": {
+    "zh": "到 3 号各 2 个，多带 0.5 号。",
+    "en": "Doubles to #3 with extra #0.5."
+   }
+  },
+  "105717475": {
+   "gear": {
+    "zh": "小号到约 6.4 厘米（约至 2 号），数量未载。",
+    "en": "Small cams to 6.4 cm (2.5 in, roughly #2). Counts unspecified."
+   }
+  },
+  "201065746": {
+   "gear": {
+    "zh": "球形岩塞、微型塞到约 5 厘米（约至 2 号），多带 0.5 号，可加 3 号。右侧 3 个挂片依次用扁带、长快挂和普通快挂。",
+    "en": "Ball nuts and micros to about 5 cm (2 in, roughly #2), extra #0.5 and optional #3. Use a sling, long draw and standard draw on the three bolts out right."
+   }
+  },
+  "201066040": {
+   "gear": {
+    "zh": "球形岩塞，微型塞到约 10 厘米（约至 4 号），最小号和 0.5 号多带，留 0–0.1 号给顶部。3 个挂片配扁带。",
+    "en": "Ball nuts and cams from micros to about 10 cm (4 in, roughly #4). Extra micros and #0.5, reserve sizes 0–0.1 for the finish, plus slings for three bolts."
+   }
+  },
+  "125582493": {
+   "gear": {
+    "zh": "首段 0.1 号 2 个、小塞到约 7.6 厘米（约 3 号）及 6 把快挂。次段约 2.5 厘米（0.75 号）和 5–18 厘米（约 2–6 号）及 1 把快挂。",
+    "en": "P1 takes two #0.1, small cams to about 7.6 cm (3 in, roughly #3) and 6 draws. P2 takes about 2.5 cm (1 in) and 5–18 cm (2–7 in, roughly #2–#6) plus 1 draw."
+   },
+   "warn": {
+    "zh": "首段岩片空。弯处曾割到绳芯，绳过檐后受力前务必挂上檐上挂片。分段合计约 37 米，表列 40 米。",
+    "en": "Hollow flakes on P1. The bend has cut a rope to the core, so clip the bolt above the roof before loading the rope over the lip. Pitches total 37 m (120 ft) versus 40 m (130 ft) listed."
+   },
+   "pitches": [
+    {
+     "t": {
+      "zh": "微型塞保护下侧拉到第 1 个挂片，再沿内角对撑上台。",
+      "en": "Lieback above micros to the first bolt and stem the corner to a ledge."
+     }
+    },
+    {
+     "t": {
+      "zh": "手缝过檐再走约 3 米，转入约 15–20 厘米宽（约 6–7 号）的弧缝。",
+      "en": "Jam the roofs and climb another 3 m (10 ft) to the 15–20 cm (6–8 in) curved slot."
+     }
+    }
+   ]
+  },
+  "125582549": {
+   "gear": {
+    "zh": "0.4、0.5 号各 2 个，0.75 号到约 23 厘米（约 7 号）各 3 个，约 30 厘米（约 8 号）1–2 个，烟囱有挂片。",
+    "en": "Two each #0.4 and #0.5, triples from #0.75 to about 23 cm (9 in, roughly #7) and 1–2 cams around 30 cm (12 in, roughly #8). Bolt in the chimney."
+   }
+  },
+  "105718135": {
+   "gear": {
+    "zh": "机械塞两套，约 6.4–8.9 厘米（约 3–4 号）多带。",
+    "en": "Double rack with extras around 6.4–8.9 cm (2.5–3.5 in, roughly #3–#4)."
+   }
+  },
+  "106610447": {
+   "gear": {
+    "zh": "绿 Camalot（约 0.75 号） 到 0 号 TCU，第一难点用 0.4 号，数量未载。",
+    "en": "Green Camalot (about #0.75) down to size 0 TCU. Take #0.4 for the first crux. Counts unspecified."
+   }
+  },
+  "200299549": {
+   "gear": {
+    "zh": "0.3–4 号，数量未载。",
+    "en": "#0.3–#4, counts unspecified."
+   }
+  },
+  "105718138": {
+   "warn": {
+    "zh": "标长仅约 21 米，但评论称单根 60 米绳刚够下撤且指南说法偏长，绳尾务必打结并核对余量。",
+    "en": "Listed at 21 m (70 ft), yet a comment notes a single 60 m rope just works for the descent (with the guidebook suggesting longer); knot the ends and check rope remaining."
+   }
+  },
+  "200290278": {
+   "gear": {
+    "zh": "约 1.3–10 厘米（约 0.2–4 号），可加 5 号，岩台上方用小塞。",
+    "en": "About 1.3–10 cm (0.5–4 in, roughly #0.2–#4), optional #5 and small gear above the ledge."
+   }
+  },
+  "127376564": {
+   "gear": {
+    "zh": "0.1 号到约 18 厘米（约 6 号），多带 0.1 和 0.2 号（0.1 号可用到 6 个）。2 个挂片，建议预挂第 1 个挂片。",
+    "en": "#0.1 to about 18 cm (7 in, roughly #6) with extra #0.1 and #0.2 (up to six #0.1). Two bolts; stick-clip the first."
+   }
+  },
+  "127224852": {
+   "gear": {
+    "zh": "首段 0.3 号到约 13 厘米（约 5 号）各 2 个，另带约 20 厘米（约 7 号）大塞和 4 把快挂。第二段还需约 15–23 厘米（约 6–7 号）各 2 个，超过总表上限约 20 厘米。",
+    "en": "P1 takes doubles from #0.3 to about 13 cm (5 in, roughly #5), an extra 20 cm (8 in, roughly #7) cam and 4 draws. P2 also calls for doubles around 15–23 cm (6–9 in, roughly #6–#7), beyond the 20 cm (8 in) rack summary."
+   },
+   "pitches": [
+    {},
+    {},
+    {
+     "t": {
+      "zh": "烟囱深处可放约 5–13 厘米（约 2–5 号）的塞各 1–2 个，过短宽缝，在大凹壁斜台建站。",
+      "en": "Take 1–2 each around 5–13 cm (2–5 in) for the back of the chimney, then pass a brief wide section to a sloping belay ledge in the alcove."
+     }
+    },
+    {
+     "t": {
+      "zh": "左走细缝和带 2–3 个挂片的斜板，上台放好几处保护再接手缝到崖顶（约用 0.1–4 号）。",
+      "en": "Go left up a thin crack and slab with 2–3 bolts. Place several pieces above the ledge before committing to hands to the rim (roughly #0.1–#4)."
+     }
+    }
+   ]
+  },
+  "127260619": {
+   "sum": {
+    "zh": "第二段沿约 40 米高的薄岩片挤烟囱，缝宽先增至约 25 厘米（约 7 号），再收回约 15 厘米（约 6 号）。",
+    "en": "P2 squeezes behind a thin 40 m (130 ft) flake, opening to about 25 cm (10 in) then narrowing to 15 cm (6 in)."
+   },
+   "gear": {
+    "zh": "0.3 号到约 25 厘米（约 7 号），约 15–20 厘米（约 6–7 号）各 3 个。第三段带 5、6 号各 2 个和 2 把快挂。",
+    "en": "#0.3 to about 25 cm (10 in, roughly #7), with triples around 15–20 cm (6–8 in). P3 takes two each #5 and #6 plus 2 draws."
+   },
+   "pitches": [
+    {},
+    {},
+    {
+     "t": {
+      "zh": "短而别扭，过 2 个挂片到大凹壁。",
+      "en": "Short awkward sequence past two bolts into the alcove."
+     }
+    }
+   ]
+  },
+  "127376906": {
+   "gear": {
+    "zh": "双挂片起步站，5 号至约 18 厘米（约 6 号）的大塞和蓝 Big Bro。",
+    "en": "Two-bolt belay, #5 through about 18 cm (7 in, roughly #6) plus a blue Big Bro."
+   }
+  },
+  "112776241": {
+   "sum": {
+    "zh": "柱左与主壁间从下张的槽起，第 1 个挂片最难，往上两棱之间的烟囱越来越宽。",
+    "en": "Start in a downward flare between the left side of the pillar and the main wall, with the crux at bolt one. Above it the chimney widens between two edges."
+   },
+   "warn": {
+    "zh": "标长约 30.5 米，略超单根 60 米绳的一半（30 米），下放务必打绳尾结并建议带 70 米绳。起步有沙，第 8 个挂片前间距让人紧张。",
+    "en": "Listed at 30.5 m (100 ft), slightly over half of a 60 m rope (30 m); knot the ends and consider a 70 m rope. Silty start and a committing reach to bolt eight."
+   }
+  },
+  "112776317": {
+   "gear": {
+    "zh": "0.5、1、3 号各 2，0.75 号 3，2、4 号各 1。长扁带，另带蓝 Big Bro 可减小对撑段保护间距。",
+    "en": "Two each #0.5, #1 and #3, three #0.75, singles #2 and #4. Long slings and a blue Big Bro to shorten the runout."
+   }
+  },
+  "112776297": {
+   "gear": {
+    "zh": "0.5、1、3、5 号各 2 个，0.75 号 3 个，2、4 号各 1 个。横移至保护站前依次延长约 120、60、30、8 厘米。",
+    "en": "Two each #0.5, #1, #3 and #5, three #0.75, singles #2 and #4. Extend clips toward the anchor by about 120 cm (4 ft), 60 cm (2 ft), 30 cm (1 ft) and 8 cm (3 in) respectively."
+   },
+   "warn": {
+    "zh": "标长约 37 米，超过单根 70 米绳一半（35 米），更远超 60 米绳一半（30 米），下撤务必打绳尾结并核对余量。约 9 米处岩片空，评论提醒站上绳套可能需更换。",
+    "en": "Listed at 37 m (120 ft), exceeding half of a 70 m rope (35 m) and well over half of a 60 m (30 m); knot the ends and verify rope remaining. Hollow rock about 9 m (30 ft) up, and anchor webbing may need replacement."
+   }
+  },
+  "119857103": {
+   "gear": {
+    "zh": "分段要求 0.3 号到约 30 厘米（约 8 号），第二段各 2–3 个，总表只写各 2 个。另带长扁带及至少 7 把快挂。",
+    "en": "Pitch notes call for #0.3 to about 30 cm (12 in, roughly #8) and 2–3 each on P2 versus doubles in the overview. Bring long slings and at least 7 draws."
+   },
+   "pitches": [
+    {
+     "t": {
+      "zh": "手缝接烟囱，到深处平台（0.3 号到约 13 厘米，约 5 号）。",
+      "en": "Hands to chimney and a sheltered belay ledge; take #0.3 to about 13 cm (5 in)."
+     }
+    },
+    {
+     "t": {
+      "zh": "缝宽约 10–30 厘米（约 4–8 号），过约 1.5 米空心岩后，在平台右侧悬挂保护。",
+      "en": "Work through 10–30 cm (4–12 in) widths and about 1.5 m (5 ft) of hollow rock to a hanging belay right of a ledge."
+     }
+    },
+    {
+     "t": {
+      "zh": "斜烟囱对撑，过土台和堆石到洞中挂片站（7 个挂片和约 1.9 厘米 / 约 0.4 号保护）。",
+      "en": "Stem the tilted chimney and cross dust and stacked blocks to bolts inside the eye; 7 bolts and gear around 1.9 cm (0.75 in)."
+     }
+    },
+    {
+     "t": {
+      "zh": "内角缝消失时跨入烟囱，过挂片翻台，右移换内角翻顶（0.4 号到约 10 厘米，约 4 号）。",
+      "en": "Stem into the chimney where the corner dies, mantle past a bolt and move right to a second corner and final mantle; take #0.4 to about 10 cm (4 in)."
+     }
+    }
+   ]
+  },
+  "112776340": {
+   "gear": {
+    "zh": "0.4–0.75 号和 2–4 号，5 号 3–4 个。",
+    "en": "#0.4–#0.75 and #2–#4 plus 3–4 of #5."
+   }
+  },
+  "109663595": {
+   "gear": {
+    "zh": "手缝塞几个，起步可加 4 号，主缝 0.2–0.5 号，多带 0.4。",
+    "en": "Several hand cams and optional #4 low, then #0.2–#0.5 with extra #0.4."
+   },
+   "sum": {
+    "zh": "喇叭缝深处塞宽手，沿左内角指缝右绕岩棱，再接指缝到站。",
+    "en": "Jam wide hands deep in a flare, lock fingers up the left-facing corner and round the arête right to a second finger corner."
+   }
+  },
+  "110473441": {
+   "gear": {
+    "zh": "旧 4 号和新 5 号，多带大塞，上半段要 6 号及更大，数量未载。",
+    "en": "Old size 4 and modern #5 cams, then #6 and larger. Counts unspecified."
+   }
+  },
+  "114462937": {
+   "gear": {
+    "zh": "0.75 号到约 30 厘米（约至 8 号等超大塞），第三段多带约 23–30 厘米的大塞，第二段可加蓝 Big Bro。另备几把快挂给第二、四段挂片。",
+    "en": "#0.75 to about 30 cm (12 in, roughly BD #8), loading up on 23–30 cm (9–12 in) gear for P3, with an optional blue Big Bro on P2. Bring a few draws for bolts on P2 and P4."
+   },
+   "warn": {
+    "zh": "第二段进对撑槽前保护稀（标 5.8 R-），保护站上方有空钻孔。第三段起步曾有待清理的大石块。四段合计约 94 米，短于标注的 107 米。",
+    "en": "Sparse gear before the P2 stem box (rated 5.8 R-), with an empty bolt hole above the belay. Suspect block reported at the start of P3. Pitches total 94 m (310 ft) versus 107 m (350 ft) listed."
+   },
+   "pitches": [
+    {},
+    {
+     "t": {
+      "zh": "简单岩面进带 1 个挂片的对撑槽，上平台。",
+      "en": "Easy face to a stem box with one bolt and a ledge belay."
+     }
+    },
+    {},
+    {
+     "t": {
+      "zh": "挤身烟囱变宽，有几个挂片；在屋檐里放 0.75 和 1 号，别扭右出上台接短手缝。",
+      "en": "More squeeze leads to a widening chimney with a few bolts. Place #0.75 and #1 in the roof, make an awkward exit right to a shelf and finish up a short hand crack."
+     }
+    }
+   ]
+  },
+  "109663424": {
+   "gear": {
+    "zh": "0.2–4 号（多带 1、2 号）、4 把快挂和大量肩长扁带，第一段顶为双挂片站。连爬建议 0.5、2 号各 2 个，0.75、1 号各 3 个，至少 6 条肩长扁带和 3 条双倍长扁带。",
+    "en": "#0.2–#4 (extra #1 and #2), 4 draws and plenty of shoulder slings; two-bolt belay atop P1. Linking in one pitch: doubles #0.5 and #2, triples #0.75 and #1, at least 6 shoulder slings and 3 double-length slings."
+   },
+   "descent": {
+    "zh": "①单根 70 米绳先降到原线旧站，再降到地。②另带拖绳可从顶直降，但全长标约 61 米，所需绳长未载。",
+    "en": "① Two rappels with a single 70 m rope via the original anchor. ② Direct rappel from the top with a tag line is also reported, though listed length is 61 m (200 ft) and exact rope length is unspecified."
+   },
+   "warn": {
+    "zh": "原线旧站和上方双挂片小台站不同，绳降别找错站。若一段连爬，最后 2 个挂片需用肩长扁带延长。",
+    "en": "Distinguish the original anchor from the higher two-bolt ledge station when rapping. Extend the last two bolts with shoulder slings if linking in one pitch."
+   },
+   "pitches": [
+    {
+     "t": {
+      "zh": "先爬旧线窄手缝，过旧站后 2 个挂片处是技术难点，再沿指缝对撑过 2 个挂片翻上双挂片小台。",
+      "en": "Start up the old route’s small hands, pass the old belay and two crux bolts, then stem fingers past two more bolts to a small two-bolt ledge."
+     }
+    },
+    {}
+   ]
+  },
+  "110450229": {
+   "gear": {
+    "zh": "0.3 号 1 个，0.4 号 5 个，肩长扁带若干，双挂片站。",
+    "en": "One #0.3, five #0.4, shoulder slings and a two-bolt anchor."
+   },
+   "warn": {
+    "zh": "抽绳常带落斜柱上石块，先躲到掩体后。正文写末段变线，位置栏写从第二段顶起，具体分站未核实。",
+    "en": "Take cover before pulling ropes, as they often dislodge rocks from the leaning pillar. Described as an alternate finish yet also as starting atop pitch two; confirm the junction."
+   }
+  },
+  "110473416": {
+   "gear": {
+    "zh": "以 2、3 号为主，可加 1 号和旧 3.5 号，数量未载。",
+    "en": "Mostly #2 and #3, optional #1 and old size 3.5. Counts unspecified."
+   }
+  },
+  "109663712": {
+   "gear": {
+    "zh": "0.3–2 号，多带宽指尺寸。",
+    "en": "#0.3–#2 with extra off-finger sizes."
+   }
+  },
+  "119605959": {
+   "gear": {
+    "zh": "1、2 号各带 2 个便于多放保护。",
+    "en": "Doubles #1 and #2 for closer spacing."
+   }
+  },
+  "108861648": {
+   "gear": {
+    "zh": "岩塞，0.4–5 号机械塞，2–4 号多带。",
+    "en": "Nuts and #0.4–#5 with extra #2–#4."
+   }
+  },
+  "108861629": {
+   "gear": {
+    "zh": "多带 4–5 号和 0.4–1 号，另加两条扁带。",
+    "en": "Plenty of #4–#5 and #0.4–#1 plus two runners."
+   }
+  },
+  "108861599": {
+   "gear": {
+    "zh": "全套，多带 4–6 号。正文建议 1–2 个 Big Bro，评论从 1 到 6 个不等。首段有用新旧 4 号各 1 个、新 5 号 1 个、6 号 3 个和 6 个 Big Bro 的记录。",
+    "en": "Full rack with extra #4–#6. Description suggests 1–2 Big Bros, comments range from 1 to 6. One P1 rack included an old and a new #4, one modern #5, three #6 and six Big Bros."
+   },
+   "sum": {
+    "zh": "三段宽缝，第一段沿突出岩鼻内角爬约 10–15 厘米宽（约 4–6 号）的缝。",
+    "en": "Three wide pitches with a 10–15 cm (4–6 in) corner crack on the prow to start."
+   }
+  },
+  "106787971": {
+   "gear": {
+    "zh": "3–6 号各 2 个，7 号 1 个。评论建议留蓝 Big Bro 给第二段上部，深处用 5、6 号建站。",
+    "en": "Doubles #3–#6 and one #7. A comment suggests saving blue Big Bros for upper P2 and #5–#6 for a belay deep inside."
+   },
+   "descent": {
+    "zh": "①正文要求先倒攀第四段。②再沿原线绳降（次数未载；评论提双绳或 60 米绳，单绳未核实）。",
+    "en": "① Downclimb P4 as described. ② Rappel the route (drop count unknown; a comment mentions two ropes or a 60 m, single-rope reach unconfirmed)."
+   },
+   "warn": {
+    "zh": "第二段评论称超 30 米，超过单根 60 米绳一半，勿依赖单根 60 米绳下撤。第二段假顶后还要深入，最后约 6 米曾报告大塞接近极限。",
+    "en": "P2 reportedly exceeds 30 m (100 ft), over half of a 60 m rope, so do not rely on a single 60 m for descent. P2 continues deep beyond a false finish, with gear reportedly near full extension for the last 6 m (20 ft)."
+   }
+  },
+  "123677533": {
+   "gear": {
+    "zh": "到 6 号，可能要管式撑塞，先锋建议 80 米绳。",
+    "en": "Gear to #6 and possibly tubes. Consider an 80 m lead rope."
+   },
+   "warn": {
+    "zh": "R 级，烟囱保护间距很大。先锋绳程超过 70 米，如用两条 70 米绳一次绳降可能不够长，先确认中间站并打绳尾结。",
+    "en": "R for long chimney runouts. The lead exceeds 70 m (230 ft), so a single rappel on two 70 m ropes may fall short; confirm intermediate stations and knot the ends."
+   }
+  },
+  "106625707": {
+   "gear": {
+    "zh": "到 2 号各 1 个，多带 0.4 号。",
+    "en": "Singles to #2 with plenty of #0.4."
+   }
+  },
+  "106252721": {
+   "gear": {
+    "zh": "到 4 号，2、3 号各 3 个，00 TCU 至薄手各 2 个，另备 1 把快挂。第二段多带橙 TCU、Friend 1 号或 BD 0.5 号，可卸手缝及以上尺寸。",
+    "en": "To #4 with three each #2 and #3, doubles from 00 TCU to thin hands, plus 1 draw. For P2 load up on orange TCUs, size 1 Friends or BD #0.5 and leave hand sizes and up."
+   },
+   "pitches": [
+    {
+     "t": {
+      "zh": "扣第 1 个挂片后右移，沿手缝进左弧再转内角细缝，留黄 TCU 给难点后的洞，到平台站。",
+      "en": "Clip a bolt, traverse right and follow hands into the left arch and thin corner. Save a yellow TCU for the pod before the ledge belay."
+     }
+    },
+    {}
+   ]
+  },
+  "106252710": {
+   "gear": {
+    "zh": "指缝塞约 2 个，薄手约 10 个（红 1 号或同尺寸），另加手、拳缝塞若干。",
+    "en": "About 2 finger cams, roughly 10 thin-hand pieces including red #1 equivalents and a few hand and fist cams."
+   },
+   "warn": {
+    "zh": "标长约 31 米，超过单根 60 米绳的一半（30 米），单用 60 米绳下撤极可能不够长，建议用 70 米绳或双绳并打绳尾结。",
+    "en": "Listed at 31 m (101 ft), exceeding half of a 60 m rope (30 m); a single 60 m may come up short, so bring a 70 m or two ropes and knot the ends."
+   },
+   "status": "unverified"
+  },
+  "106571927": {
+   "gear": {
+    "zh": "全套，指尖至约 15 厘米（约至 6 号），数量未载。",
+    "en": "Full rack from tips to about 15 cm (6 in, roughly #6). Counts unspecified."
+   }
+  },
+  "111851270": {
+   "gear": {
+    "zh": "0.5–4 号，以 1、2 号为主（评论爬首段用 0.5–2 号各 2 个，再多带 1 个 1 号）。第二段估需额外 3 号、4 号 2 个及 5 号 1 个。",
+    "en": "#0.5–#4, mostly #1 and #2 (a comment used doubles #0.5–#2 plus an extra #1 for P1). P2 may need extra #3, two #4 and one #5."
+   }
+  },
+  "117303996": {
+   "gear": {
+    "zh": "0.3–3 号，另带 1 把快挂扣角钉。",
+    "en": "#0.3–#3 and one draw for a fixed angle piton."
+   }
+  },
+  "105718519": {
+   "gear": {
+    "zh": "小 TCU 到约 2.5 厘米（约 0.5–0.75 号），往上到约 6.4 厘米（约 2 号）各 2 个，3 号约 4 个，旧 3.5 号至少 6 个。",
+    "en": "Small TCUs to about 2.5 cm (1 in), doubles above that to 6.4 cm (2.5 in, roughly #2), about four #3 and at least six old size 3.5."
+   },
+   "descent": {
+    "zh": "没有中间站，从顶站用两条 60 米绳一次绳降（全长标约 58 米，余量很小，务必打绳尾结）。",
+    "en": "One rappel with two 60 m ropes from the top and no intermediate station. Listed at 58 m (190 ft), leaving very little margin; knot the ends."
+   }
+  },
+  "105718465": {
+   "gear": {
+    "zh": "到拳缝各 3 个，多带宽手塞和 4 号 1 个，另备几把快挂给中途挂片。评论建议 2 号至少 4 个，另多带 3 号和旧 3.5 号。",
+    "en": "Triples to fists, extra wide hands, one #4 and a few draws for mid-route bolts. Comments suggest at least four #2 plus extra #3 and old size 3.5."
+   },
+   "descent": {
+    "zh": "双绳绳降；评论称用两条 60 米绳直降（全长标约 58 米，余量很小，务必打绳尾结）。中途挂片未配正规绳降站，单绳分段下撤未核实。",
+    "en": "Two-rope rappel; a party reports a direct rap on two 60 m ropes, though listed length is 58 m (190 ft), leaving little margin; knot the ends. Mid-route bolts are unconfirmed as a proper rap station."
+   }
+  },
+  "106606836": {
+   "gear": {
+    "zh": "首段到 1 号各 1 个、10 把快挂。上段多带拳缝和薄手尺寸，中间尺寸各约 2 个。",
+    "en": "P1 singles to #1 and 10 draws. P2 plenty of fist and thin-hand cams with about two each in between."
+   }
+  },
+  "106612025": {
+   "gear": {
+    "zh": "指尖到 2 号各 3 个，3 号 1 个，可加 6 号。只到首站可省 0.5 以下。",
+    "en": "Triples from tips to #2, one #3 and optional #6. Skip sizes below #0.5 if stopping at the first anchor."
+   }
+  },
+  "106787723": {
+   "gear": {
+    "zh": "4、6 号各 2 个，5 号 1 个，绿 Big Bro 2–3 个、蓝 1–3 个，可加 Valley Giant 9 号。评论另建议起步带小塞。",
+    "en": "Two each #4 and #6, one #5, 2–3 green and 1–3 blue Big Bros, optional size 9 Valley Giant. Comments suggest smaller gear low."
+   }
+  },
+  "125725766": {
+   "gear": {
+    "zh": "微型塞至约 18 厘米（约至 6 号），首段有固定保护，数量未载。",
+    "en": "Micros to about 18 cm (7 in, roughly #6), with fixed gear on P1. Counts unspecified."
+   },
+   "warn": {
+    "zh": "两段各自长度未载（全长标约 61 米），用单根 70 米绳分两次绳降前务必打绳尾结并核对单段是否超过 35 米。",
+    "en": "Individual pitch lengths are undocumented with total listed at 61 m (200 ft); knot the ends and verify neither pitch exceeds 35 m before doing two rappels on a single 70 m rope."
+   },
+   "status": "unverified"
+  },
+  "202019530": {
+   "gear": {
+    "zh": "3、4 号各 3，2 号 2，留小塞给顶段。",
+    "en": "Triples #3–#4, two #2 and smaller cams for the finish."
+   }
+  },
+  "202026369": {
+   "gear": {
+    "zh": "6 个挂片，双挂片站，第 1 个挂片较高，可另放机械塞。",
+    "en": "6 bolts and a two-bolt anchor. High first bolt with optional gear."
+   }
+  },
+  "202026339": {
+   "gear": {
+    "zh": "0.3–0.75 号，多带 0.4、0.5，中途可放一个 3 号。",
+    "en": "#0.3–#0.75, heavy on #0.4 and #0.5, optional #3 for a pod."
+   }
+  },
+  "112861813": {
+   "gear": {
+    "zh": "Nina 装备外另加约 4 个 0.5 号、0.4 和 0.3 号各 1 个，以及 1 把快挂。",
+    "en": "Nina rack plus about four #0.5, one each #0.4 and #0.3 and one draw for a bolt."
+   }
+  },
+  "122718319": {
+   "gear": {
+    "zh": "0.3 和 3 号各 1 个，0.4–2 号各 2 个，其中 0.75 和 1 号各增至 3–4 个。带 13 把快挂。",
+    "en": "Singles #0.3 and #3, doubles #0.4–#2 increasing to 3–4 each #0.75 and #1. Bring 13 draws."
+   },
+   "sum": {
+    "zh": "五段到崖缘，无宽缝，第二段换缝和第三段没脚点的右移最难，第四段拼耐力。",
+    "en": "Five pitches to the rim without offwidth. The P2 crack switch and footless rightward traverse on P3 are the cruxes, with sustained climbing on P4."
+   },
+   "descent": {
+    "zh": "记录用单根 70 米绳沿挂片站绳降，具体次数和换站位置未载。",
+    "en": "Rappel via bolted anchors with one 70 m rope; rappel count and intermediate stations unspecified."
+   },
+   "warn": {
+    "zh": "第四段估长约 37 米，超过单根 70 米绳一半（35 米），且换站位置未载，别按每段原路直降。难度和长度为估计（分段合计约 104 米，表列 107 米）。风大日晒，末段小点易碎。",
+    "en": "P4 is estimated at 37 m (120 ft), exceeding half of a 70 m rope (35 m), with rap stations unspecified; do not assume one direct rap per pitch. Grades and lengths are estimates: 104 m (340 ft) total vs. 107 m (350 ft) listed. Exposed to wind and sun, with fragile holds on P5."
+   },
+   "pitches": [
+    {
+     "t": {
+      "zh": "块状岩石进烟囱，左内角过 1 个挂片接手缝，再向右下横切到挂片站（别走檐下挂片）。带 0.4–3 号（0.75–2 号各 2 个）及 1 把快挂。",
+      "en": "Climb blocky rock into a chimney and left-facing corner past one bolt, then jam hands and traverse down right to bolts (skip the early roof bolts). Singles #0.4–#3 with doubles #0.75–#2 and one draw."
+     }
+    },
+    {
+     "t": {
+      "zh": "朝右浅内角收至指尖时出右棱，沿挂片横移后由右缝换左缝，手缝上小台自建站或连下一段。带 0.3–2 号（0.5 号 2 个，0.75、1 号各 3–4 个）及 4 把快挂。",
+      "en": "Climb the shallow right-facing corner to tips, traverse right past bolts, switch from the right crack to the left and belay on gear or link P3. Singles #0.3–#2 with two #0.5, 3–4 each #0.75 and #1, plus four draws."
+     }
+    },
+    {},
+    {
+     "t": {
+      "zh": "沿靠近内角的挂片攀爬（别偏到左边），底部有沙，顶部左移过斜台到大台挂片站。带 0.3–0.75 号各 1 个及 13 把快挂。",
+      "en": "Stay on the bolts closest to the corner (skip the one out left), watch for sand low and move left over a sloping ledge to bolts on a big shelf. Singles #0.3–#0.75 and 13 draws."
+     }
+    },
+    {}
+   ]
+  },
+  "125329509": {
+   "gear": {
+    "zh": "0.2 号 2–3，0.3 号 4–5，0.4 号 3–4，0.5–2 号各 2，3 号 3，可加 4 号 1。快挂 6 把、长快挂 4 把。",
+    "en": "2–3 #0.2, 4–5 #0.3, 3–4 #0.4, doubles #0.5–#2, three #3, optional #4. 6 draws and 4 alpine draws."
+   },
+   "descent": {
+    "zh": "①末段可放回第二段顶台。②再从双挂片站用两条 60 米绳一次降到地（前两段合计约 60 米，绳尾务必打结）。",
+    "en": "① Lower P3 back to the ledge atop P2. ② Rap from its two bolts to the ground with two 60 m ropes; P1 and P2 total 60 m (197 ft), so knot the ends."
+   },
+   "pitches": [
+    {
+     "t": {
+      "zh": "过 2 个挂片左移到双挂片站。",
+      "en": "Pass two bolts and step left to a two-bolt belay."
+     }
+    },
+    {
+     "t": {
+      "zh": "松烟囱进 3 号缝，过 4 个挂片、鼓包和对撑上大台。带 0.3–2 号各 2 个、3 号 3 个，4 号可选。",
+      "en": "Climb a loose chimney to a #3 crack, passing four bolts, a bulge and stems to a ledge. Doubles #0.3–#2, three #3, optional #4."
+     }
+    },
+    {
+     "t": {
+      "zh": "侧拉和指尖锁过对撑难点，休息后扣挂片，沿仰角翻上小台。带 0.2 号 2–3 个、0.3 号 4–5 个、0.4 号 3–4 个、0.5 号 1–2 个、0.75 号 2 个、1 号 1 个。",
+      "en": "Lieback and lock tips through the stem crux, then rest, clip a bolt and mantle above the steep corner. Take 2–3 #0.2, 4–5 #0.3, 3–4 #0.4, 1–2 #0.5, two #0.75 and one #1."
+     }
+    }
+   ]
+  },
+  "122293114": {
+   "gear": {
+    "zh": "指缝各 1–2 个，1–3 号各 1 个，6 号 3 个。第二段另有 4 个挂片和 3 号 1 个，第三段 1 个挂片。",
+    "en": "1–2 each in fingers, singles #1–#3 and three #6. P2 has four bolts and takes one #3; P3 has one bolt."
+   },
+   "descent": {
+    "zh": "①从横移末站降入另一条烟囱。②再从第一站绳降到底（绳长未载，绳尾打结，末尾可能要倒攀几步五级）。",
+    "en": "① Rap from the traverse anchor into the other chimney. ② Rap again from the first belay (rope length unspecified; knot ends, and a few fifth-class downclimbing moves may remain)."
+   },
+   "pitches": [
+    {},
+    {
+     "t": {
+      "zh": "烟囱过 3 个挂片放 3 号，再过 1 个挂片出台到双挂片站。",
+      "en": "Pass three bolts, place a #3 and pass one more bolt to a two-bolt ledge."
+     }
+    },
+    {}
+   ]
+  },
+  "121790219": {
+   "gear": {
+    "zh": "首段 3、4 号各 1，5 号 3，7 号 2，可加 8 号，蓝 Big Bro 1 个。次段 4、6、7 号各 1，5 号 2，快挂 2，建站扁带。两段可用金 Big Bro。",
+    "en": "P1 singles #3 and #4, three #5, two #7, optional #8 and one blue Big Bro. P2 singles #4, #6 and #7, two #5, 2 draws and anchor webbing. Gold Big Bro useful on both."
+   },
+   "pitches": [
+    {},
+    {
+     "t": {
+      "zh": "再爬约 9 米烟囱，右出过 2 个挂片横移，接简单宽缝。",
+      "en": "Chimney 9 m (30 ft), exit right across two bolts and finish up easier offwidth."
+     }
+    }
+   ]
+  },
+  "121623495": {
+   "gear": {
+    "zh": "0.4、0.5、3 号各 1 个，0.75、5、6 号各 2 个，1、2 号各 3 个。另带至少 6 把快挂（含数把长快挂）给第二、三段挂片。",
+    "en": "Singles #0.4, #0.5 and #3, doubles #0.75, #5 and #6, triples #1 and #2. Bring at least 6 draws (including several alpine draws) for bolts on P2 and P3."
+   },
+   "pitches": [
+    {},
+    {
+     "t": {
+      "zh": "过 4 个挂片对撑绕开碎石沟。",
+      "en": "Stem past four bolts to bypass a rubble gully."
+     }
+    },
+    {
+     "t": {
+      "zh": "到塔颈右侧，向左借 6 个挂片，或右上 5.6 石柱借背面 3 个挂片。",
+      "en": "At the neck go left on six bolts or right up a 5.6 pillar to three bolts behind."
+     }
+    }
+   ]
+  },
+  "105717640": {
+   "gear": {
+    "zh": "1、4 号各 1，2 号若干，3 号约 8 个。评论建议 3 号可到 10 个，另考虑新 5 号。",
+    "en": "One each #1 and #4, several #2 and about eight #3. Comments suggest up to ten #3 and possibly a modern #5."
+   }
+  },
+  "121550904": {
+   "gear": {
+    "zh": "首段 000 C3 到 2 号各 2 个、3 号 1 个、小铜岩塞或 Pecker，次段 2–4 号各 4 个。末段 5、6 号各 2 个，2、7 号各 1 个，加长快挂。可用绿 Big Bro 替一个 6 号，蓝替 7 号。",
+    "en": "P1 doubles 000 C3 to #2, one #3 and a brass nut or Pecker; P2 four each #2–#4. P3 doubles #5–#6, one each #2 and #7, plus alpine draws. A green Big Bro can replace one #6, and a blue the #7."
+   },
+   "loc": {
+    "zh": "Peccadillo 右、Head Stack 左，从柱与墙间四级爬上，找单挂片旁的指尖内角。",
+    "en": "Right of Peccadillo and left of Head Stack. Scramble fourth class between pillar and wall to a tips corner with one bolt."
+   },
+   "pitches": [
+    {
+     "t": {
+      "zh": "约 9 米器械段中从左缝换到右缝，过挂片后逐渐变宽，可转自由攀。",
+      "en": "Switch from the left seam to the right during about 9 m (30 ft) of aid. Past the bolt the crack opens to free climbing."
+     }
+    },
+    {},
+    {}
+   ]
+  },
+  "109753338": {
+   "sum": {
+    "zh": "直宽缝先张至约 30 厘米（约 8 号），第三段又收紧，最难在顶部。",
+    "en": "Splitter widens to about 30 cm (12 in) before closing back down to a high crux on P3."
+   },
+   "gear": {
+    "zh": "4、5 号各 1 个，6 号 2 个，多带约 18–30 厘米（约 6–8 号）大塞及指尖塞。评论另建议第二段带两个 5 号。",
+    "en": "One each #4 and #5, two #6, plenty of 18–30 cm (7–12 in, roughly #6–#8) gear and tips cams. Comments suggest two #5 on P2."
+   },
+   "warn": {
+    "zh": "第一、三段各标约 37 米，超过单根 70 米绳一半（35 米），且完整下撤与绳长未核实，勿盲信单绳两次的记录。首段评 5.11 至 5.12-，起步松；分段合计约 104 米，表列 91 米。",
+    "en": "P1 and P3 are each listed at 37 m (120 ft), exceeding half of a 70 m rope (35 m), with full descent and rope length unconfirmed; do not assume two single-rope raps work. P1 ranges from 5.11 to 5.12- with a loose start; pitches total 104 m (340 ft) vs. 91 m (300 ft) listed."
+   },
+   "pitches": [
+    {
+     "t": {
+      "zh": "约 13–23 厘米（约 5–7 号）宽缝到小台三挂片站。",
+      "en": "Climb a 13–23 cm (5–9 in) slot to three bolts on a small ledge."
+     }
+    },
+    {
+     "t": {
+      "zh": "缝增宽至约 23–30 厘米（约 8 号），到方洞双挂片站。",
+      "en": "Widening 23–30 cm (9–12 in) slot to bolts at a square pod."
+     }
+    },
+    {}
+   ]
+  },
+  "106594188": {
+   "gear": {
+    "zh": "指尖到宽手各 3 个，更大至 6 号各 1，首段多带 2 号。",
+    "en": "Triples tips to wide hands, singles above to #6 and extra #2 on P1."
+   },
+   "warn": {
+    "zh": "第二站能否建站有分歧，粉沙里有塞子脱出记录。后两段标长合计约 79 米，别依赖评论所说的 70 米绳连爬。",
+    "en": "Conflicting P2 belay reports and cams pulled in silt. P2 and P3 total about 79 m (260 ft) on paper; do not count on a reported 70 m rope link."
+   }
+  },
+  "121751652": {
+   "gear": {
+    "zh": "正文 0.2–2 号各 1 个，3–5 号各 2 个，6 号 3 个，另备 1 把快挂给第二段挂片。评论另建议 5 号 3 个和 7 号 1 个。",
+    "en": "Description gives singles #0.2–#2, doubles #3–#5, three #6 and 1 draw for the P2 bolt. A comment adds a third #5 and one #7."
+   },
+   "loc": {
+    "zh": "走通往北壁的第一条乱石坡，找大岩鼻左边半高转弯的宽缝。",
+    "en": "Take the first talus fan to the north wall and find the crack bending halfway up left of the prow."
+   },
+   "descent": {
+    "zh": "①用单根 70 米绳从仰壁唇下悬空降到上一站。②再沿线逐站绳降（总次数未载）。",
+    "en": "① With one 70 m rope, make a free-hanging rappel from beneath the headwall lip to the previous belay. ② Continue down the line (total drops unspecified)."
+   },
+   "warn": {
+    "zh": "第二段标长约 35 米，已达单根 70 米绳一半的极限，下撤次数未载，绳尾务必打结。原接近段松碎（评论改走无保护左烟囱横台），首个难段冲坠可能撞到保护员。",
+    "en": "P2 is listed at 35 m (115 ft), right at half of a 70 m rope, with rap count unspecified; knot the ends. Loose original approach (comment notes an unprotected left chimney alternative), and a fall on the first hard pitch could hit the belayer."
+   },
+   "pitches": [
+    {},
+    {
+     "t": {
+      "zh": "过挂片后指尖侧拉，手缝变成 5、6 号到双挂片站。",
+      "en": "Lieback tips above a bolt, then hands to #5 and #6 at two bolts."
+     }
+    },
+    {},
+    {}
+   ]
+  },
+  "114367433": {
+   "gear": {
+    "zh": "0.75–3 号，数量未载。",
+    "en": "#0.75–#3, counts unspecified."
+   }
+  },
+  "110881945": {
+   "gear": {
+    "zh": "0.3–1 号各 2，2、3 号各 1。",
+    "en": "Doubles #0.3–#1, singles #2 and #3."
+   }
+  },
+  "114367385": {
+   "gear": {
+    "zh": "2 号至少 6 个，3 号若干，可能用 1 号。评论说 2、3 号各 6 个仍需回收。",
+    "en": "At least six #2, several #3 and possibly #1. One party back-cleaned even with six each #2 and #3."
+   }
+  },
+  "110881980": {
+   "gear": {
+    "zh": "00 C3 到 3 号，多带指缝和宽指尺寸，另备数把快挂给第三段挂片。评论连过首段屋檐用了至少 4 个 0.1 号；顶端自建站。",
+    "en": "00 C3 to #3 with extra fingers and off-fingers, plus draws for P3 bolts. At least four #0.1 reported linking past the P1 roof; gear anchor on top."
+   },
+   "descent": {
+    "zh": "①顶上向攀爬者右侧走，从方巨石右边下到绳降站。②正文用两条 70 米绳下撤（评论称经屋檐上方站降两次到底）。",
+    "en": "① Walk climber’s right and scramble down right of a square block to the rap station. ② Two 70 m ropes specified (a party reports two drops via the anchor above the roof)."
+   }
+  },
+  "110881908": {
+   "gear": {
+    "zh": "00 C3 至 0.75 号，数量未载。",
+    "en": "00 C3 to #0.75, counts unspecified."
+   },
+   "sum": {
+    "zh": "岩面起步，湿滑感的左内角指缝最难，休息台以上脚点变好。",
+    "en": "Face start to a slick left-facing finger corner crux. Better feet above a rest ledge."
+   }
+  },
+  "110881755": {
+   "gear": {
+    "zh": "00 C3 到 1 号，多带 00、0、0.2 号，蓝绿 Alien 也有用；另备 3 把快挂给挂片。",
+    "en": "00 C3 to #1, heavy on 00, 0 and #0.2, with blue and green Aliens useful, plus 3 draws for the bolts."
+   },
+   "sum": {
+    "zh": "挤过烟囱后指缝逐渐消失，过第 1 个挂片对撑，上部岩片耗力，末约 3 米还要大跨。",
+    "en": "Squeeze into a dying finger crack, stem past the first bolt and fight up a flake to long reaches in the last 3 m (10 ft)."
+   },
+   "loc": {
+    "zh": "右壁带 3 个挂片的裂缝。",
+    "en": "Crack with three bolts on the right wall."
+   }
+  },
+  "120541228": {
+   "gear": {
+    "zh": "4–6 号，数量未载。",
+    "en": "#4–#6, counts unspecified."
+   }
+  },
+  "120541301": {
+   "gear": {
+    "zh": "蓝 Metolius 至 0.5 号。",
+    "en": "Blue Metolius through #0.5."
+   }
+  },
+  "114115208": {
+   "gear": {
+    "zh": "起步另备保护，0.5、0.75 号多带，末段用 0.4 号偏宽或橙 Metolius 偏紧。",
+    "en": "Gear for the start, many #0.5 and #0.75 cams, then loose #0.4 or tight orange Metolius."
+   }
+  },
+  "110499353": {
+   "gear": {
+    "zh": "0.2 号 2 个、绿 Alien 2 个、0.3 号 4 个、0.4 号 7 个、0.75 和 1 号各 1 个。槽内用长扁带延长，另带 2 把快挂，顶有保护站。",
+    "en": "Two #0.2, two green Aliens, four #0.3, seven #0.4 and one each #0.75 and #1. Slings for the slot, two draws and an anchor at the top."
+   },
+   "warn": {
+    "zh": "标长约 40 米，超过单根 70 米绳的一半（35 米），单绳下放必须先核对余量并打绳尾结。下三分之一的岩点易碎，轻用力。",
+    "en": "Listed at 40 m (130 ft), exceeding half of a 70 m rope (35 m); verify rope remaining and knot the end before lowering on a single 70 m. Weight fragile holds gently in the lower third."
+   },
+   "status": "unverified"
+  },
+  "121699997": {
+   "gear": {
+    "zh": "多带 1、2 号，3、4 号各 1–2 个，宽段可加 5 号 1 个。2021 年 11 月记录顶站为 Fixe 环形挂片。",
+    "en": "Mostly #1 and #2, one or two each #3 and #4, optional single #5. Anchor reported as Fixe ring bolts as of Nov 2021."
+   }
+  },
+  "114114965": {
+   "gear": {
+    "zh": "0.5 号至少 8 个、0.4 号 2 个、0.75 号 3 个，手缝尺寸另带 1–2 个，带长扁带。",
+    "en": "Eight or more #0.5, two #0.4, three #0.75, one or two hand-sized cams and runners."
+   }
+  },
+  "114115031": {
+   "gear": {
+    "zh": "起步用手缝塞 1 个，绿 Alien 3 个、蓝 TCU 或红 C3 若干，0.3、0.4 号各 1 个，上段再带些指缝和窄手缝塞。",
+    "en": "One hand-sized cam, three green Aliens, several blue TCUs or red C3s, one each #0.3 and #0.4, plus fingers to thin hands for the upper crack."
+   }
+  },
+  "121706635": {
+   "gear": {
+    "zh": "多带 0.75–4 号，屋檐下有挂片站。",
+    "en": "Many #0.75–#4 cams. Bolted anchor below the roof."
+   },
+   "warn": {
+    "zh": "标长约 37 米（评论估约 40 米），超过单根 70 米绳的一半（35 米），保守建议带双绳或 80 米绳。Reptilian Wall 另有同名记录，位置和长度不一，是否同线未核实。",
+    "en": "Listed at 37 m (120 ft) and estimated at 40 m (130 ft) in comments, exceeding half of a 70 m rope (35 m); bring two ropes or an 80 m. A Reptilian Wall entry shares the name with different location and length (possible duplicate)."
+   }
+  },
+  "121707044": {
+   "gear": {
+    "zh": "0.2–2 号，数量未载。",
+    "en": "#0.2–#2, counts unspecified."
+   }
+  },
+  "121706697": {
+   "gear": {
+    "zh": "0.5–4 号，以 0.5 和约 0.75 号为主，平台有挂片站。",
+    "en": "#0.5–#4, mostly #0.5 and around #0.75. Bolted ledge anchor."
+   }
+  },
+  "121706869": {
+   "gear": {
+    "zh": "1–3 号，数量和站点未载。",
+    "en": "#1–#3, counts and anchor unspecified."
+   }
+  },
+  "107911649": {
+   "gear": {
+    "zh": "0.75 和 1 号各 6 个、2 号 4 个、3 和 4 号各 1 个，原记录偏好旧款 4 号。首站曾用扁带，延长段顶有绳降挂片。",
+    "en": "Six each #0.75 and #1, four #2, one each #3 and #4 (older #4 preferred in the account). Webbing reported at the first anchor, rap hangers above the extension."
+   },
+   "warn": {
+    "zh": "两段连爬合计约 49–52 米，超过单根 80 米绳的一半（40 米），单绳下撤极勉强，务必打绳尾结或带双绳。清单只列一段，延长段难度说法不一。首站附近岩石松软，检查扁带。",
+    "en": "Linking both pitches totals 49–52 m (160–170 ft), exceeding half of an 80 m rope (40 m); knot the ends or bring two ropes. Listed as one pitch with disputed extension grade, and soft loose rock near the first anchor (inspect webbing)."
+   }
+  },
+  "113870969": {
+   "gear": {
+    "zh": "0.3–4 号，多带手缝尺寸。",
+    "en": "#0.3–#4, extra hand sizes."
+   },
+   "warn": {
+    "zh": "标长约 49 米，远超单根 70 米绳的一半（35 米），且记录未说明具体换站或落点，保守建议带双绳下撤。",
+    "en": "Listed at 49 m (160 ft), well beyond half of a 70 m rope (35 m), with no station or landing details given; bring two ropes to descend."
+   }
+  },
+  "109907639": {
+   "gear": {
+    "zh": "1 号 TCU 1 个，BD 0.3 号 2 个、0.4 号 3–4 个、0.5 号 1–2 个，可加 0.75、1 和 2 号。",
+    "en": "One size 1 TCU, two BD #0.3, three or four #0.4 and one or two #0.5. Optional #0.75, #1 and #2."
+   }
+  },
+  "112869553": {
+   "gear": {
+    "zh": "蓝 Alien 1 个、绿 Alien 或 0.3 号 2 个、0.5 号 2 个、0.75 号 3–5 个、2 号 Friend 6–8 个、BD 1 号 2–3 个，可加 4 号。快挂 1 把、中大岩塞 2 个，带换站材料。",
+    "en": "One blue Alien, two green Aliens or #0.3, two #0.5, three to five #0.75, six to eight size 2 Friends, two to three BD #1, optional #4. One draw, two medium to large nuts and anchor replacement material."
+   },
+   "descent": {
+    "zh": "有单根 80 米绳从链站放回地面的记录，只余几米，先检查旧连接材料。",
+    "en": "A single 80 m lower from the chains reportedly left only a few meters. Inspect the old anchor rigging."
+   },
+   "warn": {
+    "zh": "标长约 43 米，超过单根 80 米绳的一半（40 米），单绳下放余量极小，务必打绳尾结。起步松软，内角左壁下约三分之二是空响薄板（保护可靠性未核实），顶上有松块。",
+    "en": "Listed at 43 m (140 ft), exceeding half of an 80 m rope (40 m); single-rope lowering leaves minimal margin, so knot the ends. Soft rock low, hollow slab on the lower two-thirds of the left wall (gear reliability unconfirmed), and loose blocks at the top."
+   }
+  },
+  "106612259": {
+   "descent": {
+    "zh": "下法未载；标长约 46 米，超过单根 70 米绳一半（35 米），不能假定单根 70 米绳可放到地面。",
+    "en": "Descent undocumented; listed at 46 m (150 ft), exceeding half of a 70 m rope (35 m), so do not count on a single 70 m lower."
+   }
+  },
+  "106604741": {
+   "gear": {
+    "zh": "快挂 10 把，岩塞一套，机械塞一套至 2 号，接原线第一站。",
+    "en": "Ten draws, nuts and singles to #2. Joins the original first anchor."
+   }
+  },
+  "106604527": {
+   "gear": {
+    "zh": "最小 Alien 或 TCU 起至 2 号各 2 个，另加 0.5、0.75 号各 2 个、1 号 3–4 个，3、4 号各 1 个。带岩塞、快挂 4–6 把、长扁带约 6 根。首站和塔顶有挂片，第二站留 1 号自建。",
+    "en": "Doubles from smallest Aliens or TCUs through #2, plus two extra each #0.5 and #0.75, 3–4 extra #1, singles #3 and #4, nuts, 4–6 draws and about 6 long runners. Bolted first and summit anchors; save #1 cams for the second belay."
+   },
+   "warn": {
+    "zh": "标长约 58 米，超过单根 70 米绳一半（35 米），单绳下撤未载中间站勿盲信；用两根 60 米绳直降余量很小，绳尾打结。评论认为新款 4 号放不稳，建议第一段改带新款 5 号。",
+    "en": "Listed at 58 m (190 ft), well over half of a 70 m rope (35 m) with no intermediate station confirmed; a single rap on two 60 m ropes leaves minimal margin, so knot the ends. One climber found a modern #4 too small on P1 and suggested a modern #5."
+   }
+  },
+  "112982412": {
+   "sum": {
+    "zh": "半圆槽里约 20 厘米（约 7 号）的宽缝，小个子更容易，曲折上行后对撑过约 2.4 米的屋檐。",
+    "en": "A 20 cm (8 in) offwidth in a half-pipe favors smaller climbers. Zigzags lead to a 2.4 m (8 ft) stemming roof."
+   },
+   "gear": {
+    "zh": "原表下限写 0.3、上限约 30 厘米（约 BD 8 号），下限是否指 BD 0.3 号未说明；顶有链站。",
+    "en": "Rack lists 0.3 at the low end and about 30 cm (12 in, roughly BD #8) at the high end; unclear whether 0.3 means BD #0.3. Chain anchor."
+   }
+  },
+  "119911737": {
+   "gear": {
+    "zh": "指缝尺寸到 4 号，可加 5 号，顶站是两枚打入钻孔的角钉。",
+    "en": "Fingers to #4, optional #5. Two drilled angles at the anchor."
+   }
+  },
+  "107813723": {
+   "gear": {
+    "zh": "指尖到粗指缝各 3 个，高处洞里能放大手缝塞。评论用 0.3–0.5 号各 3 个、0.75 号 1 个，另有人建议带到蓝 Metolius，顶站据报为两枚角钉。",
+    "en": "Triples from tips to off-fingers and a wide-hand cam for the high pod. One report used triples #0.3–#0.5 and a single #0.75, another recommends down to blue Metolius. Two drilled angles reported."
+   }
+  },
+  "105718003": {
+   "gear": {
+    "zh": "起步右缝用绿 Alien 2 个，接 0.5、0.75 号，1–3 号各 2 个，可再加 3 号 1 个，顶有双挂片站。",
+    "en": "Two green Aliens for the right start, then #0.5 and #0.75, doubles #1–#3 and an optional third #3. Two-bolt anchor."
+   }
+  },
+  "105717676": {
+   "gear": {
+    "zh": "常规沙漠裂缝装备，手缝尺寸各 3 个，末段加大塞 1 个（评论提到起步用 0.75 号）。共用 Hot Toddy 固定站。",
+    "en": "Standard desert rack, triples in hands and one large cam for the finish (a #0.75 is reported for the start). Shared fixed anchor with Hot Toddy."
+   }
+  },
+  "106593471": {
+   "gear": {
+    "zh": "到 3 号各 2 个，另加 BD 0.75 号和 2 号 Friend。",
+    "en": "Doubles to #3, extra BD #0.75 and size 2 Friends."
+   }
+  },
+  "201841645": {
+   "gear": {
+    "zh": "全套普通和偏心岩塞，微型 0 号到约 15 厘米（约至 6 号），部分尺寸多带。难点前可用 BD 6 号给 0.4 号作备份。",
+    "en": "Small to large regular and offset nuts, cams from size 0 to about 15 cm (6 in, roughly #6) with extras. A BD #6 can back up the #0.4 at the crux."
+   }
+  },
+  "105717607": {
+   "gear": {
+    "zh": "0.5–3 号，多带 1 号和大量 2 号，留 0.75 和 0.5 号给难点。顶有三挂片站。",
+    "en": "#0.5–#3, extra #1 and many #2 cams. Save a #0.75 and #0.5 for the crux. Three-bolt anchor."
+   },
+   "descent": {
+    "zh": "从约 3 米高的起步岩台（石块）起，有单根 70 米绳放回岩台或一次绳降的记录，绳尾务必打结。",
+    "en": "A single 70 m lower or rappel back to the elevated 3 m (10 ft) starting ledge/block is reported. Knot the end."
+   },
+   "warn": {
+    "zh": "线路正文写约 30 米手缝，但区域页标长约 46 米（远超单根 70 米绳一半 35 米），先核对起步高度和绳余量再下放。",
+    "en": "The route text describes about 30 m (100 ft) of hands above the ledge, but the area lists 46 m (150 ft, well over half a 70 m rope); verify starting height and rope remaining before lowering."
+   }
+  },
+  "114367354": {
+   "gear": {
+    "zh": "2、3 号起步，上段多带 0.75 号，可加 0.2–0.5 号和起步宽缝用的 5 号。",
+    "en": "#2 and #3 low, multiple #0.75 above. Optional #0.2–#0.5 and a #5 for the wide start."
+   }
+  },
+  "115189015": {
+   "gear": {
+    "zh": "首段约 1.9–8.9 厘米（约 0.4–3 号）、约 13–23 厘米（约 5–7 号）大塞各 2 个、2 把快挂和大量长扁带，首站双挂片。第二段 BD 6 号 4–6 个、7 号 1 个（可用 3 号 Big Bro 减重）。第三段 7 号 1 个，可加 4 号 Big Bro。",
+    "en": "P1 takes about 1.9–8.9 cm (0.75–3.5 in, roughly #0.4–#3), doubles 13–23 cm (5–9 in, roughly #5–#7), 2 draws and many runners (two-bolt belay). P2 takes 4–6 BD #6 and one #7 (size 3 Big Bros lighter). P3 takes one #7 and optional size 4 Big Bro."
+   },
+   "warn": {
+    "zh": "首段标长约 35 米，已达单根 70 米绳一半的极限，逐站降务必打绳尾结且勿跳站。区域页说多为单段，本线正文分三段。首段上方卡石会晃，易落小石，戴头盔。",
+    "en": "P1 is listed at 35 m (115 ft), right at half of a 70 m rope; knot the ends and do not skip stations. The area describes single pitches, but this route has three. A loose chockstone on P1 can drop debris on the second; wear a helmet."
+   },
+   "pitches": [
+    {
+     "t": {
+      "zh": "浅烟囱过 2 个挂片后离开左分线，右翻上台，钻外张窄烟囱，过卡石接 5 号宽缝。",
+      "en": "Leave the left branch after two bolts in a shallow chimney. Mantel right, squeeze past chockstones and climb a #5 crack."
+     }
+    },
+    {},
+    {}
+   ]
+  },
+  "126006240": {
+   "gear": {
+    "zh": "4 号 2 个、6 号 3 个，链站前可加 2 号 1 个，短宽段可加 7 号。",
+    "en": "Two #4 and three #6 cams. Optional #2 below the chains and #7 where the crack briefly widens."
+   }
+  },
+  "105717703": {
+   "gear": {
+    "zh": "BD 1 号 3 个、0.75 和 0.5 号各 2 个，1 号 Friend 和黄 TCU 各 2 个，烟囱用 60 厘米扁带 2 根。右边有三挂片站。",
+    "en": "Three BD #1, two each #0.75 and #0.5, two size 1 Friends, two yellow TCUs and two 60 cm (2 ft) runners for the chimney. Three-bolt anchor on the right."
+   }
+  },
+  "121874453": {
+   "gear": {
+    "zh": "第一段 C3 0–2 号和 BD 0.75、1 号各 2 个，0.3、2–4 号各 3 个，0.4、0.5 号各 3–4 个，5 号 1 个，另有 2 个挂片。第二段 0.75、1 号各 1 个，有 6 个挂片，顶用树建站。",
+    "en": "P1 doubles in sizes 0–2 C3 and BD #0.75 and #1, triples #0.3 and #2–#4, three to four each #0.4 and #0.5, one #5 and two bolts. P2 one each #0.75 and #1, six bolts and a tree anchor."
+   },
+   "pitches": [
+    {
+     "t": {
+      "zh": "挂片保护抱石起步，指缝到第 2 个挂片左跨，约 6 米后回右缝，过拳缝上平台。",
+      "en": "Boulder past a bolt into fingers. Step left at the second bolt, return right after 6 m (20 ft) and climb past fists to a ledge."
+     }
+    },
+    {
+     "t": {
+      "zh": "外张缝后往右横移，过 2 个挂片上小台，最后 4 个挂片的石板更难。",
+      "en": "Traverse right out of the flare. Two bolts lead to a stance and four more protect harder slab."
+     }
+    }
+   ]
+  },
+  "121850778": {
+   "gear": {
+    "zh": "0.5、0.75、6 号各 1 个，7 号或绿 Big Bro 1 个，1、2、4 号各 2 个，5 号 3 个。末段有 2 个挂片。",
+    "en": "Singles #0.5, #0.75 and #6, one #7 or green Big Bro, doubles #1, #2 and #4, triples #5. Two bolts on the finish."
+   },
+   "pitches": [
+    {},
+    {},
+    {},
+    {
+     "t": {
+      "zh": "短内角岩质差，有 2 个挂片，向右上台横移后简单攀爬登顶。",
+      "en": "Two bolts protect poor rock in the short corner. Step onto the right ledge and traverse to easy summit moves."
+     }
+    }
+   ]
+  },
+  "121796427": {
+   "gear": {
+    "zh": "常规裂缝装备另加蓝 Big Bro 2–4 个或 BD 7、8 号大塞，可混用。评论有先用 2、3 号及 4 号 2 个，再用紫 2、绿 3、蓝 6、金 1 个 Big Bro 的记录。",
+    "en": "Standard rack plus two to four blue Big Bros or BD #7 and #8 cams, or a mix. One account used #2, #3 and two #4 cams, then two purple, three green, six blue and one gold Big Bro."
+   }
+  },
+  "121878435": {
+   "gear": {
+    "zh": "C3 0–2 号各 2 个，BD 0.3–0.75 号各 2–3 个，1、2、4 号各 2 个，3 号 4 个，首段有 2 个挂片。",
+    "en": "Doubles in sizes 0–2 C3, two to three each BD #0.3–#0.75, doubles #1, #2 and #4, four #3 cams. Two bolts on pitch one."
+   },
+   "pitches": [
+    {
+     "t": {
+      "zh": "指尖缝放宽至 0.5–0.75 号，在挂片处向左跨上石柱，再过 1 个挂片到站。",
+      "en": "Tips widen to #0.5–#0.75. Step left onto the pillar at a bolt, then pass another to the anchor."
+     }
+    },
+    {}
+   ]
+  },
+  "126211398": {
+   "gear": {
+    "zh": "0.2–2 号，数量未载，另带 2 把快挂。横缝用 0.5 号，细缝用黑 Totem 或约 0.2 号。",
+    "en": "#0.2–#2, counts unspecified, plus two draws. A #0.5 protects the horizontal, black Totem or roughly #0.2 for the thin crack."
+   },
+   "sum": {
+    "zh": "从左横移扣第 1 个挂片，借岩面过第 2 个挂片，在横缝上方沿细缝进主内角。窄手缝放宽成长手缝，临到站又收细，凹处可卡手扣站。",
+    "en": "Traverse in from the left, face climb past two bolts and take the thin crack above a horizontal into the main corner. Thin hands widen to sustained hands, then narrow to fingers before a jam in the alcove at the anchor."
+   }
+  },
+  "123677824": {
+   "gear": {
+    "zh": "带到 6 号。正文说烟囱有 2–3 个挂片，评论称 2 个挂片分在两壁，建议 5、6 号各 3 个、绿 Big Bro 1 个、可延长快挂 2 把。",
+    "en": "Gear to #6. The description says two or three bolts, a report notes two on opposite walls and recommends three each #5 and #6, one green Big Bro and two alpine draws."
+   },
+   "descent": {
+    "zh": "①用单绳先绳降回起步站。②检查下站连接件后再降到路面（绳长未载）。",
+    "en": "① Make the first single-rope rappel to the starting belay. ② Inspect the lower anchor hardware, then rappel to the road (rope length unspecified)."
+   }
+  }
+ }
+}

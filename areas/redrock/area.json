@@ -1,0 +1,2332 @@
+{
+  "order": 1,
+  "name": "Red Rock",
+  "place": {
+    "zh": "内华达 · 拉斯维加斯以西",
+    "en": "Nevada · west of Las Vegas"
+  },
+  "title": {
+    "zh": "Red Rock 攀岩地图",
+    "en": "Red Rock Climbing Map"
+  },
+  "theme": "#fffaf2",
+  "built": "2026-12-24",
+  "map": {
+    "center": [
+      -115.446,
+      36.099
+    ],
+    "zoom": 10.8,
+    "bounds": [
+      35.96,
+      -115.59,
+      36.21,
+      -115.35
+    ],
+    "terrainMin": 300
+  },
+  "zones": [
+    {
+      "key": "p1",
+      "name": {
+        "zh": "第一停车点（Calico I）",
+        "en": "First Pullout (Calico I)"
+      },
+      "short": {
+        "zh": "第一停车点",
+        "en": "First Pullout"
+      },
+      "lat": 36.14648,
+      "lng": -115.43165,
+      "bounds": [
+        36.14,
+        -115.44,
+        36.16,
+        -115.42
+      ],
+      "group": {
+        "zh": "Scenic Drive 环线",
+        "en": "Scenic Drive loop"
+      },
+      "label": {
+        "zh": "Calico I",
+        "en": "Calico I"
+      },
+      "warn": {
+        "zh": "11 月至次年 2 月通常 17:00 关门，感恩节和圣诞节 12:00 关门。关门后车还在环线内，须提前办晚归许可。",
+        "en": "The loop closes at 17:00 Nov–Feb, at 12:00 on Thanksgiving and Christmas. Get a Late Exit Pass in advance if your car will be inside at closing."
+      },
+      "note": {
+        "zh": "自环线入口 {in1} 公里",
+        "en": "{in1} km from the Scenic Drive entrance"
+      }
+    },
+    {
+      "key": "p2",
+      "name": {
+        "zh": "第二停车点（Calico II）",
+        "en": "Second Pullout (Calico II)"
+      },
+      "short": {
+        "zh": "第二停车点",
+        "en": "Second Pullout"
+      },
+      "lat": 36.15182,
+      "lng": -115.43752,
+      "bounds": [
+        36.14,
+        -115.44,
+        36.16,
+        -115.42
+      ],
+      "group": {
+        "zh": "Scenic Drive 环线",
+        "en": "Scenic Drive loop"
+      },
+      "label": {
+        "zh": "Calico II",
+        "en": "Calico II"
+      },
+      "warn": {
+        "zh": "车位少，周末和假日一早就满。",
+        "en": "Parking is limited and fills up early on weekends and holidays."
+      },
+      "note": {
+        "zh": "从第一停车点再开 {in2} 公里",
+        "en": "{in2} km past the First Pullout"
+      }
+    },
+    {
+      "key": "quarry",
+      "name": {
+        "zh": "Sandstone Quarry 停车场",
+        "en": "Sandstone Quarry parking"
+      },
+      "short": {
+        "zh": "Sandstone Quarry",
+        "en": "Sandstone Quarry"
+      },
+      "lat": 36.162062,
+      "lng": -115.450089,
+      "group": {
+        "zh": "Scenic Drive 环线",
+        "en": "Scenic Drive loop"
+      },
+      "note": {
+        "zh": "自环线入口 {quarry} 公里，第二停车点之后",
+        "en": "From the Scenic Drive entrance {quarry} km, past Calico II"
+      },
+      "warn": {
+        "zh": "11 月至次年 2 月通常 17:00 关门，感恩节和圣诞节 12:00 关门。关门后车还在环线内，须提前办晚归许可。",
+        "en": "The loop closes at 17:00 Nov–Feb, at 12:00 on Thanksgiving and Christmas. Get a Late Exit Pass in advance if your car will be inside at closing."
+      },
+      "src": [
+        "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon",
+        "https://www.blm.gov/nevada/red-rock-canyon-nca/recreation",
+        "https://www.mountainproject.com/area/105731956/sandstone-quarry",
+        "https://www.openstreetmap.org/way/330274130"
+      ],
+      "checked": "2026-12-12",
+      "status": "verified",
+      "bounds": [
+        36.15494,
+        -115.45605,
+        36.16935,
+        -115.4371
+      ]
+    },
+    {
+      "key": "white",
+      "name": {
+        "zh": "White Rock Spring 停车场",
+        "en": "White Rock Spring parking"
+      },
+      "short": {
+        "zh": "White Rock Spring",
+        "en": "White Rock Spring"
+      },
+      "lat": 36.166308,
+      "lng": -115.475429,
+      "group": {
+        "zh": "Scenic Drive 环线",
+        "en": "Scenic Drive loop"
+      },
+      "note": {
+        "zh": "自环线入口 {white} 公里，右转上土路",
+        "en": "From the Scenic Drive entrance {white} km, turn right onto a dirt road"
+      },
+      "warn": {
+        "zh": "11 月至次年 2 月通常 17:00 关门，感恩节和圣诞节 12:00 关门。关门后车还在环线内，须提前办晚归许可。",
+        "en": "The loop closes at 17:00 Nov–Feb, at 12:00 on Thanksgiving and Christmas. Get a Late Exit Pass in advance if your car will be inside at closing."
+      },
+      "src": [
+        "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon",
+        "https://www.blm.gov/nevada/red-rock-canyon-nca/recreation",
+        "https://www.mountainproject.com/area/105731983/white-rock-spring",
+        "https://www.openstreetmap.org/way/561913548"
+      ],
+      "checked": "2026-12-12",
+      "status": "verified",
+      "bounds": [
+        36.163308,
+        -115.49374,
+        36.17244,
+        -115.472429
+      ],
+      "maxApproach": 2200
+    },
+    {
+      "key": "lost",
+      "name": {
+        "zh": "Lost Creek 停车场",
+        "en": "Lost Creek parking"
+      },
+      "short": {
+        "zh": "Lost Creek",
+        "en": "Lost Creek"
+      },
+      "lat": 36.157444,
+      "lng": -115.493663,
+      "group": {
+        "zh": "Scenic Drive 环线",
+        "en": "Scenic Drive loop"
+      },
+      "note": {
+        "zh": "自环线入口 {lost} 公里，Willow Spring 支路第一处停车场",
+        "en": "From the Scenic Drive entrance {lost} km, first lot on the Willow Spring spur"
+      },
+      "warn": {
+        "zh": "11 月至次年 2 月通常 17:00 关门，感恩节和圣诞节 12:00 关门。关门后车还在环线内，须提前办晚归许可。",
+        "en": "The loop closes at 17:00 Nov–Feb, at 12:00 on Thanksgiving and Christmas. Get a Late Exit Pass in advance if your car will be inside at closing."
+      },
+      "src": [
+        "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon",
+        "https://www.blm.gov/nevada/red-rock-canyon-nca/recreation",
+        "https://www.mountainproject.com/area/105731968/willow-spring",
+        "https://www.openstreetmap.org/way/366134430"
+      ],
+      "checked": "2026-12-12",
+      "status": "verified",
+      "bounds": [
+        36.14794,
+        -115.50476,
+        36.16672,
+        -115.4875
+      ]
+    },
+    {
+      "key": "willow",
+      "name": {
+        "zh": "Willow Spring 野餐区",
+        "en": "Willow Spring Picnic Area"
+      },
+      "short": {
+        "zh": "Willow Spring",
+        "en": "Willow Spring"
+      },
+      "lat": 36.16061,
+      "lng": -115.498303,
+      "group": {
+        "zh": "Scenic Drive 环线",
+        "en": "Scenic Drive loop"
+      },
+      "note": {
+        "zh": "自环线入口 {willow} 公里，过 Lost Creek 到野餐区",
+        "en": "From the Scenic Drive entrance {willow} km, past Lost Creek at the picnic area"
+      },
+      "warn": {
+        "zh": "11 月至次年 2 月通常 17:00 关门，感恩节和圣诞节 12:00 关门。关门后车还在环线内，须提前办晚归许可。",
+        "en": "The loop closes at 17:00 Nov–Feb, at 12:00 on Thanksgiving and Christmas. Get a Late Exit Pass in advance if your car will be inside at closing."
+      },
+      "src": [
+        "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon",
+        "https://www.blm.gov/nevada/red-rock-canyon-nca/recreation",
+        "https://www.mountainproject.com/area/105731968/willow-spring",
+        "https://www.openstreetmap.org/way/893771027"
+      ],
+      "checked": "2026-12-12",
+      "status": "verified",
+      "bounds": [
+        36.14881,
+        -115.50902,
+        36.16394,
+        -115.49499
+      ]
+    },
+    {
+      "key": "icebox",
+      "name": {
+        "zh": "Icebox Canyon 停车场",
+        "en": "Icebox Canyon parking"
+      },
+      "short": {
+        "zh": "Icebox Canyon",
+        "en": "Icebox Canyon"
+      },
+      "lat": 36.150272,
+      "lng": -115.48413,
+      "group": {
+        "zh": "Scenic Drive 环线",
+        "en": "Scenic Drive loop"
+      },
+      "note": {
+        "zh": "自环线入口 {icebox} 公里，过 Willow Spring 岔口",
+        "en": "From the Scenic Drive entrance {icebox} km, past the Willow Spring turnoff"
+      },
+      "warn": {
+        "zh": "11 月至次年 2 月通常 17:00 关门，感恩节和圣诞节 12:00 关门。关门后车还在环线内，须提前办晚归许可。",
+        "en": "The loop closes at 17:00 Nov–Feb, at 12:00 on Thanksgiving and Christmas. Get a Late Exit Pass in advance if your car will be inside at closing."
+      },
+      "src": [
+        "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon",
+        "https://www.blm.gov/nevada/red-rock-canyon-nca/recreation",
+        "https://www.mountainproject.com/area/105731945/icebox-canyon",
+        "https://www.openstreetmap.org/way/390775724"
+      ],
+      "checked": "2026-12-12",
+      "status": "verified",
+      "bounds": [
+        36.14012,
+        -115.49703,
+        36.153272,
+        -115.48113
+      ]
+    },
+    {
+      "key": "pine",
+      "name": {
+        "zh": "Pine Creek Canyon 停车场",
+        "en": "Pine Creek Canyon parking"
+      },
+      "short": {
+        "zh": "Pine Creek Canyon",
+        "en": "Pine Creek Canyon"
+      },
+      "lat": 36.129148,
+      "lng": -115.473354,
+      "group": {
+        "zh": "Scenic Drive 环线",
+        "en": "Scenic Drive loop"
+      },
+      "note": {
+        "zh": "自环线入口 {pine} 公里，也可进 Juniper Canyon",
+        "en": "From the Scenic Drive entrance {pine} km, also serves Juniper Canyon"
+      },
+      "warn": {
+        "zh": "11 月至次年 2 月通常 17:00 关门，感恩节和圣诞节 12:00 关门。关门后车还在环线内，须提前办晚归许可。",
+        "en": "The loop closes at 17:00 Nov–Feb, at 12:00 on Thanksgiving and Christmas. Get a Late Exit Pass in advance if your car will be inside at closing."
+      },
+      "src": [
+        "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon",
+        "https://www.blm.gov/nevada/red-rock-canyon-nca/recreation",
+        "https://www.mountainproject.com/area/105731962/pine-creek-canyon",
+        "https://www.openstreetmap.org/way/561913558"
+      ],
+      "checked": "2026-12-12",
+      "status": "verified",
+      "bounds": [
+        36.10913,
+        -115.4987,
+        36.13791,
+        -115.470354
+      ],
+      "maxApproach": 3600
+    },
+    {
+      "key": "oak",
+      "name": {
+        "zh": "Oak Creek（环线内）",
+        "en": "Oak Creek (Scenic Drive)"
+      },
+      "short": {
+        "zh": "Oak Creek",
+        "en": "Oak Creek"
+      },
+      "lat": 36.110938,
+      "lng": -115.466208,
+      "group": {
+        "zh": "Scenic Drive 环线",
+        "en": "Scenic Drive loop"
+      },
+      "note": {
+        "zh": "自环线入口 {oak} 公里，最后约 1.3 公里为砂石路",
+        "en": "From the Scenic Drive entrance {oak} km, last 1.3 km on gravel"
+      },
+      "warn": {
+        "zh": "11 月至次年 2 月通常 17:00 关门，感恩节和圣诞节 12:00 关门。关门后车还在环线内，须提前办晚归许可。",
+        "en": "The loop closes at 17:00 Nov–Feb, at 12:00 on Thanksgiving and Christmas. Get a Late Exit Pass in advance if your car will be inside at closing."
+      },
+      "src": [
+        "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon",
+        "https://www.blm.gov/nevada/red-rock-canyon-nca/recreation",
+        "https://www.mountainproject.com/area/105731965/oak-creek-canyon",
+        "https://www.openstreetmap.org/way/255588688"
+      ],
+      "checked": "2026-12-12",
+      "status": "verified",
+      "bounds": [
+        36.0942,
+        -115.49798,
+        36.113938,
+        -115.463208
+      ],
+      "maxApproach": 3300
+    },
+    {
+      "key": "pk",
+      "name": {
+        "zh": "Kraft Mountain 停车场",
+        "en": "Kraft Mountain parking"
+      },
+      "short": {
+        "zh": "Kraft 停车场",
+        "en": "Kraft parking"
+      },
+      "lat": 36.1568,
+      "lng": -115.42107,
+      "bounds": [
+        36.14,
+        -115.44,
+        36.18,
+        -115.405
+      ],
+      "warn": {
+        "zh": "停车请避开住户出入口和禁停路段。",
+        "en": "Keep driveways and no-parking areas clear."
+      },
+      "group": {
+        "zh": "Calico Basin",
+        "en": "Calico Basin"
+      },
+      "note": {
+        "zh": "自 Calico Basin Road 路口 {cbk} 公里，到路尽头",
+        "en": "{cbk} km from the Calico Basin Road turnoff, at the end of the road"
+      },
+      "maxApproach": 2400
+    },
+    {
+      "key": "pr",
+      "name": {
+        "zh": "Red Spring 停车场",
+        "en": "Red Spring parking"
+      },
+      "short": {
+        "zh": "Red Spring 停车场",
+        "en": "Red Spring parking"
+      },
+      "lat": 36.14689,
+      "lng": -115.41875,
+      "bounds": [
+        36.14,
+        -115.435,
+        36.165,
+        -115.405
+      ],
+      "group": {
+        "zh": "Calico Basin",
+        "en": "Calico Basin"
+      },
+      "note": {
+        "zh": "自 Calico Basin Road 路口 {cbr} 公里",
+        "en": "{cbr} km from the Calico Basin Road turnoff"
+      },
+      "maxApproach": 1700
+    },
+    {
+      "key": "middle",
+      "name": {
+        "zh": "Middle Oak Creek（159 号公路）",
+        "en": "Middle Oak Creek (SR 159)"
+      },
+      "short": {
+        "zh": "Middle Oak Creek",
+        "en": "Middle Oak Creek"
+      },
+      "lat": 36.102124,
+      "lng": -115.449886,
+      "group": {
+        "zh": "环线外（不过收费站）",
+        "en": "Outside the loop (no fee station)"
+      },
+      "note": {
+        "zh": "自环线入口 {middle} 公里，沿 159 号公路向南，过环线出口",
+        "en": "From the Scenic Drive entrance {middle} km, south on SR 159 past the loop exit"
+      },
+      "warn": {
+        "zh": "这里是 159 号公路旁的入口，和环线内的 Oak Creek 停车场相隔较远。",
+        "en": "This is the SR 159 access, well away from the Oak Creek lot inside the loop."
+      },
+      "src": [
+        "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon",
+        "https://www.mountainproject.com/area/105731965/oak-creek-canyon",
+        "https://www.openstreetmap.org/way/542480530"
+      ],
+      "checked": "2026-12-12",
+      "status": "verified",
+      "bounds": [
+        36.09677,
+        -115.49438,
+        36.105124,
+        -115.446886
+      ],
+      "maxApproach": 4200
+    },
+    {
+      "key": "first",
+      "name": {
+        "zh": "First Creek 停车场",
+        "en": "First Creek parking"
+      },
+      "short": {
+        "zh": "First Creek",
+        "en": "First Creek"
+      },
+      "lat": 36.081316,
+      "lng": -115.447918,
+      "group": {
+        "zh": "环线外（不过收费站）",
+        "en": "Outside the loop (no fee station)"
+      },
+      "note": {
+        "zh": "自环线入口 {first} 公里，沿 159 号公路向南，过 Oak Creek",
+        "en": "From the Scenic Drive entrance {first} km, south on SR 159 past Oak Creek"
+      },
+      "src": [
+        "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon",
+        "https://www.mountainproject.com/area/105731971/first-creek-canyon",
+        "https://www.openstreetmap.org/way/890843471"
+      ],
+      "checked": "2026-12-12",
+      "status": "verified",
+      "bounds": [
+        36.05942,
+        -115.48716,
+        36.08564,
+        -115.444918
+      ],
+      "maxApproach": 3700
+    },
+    {
+      "key": "velvet",
+      "name": {
+        "zh": "Black Velvet Canyon 停车场",
+        "en": "Black Velvet Canyon parking"
+      },
+      "short": {
+        "zh": "Black Velvet Canyon",
+        "en": "Black Velvet Canyon"
+      },
+      "lat": 36.0344992,
+      "lng": -115.4496665,
+      "group": {
+        "zh": "环线外（不过收费站）",
+        "en": "Outside the loop (no fee station)"
+      },
+      "note": {
+        "zh": "自 159 与 160 路口西侧 {velvet} 公里，从 Late Night 转土路，建议高底盘",
+        "en": "From just west of SR 159 / SR 160 {velvet} km, dirt road via Late Night, high clearance recommended"
+      },
+      "warn": {
+        "zh": "土路泥泞时别驶入。Black Velvet 和 Late Night 两处步道口都禁止露营。",
+        "en": "Avoid the dirt road when muddy. No camping at either Black Velvet or Late Night trailhead."
+      },
+      "src": [
+        "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon",
+        "https://www.mountainproject.com/area/105731948/black-velvet-canyon",
+        "https://www.openstreetmap.org/way/73903285"
+      ],
+      "checked": "2026-12-12",
+      "status": "unverified",
+      "bounds": [
+        36.02948,
+        -115.46952,
+        36.04197,
+        -115.446667
+      ],
+      "unverified": true,
+      "maxApproach": 1800
+    },
+    {
+      "key": "windy",
+      "name": {
+        "zh": "Windy Peak 停车场",
+        "en": "Windy Peak parking"
+      },
+      "short": {
+        "zh": "Windy Peak",
+        "en": "Windy Peak"
+      },
+      "lat": 36.0127763,
+      "lng": -115.4542092,
+      "group": {
+        "zh": "环线外（不过收费站）",
+        "en": "Outside the loop (no fee station)"
+      },
+      "note": {
+        "zh": "自 159 与 160 路口西侧 {windy} 公里，160 号公路北侧土路，停车位置为估计",
+        "en": "From just west of SR 159 / SR 160 {windy} km, dirt road north of SR 160, pullout approximate"
+      },
+      "warn": {
+        "zh": "土路岔口多，停车位置未核实。请按现场标志判断，不要把地图标记当作指定车位。",
+        "en": "Multiple dirt roads. The pullout is unverified. Follow local signs. The pin is not a designated parking spot."
+      },
+      "src": [
+        "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon",
+        "https://www.mountainproject.com/area/105731959/windy-peak",
+        "https://www.openstreetmap.org/way/73893029"
+      ],
+      "checked": "2026-12-12",
+      "status": "unverified",
+      "bounds": [
+        36.009776,
+        -115.47311,
+        36.0222,
+        -115.451209
+      ],
+      "unverified": true,
+      "maxApproach": 2100
+    }
+  ],
+  "drive": {
+    "title": {
+      "zh": "开车路线",
+      "en": "Driving directions"
+    },
+    "legs": [
+      {
+        "key": "in1",
+        "from": [
+          -115.4213477,
+          36.1315904
+        ],
+        "to": "p1"
+      },
+      {
+        "key": "in2",
+        "from": "p1",
+        "to": "p2"
+      },
+      {
+        "key": "out",
+        "from": "p2",
+        "to": [
+          -115.449292,
+          36.111143
+        ],
+        "exit": true
+      },
+      {
+        "key": "cbr",
+        "from": [
+          -115.3994847,
+          36.1415892
+        ],
+        "to": "pr"
+      },
+      {
+        "key": "cbk",
+        "from": [
+          -115.3994847,
+          36.1415892
+        ],
+        "to": "pk"
+      },
+      {
+        "key": "quarry",
+        "from": [
+          -115.4213477,
+          36.1315904
+        ],
+        "to": "quarry"
+      },
+      {
+        "key": "white",
+        "from": [
+          -115.4213477,
+          36.1315904
+        ],
+        "to": "white"
+      },
+      {
+        "key": "lost",
+        "from": [
+          -115.4213477,
+          36.1315904
+        ],
+        "to": "lost"
+      },
+      {
+        "key": "willow",
+        "from": [
+          -115.4213477,
+          36.1315904
+        ],
+        "to": "willow"
+      },
+      {
+        "key": "icebox",
+        "from": [
+          -115.4213477,
+          36.1315904
+        ],
+        "to": "icebox"
+      },
+      {
+        "key": "pine",
+        "from": [
+          -115.4213477,
+          36.1315904
+        ],
+        "to": "pine"
+      },
+      {
+        "key": "oak",
+        "from": [
+          -115.4213477,
+          36.1315904
+        ],
+        "to": "oak"
+      },
+      {
+        "key": "middle",
+        "from": [
+          -115.4213477,
+          36.1315904
+        ],
+        "to": "middle"
+      },
+      {
+        "key": "first",
+        "from": [
+          -115.4213477,
+          36.1315904
+        ],
+        "to": "first"
+      },
+      {
+        "key": "velvet",
+        "from": [
+          -115.35985,
+          36.0348493
+        ],
+        "to": "velvet"
+      },
+      {
+        "key": "windy",
+        "from": [
+          -115.35985,
+          36.0348493
+        ],
+        "to": "windy"
+      }
+    ],
+    "markers": [
+      {
+        "at": [
+          -115.4213477,
+          36.1315904
+        ],
+        "label": {
+          "zh": "环线入口",
+          "en": "Scenic Drive entrance"
+        }
+      },
+      {
+        "at": [
+          -115.3994847,
+          36.1415892
+        ],
+        "label": {
+          "zh": "Calico Basin 路口",
+          "en": "Calico Basin turnoff"
+        },
+        "anchor": "right"
+      },
+      {
+        "at": [
+          -115.35985,
+          36.0348493
+        ],
+        "label": {
+          "zh": "159 与 160 路口西侧",
+          "en": "West of SR 159 / SR 160"
+        }
+      },
+      {
+        "at": [
+          -115.432133,
+          36.009576
+        ],
+        "label": {
+          "zh": "Late Night 岔口",
+          "en": "Late Night turnoff"
+        }
+      }
+    ],
+    "arrows": [
+      {
+        "legs": [
+          "in1",
+          "in2"
+        ],
+        "spacing": 800
+      }
+    ],
+    "loopNames": [
+      "Scenic Loop Drive",
+      "Red Rock Scenic Drive"
+    ]
+  },
+  "info": {
+    "footer": {
+      "zh": "底图来自 Esri World Imagery 和 USGS Topo，高程来自 USGS 3DEP。道路与步道 © OpenStreetMap 贡献者。线路资料来自 Mountain Project。仅供个人使用。数据整理于 {built}。",
+      "en": "Maps by Esri World Imagery and USGS Topo. Elevation by USGS 3DEP. Roads and trails © OpenStreetMap contributors. Routes from Mountain Project. For personal use only. Data compiled on {built}."
+    }
+  },
+  "offline": {
+    "boxes": {
+      "mid": [
+        36.128,
+        -115.447,
+        36.166,
+        -115.414
+      ],
+      "ck": [
+        36.156,
+        -115.4262,
+        36.1625,
+        -115.4098
+      ],
+      "cr": [
+        36.1425,
+        -115.4245,
+        36.1485,
+        -115.418
+      ],
+      "p1": {
+        "zone": "p1"
+      },
+      "p2": {
+        "zone": "p2"
+      },
+      "walk-pk": {
+        "zone": "pk",
+        "margin": 0.001
+      },
+      "walk-pr": {
+        "zone": "pr",
+        "margin": 0.001
+      },
+      "walk-quarry": {
+        "zone": "quarry",
+        "margin": 0.001
+      },
+      "walk-white": {
+        "zone": "white",
+        "margin": 0.001
+      },
+      "walk-lost": {
+        "zone": "lost",
+        "margin": 0.001
+      },
+      "walk-willow": {
+        "zone": "willow",
+        "margin": 0.001
+      },
+      "walk-icebox": {
+        "zone": "icebox",
+        "margin": 0.001
+      },
+      "walk-pine": {
+        "zone": "pine",
+        "margin": 0.001
+      },
+      "walk-oak": {
+        "zone": "oak",
+        "margin": 0.001
+      },
+      "walk-middle": {
+        "zone": "middle",
+        "margin": 0.001
+      },
+      "walk-first": {
+        "zone": "first",
+        "margin": 0.001
+      },
+      "walk-velvet": {
+        "zone": "velvet",
+        "margin": 0.001
+      },
+      "walk-windy": {
+        "zone": "windy",
+        "margin": 0.001
+      },
+      "quarry": [
+        36.160962,
+        -115.451389,
+        36.163162,
+        -115.448789
+      ],
+      "white": [
+        36.165208,
+        -115.476729,
+        36.167408,
+        -115.474129
+      ],
+      "lost": [
+        36.156344,
+        -115.494963,
+        36.158544,
+        -115.492363
+      ],
+      "willow": [
+        36.15951,
+        -115.499603,
+        36.16171,
+        -115.497003
+      ],
+      "icebox": [
+        36.149172,
+        -115.48543,
+        36.151372,
+        -115.48283
+      ],
+      "pine": [
+        36.128048,
+        -115.474654,
+        36.130248,
+        -115.472054
+      ],
+      "oak": [
+        36.109838,
+        -115.467508,
+        36.112038,
+        -115.464908
+      ],
+      "middle": [
+        36.101024,
+        -115.451186,
+        36.103224,
+        -115.448586
+      ],
+      "first": [
+        36.080216,
+        -115.449218,
+        36.082416,
+        -115.446618
+      ],
+      "velvet": [
+        36.033399,
+        -115.450967,
+        36.035599,
+        -115.448367
+      ],
+      "windy": [
+        36.011676,
+        -115.455509,
+        36.013876,
+        -115.452909
+      ],
+      "the-crd": [
+        36.14579,
+        -115.42376,
+        36.14799,
+        -115.42116
+      ],
+      "coco-crag": [
+        36.14535,
+        -115.42427,
+        36.14755,
+        -115.42167
+      ],
+      "jabba-the-hutt-rock": [
+        36.14494,
+        -115.42361,
+        36.14714,
+        -115.42101
+      ],
+      "moderate-mecca-lower": [
+        36.14092,
+        -115.42223,
+        36.14312,
+        -115.41963
+      ],
+      "moderate-mecca-upper": [
+        36.14107,
+        -115.4226,
+        36.14327,
+        -115.42
+      ],
+      "red-springs-rock": [
+        36.14469,
+        -115.42413,
+        36.14689,
+        -115.42153
+      ],
+      "riding-hood-wall": [
+        36.14837,
+        -115.42803,
+        36.15057,
+        -115.42543
+      ],
+      "black-wall-happy-acres": [
+        36.15122,
+        -115.43187,
+        36.15342,
+        -115.42927
+      ],
+      "cut-your-teeth-crag": [
+        36.1523,
+        -115.43301,
+        36.1545,
+        -115.43041
+      ],
+      "gnat-man-crag": [
+        36.15048,
+        -115.42994,
+        36.15268,
+        -115.42734
+      ],
+      "the-fringe": [
+        36.16052,
+        -115.43639,
+        36.16272,
+        -115.43379
+      ],
+      "the-kragle": [
+        36.16048,
+        -115.43701,
+        36.16268,
+        -115.43441
+      ],
+      "ash-midway": [
+        36.16163,
+        -115.43804,
+        36.16383,
+        -115.43544
+      ],
+      "ash-northeast": [
+        36.16028,
+        -115.43435,
+        36.16248,
+        -115.43175
+      ],
+      "tank-peak-east-face": [
+        36.16153,
+        -115.43827,
+        36.16373,
+        -115.43567
+      ],
+      "visa-expired": [
+        36.15979,
+        -115.43306,
+        36.16199,
+        -115.43046
+      ],
+      "conundrum-crag": [
+        36.16212,
+        -115.41447,
+        36.16432,
+        -115.41187
+      ],
+      "family-crag": [
+        36.16258,
+        -115.41451,
+        36.16478,
+        -115.41191
+      ],
+      "gateway-crag": [
+        36.16539,
+        -115.42003,
+        36.16759,
+        -115.41743
+      ],
+      "kraft-crags": [
+        36.16019,
+        -115.41855,
+        36.16239,
+        -115.41595
+      ],
+      "sunny-and-steep": [
+        36.16876,
+        -115.42451,
+        36.17096,
+        -115.42191
+      ],
+      "the-swirly-cliff": [
+        36.16492,
+        -115.4166,
+        36.16712,
+        -115.414
+      ],
+      "three-peaks-cliff": [
+        36.16163,
+        -115.42693,
+        36.16383,
+        -115.42433
+      ],
+      "winter-heat-wall": [
+        36.16766,
+        -115.42375,
+        36.16986,
+        -115.42115
+      ],
+      "yin-and-yang-cliff": [
+        36.16681,
+        -115.42825,
+        36.16901,
+        -115.42565
+      ],
+      "bw-wall": [
+        36.15684,
+        -115.44163,
+        36.15904,
+        -115.43903
+      ],
+      "the-pier": [
+        36.1596,
+        -115.44757,
+        36.1618,
+        -115.44497
+      ],
+      "running-man-wall": [
+        36.15906,
+        -115.4436,
+        36.16126,
+        -115.441
+      ],
+      "stratocaster-area": [
+        36.15742,
+        -115.4414,
+        36.15962,
+        -115.4388
+      ],
+      "front-corridor-right": [
+        36.16155,
+        -115.45059,
+        36.16375,
+        -115.44799
+      ],
+      "chrysler-crack-buttress": [
+        36.1617,
+        -115.44938,
+        36.1639,
+        -115.44678
+      ],
+      "broast-and-toast-wall": [
+        36.16525,
+        -115.45435,
+        36.16745,
+        -115.45175
+      ],
+      "angel-food-wall": [
+        36.16816,
+        -115.4909,
+        36.17036,
+        -115.4883
+      ],
+      "seraphim-wall": [
+        36.16834,
+        -115.49204,
+        36.17054,
+        -115.48944
+      ],
+      "the-ledger-crags": [
+        36.16262,
+        -115.4918,
+        36.16482,
+        -115.4892
+      ],
+      "the-case-face": [
+        36.15709,
+        -115.50067,
+        36.15929,
+        -115.49807
+      ],
+      "childrens-crag": [
+        36.15984,
+        -115.502,
+        36.16204,
+        -115.4994
+      ],
+      "graduate-cliff": [
+        36.15656,
+        -115.50071,
+        36.15876,
+        -115.49811
+      ],
+      "hidden-falls-wall": [
+        36.15465,
+        -115.4989,
+        36.15685,
+        -115.4963
+      ],
+      "higher-learning-wall-goodman-peak": [
+        36.14984,
+        -115.50306,
+        36.15204,
+        -115.50046
+      ],
+      "lost-creek-canyon": [
+        36.15428,
+        -115.49963,
+        36.15648,
+        -115.49703
+      ],
+      "willow-midway": [
+        36.15071,
+        -115.50732,
+        36.15291,
+        -115.50472
+      ],
+      "mossy-ledges-area": [
+        36.15815,
+        -115.5022,
+        36.16035,
+        -115.4996
+      ],
+      "ragged-edges-area": [
+        36.15646,
+        -115.49929,
+        36.15866,
+        -115.49669
+      ],
+      "upper-case": [
+        36.15676,
+        -115.50129,
+        36.15896,
+        -115.49869
+      ],
+      "willow-springs-south": [
+        36.15357,
+        -115.49753,
+        36.15577,
+        -115.49493
+      ],
+      "necromancer-wall": [
+        36.1429,
+        -115.49199,
+        36.1451,
+        -115.48939
+      ],
+      "sunnyside-crags": [
+        36.1439,
+        -115.49533,
+        36.1461,
+        -115.49273
+      ],
+      "tiki-cliff": [
+        36.14202,
+        -115.49225,
+        36.14422,
+        -115.48965
+      ],
+      "dark-shadows-wall": [
+        36.12289,
+        -115.49636,
+        36.12509,
+        -115.49376
+      ],
+      "mescalito-east-face": [
+        36.12191,
+        -115.49395,
+        36.12411,
+        -115.49135
+      ],
+      "southeast-buttress": [
+        36.12068,
+        -115.49407,
+        36.12288,
+        -115.49147
+      ],
+      "brass-wall": [
+        36.12411,
+        -115.49239,
+        36.12631,
+        -115.48979
+      ],
+      "beer-and-ice-gully": [
+        36.12547,
+        -115.49029,
+        36.12767,
+        -115.48769
+      ],
+      "the-abutment": [
+        36.13103,
+        -115.48834,
+        36.13323,
+        -115.48574
+      ],
+      "flight-path-area": [
+        36.12806,
+        -115.4879,
+        36.13026,
+        -115.4853
+      ],
+      "gemstone-gully": [
+        36.13127,
+        -115.4901,
+        36.13347,
+        -115.4875
+      ],
+      "little-manhattan": [
+        36.13381,
+        -115.49081,
+        36.13601,
+        -115.48821
+      ],
+      "magic-mountain-north": [
+        36.12016,
+        -115.49153,
+        36.12236,
+        -115.48893
+      ],
+      "stick-gully": [
+        36.12794,
+        -115.4891,
+        36.13014,
+        -115.4865
+      ],
+      "ginger-buttress": [
+        36.11103,
+        -115.48959,
+        36.11323,
+        -115.48699
+      ],
+      "cloud-tower": [
+        36.11127,
+        -115.49038,
+        36.11347,
+        -115.48778
+      ],
+      "brownstone-wall": [
+        36.11373,
+        -115.497,
+        36.11593,
+        -115.4944
+      ],
+      "luxor-wall": [
+        36.11326,
+        -115.48837,
+        36.11546,
+        -115.48577
+      ],
+      "jackrabbit-buttress": [
+        36.11416,
+        -115.49083,
+        36.11636,
+        -115.48823
+      ],
+      "jungle-wall": [
+        36.11666,
+        -115.49126,
+        36.11886,
+        -115.48866
+      ],
+      "rose-tower": [
+        36.1167,
+        -115.48935,
+        36.1189,
+        -115.48675
+      ],
+      "league-of-notions-area": [
+        36.0961,
+        -115.4854,
+        36.0983,
+        -115.4828
+      ],
+      "oakey-buttress": [
+        36.09867,
+        -115.49268,
+        36.10087,
+        -115.49008
+      ],
+      "the-triad": [
+        36.09942,
+        -115.48657,
+        36.10162,
+        -115.48397
+      ],
+      "eagle-wall": [
+        36.10328,
+        -115.49628,
+        36.10548,
+        -115.49368
+      ],
+      "solar-slab-lower-tier": [
+        36.10223,
+        -115.48807,
+        36.10443,
+        -115.48547
+      ],
+      "solar-slab-upper-tier": [
+        36.10262,
+        -115.48905,
+        36.10482,
+        -115.48645
+      ],
+      "the-friar-and-byrd-pinnacle": [
+        36.10284,
+        -115.48674,
+        36.10504,
+        -115.48414
+      ],
+      "rainbow-mountain-east-face": [
+        36.10569,
+        -115.48646,
+        36.10789,
+        -115.48386
+      ],
+      "lotta-balls-wall": [
+        36.07691,
+        -115.47907,
+        36.07911,
+        -115.47647
+      ],
+      "romper-room": [
+        36.07753,
+        -115.47971,
+        36.07973,
+        -115.47711
+      ],
+      "first-creek-slabs": [
+        36.07852,
+        -115.48056,
+        36.08072,
+        -115.47796
+      ],
+      "slippery-buttress": [
+        36.0802,
+        -115.48546,
+        36.0824,
+        -115.48286
+      ],
+      "bearclaw-spire": [
+        36.08154,
+        -115.48128,
+        36.08374,
+        -115.47868
+      ],
+      "the-amber-oasis": [
+        36.08085,
+        -115.47938,
+        36.08305,
+        -115.47678
+      ],
+      "the-schoolyard": [
+        36.07455,
+        -115.47497,
+        36.07675,
+        -115.47237
+      ],
+      "slot-club-wall": [
+        36.0801,
+        -115.4789,
+        36.0823,
+        -115.4763
+      ],
+      "strawberry-hill-buttress": [
+        36.07904,
+        -115.48305,
+        36.08124,
+        -115.48045
+      ],
+      "the-rad-cliff": [
+        36.03138,
+        -115.4631,
+        36.03358,
+        -115.4605
+      ],
+      "whiskey-north-face": [
+        36.03399,
+        -115.46474,
+        36.03619,
+        -115.46214
+      ],
+      "black-velvet-wall": [
+        36.03408,
+        -115.46782,
+        36.03628,
+        -115.46522
+      ],
+      "burlap-buttress": [
+        36.03595,
+        -115.46508,
+        36.03815,
+        -115.46248
+      ],
+      "the-monument": [
+        36.03787,
+        -115.46226,
+        36.04007,
+        -115.45966
+      ],
+      "breezy-wall": [
+        36.01512,
+        -115.46699,
+        36.01732,
+        -115.46439
+      ],
+      "windy-east": [
+        36.01603,
+        -115.46416,
+        36.01823,
+        -115.46156
+      ],
+      "windy-south": [
+        36.0181,
+        -115.47141,
+        36.0203,
+        -115.46881
+      ]
+    },
+    "plan": [
+      [
+        "sat",
+        "big",
+        10,
+        15
+      ],
+      [
+        "sat",
+        "mid",
+        16,
+        18
+      ],
+      [
+        "sat",
+        "p1",
+        19,
+        19
+      ],
+      [
+        "sat",
+        "p2",
+        19,
+        19
+      ],
+      [
+        "sat",
+        "ck",
+        19,
+        19
+      ],
+      [
+        "sat",
+        "cr",
+        19,
+        19
+      ],
+      [
+        "topo",
+        "big",
+        10,
+        14
+      ],
+      [
+        "topo",
+        "mid",
+        15,
+        16
+      ],
+      [
+        "dem",
+        "big",
+        10,
+        14
+      ],
+      [
+        "sat",
+        "walk-pk",
+        16,
+        17
+      ],
+      [
+        "topo",
+        "walk-pk",
+        15,
+        16
+      ],
+      [
+        "sat",
+        "walk-pr",
+        16,
+        17
+      ],
+      [
+        "topo",
+        "walk-pr",
+        15,
+        16
+      ],
+      [
+        "sat",
+        "walk-quarry",
+        16,
+        17
+      ],
+      [
+        "topo",
+        "walk-quarry",
+        15,
+        16
+      ],
+      [
+        "sat",
+        "walk-white",
+        16,
+        17
+      ],
+      [
+        "topo",
+        "walk-white",
+        15,
+        16
+      ],
+      [
+        "sat",
+        "walk-lost",
+        16,
+        17
+      ],
+      [
+        "topo",
+        "walk-lost",
+        15,
+        16
+      ],
+      [
+        "sat",
+        "walk-willow",
+        16,
+        17
+      ],
+      [
+        "topo",
+        "walk-willow",
+        15,
+        16
+      ],
+      [
+        "sat",
+        "walk-icebox",
+        16,
+        17
+      ],
+      [
+        "topo",
+        "walk-icebox",
+        15,
+        16
+      ],
+      [
+        "sat",
+        "walk-pine",
+        16,
+        17
+      ],
+      [
+        "topo",
+        "walk-pine",
+        15,
+        16
+      ],
+      [
+        "sat",
+        "walk-oak",
+        16,
+        17
+      ],
+      [
+        "topo",
+        "walk-oak",
+        15,
+        16
+      ],
+      [
+        "sat",
+        "walk-middle",
+        16,
+        17
+      ],
+      [
+        "topo",
+        "walk-middle",
+        15,
+        16
+      ],
+      [
+        "sat",
+        "walk-first",
+        16,
+        17
+      ],
+      [
+        "topo",
+        "walk-first",
+        15,
+        16
+      ],
+      [
+        "sat",
+        "walk-velvet",
+        16,
+        17
+      ],
+      [
+        "topo",
+        "walk-velvet",
+        15,
+        16
+      ],
+      [
+        "sat",
+        "walk-windy",
+        16,
+        17
+      ],
+      [
+        "topo",
+        "walk-windy",
+        15,
+        16
+      ],
+      [
+        "sat",
+        "quarry",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "white",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "lost",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "willow",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "icebox",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "pine",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "oak",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "middle",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "first",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "velvet",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "windy",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "the-crd",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "coco-crag",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "jabba-the-hutt-rock",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "moderate-mecca-lower",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "moderate-mecca-upper",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "red-springs-rock",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "riding-hood-wall",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "black-wall-happy-acres",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "cut-your-teeth-crag",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "gnat-man-crag",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "the-fringe",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "the-kragle",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "ash-midway",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "ash-northeast",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "tank-peak-east-face",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "visa-expired",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "conundrum-crag",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "family-crag",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "gateway-crag",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "kraft-crags",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "sunny-and-steep",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "the-swirly-cliff",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "three-peaks-cliff",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "winter-heat-wall",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "yin-and-yang-cliff",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "bw-wall",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "the-pier",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "running-man-wall",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "stratocaster-area",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "front-corridor-right",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "chrysler-crack-buttress",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "broast-and-toast-wall",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "angel-food-wall",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "seraphim-wall",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "the-ledger-crags",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "the-case-face",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "childrens-crag",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "graduate-cliff",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "hidden-falls-wall",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "higher-learning-wall-goodman-peak",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "lost-creek-canyon",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "willow-midway",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "mossy-ledges-area",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "ragged-edges-area",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "upper-case",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "willow-springs-south",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "necromancer-wall",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "sunnyside-crags",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "tiki-cliff",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "dark-shadows-wall",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "mescalito-east-face",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "southeast-buttress",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "brass-wall",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "beer-and-ice-gully",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "the-abutment",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "flight-path-area",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "gemstone-gully",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "little-manhattan",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "magic-mountain-north",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "stick-gully",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "ginger-buttress",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "cloud-tower",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "brownstone-wall",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "luxor-wall",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "jackrabbit-buttress",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "jungle-wall",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "rose-tower",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "league-of-notions-area",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "oakey-buttress",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "the-triad",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "eagle-wall",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "solar-slab-lower-tier",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "solar-slab-upper-tier",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "the-friar-and-byrd-pinnacle",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "rainbow-mountain-east-face",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "lotta-balls-wall",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "romper-room",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "first-creek-slabs",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "slippery-buttress",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "bearclaw-spire",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "the-amber-oasis",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "the-schoolyard",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "slot-club-wall",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "strawberry-hill-buttress",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "the-rad-cliff",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "whiskey-north-face",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "black-velvet-wall",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "burlap-buttress",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "the-monument",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "breezy-wall",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "windy-east",
+        18,
+        19
+      ],
+      [
+        "sat",
+        "windy-south",
+        18,
+        19
+      ]
+    ]
+  },
+  "checks": {
+    "rope": 154,
+    "boulder": 11,
+    "zones": 15,
+    "minRoutes": 2027,
+    "minProblems": 104,
+    "maxApproach": 1600,
+    "minDrivePoints": 6
+  },
+  "legacy": {
+    "photos": "photos.json",
+    "extra": [
+      "mp_more.json",
+      "mp_boulders.json",
+      "mp_expanded.json"
+    ]
+  },
+  "accent": "#b8432a"
+}

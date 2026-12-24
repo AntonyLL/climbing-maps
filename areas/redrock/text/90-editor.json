@@ -1,0 +1,446 @@
+{
+  "crags": {
+    "oasis": {
+      "warn": {
+        "zh": "岩壁中间还有一处下降站，上面只有一个挂片；左墙那处是两个挂片。",
+        "en": "A second rappel station in the middle of the crag has just one bolt. The left-wall station has two bolts."
+      }
+    },
+    "three-peaks-cliff": {
+      "warn": {
+        "zh": "坡上碎石松。走进来标的是约 15 分钟，有人初次进山用了约 1 小时，回程约 30 分钟。Calico Basin 不过收费站、无需预约，但 Kraft Mountain 停车场车位少。",
+        "en": "The slope is loose; the guide gives 15 min, though one party took about 1 hour on a first visit and 30 min out. Calico Basin bypasses the fee station and needs no reservation, though parking at Kraft Mountain is limited."
+      }
+    },
+    "ash-midway": {
+      "warn": {
+        "zh": "沟里要连续翻乱石。到岩壁后留在下层岩架，上层通往 Tank Peak。Minced Oath 约 15 米高处有一大块空心岩片，别碰。2026 年 2 月有人劝，清掉之前别爬这条。Calico Basin 不过收费站、无需预约，但 Kraft Mountain 停车场车位少。",
+        "en": "Expect sustained scrambling in the wash. Stay on the lower ledge, as the upper one leads to Tank Peak. Minced Oath has a big hollow flake about 15 m (50 ft) up, so do not touch it. In February 2026 a climber advised staying off this route until it is gone. Calico Basin bypasses the fee station and needs no reservation, though parking at Kraft Mountain is limited."
+      },
+      "src": [
+        "https://www.mountainproject.com/area/124773481/midway-crag",
+        "https://www.mountainproject.com/area/123840084/ash-canyon",
+        "https://www.openstreetmap.org/way/530595340",
+        "https://www.mountainproject.com/area/117060507/the-kragle",
+        "https://www.mountainproject.com/area/124790105/tank-peak-east-face",
+        "https://www.openstreetmap.org/way/255587420",
+        "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon",
+        "https://www.southernnevadaclimbers.org/calico-basin-ramp",
+        "https://www.mountainproject.com/route/124776513/minced-oath",
+        "https://www.mountainproject.com/route/124797662/full-disclosure"
+      ]
+    }
+  },
+  "routes": {
+    "105811838": {
+      "warn": {
+        "zh": "上面说的难点走法，写于全线只有 1 个挂片时，当时过了那个挂片就有一长段没有保护。现在有 4 个，离难点多近不清楚。上半段岩质一般，自己加塞子也放不牢。有人觉得难度只到 5.10-。",
+        "en": "The crux moves above were written down when the route had a single bolt and ran out beyond it. It now has four, but how close they sit to the crux is unclear. The upper rock is so-so and extra gear there is poor. Some call it only 5.10-."
+      }
+    },
+    "107304773": {
+      "warn": {
+        "zh": "斜缝那段不放塞子，也许能直接够到 Crowd Teaser 的挂片，但中间会有一长段没有保护。",
+        "en": "You might reach the Crowd Teaser bolt without placing anything in the diagonal, but that is a real runout."
+      }
+    },
+    "107404740": {
+      "warn": {
+        "zh": "R。离开坡道以后，收尾的岩面有一长段没有保护。",
+        "en": "R. The finishing face beyond the ramp is runout."
+      }
+    },
+    "105732635": {
+      "warn": {
+        "zh": "难的地方挂片足，容易的地方挂片却隔得很远，屋檐以上尤其如此。下来要用双绳。",
+        "en": "Bolts protect the hard climbing well, but the easy sections are runout, especially above the roof. You need two ropes to get down."
+      }
+    },
+    "203637019": {
+      "gear": {
+        "zh": "常规一套，各种尺寸都用得上，大的要到 6 号甚至更大。顶上的宽平台有下降站。",
+        "en": "Standard rack with a wide range of sizes, to #6 or larger. Rappel anchor on the big ledge on top."
+      },
+      "descent": {
+        "zh": "从顶上宽平台的下降站绳降。",
+        "en": "Rappel from the anchor on the large top ledge."
+      }
+    },
+    "122638356": {
+      "gear": {
+        "zh": "岩塞加 2.5 厘米以内的塞子，顶上有降环。",
+        "en": "Nuts and gear to 2.5 cm (1 in). Rappel rings on top."
+      },
+      "descent": {
+        "zh": "从顶上的降环绳降。",
+        "en": "Rappel from the rings at the top."
+      }
+    },
+    "203637033": {
+      "gear": {
+        "zh": "常规一套到 2 号。快到顶的平台有挂片下降站，旁边的横缝可用指缝大小的塞子练习建站。",
+        "en": "Standard rack to #2. A bolted rappel anchor sits on a ledge near the top, and the horizontal crack beside it takes finger-size gear for anchor practice."
+      },
+      "descent": {
+        "zh": "从平台上的挂片下降站绳降。",
+        "en": "Rappel from the bolted anchor on the upper ledge."
+      }
+    },
+    "105915432": {
+      "warn": {
+        "zh": "从横缝到挂片之间有一长段没有保护，在这里脱落很可能落地，保护员也难拉住。顶部石板有松石。",
+        "en": "The runout from the horizontal to the bolt is serious. A fall there may well hit the ground, whatever the belayer does. Loose rock on the top slab."
+      }
+    },
+    "107015300": {
+      "warn": {
+        "zh": "R。30 米只有 4 个挂片，彼此隔得很远。",
+        "en": "R. Four bolts in 30 m (100 ft) means long runouts."
+      }
+    },
+    "105732308": {
+      "warn": {
+        "zh": "R。挂片隔得远，中间的动作不好找也不踏实。石塔以上那段容易，以前也有一长段没有保护，2026 年 11 月有人说已经打好挂片。一段到顶要用尽 70 米绳，指南分成两段。",
+        "en": "R. The bolts are far apart with insecure, hard-to-read moves between them. The easy part above the pillar used to be runout too, but in November 2026 a climber said it was now bolted. Climbing it in one pitch uses all of a 70 m rope. The guidebook makes it two."
+      }
+    },
+    "106336750": {
+      "descent": {
+        "zh": "线长 36 米，怎么从站上下来、要多长的绳都没有写明，先核实。也可以接着爬 Chips Ahoy 第 2 段（5.9）到大岩架，那里有下降站，2023 年有一队这么走。",
+        "en": "The route is 36 m (120 ft) long. Nobody says how to get down from the anchor or how much rope it takes, so check first. You can also carry on up pitch 2 of Chips Ahoy (5.9) to a big ledge with a rappel station, as a party did in 2023."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106336750/fishbreath",
+        "https://www.mountainproject.com/route/106336738/chips-ahoy"
+      ]
+    },
+    "202928159": {
+      "gear": {
+        "zh": "内角用 0.3–1 号机械塞，上面有挂片，顶站是带降环的挂片站。",
+        "en": "#0.3–1 cams for the corner, bolts above, and a bolted anchor with rap rings."
+      },
+      "descent": {
+        "zh": "从顶站的降环下来。",
+        "en": "Descend from the rap rings at the anchor."
+      }
+    },
+    "108590235": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "114115286": {
+      "gear": {
+        "zh": "8 个挂片到链条站。2019 年有人说光靠挂片还不够，得自己补两三个塞子，和现在标的对不上，上之前从下面看清楚。",
+        "en": "Eight bolts to a chain anchor. In 2019 a climber said it still needed two or three pieces of gear as well, which does not match, so look it over from the ground."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/114115286/cactus-massacre",
+        "https://www.mountainproject.com/area/114114376"
+      ]
+    },
+    "116697604": {
+      "gear": {
+        "zh": "6 个挂片到顶站。2019 年有人说光靠挂片还不够，得自己补两三个塞子，和现在标的对不上，上之前从下面看清楚。",
+        "en": "Six bolts to an anchor. In 2019 a climber said it still needed two or three pieces of gear as well, which does not match, so look it over from the ground."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116697604/cactus-root",
+        "https://www.mountainproject.com/area/114114376"
+      ]
+    },
+    "122009612": {
+      "loc": {
+        "zh": "走廊右墙，过了 Pour Some Beta On Me 再往里约 8 米。挂片打在黑色岩漆上，顶站在一大块凸出来的岩片上。",
+        "en": "On the corridor’s right wall, about 8 m (25 ft) beyond Pour Some Beta On Me. Look for bolts in black varnish and an anchor on a big plate that juts out."
+      }
+    },
+    "122036900": {
+      "warn": {
+        "zh": "顶上原先就有一组旧的固定点，大概是给右边远处那道裂缝用的，没有降环。要是看到它，别拿来放人或绳降。",
+        "en": "An older set of anchors was already up there, probably for a crack well to the right, and it had no rappel rings. If you come across it, do not lower or rappel from it."
+      }
+    },
+    "202943148": {
+      "sum": {
+        "zh": "先经过一小片酥烂的岩片，再爬上一片全是大把手的黑色岩漆，顶站在最上面微微鼓起的地方。",
+        "en": "The first landmark is a small rotten flake, followed by black varnish with a patch of jugs. Keep going above it to the anchor at the very top, where the wall bulges slightly."
+      }
+    },
+    "106416528": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "111803892": {
+      "sum": {
+        "zh": "从第一挂右下方起步，石板几乎没有起伏，脚靠摩擦，手上只有又小又脆的浅窝。到第二挂处的黑色岩漆后，一路直上。",
+        "en": "The start is down and right of the first bolt. Smear up a nearly featureless slab, with only small, brittle divots for your hands. Black varnish arrives at the second bolt, and from there it goes straight up."
+      }
+    },
+    "105811601": {
+      "gear": {
+        "zh": "挂片 2006 年初换过，数量不详。顶上是下降站。",
+        "en": "Bolts were replaced in early 2006, count unknown. Rappel anchor on top."
+      }
+    },
+    "202822265": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "105813282": {
+      "gear": {
+        "zh": "7 个挂片，链条站就在墙顶岩漆边沿上方，已配不锈钢快接环和降环。请别直接在环上挂顶绳。",
+        "en": "7 bolts to chains just over the varnished edge, now fitted with stainless quicklinks and rap rings. Please don't toprope directly through them."
+      }
+    },
+    "202610459": {
+      "gear": {
+        "zh": "5 个胶栓，顶上是不锈钢下降站。",
+        "en": "5 glue-in bolts to a stainless rappel anchor."
+      }
+    },
+    "202610593": {
+      "gear": {
+        "zh": "7 个胶栓到不锈钢下降站。",
+        "en": "7 glue-in bolts, stainless rappel anchor."
+      }
+    },
+    "202610622": {
+      "gear": {
+        "zh": "7 个挂片到不锈钢下降站。",
+        "en": "7 bolts to a stainless rappel anchor."
+      }
+    },
+    "108511095": {
+      "descent": {
+        "zh": "平台就在 Conquistador 正上方，伸手能够到它的降环，从那里绳降。",
+        "en": "The ledge is directly above Conquistador. Its rings are within reach, so rappel from those."
+      }
+    },
+    "105973730": {
+      "descent": {
+        "zh": "原来的器械线通到下降站。要多长的绳、降几次都没有写明，先核实。",
+        "en": "The original aid line ends at rappel anchors. Nobody says how much rope or how many rappels it takes, so check first."
+      }
+    },
+    "109868551": {
+      "gear": {
+        "zh": "想放保护，得带最大号的 Big Bro 宽缝撑杆，否则只能独攀。",
+        "en": "Bring the largest Big Bros if you want protection. Otherwise it is a solo."
+      }
+    },
+    "107959336": {
+      "sum": {
+        "zh": "刚离地就有一步像抱石一样的硬动作，抓的是巧克力色岩漆，过了就轻松下来。觉得比标的难度难还是容易，要看身高臂展。",
+        "en": "One hard, bouldery move on brown patina comes immediately, then the climbing eases. Depending on your height and reach it can feel harder or easier than the listed grade."
+      }
+    },
+    "107959357": {
+      "sum": {
+        "zh": "先直直爬一段巧克力色岩漆的陡面，再踩着石板到站。",
+        "en": "Go directly up steep brown patina at the bottom, then take the slab to the anchor."
+      }
+    },
+    "108576255": {
+      "gear": {
+        "zh": "岩塞带整套，机械塞从最小号到 0.75 号。全程只有 2 个挂片，没有涂伪装色，好找。两个挂片之间要把几件装备搭在岩片上、塞进岩漆里，才凑得出一处还算可靠的保护。",
+        "en": "Full set of nuts and cams from tiny sizes to #0.75. There are only two bolts, left unpainted so they are easy to spot. Between the two bolts, several pieces slung over flakes and set in patina add up to one fairly good placement."
+      },
+      "descent": {
+        "zh": "据说 70 米绳够放回地面，也够架顶绳。但要是长度真有约 37 米，对折就不够，先核实。\n也可以走下来：2009 年有人说，墙的左右两边都能下，都是 3 级，面朝岩壁左边那条更好走。从这条线的顶站怎么走到那里没人说。",
+        "en": "A 70 m rope reportedly works for lowering and top-roping. If the longer figure of 37 m (120 ft) is right, it will not reach, so check first.\nYou can also walk off. In 2009 a climber said there are ways down on both sides of the wall, each class 3, and the one to climber's left is easier to follow. Nobody says how to reach them from this anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/108576255/ghidorah",
+        "https://www.mountainproject.com/area/105732123"
+      ]
+    },
+    "105732638": {
+      "warn": {
+        "zh": "R。靠近顶部的摩擦石板上，挂片之间隔着约 6 米。线长约 40 米，80 米绳对折也没有余量，先核实怎么下来。",
+        "en": "R. Expect runouts of about 6 m (20 ft) on the friction slab near the top. At 40 m (130 ft), even a doubled 80 m rope has no margin, so work out the way down first."
+      }
+    },
+    "109940253": {
+      "descent": {
+        "zh": "单根 70 米绳从这里的站很可能到不了地。有队伍改从右边 Godzilla 的顶站用 70 米绳绳降，但那条的线长也比绳子对折略长，余量先核实。\n也可以走下来：2009 年有人说，墙的左右两边都能下，都是 3 级，面朝岩壁左边那条更好走。从这条线的顶站怎么走到那里没人说。",
+        "en": "A single 70 m rope may well not reach the ground from this anchor. One party moved right to Godzilla's anchor and rappelled from there with a 70 m, but that line is also listed slightly longer than half the rope, so check your margin first.\nYou can also walk off. In 2009 a climber said there are ways down on both sides of the wall, each class 3, and the one to climber's left is easier to follow. Nobody says how to reach them from this anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/109940253/ultramagnetic-mcs",
+        "https://www.mountainproject.com/area/105732123"
+      ]
+    },
+    "107010956": {
+      "descent": {
+        "zh": "有队伍用一根 70 米绳从这里绳降。但线长约 37 米，绳子对折只有 35 米，可能到不了地，先核实。\n也可以走下来：2009 年有人说，墙的左右两边都能下，都是 3 级，面朝岩壁左边那条更好走。从这条线的顶站怎么走到那里没人说。",
+        "en": "One party rappelled from here on a 70 m rope. That is only 35 m (115 ft) when doubled, while the route is listed at 37 m (120 ft), so it may not reach the ground. Check first.\nYou can also walk off. In 2009 a climber said there are ways down on both sides of the wall, each class 3, and the one to climber's left is easier to follow. Nobody says how to reach them from this anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107010956/godzilla",
+        "https://www.mountainproject.com/area/105732123"
+      ]
+    },
+    "105732911": {
+      "descent": {
+        "zh": "Science Patrol 的下降站就在平台下面一点，从那里用两根绳绳降。",
+        "en": "The Science Patrol rappel anchor is just under the finishing ledge. Rappel from there with two ropes."
+      }
+    },
+    "108646355": {
+      "gear": {
+        "zh": "5 个挂片到降环。先扣 See Dick Fly 的首挂再往右横移，就全程有挂片。直上起步要带岩塞和小号机械塞，上限是 1.9 厘米还是 0.75 号说不准，带到 0.75 号就都够。",
+        "en": "Five bolts to rap rings. Borrow See Dick Fly's first bolt and traverse right for an all-bolt climb. The direct start takes a set of wires plus small cams. Their top size is unclear, either 1.9 cm (0.75 in) or a #0.75, so carry sizes through #0.75 to cover both."
+      }
+    },
+    "105732326": {
+      "descent": {
+        "zh": "顶上有固定的下降站。绳长没有写明，先核实。",
+        "en": "Rappel from the fixed anchor. No rope length is given, so check first."
+      }
+    },
+    "125996426": {
+      "descent": {
+        "zh": "顶站和 Bewitched 共用。可以爬到岩体顶上，往东南连走带爬下来，绕回墙脚，没人细说怎么走，先核实。绳降要多长的绳没有写明。",
+        "en": "The top anchor is shared with Bewitched. You can climb to the top of the rock and scramble southeast, back around to the base, but nobody describes it in detail. Check first. No rope length is given for rappelling."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/125996426/warlock",
+        "https://www.mountainproject.com/route/105813498/bewitched"
+      ]
+    },
+    "113953521": {
+      "gear": {
+        "zh": "2 个挂片，再带岩塞（offset 岩塞很合用）和 2.5 厘米以内的塞子。挂片和顶站 2023 年夏都换成了胶栓，站上有链条和降环。",
+        "en": "Two bolts, supplemented by nuts (offsets fit well) and gear to 2.5 cm (1 in). Bolts and anchor were changed to glue-ins in summer 2023, and the anchor has chain and rap rings."
+      },
+      "descent": {
+        "zh": "从降环绳降下来，60 米绳够用。",
+        "en": "Rappel from the rings. A 60 m rope is enough."
+      }
+    },
+    "124063133": {
+      "gear": {
+        "zh": "5 个挂片。顶站以前只有一把锁和一个开口下降环，现在怎样先核实。",
+        "en": "Five bolts. The anchor used to have just one carabiner and one cold shut, so check its current state."
+      }
+    },
+    "124063146": {
+      "gear": {
+        "zh": "3 个挂片，顶站是开口下降环。",
+        "en": "Three bolts to cold shuts."
+      }
+    },
+    "202929425": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "204356493": {
+      "loc": {
+        "zh": "在 Running Man 左边第二条，从底部悬空的岩面垫着石头起步。",
+        "en": "The second line left of Running Man. Start off a stack of rocks at the undercut base of the face."
+      }
+    },
+    "107889066": {
+      "gear": {
+        "zh": "两个 6 号，再加绿色和蓝色的 Big Bro 宽缝撑杆，标的是 3 个，是一共 3 个还是各 3 个没有说清。最后一截用 4 号。也有人建议换成两个 VG9 大号机械塞、两个 6 号和一个 4 号。",
+        "en": "Two #6 cams plus green and blue Big Bros. Three are listed, but not whether that is in total or of each size. Use a #4 for the finish. Another option is two VG9 cams, two #6s and one #4."
+      }
+    },
+    "111051688": {
+      "gear": {
+        "zh": "机械塞到 5 号一套，其中 0.75 到 4 号各两个，还可以加 6 号和 Big Bro 宽缝撑杆。第 1 站用卡在烟囱里的石头做。",
+        "en": "Singles to #5, doubles #0.75–4, optional #6 and Big Bros. Chockstone belay."
+      }
+    },
+    "105732251": {
+      "pitches": [
+        {},
+        {
+          "g": "5.7"
+        }
+      ]
+    },
+    "113240424": {
+      "gear": {
+        "zh": "起步用几个中小号的，往上要多带 Big Bro 宽缝撑杆或者大号机械塞，要多大的号数没人细说。",
+        "en": "A few small to medium pieces, then plenty of Big Bros or big cams. No sizes given."
+      }
+    },
+    "120352326": {
+      "gear": {
+        "zh": "机械塞从 0.2 号到 9 号 Valley Giant 各带一个，另加 Big Bro 宽缝撑杆。撑杆用哪个有两种说法，一说蓝色，一说金色，金色的放在底下那截很牢。",
+        "en": "Singles from #0.2 to a #9 Valley Giant, plus a Big Bro. Blue and gold are both recommended, with the gold said to be solid in the lower section."
+      }
+    },
+    "105813007": {
+      "pitches": [
+        {
+          "t": {
+            "zh": "先爬一片保护很少的石板，到深色岩面那里才有地方放塞子。再往左上进内角，沿它爬到带降环的挂片站。",
+            "en": "Climb sparse slab to gear in the varnish, then left up the corner to rings."
+          }
+        }
+      ]
+    },
+    "108781019": {
+      "gear": {
+        "zh": "挂片是不锈钢的，顶站有降环。",
+        "en": "Stainless bolts with rappel rings at the top."
+      }
+    },
+    "107339211": {
+      "gear": {
+        "zh": "前三段各 8 颗挂片，站都是双挂片带链条，第 2 站是半悬空的。第 4 段有 2 颗挂片，站上没有降环。\n一条 60 米绳配 17 把快挂，能连着爬第 1、2 段，或者第 2、3 段，后一种能省掉悬空的站。三段一口气连爬，要 70 米绳和 26 把快挂：三段共约 67 米，绳子只剩约 3 米，很紧，绳尾打结。",
+        "en": "Each of the first three pitches has 8 bolts and a two-bolt chain anchor, and belay 2 is semi-hanging. Pitch 4 has 2 bolts, and its belay has no rappel rings.\nA 60 m rope and 17 draws let you link pitches 1–2 or 2–3, and the second choice skips the hanging belay. Linking all three takes a 70 m rope and 26 draws. The three total about 67 m (220 ft), so only about 3 m of rope is left, which is tight. Knot the end."
+      }
+    },
+    "107493132": {
+      "warn": {
+        "zh": "标的是 R。过了那个老挂片，先放一个 Big Bro 宽缝撑杆，后面约 6 米要挤着身子往上爬，中间没有保护，失手会在烟囱里摔很远。",
+        "en": "R. After a Big Bro above the old bolt, expect about 6 m (20 ft) of unprotected squeeze with long fall potential inside the chimney."
+      },
+      "gear": {
+        "zh": "5 号、6 号机械塞，4 号、5 号 Big Bro 宽缝撑杆，再加一两个中小号岩塞。顶上是绕在树上的扁带站。保护员最好戴头盔。",
+        "en": "#5 and #6 cams, #4 and #5 Big Bros, one or two small to medium nuts. Slung tree anchor. The belayer should wear a helmet."
+      }
+    },
+    "107545762": {
+      "gear": {
+        "zh": "手缝尺寸的带一个，拳缝尺寸的带几个，再带大号机械塞和 Big Bro 宽缝撑杆。烟囱往上收窄的地方，有人放下过一个特大号的 Valley Giant。顶上用扁带套住大石头或树来搭站。一段约 64 米，60 米绳领攀都不够长，要带 70 米的。",
+        "en": "One hand piece, several fist pieces, large cams and Big Bros. One climber got a very large Valley Giant in where the chimney narrows higher up. Sling a block or tree for the belay. At about 64 m (210 ft) in one pitch, a 60 m rope is too short even for leading, so bring a 70 m."
+      }
+    },
+    "114111481": {
+      "gear": {
+        "zh": "有人建议机械塞带一套到 6 号，再加一个 VG9 特大号机械塞或蓝色 Big Bro 宽缝撑杆，0.5 到 5 号带双份会轻松些。也有人说后两段最大只用到 4 号。两种说法差得很远，按大的准备。各站都有挂片。",
+        "en": "One suggestion is singles through #6 plus a VG9 or blue Big Bro, with doubles #0.5–5 to ease things. Another climber says nothing above #4 is needed on the last two pitches. The accounts are far apart, so pack for the bigger one. Every belay is bolted."
+      }
+    },
+    "107889970": {
+      "gear": {
+        "zh": "2 到 6 号机械塞，加上 3 号和 4 号 Big Bro 宽缝撑杆各两个。没有撑杆的话，有人说一个 8 号机械塞可以一路往上推，推完整段宽缝。保护站在树上。",
+        "en": "Cams #2–6 and two each of #3 and #4 Big Bros. Without Big Bros, one climber says you can walk a #8 up the whole wide section. Tree belay."
+      }
+    },
+    "125510627": {
+      "descent": {
+        "zh": "沿那道黑色水痕，用一条 60 米绳降 4 次。第 1 段标约 55 米，60 米绳对折只有 30 米，一次降不完，中间那个下降站千万别漏掉。每次绳尾都打结。",
+        "en": "Make four rappels down the dark water streak on one 60 m rope. Pitch 1 is listed at 55 m (180 ft) and a doubled 60 m covers only 30 m, so do not miss the station partway down it. Knot the ends every time."
+      }
+    },
+    "125511294": {
+      "descent": {
+        "zh": "先转到 Huevos Rancheros 的顶上，怎么走过去没有写明。再沿黑色水痕用一条 60 米绳降 4 次。它的第 1 段很长，中间的下降站别漏掉，绳尾打结。",
+        "en": "Get across to the top of Huevos Rancheros, though nobody says how. Then make four rappels down the black streak on one 60 m rope. Its first pitch is long, so do not miss the station partway down it, and knot the ends."
+      }
+    }
+  }
+}

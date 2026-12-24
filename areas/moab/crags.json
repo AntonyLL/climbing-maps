@@ -1,0 +1,1300 @@
+[
+ {
+  "key": "wall-street",
+  "mp": "105716961",
+  "zone": "wall-street",
+  "kind": "rope",
+  "zh": "Wall Street",
+  "famous": true
+ },
+ {
+  "key": "mars",
+  "mp": "106466022",
+  "zone": "scar",
+  "kind": "rope",
+  "zh": "Mars",
+  "famous": true
+ },
+ {
+  "key": "the-scar",
+  "mp": "106427928",
+  "zone": "scar",
+  "kind": "rope",
+  "zh": "The Scar",
+  "famous": true
+ },
+ {
+  "key": "kings-hand",
+  "mp": "105938658",
+  "zone": "jaycee",
+  "kind": "rope",
+  "zh": "King's Hand",
+  "famous": true
+ },
+ {
+  "key": "point-of-moab",
+  "mp": "105938618",
+  "zone": "jaycee",
+  "kind": "rope",
+  "zh": "Point of Moab"
+ },
+ {
+  "key": "chimneys-are-beautiful",
+  "mp": "200806733",
+  "zone": "middle-earth",
+  "kind": "rope",
+  "zh": "Chimneys Are Beautiful",
+  "at": [
+   38.5553,
+   -109.63122
+  ]
+ },
+ {
+  "key": "middle-earth",
+  "mp": "107521602",
+  "zone": "middle-earth",
+  "kind": "rope",
+  "zh": "Middle Earth",
+  "famous": true
+ },
+ {
+  "key": "block-tower-area",
+  "mp": "115328141",
+  "zone": "jeep-arch",
+  "kind": "rope",
+  "zh": "Block Tower Area",
+  "group": "Culvert Canyon"
+ },
+ {
+  "key": "gold-bar-tower",
+  "mp": "106091102",
+  "zone": "jeep-arch",
+  "kind": "rope",
+  "zh": "Gold Bar Tower",
+  "group": "Culvert Canyon"
+ },
+ {
+  "key": "mojab",
+  "mp": "120430997",
+  "zone": "jeep-arch",
+  "kind": "boulder",
+  "zh": "Mouth of Jeep Arch Boulders (MOJAB)",
+  "group": "Culvert Canyon"
+ },
+ {
+  "key": "pyrite-tower",
+  "mp": "106091202",
+  "zone": "jeep-arch",
+  "kind": "rope",
+  "zh": "Pyrite Tower",
+  "group": "Culvert Canyon"
+ },
+ {
+  "key": "wash-boulders",
+  "mp": "125338106",
+  "zone": "jeep-arch",
+  "kind": "boulder",
+  "zh": "Wash Boulders",
+  "group": "Culvert Canyon"
+ },
+ {
+  "key": "zen-garden",
+  "mp": "110118471",
+  "zone": "jeep-arch",
+  "kind": "boulder",
+  "zh": "Zen Garden aka Ninja Training Cave",
+  "group": "Culvert Canyon",
+  "famous": true
+ },
+ {
+  "key": "culvert-canyon-block-tower",
+  "mp": "105717262",
+  "zone": "jeep-arch",
+  "kind": "rope",
+  "zh": "Culvert Canyon Block Tower",
+  "group": "Culvert Canyon"
+ },
+ {
+  "key": "boulder-house",
+  "mp": "119968282",
+  "zone": "day-canyon",
+  "kind": "boulder",
+  "zh": "Boulder House",
+  "group": "Day Canyon"
+ },
+ {
+  "key": "field-day-boulders",
+  "mp": "201062697",
+  "zone": "day-canyon",
+  "kind": "rope",
+  "zh": "Field Day Boulders",
+  "group": "Day Canyon"
+ },
+ {
+  "key": "day-left",
+  "mp": "200290427",
+  "zone": "day-canyon",
+  "kind": "rope",
+  "zh": "Left Side Cragging",
+  "group": "Day Canyon",
+  "famous": true
+ },
+ {
+  "key": "boognish-tower",
+  "mp": "108214198",
+  "zone": "day-canyon",
+  "kind": "rope",
+  "zh": "Boognish Tower",
+  "group": "Day Canyon"
+ },
+ {
+  "key": "bootleg-tower",
+  "mp": "105954441",
+  "zone": "day-canyon",
+  "kind": "rope",
+  "zh": "Bootleg Tower",
+  "at": [
+   38.5681,
+   -109.6791
+  ],
+  "group": "Day Canyon"
+ },
+ {
+  "key": "pillar-of-bubdom",
+  "mp": "106151440",
+  "zone": "day-canyon",
+  "kind": "rope",
+  "zh": "Pillar of Bubdom",
+  "group": "Day Canyon"
+ },
+ {
+  "key": "priapism-pillar",
+  "mp": "112776236",
+  "zone": "day-canyon",
+  "kind": "rope",
+  "zh": "Priapism Pillar",
+  "group": "Day Canyon",
+  "at": [
+   38.568912,
+   -109.677495
+  ]
+ },
+ {
+  "key": "raptor-tower",
+  "mp": "119890177",
+  "zone": "day-canyon",
+  "kind": "rope",
+  "zh": "Raptor Tower",
+  "group": "Day Canyon"
+ },
+ {
+  "key": "day-right",
+  "mp": "105716904",
+  "zone": "day-canyon",
+  "kind": "rope",
+  "zh": "Right Side Cragging",
+  "group": "Day Canyon"
+ },
+ {
+  "key": "wall-street-south",
+  "mp": "105717241",
+  "zone": "day-canyon",
+  "kind": "rope",
+  "zh": "Wall Street South",
+  "group": "Day Canyon",
+  "offOk": true
+ },
+ {
+  "key": "left-side",
+  "mp": "123677501",
+  "zone": "jug-handle",
+  "kind": "rope",
+  "zh": "Left Side"
+ },
+ {
+  "key": "molcow",
+  "mp": "120431120",
+  "zone": "jug-handle",
+  "kind": "rope",
+  "zh": "Mouth of Long Canyon Offwidth Boulders (MOLCOW area)"
+ },
+ {
+  "key": "offwidth-city",
+  "mp": "106787961",
+  "zone": "jug-handle",
+  "kind": "rope",
+  "zh": "Offwidth City"
+ },
+ {
+  "key": "shady-crag",
+  "mp": "109663414",
+  "zone": "jug-handle",
+  "kind": "rope",
+  "zh": "Shady Crag",
+  "famous": true
+ },
+ {
+  "key": "physics-department",
+  "mp": "106252706",
+  "zone": "physics",
+  "kind": "rope",
+  "zh": "Physics Department",
+  "famous": true,
+  "offOk": true
+ },
+ {
+  "key": "deadmans-buttress",
+  "mp": "105716916",
+  "zone": "shipyard",
+  "kind": "rope",
+  "zh": "Deadman's Buttress",
+  "famous": true
+ },
+ {
+  "key": "the-shipyard",
+  "mp": "105716928",
+  "zone": "shipyard",
+  "kind": "rope",
+  "zh": "The Shipyard",
+  "offOk": true
+ },
+ {
+  "key": "gin-tectonics",
+  "mp": "121758687",
+  "zone": "gin",
+  "kind": "rope",
+  "zh": "Gin & Tectonics"
+ },
+ {
+  "key": "gitche-gumee",
+  "mp": "204239061",
+  "zone": "gin",
+  "kind": "rope",
+  "zh": "Gitche Gumee",
+  "offOk": true
+ },
+ {
+  "key": "triple-buttress",
+  "mp": "110881715",
+  "zone": "gin",
+  "kind": "rope",
+  "zh": "Triple Buttress Area",
+  "famous": true
+ },
+ {
+  "key": "first-switchback",
+  "mp": "121705630",
+  "zone": "switchback",
+  "kind": "rope",
+  "zh": "First Switchback"
+ },
+ {
+  "key": "forming-arch",
+  "mp": "110499345",
+  "zone": "switchback",
+  "kind": "rope",
+  "zh": "Forming Arch",
+  "offOk": true
+ },
+ {
+  "key": "reptilian-wall",
+  "mp": "105717256",
+  "zone": "switchback",
+  "kind": "rope",
+  "zh": "Reptilian Wall",
+  "famous": true
+ },
+ {
+  "key": "warrior-tower",
+  "mp": "106604513",
+  "zone": "warrior",
+  "kind": "rope",
+  "zh": "Warrior Tower",
+  "famous": true,
+  "offOk": true
+ },
+ {
+  "key": "the-galactica-wall",
+  "mp": "121796347",
+  "zone": "maverick",
+  "kind": "rope",
+  "zh": "The Galactica Wall"
+ },
+ {
+  "key": "longs-canyon-tower",
+  "mp": "106169718",
+  "zone": "maverick",
+  "kind": "rope",
+  "zh": "Longs Canyon Tower",
+  "at": [
+   38.543,
+   -109.705
+  ]
+ },
+ {
+  "key": "maverick-buttress",
+  "mp": "105716985",
+  "zone": "maverick",
+  "kind": "rope",
+  "zh": "Maverick Buttress",
+  "famous": true
+ },
+ {
+  "key": "pucker-pass",
+  "mp": "121796352",
+  "zone": "maverick",
+  "kind": "rope",
+  "zh": "Pucker Pass"
+ },
+ {
+  "key": "mile-0",
+  "mp": "108631399",
+  "zone": "lions",
+  "kind": "rope",
+  "zh": "Mile 0",
+  "famous": true
+ },
+ {
+  "key": "mile-1",
+  "mp": "107135836",
+  "zone": "mile-one",
+  "kind": "rope",
+  "zh": "Mile 1",
+  "sun": {
+   "zh": "日照时段未核实。",
+   "en": "Sun exposure has not been confirmed."
+  }
+ },
+ {
+  "key": "sorcerers-apprentice",
+  "mp": "105717095",
+  "zone": "mile-one",
+  "kind": "rope",
+  "zh": "The Sorcerer's Apprentice",
+  "at": [
+   38.602,
+   -109.5587
+  ]
+ },
+ {
+  "key": "sorcerer",
+  "mp": "106758604",
+  "zone": "mile-one",
+  "kind": "rope",
+  "zh": "The Sorcerer",
+  "famous": true
+ },
+ {
+  "key": "anasazi-buttress",
+  "mp": "105717209",
+  "zone": "dihedrals",
+  "kind": "rope",
+  "zh": "Anasazi Buttress",
+  "offOk": true
+ },
+ {
+  "key": "river-road-dihedrals",
+  "mp": "105716994",
+  "zone": "dihedrals",
+  "kind": "rope",
+  "zh": "River Road Dihedrals",
+  "famous": true
+ },
+ {
+  "key": "big-bend-butte",
+  "mp": "105717167",
+  "zone": "lighthouse",
+  "kind": "rope",
+  "zh": "Big Bend Butte",
+  "offOk": true
+ },
+ {
+  "key": "dolomite-spire",
+  "mp": "105717164",
+  "zone": "lighthouse",
+  "kind": "rope",
+  "zh": "Dolomite Spire",
+  "offOk": true,
+  "sun": {
+   "zh": "日照时段未核实。",
+   "en": "Sun exposure has not been confirmed."
+  }
+ },
+ {
+  "key": "lighthouse-tower",
+  "mp": "105716919",
+  "zone": "lighthouse",
+  "kind": "rope",
+  "zh": "Lighthouse Tower",
+  "famous": true,
+  "offOk": true,
+  "sun": {
+   "zh": "日照时段未核实。",
+   "en": "Sun exposure has not been confirmed."
+  }
+ },
+ {
+  "key": "ogrady",
+  "mp": "105886256",
+  "zone": "lighthouse",
+  "kind": "rope",
+  "zh": "O'Grady",
+  "offOk": true
+ },
+ {
+  "key": "block-top-boulder",
+  "mp": "106347513",
+  "zone": "big-bend-east",
+  "kind": "boulder",
+  "zh": "Block Top Boulder",
+  "group": "Big Bend Boulders",
+  "famous": true
+ },
+ {
+  "key": "the-d-o-o-f",
+  "mp": "204176500",
+  "zone": "big-bend-east",
+  "kind": "boulder",
+  "zh": "The D.O.O.F.",
+  "group": "Big Bend Boulders"
+ },
+ {
+  "key": "el-japoniste-boulder",
+  "mp": "127239090",
+  "zone": "big-bend-east",
+  "kind": "boulder",
+  "zh": "El Japoniste Boulder",
+  "group": "Big Bend Boulders"
+ },
+ {
+  "key": "shackleton-boulder",
+  "mp": "125693188",
+  "zone": "big-bend-east",
+  "kind": "boulder",
+  "zh": "The Shackleton Boulder",
+  "group": "Big Bend Boulders"
+ },
+ {
+  "key": "podium-spire",
+  "mp": "110653396",
+  "zone": "big-bend-east",
+  "kind": "rope",
+  "zh": "Podium Spire",
+  "group": "Big Bend / Group Site",
+  "offOk": true,
+  "sun": {
+   "zh": "日照时段未核实。",
+   "en": "Sun exposure has not been confirmed."
+  }
+ },
+ {
+  "key": "army-of-darkness-boulder",
+  "mp": "106960661",
+  "zone": "big-bend",
+  "kind": "boulder",
+  "zh": "Army of Darkness Boulder",
+  "group": "Big Bend Boulders"
+ },
+ {
+  "key": "big-horn-beaver",
+  "mp": "120598273",
+  "zone": "big-bend",
+  "kind": "boulder",
+  "zh": "Big Horn Beaver",
+  "group": "Big Bend Boulders"
+ },
+ {
+  "key": "the-black-box",
+  "mp": "106135587",
+  "zone": "big-bend",
+  "kind": "boulder",
+  "zh": "The Black Box",
+  "group": "Big Bend Boulders"
+ },
+ {
+  "key": "chaos-boulder",
+  "mp": "106135564",
+  "zone": "big-bend",
+  "kind": "boulder",
+  "zh": "Chaos Boulder",
+  "group": "Big Bend Boulders",
+  "famous": true
+ },
+ {
+  "key": "corbin-boulder",
+  "mp": "108179096",
+  "zone": "big-bend",
+  "kind": "boulder",
+  "zh": "Corbin Boulder",
+  "group": "Big Bend Boulders"
+ },
+ {
+  "key": "flat-top-boulder",
+  "mp": "106150077",
+  "zone": "big-bend",
+  "kind": "boulder",
+  "zh": "Flat Top Boulder",
+  "group": "Big Bend Boulders"
+ },
+ {
+  "key": "the-hidden-crack-boulder",
+  "mp": "106631354",
+  "zone": "big-bend",
+  "kind": "boulder",
+  "zh": "The Hidden Crack Boulder",
+  "group": "Big Bend Boulders"
+ },
+ {
+  "key": "the-hueco-traverse-boulder",
+  "mp": "106631326",
+  "zone": "big-bend",
+  "kind": "boulder",
+  "zh": "The Hueco Traverse Boulder",
+  "group": "Big Bend Boulders"
+ },
+ {
+  "key": "orange-peel-boulder",
+  "mp": "107611620",
+  "zone": "big-bend",
+  "kind": "boulder",
+  "zh": "Orange Peel Boulder",
+  "anchor": "top",
+  "group": "Big Bend Boulders"
+ },
+ {
+  "key": "portal-cave",
+  "mp": "200653883",
+  "zone": "big-bend",
+  "kind": "boulder",
+  "zh": "Portal Cave",
+  "group": "Big Bend Boulders"
+ },
+ {
+  "key": "the-punisher-boulder",
+  "mp": "106631261",
+  "zone": "big-bend",
+  "kind": "boulder",
+  "zh": "The Punisher Boulder",
+  "group": "Big Bend Boulders"
+ },
+ {
+  "key": "sand-traverse",
+  "mp": "106631340",
+  "zone": "big-bend",
+  "kind": "boulder",
+  "zh": "The Sand Traverse Boulder (AKA The Mushroom Boulder)",
+  "group": "Big Bend Boulders"
+ },
+ {
+  "key": "the-scoopula-boulder",
+  "mp": "106631333",
+  "zone": "big-bend",
+  "kind": "boulder",
+  "zh": "The Scoopula Boulder",
+  "group": "Big Bend Boulders"
+ },
+ {
+  "key": "split-decision",
+  "mp": "107929212",
+  "zone": "big-bend",
+  "kind": "boulder",
+  "zh": "Split Decision",
+  "group": "Big Bend Boulders"
+ },
+ {
+  "key": "trail-boulder",
+  "mp": "107920436",
+  "zone": "big-bend",
+  "kind": "boulder",
+  "zh": "Trail Boulder",
+  "anchor": "left",
+  "group": "Big Bend Boulders"
+ },
+ {
+  "key": "big-bend-various",
+  "mp": "106631345",
+  "zone": "big-bend",
+  "kind": "boulder",
+  "zh": "Various Areas",
+  "anchor": "right",
+  "group": "Big Bend Boulders"
+ },
+ {
+  "key": "the-wash-boulder",
+  "mp": "106631319",
+  "zone": "big-bend",
+  "kind": "boulder",
+  "zh": "The Wash Boulder",
+  "group": "Big Bend Boulders"
+ },
+ {
+  "key": "north-big-bend-boulders",
+  "mp": "106203519",
+  "zone": "utopia",
+  "kind": "boulder",
+  "zh": "North Big Bend Boulders",
+  "at": [
+   38.6475,
+   -109.494
+  ]
+ },
+ {
+  "key": "utopia",
+  "mp": "107509723",
+  "zone": "utopia",
+  "kind": "rope",
+  "zh": "Utopia",
+  "famous": true,
+  "offOk": true
+ },
+ {
+  "key": "beach-view",
+  "mp": "112254693",
+  "zone": "take-out",
+  "kind": "rope",
+  "zh": "Beach View",
+  "group": "Take-Out Beach"
+ },
+ {
+  "key": "the-cinema",
+  "mp": "112542428",
+  "zone": "take-out",
+  "kind": "rope",
+  "zh": "The Cinema",
+  "group": "Take-Out Beach",
+  "famous": true
+ },
+ {
+  "key": "the-marquee",
+  "mp": "124193563",
+  "zone": "take-out",
+  "kind": "rope",
+  "zh": "The Marquee",
+  "group": "Take-Out Beach"
+ },
+ {
+  "key": "peanut-gallery",
+  "mp": "201145846",
+  "zone": "take-out",
+  "kind": "rope",
+  "zh": "Peanut Gallery",
+  "group": "Take-Out Beach"
+ },
+ {
+  "key": "the-stage",
+  "mp": "120002714",
+  "zone": "take-out",
+  "kind": "rope",
+  "zh": "The Stage",
+  "group": "Take-Out Beach",
+  "famous": true
+ },
+ {
+  "key": "the-theater",
+  "mp": "112542422",
+  "zone": "take-out",
+  "kind": "rope",
+  "zh": "The Theater",
+  "group": "Take-Out Beach",
+  "famous": true
+ },
+ {
+  "key": "pritchett-canyon",
+  "mp": "120893013",
+  "zone": "pritchett",
+  "kind": "rope",
+  "zh": "Pritchett Canyon",
+  "famous": true
+ },
+ {
+  "key": "kane-springs-campground",
+  "mp": "108381689",
+  "zone": "pritchett",
+  "kind": "rope",
+  "zh": "Kane Springs Campground",
+  "at": [
+   38.534,
+   -109.599
+  ]
+ },
+ {
+  "key": "the-power-line-buttress",
+  "mp": "106341795",
+  "zone": "jackson-trail",
+  "kind": "rope",
+  "zh": "The Power Line Buttress",
+  "famous": true
+ },
+ {
+  "key": "abraxas-wall",
+  "mp": "106343968",
+  "zone": "amasa",
+  "kind": "rope",
+  "zh": "Abraxas Wall",
+  "group": "Amasa Back",
+  "famous": true
+ },
+ {
+  "key": "the-cirque-of-the-climbables",
+  "mp": "105717036",
+  "zone": "amasa",
+  "kind": "rope",
+  "zh": "The Cirque of the Climbables",
+  "group": "Amasa Back"
+ },
+ {
+  "key": "kyles-tower",
+  "mp": "105896476",
+  "zone": "amasa",
+  "kind": "rope",
+  "zh": "Kyle's Tower",
+  "at": [
+   38.523,
+   -109.602
+  ],
+  "group": "Amasa Back"
+ },
+ {
+  "key": "oh-chute",
+  "mp": "123669245",
+  "zone": "amasa",
+  "kind": "rope",
+  "zh": "Oh Chute",
+  "group": "Amasa Back"
+ },
+ {
+  "key": "isolated-climbs",
+  "mp": "105717227",
+  "zone": "amasa",
+  "kind": "rope",
+  "zh": "Isolated Climbs",
+  "group": "Amasa Back"
+ },
+ {
+  "key": "hunter-campground",
+  "mp": "116171044",
+  "zone": "hunter",
+  "kind": "rope",
+  "zh": "Campground Area"
+ },
+ {
+  "key": "three-towers",
+  "mp": "111933398",
+  "zone": "hunter",
+  "kind": "rope",
+  "zh": "Three towers",
+  "famous": true
+ },
+ {
+  "key": "grave-wall",
+  "mp": "110598590",
+  "zone": "hunter",
+  "kind": "rope",
+  "zh": "Grave Wall"
+ },
+ {
+  "key": "stimulants-wall",
+  "mp": "105978087",
+  "zone": "hunter",
+  "kind": "rope",
+  "zh": "Stimulants Wall"
+ },
+ {
+  "key": "fall-guys-boulder",
+  "mp": "120006657",
+  "zone": "ice-cream",
+  "kind": "boulder",
+  "zh": "Fall Guys Boulder",
+  "group": "Ice Cream Parlor"
+ },
+ {
+  "key": "ice-cream-parlor",
+  "mp": "105716967",
+  "zone": "ice-cream",
+  "kind": "rope",
+  "zh": "Ice Cream Parlor",
+  "group": "Ice Cream Parlor",
+  "famous": true
+ },
+ {
+  "key": "space-tower-area",
+  "mp": "105717018",
+  "zone": "ice-cream",
+  "kind": "rope",
+  "zh": "Space Tower Area",
+  "group": "Ice Cream Parlor"
+ },
+ {
+  "key": "camalot-wall",
+  "mp": "111710945",
+  "zone": "kiosk",
+  "kind": "rope",
+  "zh": "Camalot Wall",
+  "famous": true
+ },
+ {
+  "key": "dog-wall",
+  "mp": "120217540",
+  "zone": "kiosk",
+  "kind": "rope",
+  "zh": "Dog Wall",
+  "offOk": true
+ },
+ {
+  "key": "big-brain",
+  "mp": "107150313",
+  "zone": "ledge-c",
+  "kind": "boulder",
+  "zh": "Big Brain",
+  "famous": true
+ },
+ {
+  "key": "happy-turk-hoodoo",
+  "mp": "105716907",
+  "zone": "ledge-c",
+  "kind": "rope",
+  "zh": "Happy Turk Hoodoo"
+ },
+ {
+  "key": "ledge-c-boulders",
+  "mp": "114082853",
+  "zone": "ledge-c",
+  "kind": "boulder",
+  "zh": "Ledge C Boulders"
+ },
+ {
+  "key": "pensive-putterman",
+  "mp": "105873542",
+  "zone": "ledge-c",
+  "kind": "rope",
+  "zh": "Pensive Putterman"
+ },
+ {
+  "key": "invert-offwidth-boulder-circuit",
+  "mp": "116221535",
+  "zone": "hurrah-junction",
+  "kind": "boulder",
+  "zh": "Invert Offwidth Boulder Circuit",
+  "at": [
+   38.463672,
+   -109.603051
+  ],
+  "famous": true
+ },
+ {
+  "key": "castleton-tower",
+  "mp": "105716850",
+  "zone": "castleton",
+  "kind": "rope",
+  "zh": "Castleton Tower",
+  "famous": true
+ },
+ {
+  "key": "the-nuns",
+  "mp": "105717128",
+  "zone": "castleton",
+  "kind": "rope",
+  "zh": "The Nuns",
+  "at": [
+   38.659,
+   -109.369
+  ],
+  "offOk": true
+ },
+ {
+  "key": "the-priest",
+  "mp": "105716853",
+  "zone": "castleton",
+  "kind": "rope",
+  "zh": "The Priest",
+  "offOk": true
+ },
+ {
+  "key": "the-rectory",
+  "mp": "105716925",
+  "zone": "castleton",
+  "kind": "rope",
+  "zh": "The Rectory",
+  "famous": true,
+  "offOk": true
+ },
+ {
+  "key": "the-convent",
+  "mp": "105717107",
+  "zone": "ida-gulch",
+  "kind": "rope",
+  "zh": "The Convent",
+  "offOk": true
+ },
+ {
+  "key": "parriot-mesa",
+  "mp": "105716865",
+  "zone": "ida-gulch",
+  "kind": "rope",
+  "zh": "Parriot Mesa",
+  "offOk": true
+ },
+ {
+  "key": "sister-superior-group",
+  "mp": "105716949",
+  "zone": "ida-gulch",
+  "kind": "rope",
+  "zh": "Sister Superior Group",
+  "famous": true,
+  "offOk": true
+ },
+ {
+  "key": "ancient-art",
+  "mp": "105716859",
+  "zone": "fisher",
+  "kind": "rope",
+  "zh": "Ancient Art",
+  "group": "Fisher Towers",
+  "famous": true
+ },
+ {
+  "key": "carsons-tower",
+  "mp": "106378257",
+  "zone": "fisher",
+  "kind": "rope",
+  "zh": "Carson's Tower",
+  "group": "Fisher Towers",
+  "offOk": true
+ },
+ {
+  "key": "cottontail-tower",
+  "mp": "105716874",
+  "zone": "fisher",
+  "kind": "rope",
+  "zh": "Cottontail Tower",
+  "group": "Fisher Towers"
+ },
+ {
+  "key": "dock-rock",
+  "mp": "105716913",
+  "zone": "fisher",
+  "kind": "rope",
+  "zh": "Dock Rock",
+  "group": "Fisher Towers"
+ },
+ {
+  "key": "the-dragons-tail",
+  "mp": "109721226",
+  "zone": "fisher",
+  "kind": "rope",
+  "zh": "The Dragon's Tail",
+  "group": "Fisher Towers",
+  "offOk": true
+ },
+ {
+  "key": "dunce-rock",
+  "mp": "106378297",
+  "zone": "fisher",
+  "kind": "rope",
+  "zh": "Dunce Rock",
+  "group": "Fisher Towers"
+ },
+ {
+  "key": "echo-tower",
+  "mp": "105716871",
+  "zone": "fisher",
+  "kind": "rope",
+  "zh": "Echo Tower",
+  "group": "Fisher Towers"
+ },
+ {
+  "key": "great-googly-moogly",
+  "mp": "105823643",
+  "zone": "fisher",
+  "kind": "rope",
+  "zh": "Great Googly Moogly",
+  "group": "Fisher Towers"
+ },
+ {
+  "key": "kingfisher",
+  "mp": "105716856",
+  "zone": "fisher",
+  "kind": "rope",
+  "zh": "Kingfisher",
+  "group": "Fisher Towers",
+  "famous": true
+ },
+ {
+  "key": "lizard-rock",
+  "mp": "105716889",
+  "zone": "fisher",
+  "kind": "rope",
+  "zh": "Lizard Rock",
+  "group": "Fisher Towers"
+ },
+ {
+  "key": "the-netherworld",
+  "mp": "110529396",
+  "zone": "fisher",
+  "kind": "rope",
+  "zh": "The Netherworld",
+  "group": "Fisher Towers",
+  "offOk": true
+ },
+ {
+  "key": "the-oracle",
+  "mp": "105917583",
+  "zone": "fisher",
+  "kind": "rope",
+  "zh": "The Oracle",
+  "group": "Fisher Towers",
+  "offOk": true
+ },
+ {
+  "key": "puttermans-pile",
+  "mp": "116774232",
+  "zone": "fisher",
+  "kind": "rope",
+  "zh": "Putterman's Pile",
+  "group": "Fisher Towers"
+ },
+ {
+  "key": "rocky-top",
+  "mp": "105967976",
+  "zone": "fisher",
+  "kind": "rope",
+  "zh": "Rocky Top",
+  "group": "Fisher Towers"
+ },
+ {
+  "key": "sundial",
+  "mp": "106447578",
+  "zone": "fisher",
+  "kind": "rope",
+  "zh": "Sundial",
+  "group": "Fisher Towers"
+ },
+ {
+  "key": "the-titan",
+  "mp": "105717006",
+  "zone": "fisher",
+  "kind": "rope",
+  "zh": "The Titan",
+  "group": "Fisher Towers"
+ },
+ {
+  "key": "the-voodoo-hoodoo",
+  "mp": "121799403",
+  "zone": "fisher",
+  "kind": "rope",
+  "zh": "The Voodoo Hoodoo",
+  "group": "Fisher Towers"
+ },
+ {
+  "key": "the-three-penguins",
+  "mp": "105717122",
+  "zone": "penguins",
+  "kind": "rope",
+  "zh": "The Three Penguins",
+  "famous": true
+ },
+ {
+  "key": "the-100-yard-wall",
+  "mp": "105956149",
+  "zone": "arches-bend",
+  "kind": "rope",
+  "zh": "The 100-yard Wall",
+  "famous": true
+ },
+ {
+  "key": "zippy-zebra-wall",
+  "mp": "105956530",
+  "zone": "arches-bend",
+  "kind": "rope",
+  "zh": "Zippy Zebra Wall"
+ },
+ {
+  "key": "cleopatras-rock",
+  "mp": "125395252",
+  "zone": "park-avenue",
+  "kind": "rope",
+  "zh": "Cleopatras Rock (South West)",
+  "famous": true
+ },
+ {
+  "key": "not-tierdrop-canyon",
+  "mp": "125395330",
+  "zone": "park-avenue",
+  "kind": "rope",
+  "zh": "Not Tierdrop Canyon"
+ },
+ {
+  "key": "la-sal-mountain-viewpoint-area",
+  "mp": "118127000",
+  "zone": "la-sal",
+  "kind": "rope",
+  "zh": "La Sal Mountain Viewpoint Area"
+ },
+ {
+  "key": "mars-hotel",
+  "mp": "106091551",
+  "zone": "la-sal",
+  "kind": "rope",
+  "zh": "Mars Hotel",
+  "offOk": true,
+    "famous": true
+  },
+ {
+  "key": "argon-tower",
+  "mp": "105717051",
+  "zone": "courthouse",
+  "kind": "rope",
+  "zh": "Argon Tower",
+  "group": "Courthouse Towers",
+  "offOk": true
+ },
+ {
+  "key": "the-organ",
+  "mp": "105930950",
+  "zone": "courthouse",
+  "kind": "rope",
+  "zh": "The Organ",
+  "group": "Courthouse Towers"
+ },
+ {
+  "key": "park-avenue-ne",
+  "mp": "125395172",
+  "zone": "courthouse",
+  "kind": "rope",
+  "zh": "NE crag",
+  "group": "Courthouse Towers",
+  "offOk": true
+ },
+ {
+  "key": "the-three-gossips",
+  "mp": "105716922",
+  "zone": "courthouse",
+  "kind": "rope",
+  "zh": "The Three Gossips",
+  "group": "Courthouse Towers",
+  "famous": true
+ },
+ {
+  "key": "bullwinkle-tower",
+  "mp": "105717235",
+  "zone": "garden",
+  "kind": "rope",
+  "zh": "Bullwinkle Tower",
+  "group": "Garden of Eden"
+ },
+ {
+  "key": "devils-golf-ball",
+  "mp": "105957284",
+  "zone": "garden",
+  "kind": "rope",
+  "zh": "Devil's Golf Ball (AKA The Bulbous Head)",
+  "group": "Garden of Eden"
+ },
+ {
+  "key": "elephant-butte",
+  "mp": "105957116",
+  "zone": "garden",
+  "kind": "rope",
+  "zh": "Elephant Butte",
+  "group": "Garden of Eden",
+  "famous": true,
+  "offOk": true
+ },
+ {
+  "key": "garden-of-eden-unknown-tower-1",
+  "mp": "118490296",
+  "zone": "garden",
+  "kind": "rope",
+  "zh": "Garden of Eden Unknown Tower #1",
+  "group": "Garden of Eden"
+ },
+ {
+  "key": "harkonnen-castle",
+  "mp": "105716997",
+  "zone": "garden",
+  "kind": "rope",
+  "zh": "Harkonnen Castle",
+  "group": "Garden of Eden"
+ },
+ {
+  "key": "owl-rock",
+  "mp": "105716955",
+  "zone": "garden",
+  "kind": "rope",
+  "zh": "Owl Rock",
+  "group": "Garden of Eden",
+  "famous": true
+ },
+ {
+  "key": "big-block",
+  "mp": "126371262",
+  "zone": "sand-dune",
+  "kind": "boulder",
+  "zh": "Big Block"
+ },
+ {
+  "key": "broken-arch",
+  "mp": "126371167",
+  "zone": "sand-dune",
+  "kind": "boulder",
+  "zh": "Broken Arch"
+ },
+ {
+  "key": "red-sand-wall",
+  "mp": "114938310",
+  "zone": "sand-dune",
+  "kind": "boulder",
+  "zh": "Red Sand Wall"
+ },
+ {
+  "key": "sand-dune-wall",
+  "mp": "114938282",
+  "zone": "sand-dune",
+  "kind": "boulder",
+  "zh": "Sand Dune Wall",
+  "famous": true
+ },
+ {
+  "key": "313-huecos",
+  "mp": "200567261",
+  "zone": "slabs",
+  "kind": "rope",
+  "zh": "313 Huecos"
+ },
+ {
+  "key": "313-slabs",
+  "mp": "112833470",
+  "zone": "slabs",
+  "kind": "rope",
+  "zh": "Small Adventures Wall / 313 Slabs"
+ },
+ {
+  "key": "313-unsorted",
+  "mp": "112833477",
+  "zone": "slabs",
+  "kind": "rope",
+  "zh": "Random - Unsorted",
+  "anchor": "top",
+  "at": [
+   38.65324,
+   -109.7204
+  ],
+  "famous": true
+ },
+ {
+  "key": "beggars-bargain",
+  "mp": "120517886",
+  "zone": "weathertop",
+  "kind": "boulder",
+  "zh": "Beggars Bargain",
+  "famous": true
+ },
+ {
+  "key": "weathertop",
+  "mp": "120501194",
+  "zone": "weathertop",
+  "kind": "boulder",
+  "zh": "Weathertop",
+  "offOk": true
+ }
+]

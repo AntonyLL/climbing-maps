@@ -1,0 +1,657 @@
+{
+  "crags": {
+    "tuna-and-chips-wall": {
+      "way": {
+        "zh": "先按 The Slab 的走法走到那片石板墙，别停，沿清楚的小路继续往东、往右上坡就到，两个人都说这样比走支沟省事。也可以按 Dog Wall 的走法进支沟，但不拐出去，一直往上走到底。",
+        "en": "Take the approach to The Slab, walk past it and keep east on a clear trail that climbs to the right. Two climbers found this easier than the gully. The other way is to follow the Dog Wall approach into the side gully, stay in it and hike up until it ends."
+      },
+      "sun": {
+        "zh": "冬天有太阳，三个人都说冬日里爬着舒服。2021 年 10 月有人说，32 度的天爬到下午两点还受得了，也有地方躲太阳。线路较长，混有传统和顶绳线。",
+        "en": "Sunny in winter, and three climbers enjoyed it on cold days. In October 2021 one was fine until about 14:00 at 90°F (32°C), with spots to hide from the sun. Longer routes with a mix of trad and top-rope climbs."
+      },
+      "warn": {
+        "zh": "这面墙的挂片多半是领攀时边爬边打的，隔得很远。第 1 个挂片常在 9 到 12 米高，2013 年有人提醒，挂上第 2 个之前掉下来都会落地。岩石脆，抓点会断。2019 年有人劝刚学领攀的人别来。",
+        "en": "Most bolts were drilled on lead and sit far apart. The first is often 9 to 12 m (30 to 40 ft) up, and in 2013 a climber warned that a fall before the second would reach the ground. The rock is brittle and holds break. In 2019 another advised people new to leading to go elsewhere."
+      }
+    },
+    "classic-rock-wall": {
+      "warn": {
+        "zh": "岩石偏软，抓点上总有沙，小岩片还会往下掉。2026 年 2 月有人觉得这里比 Red Rock 别处软得多，爬的人再多也清不干净。一定戴头盔。",
+        "en": "The rock is soft, with sandy holds and small flakes that still come off. In February 2026 one climber found it much softer than elsewhere in Red Rock and doubted that traffic would ever clean it up. Wear a helmet."
+      }
+    },
+    "slab": {
+      "sun": {
+        "zh": "大石板，5.5–5.10，多数偏容易。新手领攀前先看提醒。",
+        "en": "Large slab with 5.5–5.10 climbs, mostly on the easier side. If you are new to leading, read the warning first."
+      },
+      "warn": {
+        "zh": "多数线在挂第 2 个挂片时掉下来可能落地（2024 年有人提醒），第 1 个最好用挂杆预挂。2025 年有人说，连标 5.5 的 Slab One 和 Slab Line，挂片也常在难的动作下面一大截，不适合第一次领攀。和整片 Calico Hills 一样，岩石酥脆，还有发空、会晃的薄岩片，攀爬者和保护员都要戴好头盔。",
+        "en": "On most routes a fall near the second bolt could reach the ground, as a climber warned in 2024, so consider stick-clipping the first. In 2025 another said that even on Slab One and Slab Line, both 5.5, the bolts are often well below the hard moves, which makes them poor choices for a first lead. Like the rest of the Calico Hills, this wall has friable rock, and some thin, hollow flakes still flex. Climber and belayer should both wear helmets."
+      }
+    },
+    "panty-wall": {
+      "warn": {
+        "zh": "墙脚是一条往外倾的窄斜坡，外侧的岩沟深 4.5 到 6 米，最右边几条下面有 9 米，地上没有给保护员用的挂片。多数人觉得站得稳，2009 年也有人不放心，没爬就走了。右边三条线可以放一个 3 号机械塞固定保护员，也可以用挂杆预挂第 1 个挂片。",
+        "en": "The base is a narrow, outward-sloping ramp above a gap 4.5 to 6 m (15 to 20 ft) deep, and up to 9 m (30 ft) below the routes farthest right. There are no bolts for the belayer. Most climbers find it roomy enough, but one left without climbing in 2009. A #3 cam will anchor the belayer on the three right-hand routes, or you can stick-clip the first bolt."
+      }
+    },
+    "civilization-crag": {
+      "sun": {
+        "zh": "标志是一个朝西北的黑色大内角，从停车场就能看到。主墙上午阴，6 月初有人说下午四点才晒到，冬天可能整天没太阳，2013 年 11 月 30 日就是。背面朝西南和东南的线有太阳，适合冬天。",
+        "en": "Marked by a large black northwest-facing dihedral, visible from the pullout. The main wall is shaded in the morning, and one climber in early June had shade until 16:00. In winter it may get no sun at all, as on 30 November 2013. The southwest and southeast faces around the back are sunny and suit cold days."
+      },
+      "warn": {
+        "zh": "戴头盔。2011 年有人在主墙看到几块松动的大石头，最担心 5.8 和 5.9 那两条，后来清没清没人说。2021 年有人说顶站换了新的下降钩。",
+        "en": "Wear a helmet. In 2011 a climber saw several big loose blocks on the main wall and worried most about the 5.8 and the 5.9. Nobody says whether they have been cleared. In 2021 the anchors were reported to have new lower-off hooks."
+      }
+    },
+    "dantes-wall": {
+      "way": {
+        "zh": "先按 Civilization Crag 走，从窄槽线路下方继续往上，出了窄槽一直靠高处走，看到第一个石堆，再跟着石堆向东上坡穿过缺口，到 The Chasm。到那面墙后顺着岩体往下绕，约 45 米外有一条又短又陡的窄槽，爬上去就到。这条窄槽只有一人宽，石堆又常被人踢掉，2022 年有人说很容易走过头，第一次去多留些时间，也别带狗。这是第一停车点最靠东的岩壁。",
+        "en": "Start with the Civilization Crag approach and continue uphill below the slot route. Stay high after the slot until you see the first cairn, then follow cairns uphill east through a notch to The Chasm. At that wall, wrap downward around the rock mass. About 45 m (50 yd) farther on, climb a short, steep slot to the wall. That slot is only as wide as a person, and the cairns often get knocked down, so it is easy to walk past, as a climber found in 2022. Allow extra time on a first visit and leave dogs at home. This is the easternmost crag from Pullout 1."
+      },
+      "sun": {
+        "zh": "上午大半背阴，10 月有人说很多线到上午快过完才晒到。冬天下午有太阳，暖和，不过 2015 年 12 月有人说朝西南那面晒不到。高墙，位置隐蔽，从停车场看不到。",
+        "en": "Mostly shaded in the morning. One climber in October had many routes in shade almost until midday. Winter afternoons are sunny and warm, though in December 2015 another found no sun on the southwest wall. Tall, hidden wall not visible from the pullout."
+      },
+      "warn": {
+        "zh": "2022 年有人说，大多数顶站只有降环，没有下降钩。要架顶绳，自己带好铁锁和扁带。",
+        "en": "In 2022 a climber found only rap rings on most anchors, with no lower-off hooks. Bring your own carabiners and slings to set up a top-rope."
+      }
+    },
+    "hamlet": {
+      "sun": {
+        "zh": "春夏上午有阴影，5 月和 7 月都有人说到 11 点至 11 点半才晒到，12 月整天有太阳。5.5–5.10 的中等线集中，岩石经过多年攀爬已经比较干净，适合新手和进阶。",
+        "en": "Shady on spring and summer mornings. Climbers in May and July had shade until 11:00 or 11:30. In December it is in the sun all day. Concentrated moderate 5.5–5.10 routes on rock cleaned by years of traffic; good for beginners and intermediates."
+      }
+    },
+    "ultraman-wall": {
+      "warn": {
+        "zh": "挂片隔得远，要会踩石板。第 1 个挂片也高，2008 年有人提醒，有的线挂上第 3 个之前掉下来都可能落地。长的线要两条 60 米绳才降得到地，没带够就走下来：左右两边都行，都是 3 级，面朝岩壁左边那条更好走。有的线要带少量塞子。2026 年有人说 Scent of the Ultraman、Mach 5 和 Mothra 后来加过挂片。",
+        "en": "Bolts are far apart and call for solid slab footwork. The first one is high too, and in 2008 a climber warned that on some routes a fall before the third could reach the ground. The longest routes need two 60 m ropes to rappel. Without them, walk off on either side of the wall. Both ways are class 3, and the one to climber's left is easier to follow. Some routes need light trad gear. In 2026 a climber noticed added bolts on Scent of the Ultraman, Mach 5 and Mothra."
+      }
+    },
+    "magic-bus": {
+      "walk": {
+        "zh": "20–30 分钟",
+        "en": "20–30 min"
+      },
+      "way": {
+        "zh": "沿步道走到岔口右转，再走下一个左岔下到冲沟；往上游走约 45 米，转进右手第二条支沟，顺着走到顶，再沿石板往上；石板顶上右手边就是 Magic Bus。路不好认，中间有几处要手脚并用的 3 到 4 级地形，2021 年有人找了约一小时。",
+        "en": "Follow the trail to the fork, turn right, then take the next left fork down into the wash. Walk upstream about 45 m, turn right into the second side gully, follow it to the top, and continue up the slab. Magic Bus is on your right at the top of the slab. The way is not obvious and has a few class 3 and 4 steps. In 2021 one climber needed about an hour to find it."
+      },
+      "sun": {
+        "zh": "停车场对面的一块巨石。冬天早上就有太阳，2022 年有人说凉快的日子下午来也很好。",
+        "en": "A giant boulder across from the pullout. Winter mornings are already sunny, and in 2022 a climber liked it for the afternoon on cool days."
+      }
+    },
+    "black-corridor": {
+      "way": {
+        "zh": "沿停车场的步道下到下面的冲沟，顺冲沟走，翻过一片光滑石板（经过几个水坑）到第二条沙质冲沟；横过它，再翻过另一道石板棱，进入一条窄冲沟，顺着走到走廊下层入口。下层走到头翻过一堆大石就是上层；上层再往上是 Heat Wave Wall。水坑积满时不好走，2026 年 12 月有人建议留 30 分钟。",
+        "en": "Follow the pullout trail down into the wash below, hike up the wash, and cross a smooth slab (passing a few water pools) to a second sandy wash. Cross it, go over another slab rib, and enter a narrow wash leading to the lower corridor entrance. Walk to the end of the lower section and scramble over a boulder pile for the upper section; above the upper section is Heat Wave Wall. It is harder going when the pools are full, and a climber in December 2026 suggested allowing 30 minutes."
+      },
+      "warn": {
+        "zh": "下雨别来：2017 年 2 月有人在走廊最里头碰上山洪，2024 年 2 月大雨停了一周，里面还泡着水。人多时上面会掉石子和快挂，戴好头盔，别坐在别人的线下面。别在走廊里大小便：入口有便袋发放箱，厕所在步道口，小便也请走远些。把器材收拢，别挡着过道。",
+        "en": "Stay out when it rains. In February 2017 a flash flood hit climbers at the far end, and in February 2024 the corridor was still under water a week after heavy rain. On busy days stones and quickdraws come down from above, so wear a helmet and do not sit below other parties. Do not use the corridor as a toilet: wag bags are in the dispenser at the entrance, the bathroom is at the trailhead, and even to pee you should go well away. Keep gear together and out of the walkway."
+      }
+    },
+    "hunter-s-thompson-dome": {
+      "warn": {
+        "zh": "爬到顶的传统线要自己建站。上半截容易，但岩漆把手上搁着不少松石，绳子一带就会掉，2022 年有人劝说，墙下有别的队伍时别爬这几条长线。虽说 70 米绳能一段到顶，Gonzo Dogs 标的是 69 米，2022 年有人拉满 70 米绳还差 6 米多，分两段爬稳当。其他线多数用 60 米绳就够，有两条例外：Walking the Vertical Bolts 最好用 70 米；The Safety of Disbelief 标的约 30 米，60 米绳对折没有余量，先核实。从崖顶往右（东南）走，跟着石堆，接 Great Red Book 进山的乱石坡下来。",
+        "en": "Trad routes that top out finish at gear belays. Their upper parts are easy, but loose stones sit on the varnish where a rope can drag them off. In 2022 a climber advised staying off these long lines when other parties are around. They are said to go in one pitch on a 70 m rope, yet Gonzo Dogs is listed at 69 m (225 ft), and in 2022 a party on a full 70 m came up more than 6 m (20 ft) short. Splitting them in two is safer. A 60 m covers most of the others, with two exceptions. A 70 m is better on Walking the Vertical Bolts, and The Safety of Disbelief is listed at 30 m (100 ft), which leaves a doubled 60 m no margin, so check first. From the top, head right (southeast) on foot, following cairns, to the boulder field on the Great Red Book approach."
+      }
+    },
+    "great-red-book": {
+      "sun": {
+        "zh": "朝西的大石板，7 月有人说上午 11 点前全是阴的，中午以后暴晒。从停车场能看到，在 Hunter S. Thompson Dome 的右上方。",
+        "en": "Large west-facing slab baking in full sun after noon. One climber in July had complete shade until 11:00. Visible from the pullout, up and right of Hunter S. Thompson Dome."
+      },
+      "warn": {
+        "zh": "爬到墙顶的线都从 Great Red Book 的下撤路走下来：从它顶上先往右下方走（面朝岩壁算），再向左折回，穿过一个豁口，跟着石堆往北进沟，约 10 分钟到墙脚。别往南或东南走，2022 年有一队走反了，又绳降又攀爬才下来。别从 Great Red Book 顶上绳降，三队人在那里卡过绳。墙左边几条运动线岩片发空，保护员也戴头盔。",
+        "en": "Routes that reach the top share the Great Red Book walk-off. From its top, go down and right at first (as you face the wall), cut back left through a notch, then follow cairns north into a gully, about 10 minutes to the base. Do not head south or southeast. A party that did so in 2022 had to rappel and scramble its way down. Do not rappel from the top of Great Red Book, where three parties have had ropes stuck. The sport routes on the left side have hollow flakes, so belayers need helmets too."
+      }
+    },
+    "meetup-wall": {
+      "sun": {
+        "zh": "主墙朝西南，下午晒，2013 年有人说冬天上午 9 点就有太阳。上面八条线都有挂片，2025 年 10 月顶站都装上了新的下降钩。Sally 和 The Pumpkin King 在背阴面。",
+        "en": "The main wall faces southwest and gets afternoon sun. In 2013 a climber had sun there by 9:00 in winter. Its eight lines are all bolted, and every anchor got new lower-off hooks in October 2025. Sally and The Pumpkin King are on the shady side."
+      },
+      "warn": {
+        "zh": "挂片比 The Hamlet 和 Panty Wall 隔得远，平均约 3 米一个，2022 年还有人说岩石听着都发空，刚学领攀的人先想好。2023 年有人建议用挂杆预挂第 1 个。走上来是一段又长又陡的手脚并用，穿好走路的鞋。",
+        "en": "Bolts are farther apart here than at The Hamlet or Panty Wall, about 3 m (10 ft) on average, and in 2022 a climber thought all the rock sounded hollow. Think twice if you are new to leading. In 2023 another recommended a stick clip for the first bolt. The way up is a long, steep scramble, so wear proper shoes."
+      }
+    },
+    "stratocaster-area": {
+      "warn": {
+        "zh": "去 Running Man Wall 的窄缝里有一两步四级攀爬。2023 年 3 月，Stratocaster 那条线 9 到 12 米高处掉下一块大石头，砸伤了上面的人，在墙下也戴好头盔。",
+        "en": "Expect a couple of fourth-class moves in the slot below Running Man Wall. In March 2023 a large rock came off Stratocaster 9 to 12 m (30 to 40 ft) up and injured the climber, so wear a helmet at the base too."
+      }
+    }
+  },
+  "routes": {
+    "105732302": {
+      "warn": {
+        "zh": "R，有两个人说该算 R/X 甚至 X。第 1 个挂片离地 11 到 12 米，下面没有像样的塞位，挂上之前掉下来会落地。过了最后一个挂片，约 6 米后才有好的塞位；再往上很容易，保护却很少。2014 和 2022 年都有人掰断过抓点。两段连爬几乎用尽 70 米绳，跟攀要留意绳子延展。",
+        "en": "R, and two climbers put it at R/X or X. The first bolt is 11 to 12 m (35 to 40 ft) up with no decent gear below it, so a fall before you clip it reaches the ground. After the last bolt expect about 6 m (20 ft) to the next good cam. Higher up it is easy but with little gear. Holds broke on climbers in 2014 and 2022. Linking the pitches nearly uses up a 70 m rope and leaves a lot of stretch for the second."
+      },
+      "gear": {
+        "zh": "几把快挂和一套轻量传统装备。第 1 站现在有两个挂片（2019 年底有人说的），2022 年又有人说，再往上约 4.5 米还有一个舒服得多的站。墙顶有块岩石，上面是双挂片站（2012 年）。想自己建站，岩塞和小号六角塞都好放。想坐到边沿看着跟攀，要带长辅绳或扁带。",
+        "en": "A few draws and a light rack. The first belay had two bolts by late 2019, and in 2022 a climber found a much more comfortable anchor about 4.5 m (15 ft) higher. On top there is a two-bolt anchor on a block, seen in 2012. You can also build your own, since nuts and small hexes fit well. Carry a long cordelette or webbing if you want to sit at the lip and watch your second."
+      },
+      "descent": {
+        "zh": "有人提过能走下来，没说怎么走。同一面墙上的 Water Streak 和 Tuna Cookies，是从墙顶往后走，再往右倒攀约 5.0 的一段，先核实。\n想绳降，2012 年有人给的办法要两条绳：\n① 从墙顶的双挂片降到左边 Dolphin Safe 的顶站，这一降多长没有写明。\n② 从那里降到地。Dolphin Safe 标约 33.5 米，60 米绳对折不够，70 米绳对折只多出约 1.5 米。\n2020 年有人说，只带一条 70 米绳也能从墙顶降到左边一个站，没说是哪个，先核实，绳尾打结。",
+        "en": "You can reportedly walk off, but nobody describes how. On Water Streak and Tuna Cookies, on the same wall, you head back from the top and then climb down to the right with a step of about 5.0. Check that first.\nTo rappel, a climber in 2012 suggested two ropes:\n① From the two bolts on top, go down to the Dolphin Safe anchor on the left. Nobody gives the length of this one.\n② From there to the ground. Dolphin Safe is listed at 33.5 m (110 ft), too long for a doubled 60 m rope and only about 1.5 m (5 ft) inside a doubled 70 m.\nIn 2020 another thought a single 70 m rope would get you from the top to an anchor on the left, without saying which. Check first and knot the ends."
+      }
+    },
+    "105732620": {
+      "sum": {
+        "zh": "沿缓斜裂缝旁的岩面爬进大烟囱。第二段开头有一小截宽缝要撑着过，往上多是手脚并用，保护隔得远。",
+        "en": "Featured face climbing beside a low-angle crack leads into a broad chimney. The upper pitch starts with a short wide crack, then turns to runout scrambling."
+      },
+      "warn": {
+        "zh": "第一段适合刚学领攀的人，第二段不适合，三个人都这么劝：保护隔得远，刚进烟囱那截滑下来会砸到洞底，顶上也难建站。爬到上面几乎听不见下面喊话，先约好信号。第一段有些岩石很软。",
+        "en": "Pitch one suits people new to leading, but three climbers say pitch two does not. It is runout, a slip in the opening wide section would drop you onto the cave floor, and a belay on top is hard to build. You can barely hear each other from up there, so agree on signals first. Some rock on pitch one is very soft."
+      },
+      "gear": {
+        "zh": "常规一套，偏重小号。第二段开头的宽缝，有两个人建议带一个 5 号或 6 号，其中一个说有了它全线都护得住。再往上，右壁的洞点也放得进塞子。第一站有两个挂片和一枚角度岩钉，站着别扭，也可以往里走，在洞里用塞子建站。右边约 60 厘米处的链条站属于 Water Streak。走烟囱到顶没有固定站。",
+        "en": "Standard rack with extra small gear. For the wide crack that opens pitch two, two climbers suggest a #5 or #6, and one of them thought that was all it took to protect the route well. Farther up, pockets in the right wall take cams. The first belay has two bolts and an angle piton but is an awkward stance. You can build a gear belay inside the cave instead. The chains about 60 cm (2 ft) to the right belong to Water Streak. The chimney finish has no fixed anchor."
+      },
+      "descent": {
+        "zh": "只爬第一段：从右边 Water Streak 的链条站绳降，绳长没有写明。\n走烟囱到顶，走下来：\n① 先朝峡缝的顶端、上面那层岩壁走一小段。\n② 再往右（东南）穿过一片乱石，找一块俯瞰山谷的大石头，下山的沟在它左边。紧挨线路右边那条沟下面是陡坎，2022 年有人看了觉得下不去。\n③ 沿沟往下再往右，落在墙脚上方一点的地方，跟着小路走回来。\n走右边岩面到顶，绳降：2024 年有人用一条 60 米绳，从岩架上靠右边沿的那组站降到一棵带降环的树，再降一次，手脚并用几步就回到起点。",
+        "en": "After pitch one only: rappel from the Water Streak chains on the right, rope length not given.\nFrom the top of the chimney, walk off:\n① Head a short way toward the end of the slot and the next cliff up.\n② Turn right (southeast) through a rockfall and find a big boulder overlooking the canyon. The gully down is to its left. The one directly right of the climb ends in a steep drop, and a climber in 2022 judged it impassable.\n③ Follow the gully down and then right. It comes out a little above the base of the wall, where trails lead back.\nFrom the top of the right-hand face, rappel: in 2024 a party with one 60 m rope went from the anchor at the right edge of the ledge to a tree with rap rings, made a second rappel and scrambled back to the start."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "进烟囱，过了开头的宽缝就是手脚并用。快到一道窄烟囱时，从右边的斜板出去，上面站得舒服，也好建站。不想钻烟囱，可以从第 1 站右上方的岩面走，约 5.7，跟着挂片爬到一个有两组站的岩架。2026 年 11 月有人说，Water Streak 上方这一段已经打好挂片，顶上有下降站。",
+            "en": "Go into the chimney. After the wide start it is scrambling. Just before a squeeze chimney, leave by a slab ramp on the right, which ends at a good stance where gear is easy to place. To skip the chimney, climb the face up and right of the first belay at about 5.7, following bolts to a ledge with two anchors. In November 2026 a climber said this part above Water Streak was now bolted, with rappel anchors on top."
+          }
+        }
+      ]
+    },
+    "106336738": {
+      "sum": {
+        "zh": "第 1 段不难，可几乎没有保护，爬到屋檐下设站。第 2 段约 46 米，难的只有翻屋檐那一步 5.9，往上大多是 5.5 左右。",
+        "en": "The first pitch is not hard but has almost no protection, and ends below the roof. The second is 46 m (150 ft), with one 5.9 move over the roof and easier ground of about 5.5 above."
+      },
+      "warn": {
+        "zh": "三个人给这条线标了 R 甚至 X，主要是第 1 段：第 1 个挂片约 15 米高，下面只放得进极小的塞子，多半拉不住人，掉下来可能落地。标的是 2 个挂片，2013 年有人只看到 1 个。",
+        "en": "Three climbers rate this R or even X, mostly because of pitch 1. Its first bolt is about 15 m (50 ft) up, and the tiny gear that fits below would probably not hold, so a fall there could reach the ground. Two bolts are listed, but in 2013 one climber saw only one."
+      },
+      "gear": {
+        "zh": "第 1 段带 RP 微型岩塞、最小号的机械塞和套岩片的扁带。第 2 段屋檐处有一个挂片，翻过去以后塞子好放，尺寸没人说。屋檐下的站是哪种也没人说，先核实。",
+        "en": "For pitch 1 bring RPs, the smallest cams and a sling for a flake. Pitch 2 has one bolt at the roof and good gear above it, sizes not given. Nobody says what the anchor below the roof is, so check first."
+      },
+      "descent": {
+        "zh": "第 2 段顶上的大岩架有下降站，从那里降进右边的沟，另外还有一个下降站在一棵树上（2023 年）。每一降多长没有写明，先核实，绳尾打结。",
+        "en": "The big ledge at the top of pitch 2 has a rappel station that drops into the gully on the right. There is another station at a tree. Both were there in 2023. Nobody gives the lengths, so check first and knot the ends."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "放几个小塞子往上，到约 15 米高处的挂片，再到屋檐下的站。",
+            "en": "Place what small gear you can on the way to a bolt at about 15 m (50 ft), then continue to the belay below the roof."
+          }
+        },
+        {
+          "t": {
+            "zh": "直上到屋檐，挂好那个挂片，略往左翻过去，再爬容易的岩面到有下降站的大岩架。",
+            "en": "Go straight to the roof, clip its bolt and move slightly left to pull over. Easy climbing leads to a big ledge with the rappel station."
+          }
+        }
+      ]
+    },
+    "123140932": {
+      "descent": {
+        "zh": "怎么下来没人写过。从第一停车点走过来的路就从崖顶经过，登顶后多半能沿它绕回墙脚，先核实。",
+        "en": "Nobody describes the way down. The approach from Pullout 1 passes along the top of the cliff, so you can probably follow it back around to the base. Check first."
+      }
+    },
+    "118289797": {
+      "warn": {
+        "zh": "标 5.7+，三个人都说第 1 段有 5.8 到 5.9。离地第一步最费力，翻上平台那几步最吓人，2022 年有人往右上去再横回站上，觉得还行。第 1 段岩石有点脆。2021 年 3 月有人说第 2 段的站有颗挂片松了，用之前先检查。",
+        "en": "Listed at 5.7+, but three climbers put pitch one at 5.8 to 5.9. The first move off the ground is the hardest and getting onto the ledge is the scariest. In 2022 one climber went up on the right and traversed back to the anchor. The rock on pitch one is a little brittle. In March 2021 one bolt of the pitch two anchor was loose, so check it before use."
+      },
+      "gear": {
+        "zh": "第 1 段约 7 个挂片（2020 年有人数的），第 2 段 Guildenstern 标 8 个。第 1 站有降环，平台宽敞。顶站站着有点别扭。",
+        "en": "About seven bolts on pitch one by a 2020 count, and eight listed for Guildenstern, which is pitch two. The first belay has rap rings and a roomy ledge. The stance at the top is slightly awkward."
+      },
+      "descent": {
+        "zh": "第 1 站有降环，可以分两次绳降：\n① 从顶站降到第 1 站。Guildenstern 标约 27 米，60 米绳对折只多出约 2.5 米。\n② 从降环降到地。\n2022 年有人用一条 80 米绳，直着往下一次就到地，抽绳也顺。但全长标约 39.6 米，对折只多出不到半米，绳尾一定打结。也可以走下来，怎么走没人说。",
+        "en": "With rings at the first belay you can make two rappels:\n① From the top anchor to the first belay. Guildenstern is listed at 27 m (90 ft), leaving about 2.5 m (8 ft) to spare on a doubled 60 m rope.\n② From the rings to the ground.\nIn 2022 one climber did it in a single rappel on an 80 m rope by going straight down, and it pulled easily. The listed 39.6 m (130 ft) leaves less than half a meter on a doubled 80 m, so knot the ends. You can also walk off, but nobody says how."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "从降环上方接原线 Guildenstern。"
+          }
+        }
+      ]
+    },
+    "125994971": {
+      "warn": {
+        "zh": "全线标 5.9，但第三段有 5.10a，那一段还有块敲着发空的岩片，别使劲拽。第一段抓点上有沙，登顶处岩石偏软。走下山的路容易走错，先看下撤。",
+        "en": "Listed at 5.9 overall, but pitch three is 5.10a and has a hollow flake to treat gently. Expect sandy holds on pitch one and soft rock at the lip on top. The walk-off is easy to lose, so read the descent first."
+      },
+      "descent": {
+        "zh": "绳降和走下来都行，哪个省事说法不一。2024 年有人说站都在斜岩面上，绳降很磨人，劝人走；2025 年有一队走错了路，费了不少劲才攀爬下来；2026 年有人绳降，觉得很容易。\n绳降：沿线逐站降。跳过第 4 站直降第 3 站，70 米绳要靠延展才勉强够到。从第 2 站直降到地，2026 年有人用 80 米绳刚刚够，但按标的长度算约有 43 米，对折只有 40 米，绳尾一定打结。\n走下来：\n① 沿顶层岩架往左（西北）走，从背面下攀约 3 米，到 Stratocaster 那层岩架的最右端。\n② 再往西北走约 30 米，经过右手边一块巨石。\n③ 沿斜坡和岩架下到 Wall of Confusion 左侧，途中有几处脚下很空的四级下攀。\n走错路的那队觉得往右也许更好。旁边的 Bewitched 就是从岩体顶上往东南连走带爬，绕回墙脚，没人细说怎么走，先核实。",
+        "en": "You can rappel or walk off, and opinions differ on which is easier. In 2024 a climber found rappelling tedious because the stances slope, and advised walking. In 2025 a party lost the way on foot and had some hard scrambling. In 2026 another rappelled and called it easy.\nRappel: go station by station. Skipping station four to reach station three stretches a 70 m rope to its limit. In 2026 an 80 m rope only just reached the ground from station two. The listed lengths make that about 43 m (140 ft), and half the rope is 40 m (131 ft), so knot the ends.\nWalk off:\n① Go left (northwest) along the summit ledge and climb down 3 m (10 ft) on the back, to the right end of the Stratocaster ledge.\n② Continue northwest 30 m (100 ft) past a huge boulder on your right.\n③ Follow ramps and ledges down to the left of Wall of Confusion, including a few exposed fourth-class steps.\nThe party that got lost thought going right might be better. Bewitched next door does that, scrambling southeast from the top of the rock and back around to the base, but nobody describes it in detail. Check first."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "过两个挂片（2026 年有人只找到一个），到上部陡壁脚下的第 2 站。右边约 9 米是 Lesser, Greater...Middling 的站，走那条也能到顶。",
+            "en": "Scramble past two bolts (a climber in 2026 found only one) to the anchor under the headwall. The one about 9 m (30 ft) right is for Lesser, Greater...Middling, another way to the summit."
+          }
+        }
+      ],
+      "gear": {
+        "zh": "全程挂片，沿线有挂片下降站，五段依次是 7、2、11、7、8 个挂片。想把第二段和上一段或下一段连着爬，带几条扁带有用。"
+      }
+    },
+    "125995509": {
+      "descent": {
+        "zh": "可以沿线逐站绳降。按各段标的长度算，最长一降约 27 米，60 米绳对折只多出约 2.5 米，绳尾打结。\n走下来得先上到顶层岩架：\n① 沿岩架往左（西北）走，从背面下攀约 3 米，到 Stratocaster 那层岩架的最右端。\n② 再往西北走约 30 米，经过右手边一块巨石。\n③ 沿斜坡和岩架下到 Wall of Confusion 左侧，途中有几处脚下很空的四级下攀。\n2025 年有一队从旁边的 Spiritbox 登顶后走错了路，费了不少劲才攀爬下来，觉得往右也许更好。旁边的 Bewitched 就是从岩体顶上往东南连走带爬，绕回墙脚，没人细说怎么走，先核实。",
+        "en": "You can rappel the line station by station. Going by the listed pitch lengths, the longest rappel is about 27 m (90 ft), which leaves about 2.5 m (8 ft) on a doubled 60 m rope, so knot the ends.\nTo walk off, first gain the summit ledge:\n① Go left (northwest) along it and climb down 3 m (10 ft) on the back, to the right end of the Stratocaster ledge.\n② Continue northwest 30 m (100 ft) past a huge boulder on your right.\n③ Follow ramps and ledges down to the left of Wall of Confusion, including a few exposed fourth-class steps.\nIn 2025 a party that topped out on Spiritbox next door lost the way here, had some hard scrambling and thought going right might be better. Bewitched does that, scrambling southeast from the top of the rock and back around to the base, but nobody describes it in detail. Check first."
+      },
+      "gear": {
+        "zh": "三段依次 9、12、5 个挂片，沿线有下降站，第 1 站有下降钩。"
+      }
+    },
+    "125995610": {
+      "descent": {
+        "zh": "沿线有站，逐站绳降是三次。按各段标的长度算，最长一降约 26 米，60 米绳对折多出约 4 米，绳尾打结。",
+        "en": "The route is equipped, and going station by station makes three rappels. By the listed pitch lengths the longest is about 26 m (85 ft), leaving about 4 m (13 ft) on a doubled 60 m rope. Knot the ends."
+      },
+      "gear": {
+        "zh": "三段依次 8、6、9 个挂片。沿线有下降站，第 2 站有降环，顶站有下降钩。"
+      }
+    },
+    "105800839": {
+      "warn": {
+        "zh": "PG13。2016 年有人说，把当时三个挂片都挂上就算不上 PG13，其中一颗在岩面上，容易漏看。上半截容易，但这面墙的长线上都搁着松石，墙下有人就别爬。都说 70 米绳能一段到顶，可旁边的 Gonzo Dogs，2022 年有人拉满 70 米绳还差 6 米多。这条约 61 米，先左斜再往右，绳阻也大，求稳就在灌木旁建站，分两段爬。",
+        "en": "PG13. In 2016 a climber said it no longer felt PG13 if you clip all three bolts there were then, one of which is out on the face and easy to miss. The upper part is easy, but loose stones sit on all the long lines here, so stay off with people below. Trad lines on this wall are said to go in one pitch on a 70 m rope, yet a party on Gonzo Dogs next door came up more than 6 m (20 ft) short in 2022. This one is about 61 m (200 ft) and angles left, then right, with plenty of drag. To be safe, build a belay at the bush and split it in two."
+      },
+      "gear": {
+        "zh": "常规一套，以岩塞和 2.5 厘米以内的塞子为主，偏心岩塞很好用。另有 4 个挂片，2023 年夏都换成了胶栓。长扁带多带，2016 年有人用了 8 条，外加 4 把快挂。灌木旁自建站，能放塞的位置很多，有人用 0.4 号、3 号机械塞加一个 4 号岩塞。",
+        "en": "Standard rack, heavy on nuts and gear to 2.5 cm (1 in), with offset nuts a good addition. There are also four bolts, all changed to glue-ins in summer 2023. Bring plenty of long slings: one climber in 2016 used eight, plus four draws. Build your own belay by the bush, where placements are plentiful. A #0.4 cam, a #3 cam and a #4 nut worked for one party."
+      },
+      "descent": {
+        "zh": "从顶上往右（东南）走下，沿途留意石堆，中间有一步四级，脚下不空。先横过约 15 米平地到一道浅沟，手脚并用往下约 15 米到第二片平地，再走约 46 米接上 Great Red Book 的进山路，沿乱石坡下回墙脚。",
+        "en": "Walk off to the right (southeast), watching for cairns. There is one fourth-class move, not exposed. Cross about 15 m (50 ft) of flat ground to a shallow gully, scramble down about 15 m (50 ft) to a second flat, then go about 46 m (150 ft) to the Great Red Book approach. Follow its boulder field down to the base."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "第 1 个挂片在两道斜缝中间，离地约 4.5 米。挂上后沿左边的斜缝再过一个挂片，缝到头后往右上又过一个，翻过有挂片的鼓包。可以停在上面的平台，或再爬约 12 米到灌木旁建站。",
+            "en": "The first bolt sits between the two cracks, about 4.5 m (15 ft) up. Clip it and follow the left-hand crack past a second bolt, then go up and right past another to a bolted bulge. Belay on the ledge above it or about 12 m (40 ft) higher beside a bush."
+          }
+        }
+      ]
+    },
+    "105813502": {
+      "warn": {
+        "zh": "岩石薄而脆。上半截容易，但保护少，岩漆把手上还搁着不少松石，绳子一带就会掉，墙下有别的队伍就别爬。别想一段到顶：2022 年有人拉满 70 米绳还差 6 米多才建得了站，只好两个人同时爬。按较高的灌木站算，两段约 58–64 米，标的全长却是 69 米。",
+        "en": "The rock is thin and brittle. The upper part is easy but has little gear, and loose stones sit on the varnish where the rope can knock them off, so do not climb it with other parties below. Do not try it in one pitch. In 2022 a team on a full 70 m rope had to simul-climb more than 6 m (20 ft) before they could build a belay. Measured to the higher stance by the bush, the two pitches come to about 58–64 m (190–210 ft), but the listed total is 69 m (225 ft)."
+      },
+      "gear": {
+        "zh": "常规一套，偏重岩塞和 2.5 厘米以内（约到 0.75 号）的小号塞子。4 个挂片 2023 年夏都换成了胶栓。灌木旁要自建站，各种尺寸都放得进。墙顶没有固定站，有人绑过树或灌木，再往偏软的岩石里补几个塞子。",
+        "en": "Standard rack with nuts and plenty of small gear to 2.5 cm (1 in, around #0.75). Four bolts, all changed to glue-ins in summer 2023. The gear belay by the bush takes all sizes. There is no fixed anchor on top. Climbers have tied off a tree or a bush and backed it up with cams in rather soft rock."
+      },
+      "descent": {
+        "zh": "从顶上往右（东南）走下，沿途留意石堆，中间有一步四级，脚下不空。先横过约 15 米平地到一道浅沟，手脚并用往下约 15 米到第二片平地，再走约 46 米接上 Great Red Book 的进山路，沿乱石坡下回墙脚。",
+        "en": "Walk off to the right (southeast), watching for cairns. There is one fourth-class move, not exposed. Cross about 15 m (50 ft) of flat ground to a shallow gully, scramble down about 15 m (50 ft) to a second flat, then go about 46 m (150 ft) to the Great Red Book approach. Follow its boulder field down to the base."
+      }
+    },
+    "105813507": {
+      "warn": {
+        "zh": "R。起步那枚塞子放在左边裂缝里，离线路很远，2023 年有人提醒，挂上第 1 个挂片之前掉下来，它拦不住，照样落地。最后一个挂片到中间的保护站约 8 米没有保护，约 5.7。第二段没有挂片，能放塞子的地方也少，上面还搁着松石，墙下有人就别爬。",
+        "en": "R. The cam for the start goes in the crack well off to the left. In 2023 a climber warned that it will not keep you off the ground if you come off before the first bolt. Expect about an 8 m (25 ft) runout, around 5.7, from the last bolt to the midway station. Pitch two has no bolts, few placements and loose stones, so stay off it with people below."
+      },
+      "gear": {
+        "zh": "以岩塞和 2.5 厘米以内的小塞为主，第二段尤其要带，另备快挂。第一段也可以只用一枚 0.4 或 0.5 号机械塞护住起步，其余靠 4 个挂片（2023 年夏换成胶栓）到下降站。第二段在灌木旁自建站。"
+      }
+    },
+    "107420680": {
+      "warn": {
+        "zh": "第一段的裂缝又浅又外张，能放塞子的地方不多，见到好位置就放，2017 年有人觉得有几处掉不得。第二段的石板上有松石，下面正对着 Gallery 的线，别让绳子扫下去。",
+        "en": "The crack on pitch one is shallow and flaring, with few placements, so use every good one. In 2017 a climber felt a fall would be serious in places. The slab on pitch two has loose blocks right above the Gallery routes, so keep your rope from dragging them off."
+      },
+      "gear": {
+        "zh": "指缝到手缝尺寸的机械塞，加一套岩塞。中间的横缝放手缝尺寸的塞子。第一段顶上的平台有一颗单独的大挂片，2017 年有人用它加右边的 2、3 号塞子做站，站偏在左边，快到平台的几个塞子要接长。顶上用扁带或辅绳绕住三脚形岩柱做站，扁带留够。",
+        "en": "Finger to hand cams and a set of nuts. Hand-size gear for the horizontal. The platform atop pitch one has a single big bolt, which a climber in 2017 combined with #2 and #3 cams to its right. The belay is well to the left, so extend the last few pieces. Save slings or a cordelette for the tripod-shaped pedestal on top."
+      },
+      "descent": {
+        "zh": "从线路背后靠右的沟走下去，记得带上走路的鞋。2015 年有一队从西边的斜坡和窄槽往下，再往东横过一层层石板回到墙脚。只爬第一段，也能从右边的沟手脚并用下来。没人提过固定下降站，真要绳降，得自带扁带和降环留在上面，绳长也没有写明。",
+        "en": "Walk down the gully behind the climb and to the right, so bring approach shoes. In 2015 a party went down ramps and slots on the west side, then cut back east across ledges to the base. After pitch one only, you can also scramble down the gully on the right. Nobody mentions a fixed station. To rappel you would have to leave your own slings and rap rings, with no word on rope length."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "先往右横过岩面，再沿裂缝往左上，到三脚形岩柱。转进裂缝的地方绳阻很大，2015 年有人在斜坡顶上多设了一个站，那里放得下 0.5 到 3 号。",
+            "en": "Traverse right on the face, then follow the crack up left to the pedestal. Drag builds where you turn into the crack, so in 2015 one party added a belay at the top of the ramp, where #0.5 to #3 cams fit."
+          }
+        }
+      ]
+    },
+    "105851602": {
+      "loc": {
+        "zh": "进 Black Corridor 之前右转，沿沟往上走约 183 米，大约和 The Sandbox 的左端平齐，离沟顶还有约 46 米。这时往左上方看，在大岩面上找一道 5–6 米长的右斜缝，上坡到它下面，仔细找能看见挂片。",
+        "en": "Turn right before Black Corridor and go up the canyon 183 m (600 ft), until you are about level with the left end of The Sandbox and 46 m (150 ft) short of the head. Look up left for a 5–6 m (15–20 ft) right-slanting crack on the big face and climb the slope to its foot. The bolts are visible from there if you look hard."
+      },
+      "warn": {
+        "zh": "起步那几步靠塞子保护，有点吓人。第 1 个挂片在裂缝上方，从下面很难看见，一定要找到它。全线塞位不多，碰到就放。岩石大体结实，有几处听着发空。两段加起来约 88 米，标的全长约 91 米。",
+        "en": "The start is protected by gear and feels bold. The first bolt is above the crack and hard to see from below, so be sure to find it. Placements are scarce throughout, so take them when they come. The rock is mostly solid with a few hollow spots. The two pitches add up to about 88 m (290 ft), against a listed total of 91 m (300 ft)."
+      },
+      "gear": {
+        "zh": "第一段约 5–6 个挂片，第二段约 4–5 个，另带一套岩塞和小号机械塞补保护，最大到 0.75 号就够。第 1 站是链条站。顶站在最后一个挂片右边约 4.5 米。",
+        "en": "About five or six bolts on pitch one and four or five on pitch two, plus nuts and small cams to #0.75 to supplement them. The first belay has chains. The top anchor is about 4.5 m (15 ft) to the right of the last bolt."
+      },
+      "descent": {
+        "zh": "从顶站绳降要带两条绳，第一段就有约 55 米，抽绳时留意卡绳。2016 年有人说一条 80 米绳就行，可对折只有 40 米，对不上，中间有没有别的站没人说过，先核实。\n也可以不从这里降：2017 年有人从顶上走过去，用 Dangling Participles 的顶站绳降，怎么走没有细说，要多长的绳看那条线的下撤。",
+        "en": "Rappelling from the top anchor takes two ropes, since pitch one alone is about 55 m (180 ft). Watch for snags when you pull. In 2016 a climber said a single 80 m rope works, but doubled it covers only 40 m (131 ft), which does not add up unless there is another station. Check first.\nYou can also avoid it. In 2017 a climber hiked over the top to the Dangling Participles anchor and rappelled there. The way is not described. See that route for rope lengths."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "先放几个塞子，过三个挂片，再放几个小塞子。最后一个挂片是给跟攀定方向的，顶站在它右边约 4.5 米。途中有个不长的内角。",
+            "en": "Start on gear, pass three bolts, then place a few small pieces. The last bolt mainly directs the rope for the second, since the anchor is about 4.5 m (15 ft) to its right. There is a short corner on the way."
+          }
+        }
+      ]
+    },
+    "120582630": {
+      "warn": {
+        "zh": "第一段最险的是挂最后一个挂片：2025 年 6 月有人在那里掉下来，一直摔到底，砸在一块大石头上。第二段裂缝到头以后，一直到顶站都没有保护，好在很容易，差不多是走上去的。",
+        "en": "The riskiest spot on pitch one is the last clip. In June 2025 a climber fell there, went all the way down and hit a huge boulder. On pitch two there is no protection once the crack ends, all the way to the final anchor, though the ground is easy and close to walking."
+      },
+      "gear": {
+        "zh": "第一段 8 个挂片，第 1 站有下降钩。第二段要自己放塞子，带机械塞一套到 2 号（约 5 厘米）。两段合起来约 46 米，2021 年有人用一条 60 米绳一次爬完。",
+        "en": "Eight bolts to clip-in lower-offs on pitch one. Single rack to 5 cm (2 in, #2) for pitch two. Together they are about 46 m (150 ft), and in 2021 a party linked them on one 60 m rope."
+      },
+      "descent": {
+        "zh": "第二段爬到的就是 Collaborative Overlap 的顶站，从那里往右接 Great Red Book 的下撤路。\n从 Great Red Book 顶上先往右下方走（面朝岩壁算），再向左折回，穿过一个豁口，跟着石堆往北进沟，手脚并用下到墙脚。别往南或东南走。",
+        "en": "Pitch two ends at the top anchor of Collaborative Overlap. Go right from there to join the Great Red Book walk-off.\nFrom the top of Great Red Book go down and right at first (as you face the wall), cut back left through a notch, then follow cairns north into a gully and scramble down to the base. Do not head south or southeast."
+      }
+    },
+    "120354177": {
+      "warn": {
+        "zh": "全线标 5.9+，但第三段有 5.10a/b。看在哪里做站、走哪条变线，可以分成 2–4 段。岩片多处发空，2022 年有人提醒保护员也戴头盔，第二段第 7 个挂片附近尤其软。",
+        "en": "Listed at 5.9+ overall, though pitch three of the original line is 5.10a/b. Expect two to four pitches, depending on linking and variations. Many flakes are hollow, and in 2022 a climber said the belayer should wear a helmet too. The rock is softest near bolt seven on pitch two."
+      },
+      "gear": {
+        "zh": "全程挂片，四段依次 5、8、9、3 个。第一段末（第 6 挂）和第三段末（第 10 挂）的站都是吊着的，两个人建议跳过，1、2 段连着爬，3、4 段连着爬，快挂多带几把，关键处接长扁带减少绳阻。后两段连着爬会看不见保护员。想看着跟攀的人，就停在第三段末。",
+        "en": "Fully bolted: five, eight, nine and three. The belays that end pitches one and three, at the sixth and tenth bolts, are hanging. Two climbers suggest skipping both and linking one with two and three with four, with extra draws and a few long slings to cut drag. Linking the last two takes the belayer out of sight. To watch your second, stop at the end of pitch three."
+      },
+      "descent": {
+        "zh": "从第 2 站的大平台可以直接走下去。登顶的话，往右接 Great Red Book 的下撤路。\n从 Great Red Book 顶上先往右下方走（面朝岩壁算），再向左折回，穿过一个豁口，跟着石堆往北进沟，手脚并用下到墙脚。别往南或东南走。",
+        "en": "Walk off from the large second belay ledge, or from the summit go right to join the Great Red Book walk-off.\nFrom the top of Great Red Book go down and right at first (as you face the wall), cut back left through a notch, then follow cairns north into a gully and scramble down to the base. Do not head south or southeast."
+      }
+    },
+    "120354298": {
+      "warn": {
+        "zh": "难度有 5.10a 和 5.10b 两种说法。坡度放缓以后到顶站那一截，有些岩石很空，2023 年有人提醒过；陡壁上 2022 年也断过一个小脚点。一口气爬到顶，绳阻大。",
+        "en": "Graded 5.10a by one account and 5.10b by another. In 2023 a climber found very hollow rock where the wall eases toward the final anchor, and in 2022 a small foothold broke on the steep part. Linking to the top adds rope drag."
+      },
+      "descent": {
+        "zh": "约 21 米处的站有下降钩，放回大平台后可以从平台走下去。爬到顶就和 Collaborative Overlap 共用一个站，往右接 Great Red Book 的下撤路。\n从 Great Red Book 顶上先往右下方走（面朝岩壁算），再向左折回，穿过一个豁口，跟着石堆往北进沟，手脚并用下到墙脚。别往南或东南走。",
+        "en": "Clip-in lower-offs at 21 m (70 ft) return you to the big ledge, where you can walk off. The top anchor is shared with Collaborative Overlap. Go right from there to join the Great Red Book walk-off.\nFrom the top of Great Red Book go down and right at first (as you face the wall), cut back left through a notch, then follow cairns north into a gully and scramble down to the base. Do not head south or southeast."
+      }
+    },
+    "119858268": {
+      "warn": {
+        "zh": "后两段岩片多处发空，别使全劲拽。2021 年有人在第三段挂片线左边的大岩洞里扯下一片，掉了下来；2024 年又有人在第 2 站下面拽掉一大块。第 2 站右边那颗挂片的挂耳 2021 年 11 月是松的，先看一眼。",
+        "en": "Many flakes on the upper two pitches are hollow, so do not haul on them. In 2021 one broke in the big hueco left of the bolts on pitch three and the climber fell. In 2024 a large sidepull came right off just below the second belay. The right-hand hanger at that belay was loose in November 2021, so take a look."
+      },
+      "descent": {
+        "zh": "登顶后往右接 Great Red Book 的下撤路，2021 年有人说这样好走。\n从 Great Red Book 顶上先往右下方走（面朝岩壁算），再向左折回，穿过一个豁口，跟着石堆往北进沟，手脚并用下到墙脚。别往南或东南走。\n别沿线绳降。第二段约 40 米，70 米绳对折只有 35 米。2024 年 4 月有人从第 2 站降下来，够不到第 1 站的平台，只能先挂进站里，再让绳尾从保护器里滑出去。同时登顶的朋友走路，反而先到。",
+        "en": "From the summit go right to join the Great Red Book walk-off, which a climber in 2021 found easy.\nFrom the top of Great Red Book go down and right at first (as you face the wall), cut back left through a notch, then follow cairns north into a gully and scramble down to the base. Do not head south or southeast.\nDo not rappel the route. Pitch two is 40 m (130 ft), and a doubled 70 m rope gives 35 m (115 ft). In April 2024 someone who tried it stopped short of the first belay ledge and had to clip into the anchor before letting the rope ends run out. Friends who topped out at the same time and walked were down first."
+      },
+      "pitches": [
+        {},
+        {},
+        {
+          "t": {
+            "zh": "沿两个巨大岩洞中间的岩脊爬到顶。离开平台的头几步最难，三队人都这么说，过后就容易了。",
+            "en": "Follow the rib between two huge huecos to the summit. Three parties found the first moves off the ledge the hardest, and it eases after that."
+          }
+        }
+      ]
+    },
+    "120350660": {
+      "warn": {
+        "zh": "2026 年 10 月有人说第 1 站左边那颗胶栓在孔里打转，已经报修，修好前别只靠它。第二段到屋檐前，顺着好走的地方会偏到左上，下一个挂片在右边就够不着了，掉下来要荡一大截（2026 年有人为此撤了）。最后一挂到小平台之间岩石发脆，平台往上约 15 米不放塞子就没有保护。起步岩架离地约 5 米，做准备要当心。",
+        "en": "In October 2026 the left bolt at the first belay, a glue-in, was turning in its hole. It has been reported, but do not trust it alone. On pitch two, just before the roof, the natural line drifts up and left and leaves the next bolt out of reach on the right, with a big swing if you fall. One climber backed off there in 2026. Expect brittle rock after the last bolt until you reach the small ledge, then a final 15 m (50 ft) that is unprotected unless you place gear. The starting shelf is 5 m (15 ft) up, so take care while getting ready there."
+      },
+      "gear": {
+        "zh": "挂片第一段 10 个、第二段 9 个，起步岩架上另有一枚给保护员用，两站都是挂片站。末段可放指缝到手缝尺寸的塞子，配长扁带，那里的岩石靠不靠得住说法不一。小平台也能自建站，但看不到跟攀的人，不如直接爬到顶。两段连着爬，70 米绳刚刚够到顶站，没有余量。",
+        "en": "Bolts: ten on pitch one, nine on pitch two, and one for the belayer on the starting shelf. Both anchors are bolted. Finger to hand gear with long slings protects the finish, though opinions differ on whether the rock there would hold. You could build a belay on the small ledge, but you cannot see your second from there, so continuing to the top is better. With both pitches linked, a 70 m rope only just reaches the top anchor."
+      },
+      "descent": {
+        "zh": "这条线怎么下来没人专门写过。左右两边的 Reservations Required 和 Great Red Book 登顶后走的是同一条路。\n从 Great Red Book 顶上先往右下方走（面朝岩壁算），再向左折回，穿过一个豁口，跟着石堆往北进沟，手脚并用下到墙脚。别往南或东南走。",
+        "en": "Nobody describes a descent for this line. Reservations Required and Great Red Book, on either side, share one walk-off.\nFrom the top of Great Red Book go down and right at first (as you face the wall), cut back left through a notch, then follow cairns north into a gully and scramble down to the base. Do not head south or southeast."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "沿朝右的浅内角上石板。石板那截挂片隔得远，2021 年有人觉得有 5.9+ 到 5.10a。翻过小屋檐后偏左，约 24 米处到小平台。再爬约 15 米 5.2 的内角，快到平顶时，顶站在裂缝右边的岩洞里。",
+            "en": "Take the shallow right-facing corner to the slab, where the bolts are far apart and a climber in 2021 felt 5.9+ to 5.10a. Pull the small roof and trend left to the ledge at about 24 m (80 ft). Finish with 15 m (50 ft) of 5.2 corner. The anchor is in a hueco right of the crack, just short of the flat summit."
+          }
+        }
+      ]
+    },
+    "105732647": {
+      "warn": {
+        "zh": "登顶后走下来，别绳降：顶上的挂片没有降环，离边沿又远，2010 到 2022 年有三队卡了绳、一队没降成，这里还出过致命的绳降事故。第二段标 PG，过了第 2 个挂片有块约 60 × 90 厘米的大石头会动（2018 年两个人说过），别往外拽。起步上方约 2 米也卡着一块篮球大的松石（2022 年）。",
+        "en": "Walk off, do not rappel. The bolts on top have no rings and sit well back from the edge. Between 2010 and 2022 three parties got ropes stuck and a fourth could not rappel at all, and a fatal rappel accident happened here. Pitch two is rated PG. Just past its second bolt, a block about 60 by 90 cm (2 by 3 ft) shifts. Two climbers reported it in 2018, so do not pull out on it. In 2022 a rock the size of a basketball was also working loose about 2 m (6 to 8 ft) above the start."
+      },
+      "gear": {
+        "zh": "机械塞 0.3 到 3 号一套就够，想放密些，中小号带双份，岩塞可以不带。4 号（约 10 厘米）放在第二段反拉那截，好几个人觉得安心，也有好几个人没用上。5 号别带，2025 年有人的卡死在里面。第一段接长扁带，不然绳阻大。第二段有 3 个挂片，一个就在反拉旁边。第 1 站有 3 个挂片，2021 和 2022 年都有人说有会转的，全都挂上。顶上两个挂片没有降环。",
+        "en": "One set of cams from #0.3 to #3 is enough, with doubles in the small and middle sizes if you like to place a lot. You can leave the nuts behind. A #4 (10 cm, 4 in) fits the lieback on pitch two. Several climbers were glad of it, and several never placed it. Skip the #5, because one got stuck there in 2025. Use long slings on pitch one to cut drag. Pitch two has three bolts, one of them right by the lieback. The first belay has three bolts, and climbers in both 2021 and 2022 found some spinning, so clip them all. The two on top have no rings."
+      },
+      "descent": {
+        "zh": "走下来约 10 分钟，大方向是往北。2022 年有一队往南、东南走，又绳降又攀爬才下来。\n① 从顶上先往右下方走一小段斜坡（面朝岩壁算）。\n② 向左折回，穿过一个豁口，跟着石堆往北进沟。\n③ 顺着沟挑好走的地方手脚并用往下，从岩体西侧绕回墙脚。\n只爬第一段或者想撤：2015 年有人说一条 70 米绳从第 1 站够得到地。这一段有说约 30 米的，也有说约 40 米的，绳尾一定打结。站上可能没有降环，带一条能留下的扁带。",
+        "en": "The walk-off takes about 10 minutes and heads north overall. In 2022 a party went south and southeast instead and had to rappel and scramble its way down.\n① From the top, go down a ramp to the right at first (as you face the wall).\n② Cut back left through a notch and follow cairns north into a gully.\n③ Scramble down the gully by the easiest line, around the west side of the rock and back to the base.\nTo stop or bail after pitch one: in 2015 a climber said a single 70 m rope reaches the ground from the first belay. One account makes that pitch about 30 m (100 ft) and another 40 m (130 ft), so always knot the ends. The belay may have no rings, so bring a sling you can leave."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "过几层长着草木的岩架，切进内角爬约 3–5 米。缝变得太细时移到左边岩面往上，约 5.7，但 2022 年有人说约 9 米没有靠得住的保护。一直留在缝里更难，约 5.8+，保护好放，好几个人更喜欢。两种走法都到挂片站。",
+            "en": "Climb past the vegetated ledges and move into the corner for 3–5 m (10–15 ft). When the crack pinches down, step left onto the face. It is about 5.7, but in 2022 one climber found roughly 9 m (30 ft) without reliable gear. Staying in the crack is harder, about 5.8+, but well protected, and several climbers prefer it. Both ways reach the bolted belay."
+          }
+        },
+        {
+          "t": {
+            "zh": "第 1 个挂片离站 4.5 到 6 米，约 3 米处的横缝放得进一个 0.3 号。踩小边过两个挂片，第 2 个上方抓点很小，2021 年有人在那里滑坠约 4.5 米。再用反拉绕过内角里的宽缝。最后约 12 米走岩面或烟囱都容易，但几乎没有保护，想补就在烟囱里往右找道横缝，放得下 1 到 4 号。到顶后几乎听不见下面喊话，先约好信号。",
+            "en": "The first bolt is 4.5 to 6 m (15 to 20 ft) above the belay, and a horizontal crack 3 m (10 ft) up takes a #0.3 cam. Edge past two bolts. The holds above the second are tiny, and in 2021 a climber slid about 4.5 m (15 ft) there. Then lieback around the offwidth in the corner. The last 12 m (40 ft) or so, by the face or the chimney, is easy but has almost no protection. To add some, go right inside the chimney to a horizontal crack that takes #1 to #4. From the top you can hardly hear your partner, so agree on signals first."
+          }
+        }
+      ]
+    },
+    "107369291": {
+      "warn": {
+        "zh": "共用的第一段有 5.7 和 5.8 两种说法，起步上方约 2 米卡着一块篮球大的松石（2022 年）。绳降要用 Great Red Book 的第 1 站，那里 3 个挂片，2021 和 2022 年都有人说有会转的，全都挂上。",
+        "en": "The shared first pitch is given 5.7 by one account and 5.8 by another. In 2022 a rock the size of a basketball was working loose about 2 m (6 to 8 ft) above the start. You rappel from the first belay on Great Red Book. It has three bolts, and climbers in both 2021 and 2022 found some spinning, so clip them all."
+      },
+      "descent": {
+        "zh": "从棱上放下或绳降回 Great Red Book 的第 1 站，再从那里降约 30 米到地面。2015 年有人说一条 70 米绳够得到地，但也有人说这一段约 40 米，那样对折就不够。60 米绳对折只有 30 米，没有余量。绳尾一定打结。站上可能没有降环，带一条能留下的扁带。\n也可以接着爬 Animal Boy 的最后一段 5.10a，从那里怎么下来没人写过。旁边登顶的线，走的都是 Great Red Book 的下撤路。\n从 Great Red Book 顶上先往右下方走（面朝岩壁算），再向左折回，穿过一个豁口，跟着石堆往北进沟，手脚并用下到墙脚。别往南或东南走。",
+        "en": "Lower or rappel from the arête to the first Great Red Book anchor, then rappel about 30 m (100 ft) to the ground. In 2015 a climber said a single 70 m rope makes it, but another account puts that pitch at 40 m (130 ft), too long for one. A doubled 60 m rope covers only 30 m (98 ft), so there is no margin. Always knot the ends. The belay may have no rings, so bring a sling you can leave.\nThe other option is to go on up the last pitch of Animal Boy, 5.10a, with no descent described from there. Neighboring lines that reach the top all use the Great Red Book walk-off.\nFrom the top of Great Red Book go down and right at first (as you face the wall), cut back left through a notch, then follow cairns north into a gully and scramble down to the base. Do not head south or southeast."
+      }
+    },
+    "200406687": {
+      "descent": {
+        "zh": "登顶后往左（北）接 Great Red Book 的下撤路。\n从 Great Red Book 顶上先往右下方走（面朝岩壁算），再向左折回，穿过一个豁口，跟着石堆往北进沟，手脚并用下到墙脚。别往南或东南走。\n不建议沿线绳降，岩片容易卡绳。",
+        "en": "From the summit head left (north) to join the Great Red Book walk-off.\nFrom the top of Great Red Book go down and right at first (as you face the wall), cut back left through a notch, then follow cairns north into a gully and scramble down to the base. Do not head south or southeast.\nRappelling the route is not advised, since the varnished plates catch ropes."
+      }
+    },
+    "200406887": {
+      "descent": {
+        "zh": "登顶后往左（北）接 Great Red Book 的下撤路。\n从 Great Red Book 顶上先往右下方走（面朝岩壁算），再向左折回，穿过一个豁口，跟着石堆往北进沟，手脚并用下到墙脚。别往南或东南走。\n不建议沿线绳降，容易偏到旁边的线上，岩片也会卡绳。",
+        "en": "From the summit head left (north) to join the Great Red Book walk-off.\nFrom the top of Great Red Book go down and right at first (as you face the wall), cut back left through a notch, then follow cairns north into a gully and scramble down to the base. Do not head south or southeast.\nRappelling the route is not advised. You can swing onto neighboring lines, and the varnish catches ropes."
+      }
+    },
+    "200406943": {
+      "warn": {
+        "zh": "第一段爬到一半离左边的线很近，留意旁边的人。第 2 站上方有块半脱开的岩片，2025 年 5 月还在，别去碰。抽绳时容易卡在凸出的岩片上。",
+        "en": "Watch for traffic on the left midway up pitch one and for ropes catching on protruding plates. A half-detached flake above the second anchor was still there in May 2025, so leave it alone."
+      },
+      "descent": {
+        "zh": "从上部陡壁脚下沿线绳降两次。第二段约 27 米，第一段约 33.5 米，70 米绳对折 35 米，后一降只多出约 1.5 米，绳尾一定打结。",
+        "en": "Rappel the route twice from the base of the headwall. Pitch two is 27 m (90 ft) and pitch one 33.5 m (110 ft). A doubled 70 m rope leaves only about 1.5 m (5 ft) on the lower rappel, so always knot the ends."
+      }
+    },
+    "106339705": {
+      "warn": {
+        "zh": "第二段指南书给 5.5，五个人爬过都说难得多，从 5.7 到 5.9 都有。这段两挂之间、裂缝左边有块岩片很脆，别往外拉。第一段岩石也不太好。固定点新旧混着，2021 年有人认出好几种老式挂片，还有 SMC 旧挂耳，别太指望它们。",
+        "en": "The guidebook gives pitch two 5.5, but five climbers found it much harder, anywhere from 5.7 to 5.9. On that pitch, between its two bolts, a fragile flake sits to the left of the crack. Do not pull outward on it. Rock on pitch one is mediocre in places. In 2021 a climber saw several kinds of old bolts with SMC hangers, so do not rely on them too much."
+      },
+      "gear": {
+        "zh": "岩塞、三凸轮机械塞和小号机械塞，到 1 号为止。前两段的挂片分别是 5 个和 2 个，第二段岩塞很好放。第 2 站是链条站，第 1 站是什么样不清楚。第三段约 4 个挂片，顶上自己建站。",
+        "en": "Nuts, TCUs and small cams to #1. Bolts number five on pitch one and two on pitch two, which takes nuts very well. Chains at the second belay. What is at the first is unclear. Pitch three has about four bolts and ends at a gear belay."
+      },
+      "descent": {
+        "zh": "只爬前两段，从第 2 站的链条绳降。2012 年有人用两条 60 米绳一次降到地。2017 年有人说一条 60 米绳也行，每一降多长没说，绳尾一定打结。\n爬第三段到了墙顶，怎么下来没人写过。旁边登顶的线，都是往左（北）接 Great Red Book 的下撤路。\n从 Great Red Book 顶上先往右下方走（面朝岩壁算），再向左折回，穿过一个豁口，跟着石堆往北进沟，手脚并用下到墙脚。别往南或东南走。",
+        "en": "After two pitches, rappel from the chains at the second belay. In 2012 a party reached the ground in one go on two 60 m ropes. In 2017 a climber said a single 60 m rope is fine too, without giving lengths, so always knot the ends.\nNobody describes the way down from the top of pitch three. Neighboring lines that top out all head left (north) to the Great Red Book walk-off.\nFrom the top of Great Red Book go down and right at first (as you face the wall), cut back left through a notch, then follow cairns north into a gully and scramble down to the base. Do not head south or southeast."
+      },
+      "pitches": [
+        {},
+        {
+          "g": "5.9",
+          "t": {
+            "zh": "爬过一小截陡壁上石板，在横缝处的链条站停下。最后约 6 米最难，有两个挂片，中间能补 0.5、0.75 和 1 号。前两段连着爬，2012 年有人的 60 米绳差了约 6 米。",
+            "en": "Follow the steep step onto slab to chains at a horizontal seam. The last 6 m (20 ft) is the hardest, covered by two bolts plus #0.5, #0.75 and #1 cams. A party that linked both pitches in 2012 came up about 6 m (20 ft) short on a 60 m rope."
+          }
+        },
+        {
+          "t": {
+            "zh": "从第 2 站上方的挂片继续往上。2021 年有人爬过，觉得比 5.9 难，约 4 个挂片，顶上自己建站。",
+            "en": "Continue past the bolt above the second belay. A climber in 2021 found it harder than 5.9, with about four bolts to a gear belay on top."
+          }
+        }
+      ]
+    },
+    "106738092": {
+      "descent": {
+        "zh": "标的是往西走下来，没写怎么走。从同一道缝上来的 Michi’s Fear 也写往西，走的就是 Great Red Book 的下撤路。\n从 Great Red Book 顶上先往右下方走（面朝岩壁算），再向左折回，穿过一个豁口，跟着石堆往北进沟，手脚并用下到墙脚。别往南或东南走。",
+        "en": "The listed descent is to walk off west, with no detail. Michi’s Fear, which starts up the same seam and also heads west, uses the Great Red Book walk-off.\nFrom the top of Great Red Book go down and right at first (as you face the wall), cut back left through a notch, then follow cairns north into a gully and scramble down to the base. Do not head south or southeast."
+      }
+    },
+    "117902326": {
+      "warn": {
+        "zh": "PG13。最后一个石角以上约 12 米的 5.6 石板没有保护，顶端的岩架易碎。Seams Novel 补过挂片，从它的哪个站出发、沿途有几个挂片，要到现场核对。这一带挂片看着没有章法，2022 年有人分不清哪些属于这条线。",
+        "en": "PG13: expect 12 m (40 ft) of unprotected 5.6 slab above the last horn and brittle rock on the belay ledge. Seams Novel has been rebolted, so confirm which anchor and bolt count apply. Bolts around here look random, and in 2022 a climber could not tell which ones belong to this line."
+      },
+      "descent": {
+        "zh": "从墙顶往左（北）接 Great Red Book 的下撤路。\n从 Great Red Book 顶上先往右下方走（面朝岩壁算），再向左折回，穿过一个豁口，跟着石堆往北进沟，手脚并用下到墙脚。别往南或东南走。",
+        "en": "From the top head left (north) to join the Great Red Book walk-off.\nFrom the top of Great Red Book go down and right at first (as you face the wall), cut back left through a notch, then follow cairns north into a gully and scramble down to the base. Do not head south or southeast."
+      }
+    },
+    "107100581": {
+      "descent": {
+        "zh": "可以绳降，也可以从墙顶往左（北）接 Great Red Book 的下撤路。\n绳降分两次。按标的长度，第二段约 27 米，第一段从高处的新站算约 32 米，70 米绳对折只多出约 3 米，60 米绳对折不够，绳尾打结。\n走下来：从 Great Red Book 顶上先往右下方走（面朝岩壁算），再向左折回，穿过一个豁口，跟着石堆往北进沟，手脚并用下到墙脚。别往南或东南走。",
+        "en": "Rappel, or from the top head left (north) to join the Great Red Book walk-off.\nIt takes two rappels. By the listed lengths pitch two is 27 m (90 ft) and pitch one, from the higher anchor, 32 m (105 ft). A doubled 70 m rope leaves only about 3 m (10 ft), and a doubled 60 m is too short, so knot the ends.\nOn foot: From the top of Great Red Book go down and right at first (as you face the wall), cut back left through a notch, then follow cairns north into a gully and scramble down to the base. Do not head south or southeast."
+      }
+    },
+    "123591523": {
+      "descent": {
+        "zh": "怎么下来没人写过。左右两边的 Seams Novel 和 Ground up Vocabulary 到了墙顶，都能往左（北）接 Great Red Book 的下撤路。\n从 Great Red Book 顶上先往右下方走（面朝岩壁算），再向左折回，穿过一个豁口，跟着石堆往北进沟，手脚并用下到墙脚。别往南或东南走。",
+        "en": "Nobody describes a descent. Seams Novel and Ground up Vocabulary, on either side, both let you head left (north) from the top to the Great Red Book walk-off.\nFrom the top of Great Red Book go down and right at first (as you face the wall), cut back left through a notch, then follow cairns north into a gully and scramble down to the base. Do not head south or southeast."
+      }
+    },
+    "106340312": {
+      "warn": {
+        "zh": "第二段别轻易上：2023 年 2 月有人说那里全是随时会掉的松石，劝人爬到第 1 站就下。第 1 站约 32 米高，已经超过 60 米绳对折的长度。",
+        "en": "Think twice about pitch two. In February 2023 a climber described it as a pile of loose rock waiting to fall and advised stopping at the first belay. That anchor is 32 m (105 ft) up, beyond the reach of a doubled 60 m rope."
+      },
+      "descent": {
+        "zh": "可以绳降，也可以从墙顶往左（北）接 Great Red Book 的下撤路。\n绳降分两次。按标的长度，第二段约 18 米，第一段约 32 米，70 米绳对折只多出约 3 米，60 米绳对折不够，绳尾打结。\n走下来：从 Great Red Book 顶上先往右下方走（面朝岩壁算），再向左折回，穿过一个豁口，跟着石堆往北进沟，手脚并用下到墙脚。别往南或东南走。",
+        "en": "Rappel, or from the top head left (north) to join the Great Red Book walk-off.\nIt takes two rappels. By the listed lengths pitch two is 18 m (60 ft) and pitch one 32 m (105 ft). A doubled 70 m rope leaves only about 3 m (10 ft), and a doubled 60 m is too short, so knot the ends.\nOn foot: From the top of Great Red Book go down and right at first (as you face the wall), cut back left through a notch, then follow cairns north into a gully and scramble down to the base. Do not head south or southeast."
+      }
+    },
+    "105823943": {
+      "warn": {
+        "zh": "第二段和左边的 Ground up Vocabulary 共用，2023 年 2 月有人说那里全是随时会掉的松石，劝人爬到第 1 站就下。第一段也有松的：2007 年有人掰下两个手点和一个脚点，2018 年还有人信不过几个抓点。",
+        "en": "Pitch two is shared with Ground up Vocabulary on the left. In February 2023 a climber described it as a pile of loose rock waiting to fall and advised stopping at the first belay. Pitch one has loose spots too. In 2007 a climber pulled off two handholds and a foothold, and in 2018 another still distrusted several holds."
+      },
+      "gear": {
+        "zh": "第一段标 12–13 把快挂到固定站，两个人数过是 14 个挂片，隔得很近，快挂不够可以跳着挂。第二段 7 个挂片到链条站。",
+        "en": "Pitch one is listed at 12–13 draws to a fixed belay, but two climbers counted 14 bolts, so close together that you can skip some if you run out. Seven bolts to chains on pitch two."
+      },
+      "descent": {
+        "zh": "可以绳降，也可以从墙顶往左（北）接 Great Red Book 的下撤路。\n绳降分两次。第二段约 18 米。第一段多长没有写明：左边的 Ground up Vocabulary 到同一个站约 32 米，拿这条线的全长减去第二段却有约 40 米。按 32 米算，70 米绳对折只多出约 3 米，60 米绳对折不够；真有 40 米，70 米绳也不够。绳尾一定打结。\n走下来：从 Great Red Book 顶上先往右下方走（面朝岩壁算），再向左折回，穿过一个豁口，跟着石堆往北进沟，手脚并用下到墙脚。别往南或东南走。",
+        "en": "Rappel, or from the top head left (north) to join the Great Red Book walk-off.\nIt takes two rappels. Pitch two is 18 m (60 ft). The length of pitch one is unknown. Ground up Vocabulary, to the left, reaches the same anchor in 32 m (105 ft), but subtracting pitch two from the total listed here leaves about 40 m (130 ft). At 32 m a doubled 70 m rope leaves only about 3 m (10 ft) and a doubled 60 m is too short. At 40 m even the 70 m falls short. Always knot the ends.\nOn foot: From the top of Great Red Book go down and right at first (as you face the wall), cut back left through a notch, then follow cairns north into a gully and scramble down to the base. Do not head south or southeast."
+      }
+    },
+    "107431251": {
+      "warn": {
+        "zh": "岩质好不好说法不一：2012 年有人觉得几乎每个点都不太牢，2015 年有人掰断过一两个，2023 年有人说多雨的冬天过后又少了几个。2020 年底，第 4、7、8、9 个挂片的挂耳被冲坠拉弯了，快挂的开口别朝左。",
+        "en": "Opinions on the rock differ. In 2012 one climber distrusted nearly every hold, in 2015 another broke one or two, and in 2023 a few more were missing after a wet winter. In December 2020 falls had bent the hangers on bolts 4, 7, 8 and 9, so do not clip draws there with the gates facing left."
+      },
+      "gear": {
+        "zh": "13 个挂片，顶站 2019 年初换了结实的下降装置。标长约 29 米，60 米绳对折只多出约 1 米，未必够，2019 年有人建议用 70 米绳。",
+        "en": "Thirteen bolts to an anchor that got durable lowering hardware by early 2019. At 29 m (95 ft), half of a 60 m rope leaves only about 1 m (3 ft), which may not be enough. In 2019 a climber recommended a 70 m."
+      }
+    },
+    "105905267": {
+      "warn": {
+        "zh": "岩石湿的时候别爬，2026 年 12 月有人提醒，几个关键抓点可能会断。同一个人觉得到第 1 个挂片那截有 5.11a，又没有保护，最好用挂杆预挂，或者放一个 0.3、0.4 号。不带塞子的话，再到第 2 个还有一长段没有保护。70 米绳对折只比标长多出约 1.5 米，未必够，先核实。",
+        "en": "Stay off when the rock is wet. In December 2026 a climber warned that some key holds could break. The same person rated the moves to the first bolt about 5.11a with nothing to protect them, so stick-clip it or place a #0.3 or #0.4 cam. Without gear, the way on to bolt two is a long runout as well. At 33.5 m (110 ft), half of a 70 m rope leaves only about 1.5 m (5 ft), which may not be enough. Check first."
+      }
+    },
+    "105813481": {
+      "descent": {
+        "zh": "有人说顶站很牢，但不适合架顶绳，建议就在上面直接保护跟攀的人上来，两个人再从顶站绳降。屋檐往外伸，2003 年有人降到地时离墙脚约 10 米。要多长的绳没有写明，先核实。",
+        "en": "The anchor is said to be solid but poor for top-roping, so belay the second directly from it, then both rappel from there. The roof juts out, and in 2003 a climber touched down about 10 m (33 ft) from the base. Rope length is not given, so check first."
+      }
+    },
+    "106649113": {
+      "warn": {
+        "zh": "第 3 个挂片很难挂。2026 年有人提醒，在那里掉下来差一点就落地，还可能撞上保护员旁边的大仙人掌。",
+        "en": "Bolt 3 is very hard to clip. In 2026 a climber warned that a fall there nearly reaches the ground, and could also land you in a large cactus next to the belayer."
+      },
+      "gear": {
+        "zh": "8 个挂片，2019 年底全换过新的，顶站有下降钩。",
+        "en": "Eight bolts, all replaced by late 2019, to an anchor with Mussy hooks."
+      }
+    },
+    "105813493": {
+      "warn": {
+        "zh": "2025 年 11 月有人发现，至少第 2、3 个挂片松得厉害，往上到第 4 个又是没有退路的一段，就撤了。先打听修好没有，没修就别爬。中段挂片隔 4 到 6 米，掉下来会撞上外凸的大岩洞边。",
+        "en": "In November 2025 a climber found at least bolts 2 and 3 dangerously loose and backed off, since the way to bolt 4 is committing. Find out whether they have been fixed, and stay off if not. In the middle the bolts are 4 to 6 m (12 to 20 ft) apart, and a fall there would hit the big features sticking out below."
+      },
+      "gear": {
+        "zh": "带 10 把快挂，顶上有固定站。嫌挂片隔得远，可以带几个 0.75 到 2 号机械塞，中间有地方补。放下用 70 米绳：标长约 32 米，对折 35 米，只多出约 3 米。2021 年有人用 60 米绳放到过地，但按标长算，对折差约 2 米。指南书建议用两条绳绳降。",
+        "en": "Ten draws to a fixed anchor. If the bolt spacing bothers you, a few #0.75–2 cams fit in between. Lower on a 70 m rope. The route is listed at 32 m (105 ft) and half the rope is 35 m (115 ft), only about 3 m (10 ft) to spare. In 2021 one climber got down on a 60 m, but by the listed length half of it falls about 2 m (7 ft) short. The guidebook suggests a two-rope rappel."
+      }
+    },
+    "105818849": {
+      "warn": {
+        "zh": "最底下那颗膨胀挂片又锈又旧，2021 年有人说不能再用；它上面两颗 2019 年 12 月换了新的。要不要预挂说法不一：多数人把头两个预挂上，因为挂第 3 个时掉下来仍可能落地；2021 年有人劝别预挂那两颗新的，抓到大把手前那步交叉手要是脱了，会荡进身后的灌木和石头。",
+        "en": "The lowest bolt, a rusty old expansion bolt, was called unusable in 2021. The two above it were replaced in December 2019. Opinions differ on stick-clipping. Most climbers do it for the first two, because a fall at the third clip can still reach the ground. In 2021 one advised leaving the two new ones alone, since a slip on the cross-through to the jug would swing you hard into the bush and rocks behind you."
+      }
+    },
+    "106500890": {
+      "warn": {
+        "zh": "2023 年 3 月 13 日，9 到 12 米高处掉下一块大石头，把刚过第 2 个挂片的人砸成脑震荡，攀爬的人和保护员都要戴头盔。绳长对不上：有人说 70 米绳放得下来，2019 年还有人用 60 米绳勉强下来过，可标长约 38 米，这两条绳对折只有 35 米和 30 米，80 米绳对折也只多出约 2 米。先核实，绳尾打结。",
+        "en": "On 13 March 2023 a large rock came off 9 to 12 m (30 to 40 ft) up and gave a climber just past bolt two a concussion. Climber and belayer should both wear helmets. Rope lengths do not add up. A 70 m rope is said to get you down, and in 2019 one climber just managed on a 60 m. Yet the listed length is 38 m (125 ft), and half of those ropes is only 35 m (115 ft) and 30 m (98 ft). Even half of an 80 m rope leaves only about 2 m (6 ft). Verify first and knot the end."
+      },
+      "gear": {
+        "zh": "现在全程都有挂片，2024 年有人数过是 12 个，后 6 个挂着固定快挂，顶站有下降钩。底下几个挂片用长快挂，绳子会顺些。起步先预挂更安全。以前要自己放保护、分两段爬的说法已经过时。",
+        "en": "Now bolted throughout. In 2024 a climber counted 12 bolts, the last six with fixed draws, and there are Mussy hooks on top. Longer draws can help low down, and stick-clipping the start is safer. Older reports of two pitches and a gear-protected start are out of date."
+      }
+    },
+    "113478032": {
+      "descent": {
+        "zh": "左边有个大岩角，上面套着扁带和两个快接环，从那里绳降。扁带会被太阳晒旧，2024 年底换过一次，2026 年 10 月又添了一条黑色的，降之前先检查。",
+        "en": "Rappel from the webbing and two quicklinks around the large horn on the left. The sun wears out the webbing. It was replaced in late 2024, and a black sling was added in October 2026, so inspect it first."
+      }
+    }
+  }
+}

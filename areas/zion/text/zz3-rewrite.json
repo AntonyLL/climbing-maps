@@ -1,0 +1,714 @@
+{
+  "crags": {
+    "namaste-wall": {
+      "way": {
+        "zh": "① 从 South Fork 停车点走到发卡弯东侧，找 South Fork of Taylor Creek Trail 的入口。从旱厕那一侧出发，要先过公路。\n② 沿小路向东进谷。刚开始往冲沟里下的时候最容易走错，沟底也有一截像路的痕迹，那是去传统线的，别跟着走。往左找台阶似的土坎，登上沙路，能省下很多时间。\n③ 沿主谷一路往上，翻过旧泥石坝，穿过开阔的河滩。\n④ 走到约 2.2 公里处，峡谷收窄，左边是灰色缓斜板，右边是带黑色条纹和成排岩洞的红色仰壁。再往前就要手脚并用了，在那之前向右拐到墙脚。",
+        "en": "① From South Fork parking, find the South Fork of Taylor Creek Trail on the east side of the hairpin. Cross the road if you start by the pit toilet.\n② Head east into the canyon. The easy mistake comes as you start down into the wash. A faint track carries on along the bottom, but it goes to the trad climbs. Look left for a stair-like step up onto a sandy path and take that. It saves a lot of time.\n③ Stay in the main canyon over the old debris dam and across the flats.\n④ About 2.2 km (1.4 mi) in, the walls close in. Look for a gray slab on the left and a steep red wall with black streaks and rows of pockets on the right. Turn right to the base before the first scramble."
+      },
+      "sun": {
+        "zh": "岩壁在进谷的右手边，朝北，又往外仰，所以常年背阴，天热时也能爬。有人嫌这里虫子多，劝大家多带驱虫剂。",
+        "en": "This north-facing overhang on the right as you hike in gets little sun, so it is a good choice in the heat. One climber found the bugs fierce and says to bring plenty of spray."
+      },
+      "warn": {
+        "zh": "有一点下雨的可能都要格外小心，有人提醒山洪说来就来。\n雨后这面墙干得比附近慢，洞点边缘又薄又脆，拿不准干没干透就别爬。\n墙往外仰 15 到 25 度，下来很吃绳长。有说法是 70 米绳勉强够，Huecos Rancheros 要 80 米，可按标的长度算，70 米绳只在 1/2 Route 和 Dost Mitra 上有余量，别的线先看清写的绳长再上。落地时可能离起步很远，Huecos Rancheros 那条约 15 米。\n地图上最后一段只指方向。",
+        "en": "Be very careful if there is any chance of rain. One climber warns that flash floods come without notice.\nThis wall dries more slowly than its neighbors after rain, and the thin rims of the pockets break easily. If you are not sure the rock is dry, do not climb.\nIt overhangs by 15 to 25 degrees, so getting down takes a lot of rope. The advice for this wall is that a 70 m rope only just works and that Huecos Rancheros needs 80 m. By the given lengths, a 70 m rope leaves a margin only on 1/2 Route and Dost Mitra. For the others, read the rope note before you start. You may land far from the start, about 15 m (50 ft) out on Huecos Rancheros.\nThe last map segment shows direction only."
+      }
+    },
+    "south-fork": {
+      "warn": {
+        "zh": "一个图钉代表峡谷两侧的好几处岩壁，编号也不是沿一面墙排的，起点要按每条线写的地标去找。地图上最后一段只指方向。有下雨的可能就要格外小心，有人提醒这条峡谷的山洪说来就来。湿砂岩不要爬。",
+        "en": "One pin covers scattered walls on both sides. The numbers do not follow a single cliff, so find each start by its landmarks. The last map segment shows direction only. Be very careful if rain is possible, as flash floods can hit this canyon without notice. Stay off wet sandstone."
+      }
+    }
+  },
+  "routes": {
+    "105717895": {
+      "sum": {
+        "zh": "这面墙的热身线。先踩着一级一级的横棱起步，接着墙仰起来，全靠抓大洞往上，动作幅度大，能歇的地方要自己找，得一直撑到中间站。",
+        "en": "The warm-up on this wall. Horizontal rails give way to big pockets on an overhang that keeps you working all the way to the first anchor. The moves are big and you have to hunt for rests."
+      },
+      "loc": {
+        "zh": "面向岩壁最左边的第一条挂片线。两道黑纹之间有一大片岩洞，从岩洞底下成排的横棱起步。"
+      },
+      "warn": {
+        "zh": "带 70 米绳，从中间站下来。标长 24.4 米，按数字算 60 米绳对折 30 米也到得了地，不过这面墙通用的说法是 70 米绳才勉强够。要是接着爬上面的延长段，60 米绳肯定不够。站上的固定快挂，请别拿来架顶绳。",
+        "en": "Bring a 70 m rope and lower from the first anchor. By the numbers, half of a 60 m rope is 30 m and covers the given 24.4 m (80 ft), but the advice for the whole wall is that a 70 m rope only just makes it. A 60 m rope is certainly too short if you go on up the extension. Please do not top-rope through the permadraws on the anchor."
+      },
+      "gear": {
+        "zh": "7 个胶栓到中间站。站上挂着固定快挂，固定点有说 2 个的，也有说 3 个的。有人说 2021 年 12 月时状况很好。",
+        "en": "7 glue-in bolts to the first anchor, which has permadraws. It has either 2 or 3 bolts, depending on who you ask. Said to be in great shape in December 2021."
+      }
+    },
+    "123158567": {
+      "sum": {
+        "zh": "中间站旁边的岩洞能钻进去躺着，先在那里歇够。再往上，大洞之间夹着两次远伸，手点也小了。有人说这是这面墙 5.11 里动作最难的，难在延长段第 2 个挂片。",
+        "en": "Lie down in the pockets at the first anchor and get a full rest. Above it, two long moves off smaller holds break up the big pockets. One climber rates these the hardest moves of any 5.11 on the wall, with the crux at the second bolt of the extension."
+      },
+      "loc": {
+        "zh": "先爬最左边的 1/2 Route，过了中间站别停，沿同一片岩洞继续往上，再爬 3 个挂片。"
+      },
+      "warn": {
+        "zh": "最好带 80 米绳，从顶站下来。标长约 35 米，70 米绳对折正好也是 35 米，按数字算没有余量，不过有人说用 70 米绳放到地很轻松。只有 70 米绳就先核实再下。60 米绳肯定不够。",
+        "en": "An 80 m rope is the safe choice for getting down from the upper anchor. The given length is about 35 m (115 ft) and half of a 70 m rope is also 35 m, which leaves no margin, although one climber says a 70 m rope lowers you easily. If a 70 m rope is all you have, check before lowering. A 60 m rope will not reach."
+      },
+      "gear": {
+        "zh": "一共 10 个挂片，到中间站 7 个，延长段 3 个。顶站有两个固定点，有没有下降钩不清楚。",
+        "en": "7 bolts below and 3 above, 10 in all. The upper anchor has two bolts. Whether it has lowering hooks is not known."
+      }
+    },
+    "105718117": {
+      "sum": {
+        "zh": "前 11 个挂片那一段又陡又好抓，爬到一个大洞里歇足再走。难点在第 12、13 个挂片前后，洞点突然变小，出手顺序要提前看好，墙也还在一直往外仰。",
+        "en": "Steep and positive for 11 bolts to a big pocket where you can rest. Read the sequence above before you go. Through bolts 12 and 13 the holds shrink abruptly and the wall keeps overhanging."
+      },
+      "loc": {
+        "zh": "从左数第 2 个起点。宽黑纹里并排两条挂片线，这是左边那条，右边那条是 Twins Paradox。",
+        "en": "Take the second start from the left. Two bolt lines run up the wide black streak. This is the left one and Twins Paradox is the right."
+      },
+      "warn": {
+        "zh": "带两条绳最稳妥，单条 70 米绳下不来。一般说法是一条 80 米绳也行，可按标长 45.7 米算，80 米绳对折只有 40 米，到不了地。",
+        "en": "Bring two ropes to be safe. One 70 m rope will not get you down. An 80 m rope is usually said to be enough, but half of an 80 m rope is 40 m against a given 45.7 m (150 ft), so by the numbers it falls short."
+      },
+      "gear": {
+        "zh": "15 个挂片到顶站。"
+      },
+      "descent": {
+        "zh": "从顶站绳降。墙一路往外仰，落地时离起步约 15 米。顶站装的是环还是下降钩没有写明。",
+        "en": "Rappel from the top anchor. The wall overhangs all the way, so you touch down about 15 m (50 ft) out from the start. Whether the anchor has rings or lowering hooks is not known."
+      }
+    },
+    "107476507": {
+      "sum": {
+        "zh": "挂片隔得远。爬到倒数第 2 个挂片往左切，进几个带砂的洞点，就绕开了直上变体那段 5.13a 的难点。",
+        "en": "Expect spaced bolts and a sandy exit left at the penultimate bolt, bypassing the 5.13a crux of the direct finish."
+      },
+      "loc": {
+        "zh": "宽黑纹里并排两条挂片线，这是右边那条，左边是 Huecos Rancheros，两条相隔 1.5 到 6 米，说法不一。和 Twin Paradox Direct 共用起步。",
+        "en": "The right of two bolt lines in the wide black streak, with Huecos Rancheros on the left. Estimates of the gap run from 1.5 to 6 m (5–20 ft). Shares its start with Twin Paradox Direct."
+      },
+      "warn": {
+        "zh": "至少带 80 米绳，先核实再下。有说法是一条 80 米绳就能下来，可按标长 39.6 米算，对折 40 米只多出不到半米，未必够。70 米绳对折 35 米，到不了地。",
+        "en": "Bring at least an 80 m rope and check before lowering. One 80 m rope is said to get you down, but half of it is 40 m against a given 39.6 m (130 ft), with under half a meter to spare. Half of a 70 m rope is 35 m and does not reach."
+      },
+      "gear": {
+        "zh": "11 个挂片，顶站有下降钩。"
+      }
+    },
+    "121487478": {
+      "sum": {
+        "zh": "先沿 Twins Paradox 爬到上面一个很好的休息点，歇足了再直上，后面是一串约 V6 的抱石动作。",
+        "en": "Climb Twins Paradox to its great rest high on the wall and recover there. Then go straight up into a V6 boulder sequence."
+      },
+      "loc": {
+        "zh": "起步和 Twins Paradox 相同，在 Huecos Rancheros 右边。爬到上面，那条线往左进带砂的岩洞，这条继续直上。"
+      },
+      "warn": {
+        "zh": "保护评级 PG13，挂片隔得远。过第 1 个挂片、去挂第 3 个时要当心，有人觉得那里的反提点和侧拉点快要断了。下来按两条绳准备，标长 45.7 米，70 米和 80 米绳对折都到不了地，实际要多长没有写明，先核实。",
+        "en": "PG13, with widely spaced bolts. Take care passing bolt 1 and clipping bolt 3, where one climber doubts the underclings and sidepulls will last much longer. Plan on two ropes to get down. At the given 45.7 m (150 ft), half of a 70 m or an 80 m rope falls short. The rope you really need is not stated, so check first."
+      },
+      "gear": {
+        "zh": "挂片有说 10 个的，也有说 11 个的，快挂按 11 把准备。顶站有下降钩。",
+        "en": "10 or 11 bolts, depending on the count, so bring 11 draws. Mussy hooks at the anchor."
+      }
+    },
+    "107312510": {
+      "sum": {
+        "zh": "一路侧拉大洞往上，和 1/2 Route 一样好抓，只是长一点、陡一点。中途能坐进洞里歇，难处是一次远伸，去够一个带砂的斜坡手点。",
+        "en": "Big holds like 1/2 Route, only longer and a bit steeper. Deep pockets offer sit-down rests between sidepulls, and the hard part is a long reach to a sandy sloper."
+      },
+      "loc": {
+        "zh": "在 Namaste 左边约 3 米的沙台上起步，沿宽橙色岩带里的一列洞点往上。Stewart Green 写的犹他攀岩书把它错标成了 Namaste。",
+        "en": "Start on the sandy ledge about 3 m (10 ft) left of Namaste, below a row of pockets in a broad orange band. Stewart Green's Utah guidebook wrongly labels this route Namaste."
+      },
+      "warn": {
+        "zh": "带 70 米绳，对折 35 米，比标长 30.5 米多出约 4.5 米。60 米绳对折 30 米，差一点到不了地。有些岩片很薄，用力拽错方向就可能断。有的挂片相隔约 5 米。",
+        "en": "Bring a 70 m rope. Half of it is 35 m, about 4.5 m more than the given 30.5 m (100 ft). Half of a 60 m rope is 30 m and falls just short. Some flakes are thin and can snap if you pull hard in the wrong direction. Some bolts are about 5 m (15 ft) apart."
+      },
+      "gear": {
+        "zh": "大概 10 个挂片，可又有说法是只比 Namaste 的 15 个少两个左右，快挂多带几把。顶站是 3 个单环固定点。",
+        "en": "Probably about 10 bolts, though it is also said to have only about 2 fewer than the 15 on Namaste, so carry extra draws. The anchor is 3 bolts with single rings."
+      }
+    },
+    "105717892": {
+      "sum": {
+        "zh": "大洞一个接一个，单个动作都不难，难在墙一直往外仰，越到后面前臂越胀。爬到一半左右，也许能找到一处卡膝盖的地方松松手。",
+        "en": "Big pockets keep the individual moves manageable, but the relentless overhang makes the final stretch a test of endurance. There may be a kneebar rest around mid-height."
+      },
+      "loc": {
+        "zh": "从左数第 5 个起点，在 Dost Mitra 右边。找墙最陡的地方，沿一道细黑纹上的一窄列岩洞起步。有本攀岩书把 Dost Mitra 错标成了 Namaste。",
+        "en": "Take the fifth start from the left, just right of Dost Mitra. Look for a narrow row of pockets running up a thin black streak on the steepest part of the wall. One guidebook mislabels Dost Mitra as Namaste."
+      },
+      "warn": {
+        "zh": "至少带 70 米绳，越长越好。有说法是 70 米绳勉强能放到地，也有人说一条就行，可按标长 42.7 米算，70 米绳对折只有 35 米，80 米绳对折 40 米也不够，两边对不上。下降前先核实绳长和落点。",
+        "en": "Bring at least a 70 m rope, and the longer the better. A 70 m rope is said to only just reach the ground, and one climber found a single one enough. By the given 42.7 m (140 ft), though, half of a 70 m rope is 35 m and half of an 80 m rope is 40 m, so neither should reach. Check the rope and the landing before lowering."
+      },
+      "gear": {
+        "zh": "15 个挂片，顶站是两个固定点，带下降钩。",
+        "en": "15 bolts. The top anchor is two bolts with Mussy hooks."
+      },
+      "descent": {
+        "zh": "从顶站的下降钩放下来。墙太仰，不好下。同一面墙的 Huecos Rancheros 落地时离起步约 15 米，这条也要留意自己会落在哪。",
+        "en": "Lower from the Mussy hooks at the top. The overhang makes getting down awkward. On Huecos Rancheros, along the same wall, you land about 15 m (50 ft) out from the start, so watch where you come down here too."
+      }
+    },
+    "106050183": {
+      "sum": {
+        "zh": "黑色岩漆上裂开一道指缝，左右来回折着往上，最难的地方大约在三分之二高处。"
+      },
+      "loc": {
+        "zh": "进谷左手第 2 条支沟，还没到 Namaste Wall。顺沟往北走，看到一个洞一样的凹壁，从它右边的沙坡上去，继续往北，黄松背后的小岩壁就是。"
+      },
+      "gear": {
+        "zh": "小号机械塞和岩塞。有人用的是 0.1 到 0.5 号。",
+        "en": "Small cams and nuts. One climber used #0.1 to #0.5."
+      },
+      "descent": {
+        "zh": "顶上的站有 3 个挂片，从那里绳降。"
+      },
+      "sun": {
+        "zh": "有人说这里晒得到太阳，挺暖和。",
+        "en": "Sunny and warm, says one climber."
+      }
+    },
+    "203881336": {
+      "sum": {
+        "zh": "先反拉一片宽岩片往上，缝越来越宽，拉不住了就得换成爬宽缝，换姿势那一下最别扭。再爬几步宽缝就轻松了。",
+        "en": "Lieback a widening flake until an awkward transition forces you into the offwidth. A few moves later it eases off."
+      },
+      "loc": {
+        "zh": "和 Spiderfinger 同一条沟，就是进谷左手第 2 条支沟，还没到 Namaste Wall。往沟里走，看右手边的东壁，起点藏在高灌木后面。"
+      },
+      "gear": {
+        "zh": "4 个挂片到链条站。夹到第 1 个挂片之前，可以放一个 3 号或 4 号机械塞，两个都带上也行。",
+        "en": "4 bolts to chains. A #3 or #4 cam, or both, is worth having for the climbing below the first bolt."
+      },
+      "warn": {
+        "zh": "这里只写了第 1 段，上面可能还有一段。有人分了两段爬，还说如果顶站只在岩片半高处，再往上就是第 2 段。",
+        "en": "Only pitch 1 is covered here and there may be another above. One climber did it in two pitches and says there is more to climb if the anchor sits halfway up the flake."
+      }
+    },
+    "105796262": {
+      "sum": {
+        "zh": "斜板上下各有一处难点。右边有个浅内角，从那里上去，再沿 3 颗打进孔里的岩钉横回难点上方，难度就降到 5.10c。",
+        "en": "The direct slab has a low crux and a high one. For a 5.10c version, climb the shallow corner on the right and follow 3 drilled angles back in above the hard part."
+      },
+      "loc": {
+        "zh": "进谷左手第 5 条冲沟，还没到 Namaste Wall，就在旧泥石坝那几级大沙阶之前。顺沟往北走到 Paria Point 南壁脚下，斜板在一棵大黄松背后。",
+        "en": "Downcanyon of Namaste Wall, turn north up the fifth wash on the left, short of the big sandy steps at the debris dam. Follow it to the foot of Paria Point's south face. The slab is behind a large ponderosa pine."
+      },
+      "gear": {
+        "zh": "带 8 把快挂应该就够。",
+        "en": "About 8 draws should do."
+      },
+      "sun": {
+        "zh": "一年里大部分时候都晒得到太阳。",
+        "en": "Gets sun for much of the year."
+      }
+    },
+    "105718120": {
+      "sum": {
+        "zh": "坡度不大，可手上几乎没东西抓。最难在第 4 个挂片前后，全靠鞋底摩擦，过了第 5 个才有些起伏。顶站前又是一截光板，还有滑溜的地衣。",
+        "en": "The slab offers few handholds, especially around bolt 4 where foot friction does most of the work. Features return at bolt 5, then a blank stretch with slippery lichen leads to the anchor."
+      },
+      "loc": {
+        "zh": "在进谷左手的灰色斜板 Marmot Slab 上，正对 Namaste Wall。认准浅褐色的挂片，右边约 23 米处是 Pulp Friction。"
+      },
+      "gear": {
+        "zh": "9 个挂片，第 1 个离地约 4.6 米。顶站是上下排列的两个挂点，可以绳降。",
+        "en": "9 bolts, the first about 4.6 m (15 ft) up. The rappel anchor is two bolts set one above the other."
+      },
+      "warn": {
+        "zh": "线有多长说法不一，从 32 米到 36.6 米都有。按标长 33.5 米算，60 米绳对折 30 米到不了地，70 米绳对折 35 米也只多出约 1.5 米，未必够。有人猜 60 米绳刚刚好，别指望它，先核实。",
+        "en": "Length estimates run from 32 m to 36.6 m (105–120 ft). By the given 33.5 m (110 ft), half of a 60 m rope is 30 m and falls short, and half of a 70 m rope is 35 m, with only about 1.5 m to spare. One climber guessed that a 60 m rope might just reach. Do not count on it. Check first."
+      }
+    },
+    "105718123": {
+      "sum": {
+        "zh": "第 4 个挂片旁有一小截光板，得靠鞋底摩擦蹭过去，摸到一个浅洞后坡就缓了。过了最后一个挂片，往左偏一点就是顶站。",
+        "en": "Smear through the blank section by bolt 4 to a shallow pocket and easier ground. Past the last bolt, drift a little left to the anchor."
+      },
+      "loc": {
+        "zh": "和 Pins and Needles 同在 Marmot Slab，进谷时在左手边，正对 Namaste Wall。从 Pins and Needles 往右约 23 米起步，再往右约 1.5 米是一片朝左的岩片。岩片上带小屋檐的是更上游的 Sand Surfin'，别认错。",
+        "en": "On Marmot Slab on the left opposite Namaste Wall, start about 23 m (75 ft) right of Pins and Needles and 1.5 m (5 ft) left of a left-facing flake. If the flake has a small roof, you are at Sand Surfin' farther upcanyon."
+      },
+      "gear": {
+        "zh": "8 个挂片到链条站。"
+      },
+      "warn": {
+        "zh": "有人带 70 米绳没能下到地面，估计这条线有约 40 米，不过没把握爬的就是它。按标长 30.5 米算，60 米绳对折 30 米也差一点到不了地。绳子按长的准备，认准线路和顶站再下。",
+        "en": "One climber could not reach the ground with a 70 m rope and guessed the route at about 40 m, but was unsure it was this line. By the given 30.5 m (100 ft), half of a 60 m rope is 30 m and falls just short too. Plan for a longer rope, and make sure of the line and the anchor before lowering."
+      }
+    },
+    "105718129": {
+      "sum": {
+        "zh": "下半截和 Sand Surfin' 是同一条，到第 3 个挂片往左横移，接上另一排挂片。"
+      },
+      "loc": {
+        "zh": "Namaste Wall 正对面的灰色斜板 Marmot Slab，进谷时在左手边。找一片带小屋檐的岩片，从它左边的 Sand Surfin' 起步。"
+      },
+      "warn": {
+        "zh": "和 Sand Surfin' 共用的第 2 个挂片靠不住。2004 和 2007 年都有人说挂耳裂着，2013 年有人说像是没了，现在怎样不清楚。有人估计在这里掉下来会直接落地，摔 9 到 15 米。按标长 36.6 米算，70 米绳对折也到不了地，先核实。",
+        "en": "Do not trust the second bolt, shared with Sand Surfin'. Climbers found its hanger cracked in 2004 and 2007, and in 2013 the bolt seemed to be gone. Its state now is unknown. One climber estimated a ground fall of 9 to 15 m (30–50 ft) from there. By the given 36.6 m (120 ft), half of a 70 m rope does not reach the ground. Check first."
+      },
+      "gear": {
+        "zh": "6 个挂片到顶站，有没有算上共用的那几个说不清，快挂多带几把。",
+        "en": "6 bolts to the anchor. It is unclear whether that includes the shared start, so bring extra draws."
+      }
+    },
+    "105718126": {
+      "sum": {
+        "zh": "沿斜板一直往上。爬到第 3 个挂片，Self Abuse 从这里往左分出去，这条继续直上。",
+        "en": "Stay on the main slab line where Self Abuse breaks left at bolt 3."
+      },
+      "loc": {
+        "zh": "也在 Marmot Slab，进谷时在左手边，正对 Namaste Wall。它比 Pulp Friction 更靠上游，起点右边有一片带小屋檐的岩片。"
+      },
+      "warn": {
+        "zh": "最要当心第 2 个挂片。2004 和 2007 年都有人说它的挂耳裂着，2013 年有人说像是没了，现在怎样不清楚。有人估计在这里掉下来会直接落地，摔 9 到 15 米。按标长 39.6 米算，70 米绳对折到不了地，80 米绳也几乎没有余量，先核实。",
+        "en": "The second bolt is the big worry. Climbers found its hanger cracked in 2004 and 2007, and in 2013 the bolt seemed to be gone. Its state now is unknown. One climber estimated a ground fall of 9 to 15 m (30–50 ft) from there. By the given 39.6 m (130 ft), half of a 70 m rope does not reach the ground and an 80 m rope leaves almost nothing to spare. Check first."
+      },
+      "gear": {
+        "zh": "原来有 7 个挂片，第 2 个可能已经没了，现在还剩几个先核实。",
+        "en": "Originally 7 bolts, but the second may be gone. Check how many are left."
+      }
+    },
+    "107892545": {
+      "sum": {
+        "zh": "要先爬一段传统线才到起点，所以按两段算。这条线本身是第 2 段，沿大洞往上，一路有挂片。"
+      },
+      "loc": {
+        "zh": "在谷口附近的 Rooster Pinnacle 上，还没到 Namaste Wall。先爬 Hueco Direct Start，或者 Tail Of The Cock 开头那截，第 2 段就在 Hueco Direct Start 正上方。"
+      },
+      "gear": {
+        "zh": "第 2 段有 10 个挂片，顶站是两个固定点。第 1 段要自己放塞子，带上传统攀装备。"
+      },
+      "descent": {
+        "zh": "沿原线绳降，每一降多长、要几条绳没有写明。下面的 Hueco Direct Start 顶上也有站，光这一段就标了 30.5 米，60 米绳对折 30 米差一点到不了地。按两条绳准备，先核实。",
+        "en": "Rappel the route. Rappel lengths and the number of ropes are not given. Hueco Direct Start below is 30.5 m (100 ft) on its own, with an anchor on top. From there, half of a 60 m rope is 30 m and falls just short of the ground. Plan on two ropes and check first."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "爬 Hueco Direct Start 上来，或者爬 Tail Of The Cock 开头那截过来。"
+          }
+        },
+        {
+          "t": {
+            "zh": "从 Hueco Direct Start 正上方起步，沿洞点爬到顶站，站上是两个固定点。"
+          }
+        }
+      ]
+    },
+    "107892519": {
+      "sum": {
+        "zh": "一段传统线，起步有 1 个挂片保护，往上靠自己放塞子。到了顶站，还能接着爬上面打了挂片的 Hueco 2nd Pitch。"
+      },
+      "loc": {
+        "zh": "面向谷口附近的 Rooster Pinnacle，紧挨着 Tail Of The Cock 左边起步。走到这里还没到 Namaste Wall。"
+      },
+      "gear": {
+        "zh": "起步有 1 个挂片，往上靠常规一套塞子。"
+      },
+      "descent": {
+        "zh": "从顶站绳降。按标长 30.5 米算，60 米绳对折 30 米差一点到不了地，带更长的绳。",
+        "en": "Rappel from the anchor at the top of this pitch. By the given 30.5 m (100 ft), half of a 60 m rope is 30 m and falls just short, so bring a longer rope."
+      }
+    },
+    "105796265": {
+      "sum": {
+        "zh": "斜板上有两处难点，都吃平衡。先翻上一个小台，接几个要小心使力的侧拉点，后面再靠脚踩摩擦高抬一步，去够一个捏点。"
+      },
+      "loc": {
+        "zh": "从 Last Rites 再往上游走约 60 米，快到 Namaste Wall 的地方，进谷右手的南壁上有一片斜板。"
+      },
+      "gear": {
+        "zh": "9 个挂片。有人说挂片够密，爬着很安全。",
+        "en": "9 bolts. One climber found it well bolted and very safe."
+      },
+      "warn": {
+        "zh": "按标长 30.5 米算，60 米绳对折 30 米差一点到不了地，带更长的绳。",
+        "en": "By the given 30.5 m (100 ft), half of a 60 m rope is 30 m and falls just short. Bring a longer rope."
+      }
+    },
+    "107892587": {
+      "sum": {
+        "zh": "要先爬到塔顶，所以按两段算。这条线本身是第 2 段，从塔顶沿挂片往左横移。"
+      },
+      "loc": {
+        "zh": "从 Rooster Pinnacle 塔顶开始。这座塔在谷口附近，还没到 Namaste Wall，有 4 条线能爬到塔顶，挑一条上去。",
+        "en": "Downcanyon of Namaste Wall, take one of the 4 routes to the top of Rooster Pinnacle near the canyon mouth. The traverse starts there on pitch 2."
+      },
+      "gear": {
+        "zh": "横移段有 9 个挂片，终点是双点链条站。第 1 段带什么，看你从哪条线上去。"
+      },
+      "descent": {
+        "zh": "从横移终点的链条站绳降，那里离地多高没有写明。从塔顶直接下来约 43 米，要两条绳，这里也按两条绳准备，先核实。",
+        "en": "Rappel from the chains at the end of the traverse. Their height is not given. Rappels from the summit are about 43 m (140 ft) and take two ropes, so plan on two here as well and check first."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "任选一条线，爬到 Rooster Pinnacle 塔顶。"
+          }
+        },
+        {
+          "t": {
+            "zh": "从塔顶沿挂片往左横移，到链条站。"
+          }
+        }
+      ]
+    },
+    "105796256": {
+      "sum": {
+        "zh": "起步是几下抱石动作，沿一片往左斜的岩片上去，再横移进一道弧形裂缝，这一下最别扭。进去以后，裂缝从指缝慢慢宽成手缝。"
+      },
+      "loc": {
+        "zh": "离 Namaste Wall 还有约 61 米，在进谷右手的南壁上。过了旧泥石坝和河滩往右看，有一道巨大的拱，岩片在拱的左边。"
+      },
+      "gear": {
+        "zh": "2 把快挂，加一套约 1.3 到 5 厘米的机械塞。有人从 0.4 号放到 2 号，还用了两个小号 C3。也有人说 1 号和 2 号会占掉手的位置，别带，0.75 号多带一个。",
+        "en": "2 draws plus cams covering about 1.3–5 cm (½–2 in). One climber placed a set from #0.4 to #2 and two small C3s. Another says to leave the #1 and #2, which take up the good hand spots, and to bring a second #0.75."
+      },
+      "warn": {
+        "zh": "横移进裂缝这一下别扭，放保护更难。进了裂缝，脚下是光滑的砂岩，还带一层薄地衣。有人觉得它比 Namaste Wall 上的运动线都难。",
+        "en": "The move into the crack is awkward and placing gear there is harder still. Once in it you smear on smooth sandstone under a thin film of lichen. One climber found it harder than the sport routes on Namaste Wall."
+      },
+      "descent": {
+        "zh": "从顶上的链条站绳降。"
+      }
+    },
+    "120555289": {
+      "sum": {
+        "zh": "单段 C1 器械线，沿内角裂缝往上，适合头一次练器械攀。也有人自由攀上去过，说难点在快到顶的地方，约 V4 到 V5，整条大概 5.11 到 5.12。",
+        "en": "A single-pitch C1 aid crack in a corner, good for a first aid lead. It has also been climbed free, with a V4 to V5 crux near the top and a guessed grade of 5.11 to 5.12."
+      },
+      "loc": {
+        "zh": "面向进谷右手的南壁，找 Last Rites 右边内角里的那道裂缝。走到这里还没到 Namaste Wall。"
+      },
+      "gear": {
+        "zh": "有人说保护很好放，具体要哪些尺寸没有写明。",
+        "en": "One climber says protection is good. Sizes are not given."
+      },
+      "warn": {
+        "zh": "怎么下来没人说过，先核实。",
+        "en": "Nobody says how to get down. Check before you start."
+      }
+    },
+    "116778347": {
+      "sum": {
+        "zh": "一共 4 段，先是斜板，再爬裂缝上塔，中间夹一截 A0 器械攀。器械段左边另有一条自由攀的走法，有人说是 5.11。",
+        "en": "This 4-pitch trad climb links slab and cracks on a tower with an A0 section. A free variation, which one climber calls 5.11, goes out to its left."
+      },
+      "loc": {
+        "zh": "谷口附近，还没到 Namaste Wall。面向 Rooster Pinnacle，往左约 183 米有座平顶的塔，叫 Suzie’s，从塔底的斜板起步。"
+      },
+      "gear": {
+        "zh": "自由攀的几段带常规塞子，最大到 10 厘米甚至更大。A0 那截要带什么没有定论，也许只要绳梯、菊绳、上升器和几把多余的快挂。",
+        "en": "Trad gear to about 10 cm (4 in) or larger for the free sections. What the A0 section needs is anyone's guess. Basic steps, daisies, jumars and a few spare draws may be enough."
+      },
+      "warn": {
+        "zh": "从塔上怎么下来、要几条绳都没有写明，先核实。",
+        "en": "Nobody says how to get down from the tower or how many ropes it takes. Check before you start."
+      },
+      "time": {
+        "zh": "走到塔底约 7 到 10 分钟，从哪里算起不清楚。",
+        "en": "About 7–10 min on foot to the base of the tower. Where that is measured from is not stated."
+      }
+    },
+    "107892503": {
+      "sum": {
+        "zh": "最难的是过了起步挂片以后，往右横移、翻上小台、进到裂缝的那几步。再往上，塞手和反拉交替，后来能踩着溶蚀的洞点爬岩面。",
+        "en": "The crux is the traverse right and the mantle off the bolted start into a crack that alternates jams and liebacks. Higher up you move onto solution pockets in the face."
+      },
+      "loc": {
+        "zh": "从 Tail Of The Cock 往左约 46 米，那块岩壁叫 Pillar of Salt，在谷口附近，还没到 Namaste Wall。面向岩壁，认准起步的两个挂片。"
+      },
+      "warn": {
+        "zh": "从第 2 个挂片往右翻上小台时千万小心。听说首攀的人在这里掉了 3 次，每次都停在离地约 0.9 米的地方。快到顶的岩石好爬，但很烂。",
+        "en": "Take great care on the mantle right of bolt 2. The first ascensionist is said to have fallen 3 times there, stopping about 0.9 m (3 ft) off the ground each time. The rock near the top is easy but poor."
+      },
+      "gear": {
+        "zh": "起步有 2 个挂片。Friends 2、2.5、3、3.5、4 号各两个，或者同样大小的塞子。扁带多带，快到顶时可以套在掏空的洞点上当保护。",
+        "en": "2 start bolts, doubles in Friends sizes 2, 2.5, 3, 3.5 and 4 or equivalent, and plenty of slings. Near the top you can tie slings through hollow pockets for protection."
+      },
+      "descent": {
+        "zh": "从顶上的双链条站沿原线绳降。离地约 42.7 米，80 米绳对折 40 米也到不了地，按两条绳准备，先核实。",
+        "en": "Rappel the route from the double chains at the top. They are about 42.7 m (140 ft) up, so half of an 80 m rope, only 40 m, falls short too. Plan on two ropes and check first."
+      }
+    },
+    "108429771": {
+      "sum": {
+        "zh": "两段传统线，从 Rooster Pinnacle 起步，往左一路转上 Pillar of Salt。第 2 段几次变向，岩面上的点又小又薄。"
+      },
+      "loc": {
+        "zh": "面向谷口的 Rooster Pinnacle，紧挨着 Tail Of The Cock 左边起步，还没到 Namaste Wall。"
+      },
+      "gear": {
+        "zh": "三凸轮机械塞 0 到 3 号，普通机械塞最大到 3.5 号，中小号岩塞，长扁带多带几条。线上有 2 个挂片。"
+      },
+      "warn": {
+        "zh": "从 Pillar of Salt 顶上怎么下来没有写明。有人说顶站和 Touch Me Fall 是同一个，离地约 43 米，从这个高度绳降要两条绳，先核实。",
+        "en": "Nobody spells out the descent from Pillar of Salt. One climber says the top anchor is shared with Touch Me Fall, about 43 m (140 ft) up. A rappel from that height takes two ropes. Check first."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "开头几步 5.10a，用小号岩塞保护。接着反拉、塞手约 9 米，到一个宽敞的平台设站。",
+            "en": "Protect the opening 5.10a moves with small nuts, then lieback and jam for about 9 m (30 ft) to a broad belay ledge."
+          }
+        },
+        {
+          "t": {
+            "zh": "先往上约 3 米，沿平台往左横移，跨进主缝。用小塞子保护几步很薄的岩面，夹到第 1 个挂片后往左上小台，再折回右上方的斜岩台和岩洞。接着塞手、反拉到平台，往左夹第 2 个挂片，继续往左上到站。",
+            "en": "Climb about 3 m (10 ft), move left across the shelf and step into the main crack. Small gear protects thin face moves to the first bolt. Go left onto a small ledge, then back up and right to an angled ledge and pockets. Jam and lieback to a platform, step left to clip the second bolt, and finish up and left at the anchor."
+          }
+        }
+      ]
+    },
+    "107892400": {
+      "sum": {
+        "zh": "沿内角裂缝一路爬到塔顶，中段最难。也可以拆成两段爬。",
+        "en": "The corner crack runs all the way to the summit and is hardest at mid-height. It can be split into 2 pitches."
+      },
+      "loc": {
+        "zh": "谷口的 Rooster Pinnacle，从公路上就能看见，还没到 Namaste Wall。面向这座塔，爬左边那道一直通到塔顶的内角裂缝。"
+      },
+      "gear": {
+        "zh": "常规一套塞子，起步附近有 1 个挂片。",
+        "en": "Standard trad rack. There is 1 bolt near the start."
+      },
+      "warn": {
+        "zh": "快到塔顶那一截岩石松动。",
+        "en": "The rock gets loose near the summit."
+      },
+      "descent": {
+        "zh": "从塔顶的站用两条绳绳降，约 43 米到地。"
+      }
+    },
+    "107892472": {
+      "sum": {
+        "zh": "沿着塔的棱一路爬到顶。有人掰断过几个点，斜板上也少了一些点，那一截变得很难。",
+        "en": "Follow the arête to the top. Holds have broken off, and the slab where some are missing is now very hard."
+      },
+      "loc": {
+        "zh": "就是 Tail Of The Cock 和 Center Route 之间的那道棱，在谷口附近的 Rooster Pinnacle 上，还没到 Namaste Wall。"
+      },
+      "gear": {
+        "zh": "挂片数说法不一。一说 10 个，加上旁边 Tail Of The Cock 的第 1 个就是 11 个，也有人连那个一起数出 14 个。快挂按 14 把准备。",
+        "en": "Bolt counts differ. One is 10, or 11 with the start bolt borrowed from Tail Of The Cock. A climber who used that bolt counted 14. Bring 14 draws."
+      },
+      "warn": {
+        "zh": "顶站偏在 Center Route 上方，架顶绳时绳阻很大。有人建议到顶后在上面保护跟攀，再绳降下来。",
+        "en": "The anchor sits over Center Route, so a top-rope drags badly. One climber suggests belaying from the top and then rappelling."
+      },
+      "descent": {
+        "zh": "从顶站绳降，离地约 43 米。80 米绳对折 40 米也到不了地，按两条绳准备，先核实。",
+        "en": "Rappel from the anchor, about 43 m (140 ft) up. Half of an 80 m rope is only 40 m, so plan on two ropes and check first."
+      }
+    },
+    "107892433": {
+      "sum": {
+        "zh": "顺着塔身正中的裂缝一路往上，快到塔顶时要离开裂缝，爬几步岩面。"
+      },
+      "loc": {
+        "zh": "谷口那座从公路上就能看见的塔叫 Rooster Pinnacle，裂缝在塔身正中，起步有 1 个挂片。走到这里还没到 Namaste Wall。"
+      },
+      "gear": {
+        "zh": "除了常规一套塞子，再带一个 Black Diamond 4 号机械塞。"
+      },
+      "descent": {
+        "zh": "从塔顶绳降约 43 米到地，要带两条绳。"
+      }
+    },
+    "107892439": {
+      "sum": {
+        "zh": "刚过第 1 个挂片就是最难的一步，往塔顶去越来越好爬。"
+      },
+      "loc": {
+        "zh": "还没到 Namaste Wall，在谷口附近的 Rooster Pinnacle。面向塔，从右侧起步。"
+      },
+      "gear": {
+        "zh": "塞子按常规一套带，最大到约 8 厘米。"
+      },
+      "descent": {
+        "zh": "顶站离地约 43 米，下来要两条绳。"
+      }
+    },
+    "107648418": {
+      "sum": {
+        "zh": "全靠摩擦的斜板。最难在第 4 个挂片，手上只有指甲宽的细褶，脚下的凸起也就一枚小硬币大。其余是 5.10 到 5.11。",
+        "en": "A friction slab. At the bolt 4 crux there are faint wrinkles for your fingernails and a dime-sized bump for your feet. The rest is 5.10 to 5.11."
+      },
+      "loc": {
+        "zh": "Marmot Slab 最靠左的一条，进谷时在左手边，正对 Namaste Wall。面向斜板，它在 Pins and Needles 左边，再往左只有一条没打完的线，上面两个挂片。",
+        "en": "The leftmost finished route on Marmot Slab, on your left as you hike in, opposite Namaste Wall. Face the slab and look left of Pins and Needles. Beyond it is only an unfinished line with two bolts."
+      },
+      "warn": {
+        "zh": "保护评级 PG13。前 3 个挂片隔得远，不过那一截只有 5.9，过了第 4 个就密了。有人说一条 60 米绳就能放下来，可线有多长没有写明，先核实。",
+        "en": "PG13. The first 3 bolts are far apart, though the climbing there is only 5.9. Above bolt 4 they are close together. One climber says a single 60 m rope lowers you, but the route length is not given, so check first."
+      },
+      "gear": {
+        "zh": "一排挂片到链条站，总数不清楚。链条站往上约 3.7 米还藏着一个站，那一截没听说有人自由攀过，到链条站就停。",
+        "en": "Bolted to chains, total number not given. A second anchor hides about 3.7 m (12 ft) above them, but nobody is known to have climbed that bit free. Stop at the chains."
+      }
+    },
+    "105796269": {
+      "sum": {
+        "zh": "一道很显眼的裂缝，底下岩漆坚硬光滑，往上很快就变得松碎。"
+      },
+      "loc": {
+        "zh": "还没到 Namaste Wall。刚过旧泥石坝，有个季节性水塘，常常长满草。往左看，水塘北边的小岩壁上就有这道裂缝。"
+      },
+      "gear": {
+        "zh": "塞子最大到约 3.8 厘米。",
+        "en": "Gear to about 3.8 cm (1½ in)."
+      },
+      "warn": {
+        "zh": "别被 5.7 骗了，有人说这是老派定级，对刚学传统领攀的人来说偏难。上面岩石松碎，越到顶越吓人，顶上也没有牢靠的地方做保护站。",
+        "en": "Do not be fooled by the 5.7. One climber calls it an old-school grade that will surprise new trad leaders. The rotten rock higher up gets scary, and nothing on top is solid enough for an anchor."
+      },
+      "descent": {
+        "zh": "从顶上走下来，具体路线不清楚，先核实。",
+        "en": "Walk off the top. The exact way down is not given, so check first."
+      }
+    },
+    "107648455": {
+      "sum": {
+        "zh": "先是大段没保护的斜板，再爬岩面，最后进烟囱，一直到顶。整条按 4 段算，保护评级 R。",
+        "en": "An R-rated trad route in 4 pitches, with runout slab leading to face and chimney climbing."
+      },
+      "loc": {
+        "zh": "起点在哪、离 Namaste Wall 多远都没人说清，只知道从斜板起步，上方有烟囱。没打听清楚之前，别专程去找。",
+        "en": "Look for a slab below a chimney. Nobody says exactly where it starts or how far it is from Namaste Wall, so find out before making a special trip."
+      },
+      "warn": {
+        "zh": "保护评级 R，进烟囱之前的斜板大多没有保护。也有人说一共 5 段，第 3 段约 5.10a，比标的 5.9 难，保护也少。第 4 段一上来就是很难的一步，接着是难缠的宽缝。在哪设站、怎么下来都没说清，先核实。",
+        "en": "R. The slab below the chimney is mostly unprotected. Another account gives 5 pitches, with a thinly protected third at about 5.10a, harder than the given 5.9, and a hard entry to a nasty offwidth on the fourth. Belays and the way down are unclear. Check first."
+      },
+      "gear": {
+        "zh": "斜板上只有 1 颗岩钉和 1 个挂片。进了烟囱，大号机械塞和岩塞一类的塞子都好放，具体多大没有写明。",
+        "en": "Just 1 piton and 1 bolt on the slab. The chimney takes large cams and passive gear, sizes not given."
+      }
+    },
+    "107648440": {
+      "sum": {
+        "zh": "一道约 9 米高的短直裂缝，难度 5.6。"
+      },
+      "loc": {
+        "zh": "只知道是一道直裂缝。在峡谷哪一侧、旁边有什么、离 Namaste Wall 多远都没人说清，专程去找很可能白跑。",
+        "en": "All anyone says is that it is a splitter. Nobody gives the canyon side, any landmarks or how far it is from Namaste Wall, so a special trip may be wasted."
+      },
+      "gear": {
+        "zh": "带几个机械塞就行，尺寸没有写明。也有人说干脆不用绳，当高抱石爬。",
+        "en": "A few cams, sizes not given. Some would just climb it ropeless as a highball."
+      },
+      "warn": {
+        "zh": "怎么下来没人说过，爬之前先看好。",
+        "en": "Nobody says how to get down. Look for a way before you climb."
+      }
+    },
+    "107648428": {
+      "sum": {
+        "zh": "短短一条线，砂岩略带仰角，顺着一个个洞点爬到顶站。"
+      },
+      "loc": {
+        "zh": "从停车点走约 7 分钟，还没到 Namaste Wall。在低处的岩壁上找有洞点的仰壁，在峡谷哪一侧没有写明。",
+        "en": "About 7 min from parking, downcanyon of Namaste Wall, look for a pocketed overhang on a low buttress. Nobody says which side of the canyon."
+      },
+      "gear": {
+        "zh": "6 个挂片到顶站。"
+      }
+    },
+    "203737714": {
+      "sum": {
+        "zh": "约 5 米高的短宽缝，挤着往上，穿过裂缝后摸一下后壁就算爬完。从 Namaste Wall 回来时可以顺路爬一下。",
+        "en": "Squeeze through this short offwidth boulder, about 5 m (15 ft) high, and touch the back wall to finish. A handy stop on the way back from Namaste Wall."
+      },
+      "loc": {
+        "zh": "进谷后峡谷刚开始收窄时靠右走，宽缝就在右手边，还没到那块拱形的岩壁。"
+      },
+      "warn": {
+        "zh": "落地的地方不好铺垫子，怎么下来也没人说过，先看好再上。",
+        "en": "It is hard to see where a pad would go, and nobody says how to get down. Work out both before you climb."
+      },
+      "gear": {
+        "zh": "找个人在下面保护。垫子可带可不带，没人说得清该铺在哪。",
+        "en": "A spotter. A pad may help, but nobody has worked out where to put it."
+      }
+    },
+    "105950201": {
+      "sum": {
+        "zh": "先沿松散的裂缝往上，从屋檐右边绕过去，换一道牢靠的裂缝，中间有个大平台能歇。最难的是最后一步，往左从缺口出去，扒着斜坡手点翻顶。",
+        "en": "Climb the loose crack, go right around the roof into a more solid one, and rest on a big ledge. The hardest part is the finish, left through an opening and over on slopers."
+      },
+      "loc": {
+        "zh": "就在公路边，还没进到 Namaste Wall 那段峡谷。从停车点沿公路走约 61 米，往哪头走没有写明，爬上滑坡堆到岩壁底，再手脚并用上一截 4 级地形，从平台起步。",
+        "en": "By the road downcanyon of Namaste Wall. Walk about 61 m (200 ft) along the road from the parking area, though which way is not clear, then climb a landslide slope and scramble up 4th class to a ledge."
+      },
+      "warn": {
+        "zh": "屋檐上的石头很不稳，随时会掉下来。上去的滑坡又松又滑。裂缝里的砂岩也差，塞子放进去未必拉得住。",
+        "en": "The roof is unstable and could drop rock at any time. The approach slope is loose and slippery. The sandstone in the crack is poor and gear may not hold."
+      },
+      "gear": {
+        "zh": "常规一套塞子，机械塞要有约 2.5 到 7.6 厘米的。有人在顶上用扁带套住石头和树根做保护站。",
+        "en": "Standard rack including cams around 2.5–7.6 cm (1–3 in). One climber slung rock and roots for the belay on top."
+      },
+      "descent": {
+        "zh": "从顶上走回停车点，具体路线不清楚。",
+        "en": "Walk off toward parking. The exact way is not given."
+      }
+    },
+    "202832123": {
+      "sum": {
+        "zh": "一离地就是几步带砂的抱石动作，往上换成好抓的大点，能缓口气，再往仰角裂缝里切的时候又难起来。"
+      },
+      "loc": {
+        "zh": "离 Namaste Wall 还有约 91 米，就在快到那面墙的拐弯处。找一道很显眼的弧形裂缝，底下钉着岩钉。",
+        "en": "About 91 m (300 ft) short of Namaste Wall, right at the bend, look for a prominent arcing crack with pitons below it."
+      },
+      "gear": {
+        "zh": "2 把快挂，机械塞 0.3 到 3 号。上面的裂缝用 0.4 到 3 号。",
+        "en": "2 draws and cams #0.3–3. The upper crack takes #0.4–3."
+      },
+      "warn": {
+        "zh": "保护评级 PG13。起步那几步难动作靠岩钉保护，岩钉现在还牢不牢不清楚。怎么下来也没人说过，先核实。",
+        "en": "PG13. Pitons protect the hard opening moves, and nobody says whether they are still sound. The way down is not described either. Check first."
+      }
+    },
+    "108620113": {
+      "sum": {
+        "zh": "9 段长线，自由攀和器械攀混着来，难度 5.10a A3+。听说往上一路都是干净的内角，能自由攀的地方很多，没有松石。",
+        "en": "A 9-pitch trad and aid route at 5.10a A3+. Word is that clean corners run all the way up, with lots of free climbing and no loose blocks."
+      },
+      "loc": {
+        "zh": "在进谷左手的东北壁，约走到峡谷三分之二处。先找右边一道弧形裂缝，底下有个单独的挂片，Xanadu 就在它正对面。更上游、Last Rites 正对面还有一条很像的，别认错。"
+      },
+      "gear": {
+        "zh": "只提到挂钩、鸟嘴钉和 2 号机械塞，整套要带什么没有写明。",
+        "en": "Hooks, beaks and #2 cams are all that anyone mentions. The full rack is not given."
+      },
+      "warn": {
+        "zh": "听说第 1 段有约 24 米全靠挂钩往上，中间没有一个挂片。每段怎么分、怎么下来、要花多久都没人说清，先核实。",
+        "en": "Pitch 1 is said to have about 24 m (80 ft) of hooking without a single bolt. Nobody lays out the pitches, the descent or the time needed. Check first."
+      }
+    },
+    "109225021": {
+      "sum": {
+        "zh": "一道窄手缝，越到顶越细，最后要从缝里往上一扑，去够平台。",
+        "en": "A thin hand crack pinches down at the top, where you lunge for a ledge."
+      },
+      "loc": {
+        "zh": "在进谷右手的南壁上，还没到 Namaste Wall。沿步道走约 800 米，快到旧泥石坝那道长坡的坡顶时往右横过去，稍微上一点，走到约 122 米高的大斜板底下。斜板从步道上看得见，这条缝看不见。",
+        "en": "Downcanyon of Namaste Wall on the south wall to your right. Hike about 800 m (0.5 mi) to near the top of the long dam slope, then angle right and slightly uphill to the foot of a slab about 122 m (400 ft) tall. You can see the slab from the trail but not the crack."
+      },
+      "gear": {
+        "zh": "手缝大小的塞子，要带几个不清楚。",
+        "en": "Hand-size gear. How many pieces is not given."
+      },
+      "warn": {
+        "zh": "没人提过怎么下来，先核实。",
+        "en": "Nobody says how to get down. Check before you start."
+      }
+    }
+  }
+}

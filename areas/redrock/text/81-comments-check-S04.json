@@ -1,0 +1,195 @@
+{
+  "crags": {
+    "whiskey-north-face": {
+      "warn": {
+        "zh": "Triassic Sands 第 2 站脚下有块小冰箱大的石头会晃，2026 年 11 月还在，别在它下面的墙脚久留。停车位置未核实；从 160 号公路经 Late Night 转土路，建议高底盘车，干燥时普通车慢行通常可过，雨后别进。两处步道口均禁止露营。爬到 Whiskey Peak 顶的，从峰顶南侧的鞍部往东下；往西那条沟也有石堆，但要绳降，别跟。",
+        "en": "A loose block the size of a small fridge rocks at station 2 of Triassic Sands (still there in November 2026), so do not hang around at the base below it. Parking pin unverified; take the dirt road from SR 160 via Late Night (high clearance recommended, passable slowly by most cars when dry, stay out after rain). No camping at either trailhead. From the top of Whiskey Peak, go down east from the saddle just south of the summit. The gully to the west is cairned too, but it needs rappels, so do not follow it."
+      }
+    },
+    "windy-east": {
+      "way": {
+        "zh": "开车从去 Black Velvet 的土路在 Windy Peak 岔口左转，到东壁正下方找地方停，再往西爬上陡坡。也可以停在去南壁的停车处：2009 年有人就建议这样停，2025 年有人本来要去南壁，从那里跟着石堆却走向了东壁。坡上没有核实过的岔口或标记，朝坡顶那排朝东的岩壁走。",
+        "en": "On the Black Velvet dirt road go left at the Windy Peak fork, stop at a turnout right below the east face and climb the steep hillside west. You can also park where you would for the south face. A climber in 2009 advised that, and in 2025 a party bound for the south face followed cairns from there and ended up heading for the east face. No junction or landmark on the slope has been verified, so aim for the east-facing cliff band at the top."
+      },
+      "warn": {
+        "zh": "停车位置未核实。末段约 326 米只是直线，陡坡无已核实的轨迹。Diet Delight 一带可以沿 The Lovely Bones 绳降，一条 70 米绳降三次，绳尾打结。顶站不好找，2016 年有人在它上方堆了石堆。",
+        "en": "Parking pin unverified. The last 326 m (1,070 ft) are a straight line with no verified track on the steep slope. Near Diet Delight you can rappel The Lovely Bones, three drops on one 70 m rope with the ends knotted. Its top anchor is hard to spot. In 2016 a party built a cairn on the ledge above it."
+      }
+    },
+    "windy-south": {
+      "way": {
+        "zh": "开车从 Late Night 停车场沿去 Black Velvet 的土路走，第一个路口左转，到十字路口右转，再过一道很难开的沟，往前约 400 米停车，共约 15 到 20 分钟（2021 年）。底盘低的车就停在沟前走过去。从停车处往西进谷，沿主沟北侧，朝右前方的缺口走，别跟着石堆拐去东壁。走约 20–30 分钟，能隔着沟看到右边 Breezy Wall 上的黑色水痕。再往前，右边会岔出一条支沟，在它靠下游的那一头横过去，再沿对面的陡坡往右上爬到 Football Field 平台。要走在支沟左侧，2019 年有人走到右侧，多花了半小时。从平台西端走斜板和断断续续的小路到南壁，石堆分左右两路，都能到，右边手脚并用的地方多些。最后找大屋檐底下的两道裂缝。",
+        "en": "Drive the Black Velvet dirt road from the Late Night lot, turn left at the first junction and right at a four-way junction. Cross a very rough gully and park about 400 m (1,300 ft) beyond it, 15–20 minutes of driving in all (2021). With low clearance, stop before the gully and walk the rest. From the Windy Peak south face pullout head west along the north side of the wash toward a notch on the right, and do not follow cairns off to the east face. After 20–30 minutes look across to the black streak on Breezy Wall to your right. Cross the right-hand side canyon near its downhill end, then climb steeply up right to the Football Field. Keep left of that gully. A party that ended up right of it in 2019 lost half an hour. From its west end take slabs and intermittent tracks to the south face. The cairns split left and right and both ways get there, with a bit more scrambling on the right. Look for the pair of cracks below the big roof."
+      }
+    }
+  },
+  "routes": {
+    "105732392": {
+      "warn": {
+        "zh": "第 2 站脚下有块小冰箱大的松石，一踩就晃，掉下去会要人命，2026 年 10 到 11 月七个人提到。走右边岩面上站，别拉它，别在它后面放塞子，绳降也别落在上面。第 4 段起步的尖岩片一碰就转，别抓别踩。第 1 段没有 4 号或更大的塞子，掉下来可能落地。常排队。",
+        "en": "A loose block the size of a small fridge sits at your feet at station 2. It rocks when you stand on it and could kill someone if it goes. Seven climbers reported it in October and November 2026. Take the face on the right to reach the anchor. Do not pull on the block, place gear behind it or rappel onto it. The pointed flake at the start of pitch 4 swivels at a touch, so stay off it. On pitch 1, without a #4 or bigger, you could hit the ground. Queues are common."
+      },
+      "descent": {
+        "zh": "两种下法：绳降快，但绳子容易卡；登顶再走下来，好几个人嫌又慢又松。\n绳降要两条绳，按标的长度算两条 50 米绳不够。左右都按面朝岩壁算：\n① 从第 4 站降回第 3 站，约 32 米。70 米绳对折 35 米，只多出约 3 米，好几个人用它降，爬第 4 段前先把第二条绳留在第 3 站。60 米绳差约 2 米，要两条接起来。这道缝最会卡绳，里面留着好几截割断的绳子，别往下抛绳，把绳尾挂在安全带上带下去。\n② 从第 3 站用两条绳降约 54 米（按标的长度算），到左边运动线 Sand Felipe 的顶站，在第 2 站往下、往左各约 4.5 米。别停在第 2 站：石头会晃，还可能有人在保护。Sand Felipe 顶站 2012 年换成了不锈钢挂片和降环，2020 年有人说有一枚可能要拧紧，先晃一晃再用。\n③ 再用两条绳降到地，按约 46 米准备，到地后往左边抽绳，免得卡进裂缝。\n只爬到第 2 站、只带一条绳的，先降约 25 米到 Sand Felipe 下面那个站，再降约 27 米到地（2017 年有人说的）。60 米绳对折 30 米，只多出不到 3 米，绳尾打结。\n有人只带一条 80 米绳下来，别学：第 3 站到第 2 站全靠绳子拉长才够到。\n登顶以后走下来，和 Frogland 是同一条路：\n① 从线顶沿山脊往东，朝 Whiskey Peak 山顶和城市那边，手脚并用走约 137 米（3 级，有人说有几处 4 级）。快到山顶时从它右边绕过，到 Frogland 顶南侧的鞍部，也就是 Whiskey Peak 和 Black Velvet Peak 之间。\n② 鞍部有石堆和明显的小路，往东、朝停车场和城市那边下。往西那条沟也有石堆，可它要绳降，别跟。\n③ 快出沟时沿 Whiskey Peak 脚下往左。从峰顶到这里约 20 到 30 分钟，绕回起步处再加约 20 分钟。",
+        "en": "There are two ways down. Rappelling is quicker but tends to jam ropes. Topping out and walking off struck several climbers as slow and loose.\nTo rappel you need two ropes, and by the listed lengths two 50 m ropes fall short. Left and right are as you face the rock:\n① Station 4 back down to station 3, about 32 m (105 ft). A single 70 m covers 35 m doubled, only about 3 m to spare. Several parties used one, leaving their second rope at station 3 before pitch 4. A 60 m is about 2 m short, so tie two together. This crack is the worst for grabbing ropes, and cut ends of old ones are still in it. Do not throw the rope. Clip the ends to your harness and take them down with you.\n② From station 3 rappel on two ropes, about 54 m (177 ft) by the listed lengths, to the top anchor of the sport route Sand Felipe. It sits about 4.5 m (15 ft) below station 2 and as far to its left. Do not stop at station 2, where the block rocks and someone may be belaying. The Sand Felipe anchor got stainless bolts and rings in 2012. A climber in 2020 thought one bolt needed tightening, so test both first.\n③ Rappel on two ropes to the ground, allowing for about 46 m (150 ft). Once down, pull the ropes toward the left so they stay out of the crack.\nIf you only climb to station 2 and carry one rope, rappel about 25 m (82 ft) to the lower Sand Felipe anchor, then about 27 m (90 ft) to the ground, as a climber suggested in 2017. A doubled 60 m covers 30 m, less than 3 m to spare, so knot the ends.\nDo not copy the parties who came down on a single 80 m. It reaches from station 3 to station 2 only on rope stretch.\nTo walk off from the top, take the same way as Frogland:\n① Follow the ridge east, toward the top of Whiskey Peak and the city, scrambling about 137 m (450 ft) of class 3, with some class 4 by one account. Near the top pass it on the right to reach the saddle on the south side of the top of Frogland, between Whiskey Peak and Black Velvet Peak.\n② The saddle has cairns and a clear trail. Go down east, toward the parking and the city. The gully to the west is cairned too, but it needs rappels, so do not follow it.\n③ Near the bottom keep left along the foot of Whiskey Peak. Allow 20–30 minutes from the top to here, and about 20 more to get back to the start."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "从平台左端沿指缝往上，翻过屋檐，这里是全线最难的地方，个子不到 1.75 米的更吃力。先横走约 4.5 米才放得下第一个塞子，0.4、0.5 号很容易走深，好几个人的都拿不出来。再接一长段 5.9 的手缝。快到站时别上那块会晃的大石头：挂上裂缝左边那枚挂片，让绳子离它远些，走右边好抓的岩面上去。站上的挂片比石头高约 2.4 米，1.7 米的人站在石头上也够不着。保护时挂在站上，别把体重压给石头：有人说小心踩没事，也有人说已经不能再踩。",
+            "en": "From the left end of the ledge take the finger crack over a roof, the crux, harder for anyone under 1.75 m. The first cam goes in after a 4.5 m (15 ft) step across the ledge, and #0.4 and #0.5 cams walk deep there. Several people have lost theirs. Then jam a long 5.9 hand crack. Near the top stay off the rocking block. Clip the bolt left of the crack to hold your rope away from it, then take the face on the right, which has good holds, up to the anchor. Its bolts are about 2.4 m (8 ft) above the block, out of reach even for someone 1.7 m tall standing on it. Belay hanging from the anchor rather than with your weight on the block. One climber thinks it holds if you are careful, another says nobody should stand on it any more."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿陡墙往上，细缝、手缝和拳头宽的缝都有，旁边岩面上也有点可抓，2 号和 3 号用得最多，爬到带两个环的挂片站。手缝旁边有一枚挂片，挂上它：2011 年有人说那道缝是一大块卡住的空心石头撑出来的，塞子放在旁边，大冲坠会把石头带动。2015 年有人说站上两枚挂片都松，用手指就能晃动，上去先检查。",
+            "en": "Climb a steep wall on thin, hand and fist cracks with face holds beside them, using mostly #2s and #3s, to a two-bolt ring anchor. Clip the bolt beside the hand crack. A climber in 2011 said a big wedged, hollow block forms that crack, and a hard fall on gear next to it could shift the block. In 2015 a climber could wiggle both anchor bolts with their fingers, so check them first."
+          }
+        },
+        {},
+        {
+          "t": {
+            "zh": "第 4 站往上还有约 70 到 120 米，都不超过 5.6，可是没有明显的路线，石头又脆又松，绳阻大。风大时上下听不清，最好拆成几段短的。先往左上爬，再往上有两种走法。2019 年有人到一道看着爬不了的仰角裂缝下，在左边设站，再往左绕过棱，一直偏左到顶。2025 年有人爬到一块往外突的大岩石底下的大平台，再往右下横过脏斜板进沟，爬上山脊。",
+            "en": "Above station 4 come another 70–120 m (230–390 ft), all 5.6 or easier, but with no obvious line, brittle loose rock and heavy drag. Split it into short pitches so you can hear each other in wind. Start up and left, then pick one of two ways. In 2019 a party belayed left of an overhanging crack that looked impossible, went left around the corner and kept left to the top. In 2025 a party climbed to a big ledge under a jutting nose of rock, crossed dirty slabs down right to a gully and followed it to the ridge."
+          }
+        }
+      ]
+    },
+    "105732785": {
+      "sum": {
+        "zh": "挂片线，两段。第 1 段挂片挨得很近，难点在头四五枚那里，往上一直是 5.9 的小边。第 2 段很短，挂片隔得远。",
+        "en": "A two-pitch bolt route. The crux is in the first four or five bolts of pitch 1, then 5.9 edges all the way with bolts very close together. Pitch 2 is very short and its bolts are far apart."
+      },
+      "loc": {
+        "zh": "在 Triassic Sands 左边不远，跟着那一长串发亮的挂片往上爬。",
+        "en": "A little left of Triassic Sands. Climb the long line of shiny bolts."
+      },
+      "warn": {
+        "zh": "右上方 Triassic Sands 第 2 站脚下有块小冰箱大的石头会晃（2026 年 11 月还在），别在它下面久留。第 1 段后加的几枚挂片，2012 年有人查出是给水泥用的便宜货，劝别在上面冲坠，后来换没换没人说。第 2 段的 2020 年换过了，可是隔得远，有约 6 米的空档，2010 年有人评 PG13。",
+        "en": "A loose block the size of a small fridge rocks at station 2 of Triassic Sands, up and right of this route (still there in November 2026), so do not linger below it. In 2012 a climber found that some bolts added later on pitch 1 were cheap ones made for concrete and advised against falling on them. Nobody says whether those have been replaced. The pitch 2 bolts were renewed in 2020, but they are about 6 m (20 ft) apart in places, called PG13 in 2010."
+      },
+      "gear": {
+        "zh": "第 1 段约 16 枚挂片，第 2 段再加 4 枚，全挂上要 20 把快挂。好几个人嫌挂片太密，跳着挂。第一枚偏高，到它之前不难。",
+        "en": "About 16 bolts on pitch 1 and four more on pitch 2, so 20 draws if you clip them all. Several climbers skip some because they are so close. The first bolt is a little high, with easy climbing up to it."
+      },
+      "descent": {
+        "zh": "① 从第 2 站降到第 1 站。\n② 从第 1 站降到地，约 27 米。一条 60 米绳对折 30 米，只多出不到 3 米，绳尾打结。\n2025 年有人说，一条 80 米绳能从第 2 站一次放到地。标的全长约 34 米，70 米绳对折 35 米只多出约 1 米，未必够，分两次降。\n第 2 站 2012 年换成了不锈钢挂片和降环，2020 年有人说其中一枚可能要拧紧，先晃一晃再用。Triassic Sands 的人也会降到这两个站，挂绳前看看头顶。",
+        "en": "① Rappel from station 2 to station 1.\n② From station 1 to the ground, about 27 m (90 ft). A doubled 60 m covers 30 m, less than 3 m to spare, so knot the ends.\nA climber in 2025 said an 80 m rope gets you from station 2 to the ground in one go. The route is listed at 34 m (110 ft). A doubled 70 m covers 35 m, only about 1 m to spare and maybe not enough, so make two rappels.\nStation 2 got stainless bolts and rings in 2012. A climber in 2020 thought one bolt needed tightening, so test both first. Parties coming down Triassic Sands use both stations too, so look up before you set your ropes."
+      }
+    },
+    "105732398": {
+      "descent": {
+        "zh": "走路下来，不用绳降。最容易错的是第一步，要认方向，别只认石堆。\n① 登顶后翻过峰顶，下到南侧的鞍部，它在 Whiskey Peak 和 Black Velvet Peak 之间，再往东下沟，也就是朝拉斯维加斯城那边。\n往西也有一条沟，同样摆着石堆，可它通到 Black Velvet Wall，半路要绳降。2013 和 2015 年至少三队人走错，其中两队都是从登顶处左边那个显眼的石堆一路跟过去的，有的两三个小时才回到车上。\n② 东边这条沟，沟底和左侧都有石堆，尽量走左侧（按面朝山下算）的白色岩板，Whiskey Peak 一直在你左手边。\n③ 快出沟时顺一条红土小路往左，绕着山脚回到起步处。\n想直接回停车处，就在走到 Frogland 之前找往右下山的岔路，跟着石堆走。岔口有块大石头，顶上堆着一个大石堆。",
+        "en": "Walk off without rappelling. The first step is where parties go wrong, so go by direction, not by cairns alone.\n① Cross the summit and drop to the saddle on its south side, between Whiskey Peak and Black Velvet Peak. From there take the gully that runs east, toward Las Vegas.\nAnother gully runs west. It is cairned too, but it leads to Black Velvet Wall and needs rappels. At least three parties took it by mistake in 2013 and 2015, and some needed two to three hours to reach the car. Two of them had followed a line of cairns that began with an obvious one just left of the top-out.\n② In the east gully, cairns mark both the bed and the left side. Favor the white slabs on skier’s left, and keep Whiskey Peak on your left all the way.\n③ Near the bottom follow a red dirt path left around the foot of the peak to the start.\nTo go straight to the car, look before Frogland for a fork that drops right and follow its cairns. A boulder with a large cairn on top marks the spot."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "先爬岩块上那道裂缝，动作别扭。这块约 9 米高的岩块，2015 年有人说又松又空，后面别放塞子。然后进朝左的长内角，一直爬到第二个大平台，用平台上的树做站。内角右侧有松动的大石头，快到站时烟囱深处也有，都别碰。有人觉得这段够 5.8。底下排队，可以爬左边紧挨着的 Bourbon Street 第 1 段（5.7），也到这个站。",
+            "en": "Pull through the awkward split block. A climber in 2015 found this block, about 9 m (30 ft) tall, loose and hollow, so place no gear behind it. Then climb the long left-facing corner and belay at the tree on the second large ledge. Big loose blocks hang right of the corner, and more sit deep in the chimney near the belay, so touch neither. One climber calls this pitch 5.8. If there is a queue, pitch 1 of Bourbon Street (5.7) immediately left reaches the same belay."
+          }
+        },
+        {},
+        {
+          "t": {
+            "zh": "从站往左，进一道朝右的内角往上爬，再往右翻过一个小仰角，在一道张得很开的内角底下搭站。站脚边有一块微波炉大小的松石，2019 和 2021 年都有人提到，别踩也别拉。",
+            "en": "Cut left into a right-facing corner, then turn a small overhang on the right. Stop below an open corner. A loose block as big as a microwave sits at your feet here, mentioned in both 2019 and 2021, so keep off it."
+          }
+        }
+      ]
+    },
+    "105732467": {
+      "descent": {
+        "zh": "从柱子背面降，不走原路，Our Father 就在这一侧。一条绳分三次降，左右都按面朝岩壁算：\n① 从柱顶的挂片站降到 Our Father 第 3 段脚下，平台右上方有挂片站。\n② 降到和左边一棵树差不多的高度，往右绕过一点，平台上有两枚带环的挂片，离树约 6 到 9 米。树上的旧站别用，2023 年有人说已经拆了。\n③ 降到地。\n2015 到 2023 年有三队人用一条 60 米绳这样下来，可每一降多长没人说过，绳尾打结。带两条绳的话，两条 70 米绳一次只是刚够到地，剪短过的别这样降（2019 年）；两条 60 米绳中间要停一次。\n这面墙很会卡绳，2006 和 2015 年都有人卡死。2015 年那次是第 2 降卡进裂缝，只好重新领攀上去解。",
+        "en": "Rappel off the back of the pillar, on the Our Father side, not down the route. On one rope it takes three rappels (left and right as you face the rock):\n① From the bolts on top of the pillar to the foot of pitch 3 of Our Father, where bolts sit up and right of the ledge.\n② Down to about the height of a tree on your left, then a little right around the corner to a ledge with two ring bolts, 6–9 m (20–30 ft) from the tree. Do not use the old station on the tree, which was reported removed in 2023.\n③ To the ground.\nThree parties did this on a single 60 m rope between 2015 and 2023, but nobody gives the length of each drop, so knot the ends. With two ropes, two 70 m ropes only just reach the ground in one go, so do not try it if yours have been cut shorter (2019). Two 60 m ropes need one stop.\nThis wall grabs ropes. Parties got theirs badly stuck in 2006 and 2015. In 2015 it happened in a crack on the second rappel, and they had to lead back up to free them."
+      }
+    },
+    "105732488": {
+      "descent": {
+        "zh": "从柱顶沿 Our Father 那一侧降，和 Wholesome Fullback 是同一条下撤。一条绳分三次降，左右都按面朝岩壁算：\n① 从柱顶的挂片站降到 Our Father 第 3 段脚下，平台右上方有挂片站。\n② 降到和左边一棵树差不多的高度，往右绕过一点，平台上有两枚带环的挂片，离树约 6 到 9 米。树上的旧站别用，2023 年有人说已经拆了。\n③ 降到地。\n2015 到 2023 年有三队人用一条 60 米绳这样下来，可每一降多长没人说过，绳尾打结。带两条绳的话，两条 70 米绳一次只是刚够到地，剪短过的别这样降（2019 年）；两条 60 米绳中间要停一次。\n这面墙很会卡绳，2006 和 2015 年都有人卡死。2015 年那次是第 2 降卡进裂缝，只好重新领攀上去解。",
+        "en": "Rappel from the pillar on the Our Father side, the same descent as Wholesome Fullback. On one rope it takes three rappels (left and right as you face the rock):\n① From the bolts on top of the pillar to the foot of pitch 3 of Our Father, where bolts sit up and right of the ledge.\n② Down to about the height of a tree on your left, then a little right around the corner to a ledge with two ring bolts, 6–9 m (20–30 ft) from the tree. Do not use the old station on the tree, which was reported removed in 2023.\n③ To the ground.\nThree parties did this on a single 60 m rope between 2015 and 2023, but nobody gives the length of each drop, so knot the ends. With two ropes, two 70 m ropes only just reach the ground in one go, so do not try it if yours have been cut shorter (2019). Two 60 m ropes need one stop.\nThis wall grabs ropes. Parties got theirs badly stuck in 2006 and 2015. In 2015 it happened in a crack on the second rappel, and they had to lead back up to free them."
+      }
+    },
+    "105732782": {
+      "descent": {
+        "zh": "沿线降，和 Wholesome Fullback 是同一条下撤。一条绳分三次降，左右都按面朝岩壁算：\n① 从柱顶的挂片站降到 Our Father 第 3 段脚下，平台右上方有挂片站。\n② 降到和左边一棵树差不多的高度，往右绕过一点，平台上有两枚带环的挂片，离树约 6 到 9 米。树上的旧站别用，2023 年有人说已经拆了。\n③ 降到地。\n2015 到 2023 年有三队人用一条 60 米绳这样下来，可每一降多长没人说过，绳尾打结。带两条绳的话，两条 70 米绳一次只是刚够到地，剪短过的别这样降（2019 年）；两条 60 米绳中间要停一次。\n这面墙很会卡绳，2006 和 2015 年都有人卡死。2015 年那次是第 2 降卡进裂缝，只好重新领攀上去解。\n两个标长对不上：这条标约 91 米，按这个数两条 70 米绳也不够；同一根柱子的 Wholesome Fullback 标约 64 米，才够。绳尾一定打结。",
+        "en": "Rappel the line, the same descent as Wholesome Fullback. On one rope it takes three rappels (left and right as you face the rock):\n① From the bolts on top of the pillar to the foot of pitch 3 of Our Father, where bolts sit up and right of the ledge.\n② Down to about the height of a tree on your left, then a little right around the corner to a ledge with two ring bolts, 6–9 m (20–30 ft) from the tree. Do not use the old station on the tree, which was reported removed in 2023.\n③ To the ground.\nThree parties did this on a single 60 m rope between 2015 and 2023, but nobody gives the length of each drop, so knot the ends. With two ropes, two 70 m ropes only just reach the ground in one go, so do not try it if yours have been cut shorter (2019). Two 60 m ropes need one stop.\nThis wall grabs ropes. Parties got theirs badly stuck in 2006 and 2015. In 2015 it happened in a crack on the second rappel, and they had to lead back up to free them.\nThe listed lengths disagree. This route is given as 91 m (300 ft), which even two 70 m ropes would not cover, while Wholesome Fullback on the same pillar is given as 64 m (210 ft), which they would. Always knot the ends."
+      }
+    },
+    "105958919": {
+      "warn": {
+        "zh": "起步和大平台都在 Triassic Sands 第 2 站那块会晃的大石头下面（2026 年 11 月还在），别久留。爬最难的几步时，最后一个保护已经在脚下了。绕棱那里掉下来会甩回内角，2018 和 2025 年都有人提醒。保护算好算坏说法不一，也有人觉得更接近 G 级。",
+        "en": "The start and the big ledge are below the loose block that rocks at station 2 of Triassic Sands (still there in November 2026), so do not linger. Expect to climb above gear at the crux. A fall at the arête swings you back into the corner, as climbers warned in 2018 and 2025. Opinions on the protection differ. Another climber puts it closer to G than PG."
+      }
+    },
+    "105826195": {
+      "warn": {
+        "zh": "第 3 段宽缝顶上那枚挂片的挂耳，2024 年 10 月没人冲坠就自己掉了，没带大塞子别爬。第 2 段有一截宽缝没有保护，掉下来会砸到保护员。有人说第 2 站一枚挂片打在快脱落的石头上，放 3.5 或 4 号备份，绳降前也看一眼。第 3 站往上全是老挂片，别再爬。",
+        "en": "The hanger on the last bolt of the pitch 3 offwidth came off in October 2024 without anyone falling on it, so do not climb it without big cams. A wide section on pitch 2 has no gear, and a fall there could land on your belayer. One bolt at station 2 reportedly sits in a nearly detached block. Back it up with a #3.5 or #4, and look at it again before you rappel. Above station 3 every bolt is old and poor, so do not go on."
+      },
+      "gear": {
+        "zh": "第 1 段只用快挂。再往上，机械塞到 3 号各带一个，加几个大号岩塞和中小号六角塞，再带一个 3.5 或 4 号备份第 2 站。第 3 段宽缝旁的挂片又老又不可靠，一定带 6 号，好几个人说正合适，也有人觉得快撑到头了，有 7 号就带上。5 号在那里会张开。",
+        "en": "Draws only on pitch 1. Above, a single rack to #3, large nuts and small to medium hexes, plus a #3.5 or #4 to back up station 2. The bolts beside the pitch 3 offwidth are old and unreliable, so you need a #6. Several say it fits well, but one climber found it nearly tipped out, so add a #7 if you own one. A #5 opens up in there."
+      }
+    },
+    "105732500": {
+      "descent": {
+        "zh": "到顶后往左跨上一个小平台，那里有链条站。线路标的约 46 米，可 2014 年有人说实际只有约 32 米，同年另有人说，一条 70 米绳能从这里降到地。按 32 米算，70 米绳对折 35 米只多出约 3 米，60 米绳差约 2 米，有人用它放人下来，绳尾勉强碰到地。按 46 米算，80 米绳对折 40 米也不够。先核实，绳尾一定打结。",
+        "en": "Step left to rappel chains on a small ledge. The route is listed at 46 m (150 ft), but a climber in 2014 put it at only about 32 m (105 ft), and another that year said a single 70 m gets you to the ground from here. At 32 m, a doubled 70 m rope covers 35 m with about 3 m to spare, and a 60 m comes up about 2 m short. One climber lowered on one and the ends barely touched down. At 46 m, even a doubled 80 m covers only 40 m and falls short. Check first and knot the rope ends."
+      }
+    },
+    "105732881": {
+      "gear": {
+        "zh": "常规一套，约 7.6 到 11.4 厘米（3 到 4 号）的机械塞各带两个起。第 2 段的宽缝很长，三个人都说 3 号要四个左右，再加一到四个 3.5 或 4 号，带少了就得边爬边往上挪。",
+        "en": "Standard rack with at least doubles for 7.6–11.4 cm (3–4.5 in, #3–4) cracks. The wide crack on pitch 2 is long. Three climbers all wanted about four #3s plus one to four #3.5s or #4s. Bring fewer and you will be bumping them up as you go."
+      }
+    },
+    "105732479": {
+      "descent": {
+        "zh": "从第 4 站绳降，要一条足长的 70 米绳。降两次到地，也可以分三次：\n① 降到第 2 站。这一降要靠绳子拉长才刚够，绳尾一定打结。人保持在面朝岩壁的右边，在第 3 段第二枚挂片上挂一把快挂，给绳子导向。\n② 从第 2 站降到地。\n登顶以后走下来，早点往下切最省事，2008 和 2012 年有三个人都说又快又好走：\n① 沿顶上的大平台往沟的上游走（面朝沟站着是往左），只走很短一截，就往行进方向的右下方找一层更低的平台，小心倒攀下去，坡上松石多。\n② 沿低的平台横走，再倒攀到有几棵树的平台，其中一棵挂着下降绳，2019 年换过亮橙色的。上面有大屋檐挡着，不好找。\n③ 从树上降一次，有人说很短，Quarantine Crack 那边说约 24 米，按长的准备。2012 年有人没用绳子，倒攀下来的。\n④ 到底只往下走几步，就贴着刚爬完的墙横走，别翻过山脊，约 5 分钟回到起点。要是还得再降一次，就是下错沟了：面朝山下，从右边翻过山脊能回到原来那条沟，但不是每处都能安全翻（2019 年）。\n没找到那棵树，就尽量贴着右手边的岩壁往下，等看见第 1 站，紧挨岩壁有块巨大的卡石，从它底下倒攀一小截 4 级地形就到起点（2018 年）。\n要是沿大平台走了 30 到 61 米、下进灌木沟，就绕远了：往下约 100 米或更远，留意右边，往上跨几步，绕过一处突出的岩石，换到紧贴岩壁的沟，下到离起点约 18 米高的横台，往左用树绳降，或者倒攀容易的 5 级地形。",
+        "en": "To rappel from station 4, bring one full-length 70 m rope. Two rappels reach the ground, or split them into three:\n① Down to station 2. This one only reaches on rope stretch, so knot the ends. Stay climber’s right, and clip the rope through a draw at the second bolt on pitch 3 to redirect it.\n② From station 2 to the ground.\nTo walk off from the top, cut down early. Three climbers in 2008 and 2012 found that way quick and easy:\n① Follow the big terrace up-canyon, which is left as you face the gully, but only a very short way. Then look for a lower ledge down to the right of your path and downclimb to it with care, since the slope is covered in loose rock.\n② Traverse the lower ledge, then downclimb to a ledge where a few trees grow. A rappel sling hangs on one of them, renewed with bright orange cord in 2019. A big roof above hides it, so it is hard to spot.\n③ Rappel once from the tree. One climber calls it short, but the Quarantine Crack notes say 24 m (80 ft), so plan for that. One party in 2012 downclimbed instead.\n④ Go down only a few steps, then keep tight to the wall you climbed and stay on this side of the ridge. The start is about 5 minutes away. If you have to rappel again, you are in the wrong gully. Facing downhill, you can cross the ridge on your right to get back, but not every spot is safe (2019).\nIf you never find the tree, stay as close as you can to the wall on your right on the way down. Once the station 1 anchor comes into view, a short class 4 downclimb under a giant chockstone against the wall takes you to the start (2018).\nIf you have walked 30–61 m (100–200 ft) along the terrace and dropped into a brushy gully, you are on the long way. Go down about 100 m (330 ft) or more, watch the right side, step up there and skirt a rock rib into the gully tight against the wall. Descend to a bench about 18 m (60 ft) above the start, then go left and rappel from a tree or downclimb easy 5th class."
+      }
+    },
+    "105934919": {
+      "warn": {
+        "zh": "第 1 段标的是 5.9 PG13，横移的地方有松块，旁边那块大岩片是空心的。2014 年有人说大多数手点都松，看得出常掉石头，那天把背包放到右边很远的地方，事后很庆幸。另一个人说最后约 4.5 米最差。人和背包都别待在正下方。",
+        "en": "Pitch 1 is 5.9 PG13, with loose blocks on the traverse and a big hollow flake. In 2014 one climber found most holds loose, saw signs of regular rockfall and was glad to have stashed the packs far to the right. Another said the last 4.5 m (15 ft) are the worst. Keep people and packs out from directly below."
+      }
+    },
+    "105732725": {
+      "warn": {
+        "zh": "第 2 段顶上那块尖顶大石头会动，2021 年有人贴着它搭站，塞子弹了出来，别在那里停。第 7 段的水磨槽保护少，没把握就走左边。第 6、7 段也有大块松石。没有固定站，过了第 1 段顶上再撤就得丢器材。好几个人说比标的难。",
+        "en": "The big pointed boulder atop pitch 2 moves. In 2021 a party built a belay against it and cams popped out, so do not stop there. The pitch 7 water groove has little gear, so go left if unsure. Pitches 6 and 7 have big loose blocks too. There are no fixed anchors, and retreating from above the top of pitch 1 will cost you gear. Several climbers found the route harder than its grade."
+      },
+      "time": {
+        "zh": "走进来很累，快的 1 小时，按 90–120 分钟算稳妥，也有人走了 3 小时。爬这条线，2023 年有人不紧不慢用了 4.5 小时。从峰顶回到车上 1.5 到 3 小时。来回大多 6.5 到 10 个多小时，最慢 14 小时。冬天趁早走，带头灯。",
+        "en": "The approach is strenuous. Fast parties take 1 hour, but allow 90–120 minutes. One pair took 3 hours. A party climbing at an easy pace in 2023 spent 4.5 hours on the route. Count on 1.5–3 hours from the summit to the car. Most round trips run from 6.5 to a little over 10 hours, and the slowest took 14. In winter start early and carry headlamps."
+      },
+      "pitches": [
+        {},
+        {},
+        {},
+        {
+          "t": {
+            "zh": "爬到大屋檐底下，再往右横切。屋檐右端下方有一道小的朝左内角，顶上压着个三角形小檐，可以在那里设悬空站，旁边那块脱开的大石头别用，塞子放在上方的缝里。更多人和第 5 段连着爬，檐下的塞子都接长扁带，绳子就顺。别为了省绳阻少放，跟攀的人掉了会荡出去。连着爬也很难听清对方。",
+            "en": "Traverse right under the roof. You can make an awkward hanging belay below its right edge, in the left-facing corner with a triangular roof on top of it. Leave the detached block there alone and use the cracks above it. More parties link into pitch 5. With long slings on every piece under the roof the rope runs well. Do not skip gear to save drag, because your second would take a big swing. You will hardly hear each other either."
+          }
+        },
+        {},
+        {
+          "t": {
+            "zh": "沿沟继续往上，爬过一道烟囱，到灌木处往右移，上到被水磨圆的槽里，槽底那枚挂片 2020 年换了新的。也可以不进槽，直上左边那道内角，约 5.6，到同一个平台。内角顶上有块大岩片很悬，2019 年有人提醒过，别拉它。",
+            "en": "Climb the chimney in the gully to a bush, then step right into the rounded groove. The bolt at its foot was replaced in 2020. Or stay out of the groove and climb the corner on the left at about 5.6 to the same ledge. A big flake at the top of that corner looked ready to go in 2019, so do not pull on it."
+          }
+        },
+        {
+          "t": {
+            "zh": "水磨槽的保护隔得远，2021 年有人说点断了一些，比从前难，好几个人劝没把握别走，掉下来会撞到下面的斜台。最难那步脚边能放 0.75 号。往左出槽上平台，再沿大内角爬到更高的一个平台。不少人改从站往左上爬深色岩面，最多 5.7。右上方远处那枚挂片是 Hot Fudge Thursday 的，别跟过去：它左下方约 3 米堆着几块脱开的大石头，2019 年有人踩着石头去够，掉了下来。从石头下方往左横，就进大内角。",
+            "en": "Gear in the water groove is spaced, and a climber in 2021 said broken holds had made it harder than it used to be. Several advise against it unless you are solid, since a fall would hit the ramp below. A #0.75 goes in at your feet for the hardest move. Exit left to a ledge, then climb the big corner to another ledge. Many take the black face up left from the belay instead, 5.7 at most. The bolt far up right belongs to Hot Fudge Thursday, so leave it alone. A few big detached blocks sit about 3 m (10 ft) below it to the left, and in 2019 a climber stood on them to reach for the bolt and fell. Pass under the blocks to the left to gain the big corner."
+          }
+        }
+      ]
+    }
+  }
+}

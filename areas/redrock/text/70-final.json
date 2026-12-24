@@ -1,0 +1,329 @@
+{
+  "crags": {
+    "hunter-s-thompson-dome": {
+      "warn": {
+        "zh": "登顶的传统线要自建站，70 米绳可以一段到顶，但 Gonzo Dogs 标注有 69 米，几乎没有余量。其他线多数用 60 米绳就够，有两条例外：Walking the Vertical Bolts 最好用 70 米；The Safety of Disbelief 标的约 30 米，60 米绳对折没有余量，先核实。从崖顶往右（东南）走，接 Great Red Book 进山的乱石坡下来。",
+        "en": "Trad routes that top out finish at gear belays. A 70 m rope does them in one pitch, though Gonzo Dogs is listed at 69 m (225 ft), which leaves almost nothing spare. A 60 m covers most of the others, with two exceptions. A 70 m is better on Walking the Vertical Bolts, and The Safety of Disbelief is listed at 30 m (100 ft), which leaves a doubled 60 m no margin, so check first. From the top, head right (southeast) on foot to the boulder field on the Great Red Book approach."
+      }
+    },
+    "universal-city": {
+      "sun": {
+        "zh": "朝西，上午阴、下午晒，有点招风。5.10+ 到 5.12，偏抠、偏耐力。",
+        "en": "West-facing, morning shade and afternoon sun; somewhat windy. Crimpy, endurance-style 5.10+ to 5.12 routes."
+      },
+      "warn": {
+        "zh": "人很少，岩面上还有些沙和碎石。",
+        "en": "Very quiet, so there is still some sand and loose rock."
+      }
+    },
+    "amigos-wall": {
+      "sun": {
+        "zh": "几条挂片线，难点多在最后三分之一转石板处。",
+        "en": "A few bolted routes whose cruxes sit near the final third transitioning onto slab."
+      },
+      "warn": {
+        "zh": "岩面还有些沙，也有些碎，悠着点爬。",
+        "en": "The rock is still somewhat sandy and loose, so climb with care."
+      }
+    },
+    "ghost-wall": {
+      "sun": {
+        "zh": "第一停车点唯一一面白色砂岩墙。",
+        "en": "The only white sandstone wall at Pullout 1."
+      },
+      "warn": {
+        "zh": "岩石不如周围几面墙结实。",
+        "en": "The rock is less solid than on the surrounding crags."
+      }
+    },
+    "newcastle-crag": {
+      "sun": {
+        "zh": "朝东北，上午中段以后阴。顶绳线多。",
+        "en": "Northeast-facing, shaded after mid-morning. Many top-rope lines."
+      },
+      "warn": {
+        "zh": "底部岩石较碎，往上比较干净。",
+        "en": "Rock is looser near the bottom and cleaner higher up."
+      }
+    },
+    "ultraman-wall": {
+      "sun": {
+        "zh": "大石板，晒得到太阳，以 5.7–5.9 为主。",
+        "en": "Sunny large slab, mostly 5.7–5.9."
+      },
+      "warn": {
+        "zh": "保护距离远，要会踩石板。有的线要带少量塞子和两根绳。",
+        "en": "Protection is runout and calls for solid slab footwork. Some routes need light trad gear and two ropes."
+      }
+    },
+    "pet-rock": {
+      "sun": {
+        "zh": "下午阴。短墙，四条运动线，陡、点多。",
+        "en": "Afternoon shade. Short wall with four steep, juggy sport routes."
+      },
+      "warn": {
+        "zh": "这面墙的岩石偏碎。",
+        "en": "The rock on this wall is somewhat loose."
+      }
+    },
+    "front-corridor-right": {
+      "sun": {
+        "zh": "墙朝西偏北，中午窄道短暂见阳光，下午上半部更容易晒到，墙脚常被对面挡住。",
+        "en": "The wall faces just north of west. Sun reaches the corridor around midday and the upper wall in the afternoon, while the base can stay shaded."
+      },
+      "warn": {
+        "zh": "缓斜的砂岩有些地方易碎。",
+        "en": "Some of the slabby sandstone is friable."
+      }
+    },
+    "the-pier": {
+      "sun": {
+        "zh": "几乎朝正北，通常全天背阴，春季白天较长时，日落前两小时可能晒到，部分风向下能避风。Under the Boardwalk 常有人。",
+        "en": "Nearly due north and usually shady, with up to two hours of late sun on long spring days. Shelter depends on wind direction. Under the Boardwalk gets busy."
+      },
+      "warn": {
+        "zh": "冷门的线仍会掉碎石。",
+        "en": "Less traveled lines still shed rock."
+      }
+    },
+    "broast-and-toast-wall": {
+      "sun": {
+        "zh": "高墙朝南偏西，大半天暴晒。",
+        "en": "This tall south-southwest face gets sun most of the day."
+      },
+      "warn": {
+        "zh": "爬的人少，有些线的岩面上仍有浮沙和易碎的岩片。",
+        "en": "Light traffic leaves sand and fragile flakes on some routes."
+      }
+    },
+    "office": {
+      "way": {
+        "en": "Walk in as for Panty Wall and go to the wall's left side. Keep going, passing the Panty Mime slab on its left. The goal is a small crag that hides behind a big boulder."
+      }
+    },
+    "guardian-angel-west": {
+      "way": {
+        "en": "Take the Black Corridor approach but stay out of the corridor itself. Just short of it, turn right (east) into an obvious wash, which has a good trail."
+      }
+    },
+    "gallery": {
+      "sun": {
+        "zh": "朝南，冷天暖和。5.8 到 5.13，名线 The Gift（5.12d）在这里。",
+        "en": "Faces south, so it stays pleasant in cold weather. Grades run from 5.8 to 5.13, and the best-known line is The Gift (5.12d)."
+      }
+    }
+  },
+  "sectors": {},
+  "routes": {
+    "124837169": {
+      "gear": {
+        "zh": "13 个胶栓，顶站是猪尾形下降钩。有人说 60 米绳够爬这面墙的线，但这条标的约 30 米，绳子对折没有余量，不一定够，先核实。",
+        "en": "Thirteen glue-in bolts to a pigtail lower-off. A 60 m rope is said to be enough on this wall, but this line is listed at 30 m (100 ft). Doubled, that rope has no margin and may not reach, so check first."
+      }
+    },
+    "125994785": {
+      "warn": {
+        "zh": "按标的长度（约 30 米）算，60 米绳对折没有余量，不一定够，下降时盯住绳尾。从右边的线沿石板横过来不太保险。",
+        "en": "Going by the listed 30 m (100 ft), a doubled 60 m rope has no margin and may not reach, so watch your rope ends. Scrambling in across the slab from the routes on the right is sketchy."
+      }
+    },
+    "108523664": {
+      "warn": {
+        "zh": "按标的长度（约 35 米）算，正好是 70 米绳的一半，没有余量，不一定够，先核实。",
+        "en": "The listed 35 m (115 ft) is exactly half of a 70 m rope. That leaves no margin and may not reach, so check first."
+      }
+    },
+    "125477212": {
+      "warn": {
+        "zh": "和 Mach 5 一样标的约 35 米，正好是 70 米绳的一半，没有余量，不一定够，先核实。",
+        "en": "Like Mach 5, it is listed at 35 m (115 ft), exactly half of a 70 m rope. That leaves no margin and may not reach, so check first."
+      }
+    },
+    "203953584": {
+      "gear": {
+        "zh": "9 个挂片到下降站。按标的长度（约 29 米）算，60 米绳对折只多出约 1 米，未必够。",
+        "en": "Nine bolts to lower-offs. Going by the listed 29 m (95 ft), a doubled 60 m rope has only about 1 m to spare and may not reach."
+      }
+    },
+    "203953687": {
+      "gear": {
+        "zh": "10 个挂片到下降站，站就在一处浅窝上方。按标的长度（约 29 米）算，60 米绳对折只多出约 1 米，未必够。",
+        "en": "Ten bolts to lower-offs just above a scoop. Going by the listed 29 m (95 ft), a doubled 60 m rope has only about 1 m to spare and may not reach."
+      }
+    },
+    "125604274": {
+      "gear": {
+        "zh": "11 个挂片，大裂缝那段打得很密。顶站是下降钩或固定快挂。按标的长度（约 29 米）算，60 米绳对折只多出约 1 米，未必够。",
+        "en": "Eleven bolts, closely spaced through the big crack, to a Mussy/permadraw anchor. Going by the listed 29 m (95 ft), a doubled 60 m rope has only about 1 m to spare and may not reach."
+      },
+      "warn": {
+        "zh": "到站前有一长段 5.5，挂片隔得很远。架顶绳要当心绳阻。",
+        "en": "A long 5.5 runout leads to the anchor. Watch for rope drag if you top-rope it."
+      }
+    },
+    "202498020": {
+      "gear": {
+        "zh": "11 个挂片，顶站有下降钩。按标的长度（约 29 米）算，60 米绳对折只多出约 1 米，未必够。",
+        "en": "11 bolts to Mussy hooks. Going by the listed 29 m (95 ft), a doubled 60 m rope has only about 1 m to spare and may not reach."
+      }
+    },
+    "200424830": {
+      "gear": {
+        "zh": "13 个挂片，顶站是猪尾形下降钩。按标的长度（约 29 米）算，60 米绳对折只多出约 1 米，未必够。带 70 米绳的话，可以再挂上 Elementary Primer 延长段最后那枚挂片，往上约 3 米到高处的共用站。",
+        "en": "Thirteen bolts to pigtail lower-offs. Going by the listed 29 m (95 ft), a doubled 60 m rope has only about 1 m to spare and may not reach. With a 70 m rope you can clip the last bolt of the Elementary Primer extension and go 3 m (10 ft) higher to the shared anchor."
+      }
+    },
+    "105958919": {
+      "descent": {
+        "zh": "一根 70 米绳可以从顶站直接放到地面。但标的长度约 35 米，绳子对折正好用完，没有余量，先核实。",
+        "en": "You can lower from the top anchor to the ground on one 70 m rope. The listed 35 m (115 ft) is exactly half of it, though, which leaves no margin, so check first."
+      }
+    },
+    "125995509": {
+      "loc": {
+        "en": "Center of the upper main wall at the Observatory. Two ways lead to the starting anchor: climb Spiritbox for its first two pitches, or scramble across from the right on a sloping ledge."
+      }
+    },
+    "125853953": {
+      "loc": {
+        "en": "A tall tower stands between Black Dagger and the Hourglass. Scramble up beneath the cleft on the tower's right edge to the topmost ledge, under some broken cracks."
+      }
+    },
+    "107431375": {
+      "sum": {
+        "en": "Penny Lane takes you to a big ledge. Traverse right from it until you are below the roof, pull over, and top out along a crack full of jugs."
+      }
+    },
+    "123004807": {
+      "loc": {
+        "en": "On the wall's left side, find Fools Rush In Where Angels Fear to Tread. This line starts in the easy crack just to its right."
+      }
+    },
+    "105732782": {
+      "loc": {
+        "en": "On the Wholesome Fullback pillar's right side. Start right of The Delicate Sound of Thunder, in a shallow corner that both faces left and leans left."
+      }
+    },
+    "127013728": {
+      "descent": {
+        "en": "There are two ways down. One is to rappel from Soylent Green Jeans or CU on Top, though nobody says how long a rope you need. The other is to downclimb CU on Top's fourth-class variation."
+      }
+    },
+    "106076218": {
+      "loc": {
+        "en": "First find the short, bushy tree in mid-corridor. Foe is on the lower right wall, with Friend to its left and Nightmare on Crude Street to its right."
+      }
+    },
+    "203769145": {
+      "loc": {
+        "en": "Start at the very bottom of the ramp, slightly left of Fight for Your Right. The line takes in the pocketed face from the ground to the top."
+      }
+    },
+    "201379854": {
+      "loc": {
+        "en": "The rightmost line on the left wall. Look for it outside the deep corridor, right where the steep upper scramble over boulders starts."
+      }
+    },
+    "126661647": {
+      "loc": {
+        "en": "Find the narrowest stretch of the corridor and go to its outer end. Start under the left end of the ledge about 2.5 m (8 ft) off the ground."
+      }
+    },
+    "202928218": {
+      "descent": {
+        "zh": "登顶后可以手脚并用走下来，也可以用 Take the Skinheads Bowling 的站下。那条线约 30 米，50 米绳肯定不够，60 米绳对折也没有余量，先核实绳长。",
+        "en": "From the top, scramble off or go down from the Take the Skinheads Bowling anchor. That route is about 30 m (100 ft). A 50 m rope is too short and a doubled 60 m rope leaves no margin, so confirm the length first."
+      }
+    },
+    "105991662": {
+      "warn": {
+        "zh": "“50 米绳够用”说的是这一带 11–21 米的线。这条约 30 米，50 米绳不够，60 米绳对折也没有余量，先核实绳长。",
+        "en": "The area’s 50 m rope advice is based on routes of 11–21 m (35–70 ft). This one is about 30 m (100 ft), so 50 m is too short and a doubled 60 m rope leaves no margin. Confirm your rope length first."
+      }
+    },
+    "202929487": {
+      "descent": {
+        "zh": "从第 3 站往上翻过去，到 Knighthood 和 Act of Valor 共用的站绳降，降几次、要多长的绳都没有写明，先核实。\n想继续往上爬的话，再走约 46 米三、四级地形，可以接另一条线 The Pillory。那不是下山的路。",
+        "en": "Scramble up and over to rappel from the shared Knighthood and Act of Valor station. Neither the number of rappels nor the rope length is given, so check first.\nTo keep climbing instead, scramble 46 m (150 ft) of third- and fourth-class terrain to The Pillory, another route. That is not a way down."
+      }
+    },
+    "105800839": {
+      "warn": {
+        "zh": "PG13，哪一段保护少没有写明。都说这面墙登顶的传统线用 70 米绳能一段到顶，但这条先左斜再往右，约有 61 米，连着爬要留意绳阻和余量。求稳就在灌木旁自建站，分两段爬。",
+        "en": "PG13, with no detail on where protection gets sparse. Trad lines that top out here are said to go in one pitch on a 70 m rope, but this one angles left, then right, for about 61 m (200 ft), so mind the rope drag and the margin. To be safe, build a belay at the bush and split it in two."
+      }
+    },
+    "108576255": {
+      "sum": {
+        "zh": "难点是一道窄缝上方的陡峭起步，那里保护还好放。再往上是保护稀少的岩面，要在岩片上凑出一处保护，过了那里坡度才缓下来。",
+        "en": "The crux is the steep start above a slot, where the gear is good. After that it is thinly protected face climbing. You piece together one placement among the flakes before the angle eases."
+      }
+    },
+    "105732344": {
+      "sum": {
+        "zh": "先钻进一个大圆碗，再往左上出来，动作不踏实，头两挂既难够到也难挂。过了下面这几挂，上面还有 3 挂，地形就容易多了。",
+        "en": "Climb into a big round bowl and out up left on insecure moves. The first two clips are awkward to reach and to make. Beyond the lower few bolts, three more follow on easier ground."
+      }
+    },
+    "105813502": {
+      "warn": {
+        "zh": "按停在较高的灌木站算，两段加起来约 58–64 米，标的全长却是 69 米，两个数对不上。想一段爬到顶，70 米绳可能几乎没有余量。",
+        "en": "Measured to the higher belay by the bush, the two pitches come to about 58–64 m (190–210 ft), but the listed total is 69 m (225 ft). In one pitch, a 70 m rope may leave almost nothing spare."
+      }
+    },
+    "105813507": {
+      "descent": {
+        "zh": "从斜岩架往右走约 15 米，在顶峰右侧手脚并用翻上去，再往后走约 15 米，到一道往右（南）下去的沟。下沟约 15 米，往南走约 46–61 米，接上 Great Red Book 的乱石坡，沿坡回到墙脚。",
+        "en": "Go right 15 m (50 ft) on the shelf and scramble up right of the summit. Head back 15 m (50 ft) to a gully dropping off to the right (south). Descend 15 m (50 ft), then go south 46–61 m (150–200 ft) to the Great Red Book boulders and head downhill."
+      }
+    },
+    "105926164": {
+      "gear": {
+        "zh": "5 个挂片，另带常规一套器材。有指南书说顶上没站，其实有开口下降环。",
+        "en": "5 bolts plus a standard rack. There is a cold-shut anchor on top, despite what one guidebook says."
+      }
+    },
+    "105926137": {
+      "gear": {
+        "zh": "4 个挂片，顶站是开口下降环。中间想补塞子也可以，但不太可靠。",
+        "en": "Four bolts to cold shuts. You can add gear between them, but it is dubious."
+      }
+    },
+    "123768652": {
+      "warn": {
+        "zh": "到站前是一段 5.6，挂片隔得远。难点以上挂片密，是因为抓点看着脆，实际不容易断。",
+        "en": "The last stretch to the anchor is a 5.6 runout. Bolts above the crux are close together because the holds look fragile, although they do not break easily."
+      }
+    },
+    "122036900": {
+      "gear": {
+        "zh": "8 个挂片，顶站有固定快挂。现在的第二挂是后来补的，挂片间距比以前小。",
+        "en": "Eight bolts to permadraws. The present second bolt was added later and shortened the runout."
+      }
+    },
+    "120304512": {
+      "warn": {
+        "zh": "难点前要穿过碎石。最后一挂到顶站是一长段 5.8，中间没有保护。不难，但岩石发脆。",
+        "en": "Expect loose rock before the crux. An easy 5.8 runout on brittle rock separates the last bolt from the chains."
+      }
+    },
+    "105732338": {
+      "warn": {
+        "zh": "PG13。首挂以下没有让人放心的保护，只能当抱石硬过，带不带塞子，都会有一小段没有保护。不适合刚学先锋的人。",
+        "en": "PG13. Nothing reassuring protects the start, so treat the moves below the first bolt as a boulder problem. Expect a short runout with or without extra gear. Not a good lead for beginners."
+      }
+    },
+    "112549796": {
+      "warn": {
+        "zh": "整体保护很足，只是到站前有一小段没有保护。",
+        "en": "Well protected overall, but with a short runout to the anchor."
+      }
+    },
+    "106423068": {
+      "gear": {
+        "zh": "带岩塞和小号器材，放起来很讲究。挂片站在顶部平台后方的墙上。挂顶绳要从上面过去：先走过 Cover My Buttress 和 Thong 所在的岩塔，向左沿斜坡爬到 Cover My Buttress 左上方的平台。再从 Silk Panties 上方的双挂片站绳降到下一层平台，那里靠墙另有两个挂片，理绳时可以自保。最后沿平台走到尽头的墙角。",
+        "en": "Nuts and other small pieces, all fiddly to place. A toprope has to be rigged from above. Go beyond the Cover My Buttress and Thong tower, then work left up the ramps to the shelf that sits up and left of Cover My Buttress. Rappel off the two bolts over Silk Panties and land one ledge lower. A second pair of bolts in that wall makes a handy tether while you sort the rope. Walk the lower ledge to its far end, where the Edible Panties anchor is bolted to the wall above and behind it."
+      }
+    }
+  }
+}

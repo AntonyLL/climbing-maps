@@ -1,0 +1,19 @@
+[
+  {
+    "key": "namaste-wall",
+    "mp": "110382881",
+    "zone": "south-fork-lot",
+    "kind": "rope",
+    "zh": "Namaste Wall",
+    "famous": true,
+    "anchor": "bottom"
+  },
+  {
+    "key": "south-fork",
+    "mp": "110382884",
+    "zone": "south-fork-lot",
+    "kind": "rope",
+    "zh": "South Fork",
+    "anchor": "top"
+  }
+]

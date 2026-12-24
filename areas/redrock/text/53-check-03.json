@@ -1,0 +1,316 @@
+{
+  "crags": {
+    "childs-play-wall": {
+      "warn": {
+        "zh": "墙顶松石很多，要格外小心。下面大半面墙有大平台挡着落石，但不是处处都挡得住，爬别的线和站在墙脚的人都要留意上方。从墙顶下来不建议绳降，面向岩壁往右有一条好走的冲沟可以下去。",
+        "en": "The top of the wall carries a lot of loose rock, so take extreme care. A large ledge shields most of the lower wall from rockfall, but not all of it, so anyone on the other routes or at the base should keep an eye on what is above. Rappelling from the top is not advised. An easy gully on climber’s right leads down."
+      }
+    },
+    "slab": {
+      "warn": {
+        "zh": "和整片 Calico Hills 一样，这里有酥脆的岩石，攀爬者和保护员都要戴好头盔。线路开出来以后已经干净了不少，但还有发空、会晃的薄岩片。",
+        "en": "Like the rest of the Calico Hills, this wall has friable rock, so climber and belayer should both wear helmets. The routes have cleaned up a good deal since they went in, but some thin, hollow flakes still flex."
+      }
+    }
+  },
+  "sectors": {
+    "106416524": {
+      "note": {
+        "zh": "一面破碎的岩壁，有好几道裂缝，多是难度不高的传统线和顶绳线，其实就是 Classic Rock Left 那面墙的最左端。从停车场下坡，没到冲沟就右转上一条踩得很清楚的小路，跟着它下到沟里就能看见墙，约 5 分钟，很好走。朝西南，上午过半开始晒；地势低，能挡一些风。",
+        "en": "Several cracks split this broken wall, and most of the climbs are moderate trad or top-rope lines. It forms the left end of the Classic Rock Left wall. From the parking lot, walk down the hill but stop short of the wash and take the well-worn trail to the right. Follow it until it drops into the wash, and the wall is in plain view. The walk is easy and takes about 5 minutes. It faces southwest and gets sun from mid-morning, and its low position gives some shelter from the wind."
+      }
+    }
+  },
+  "routes": {
+    "122009198": {
+      "sum": {
+        "zh": "比左边那条难，岩石却更干净。小岩洞里能卡膝，洞间夹着单指洞。最后一个洞歇完就没处歇了，往上岩面变光，要靠横边和藏着的抓点够到最后一挂。",
+        "en": "Harder but cleaner than its left-hand neighbor. Small huecos offer kneebars, with monos in between. The last hueco is the last rest before a blanker crux, where hidden holds and rails lead to the final bolt."
+      }
+    },
+    "122009236": {
+      "sum": {
+        "zh": "看着吓人，从地上也瞧不出抓点，爬上去才会发现一片片藏着的岩片。反拉时别跟它较劲，爬起来很放松，难点到快结束时才来。",
+        "en": "It looks intimidating from the ground, but hidden flakes appear once you are on it. Stay relaxed in the layback and nothing feels hard until the crux near the end."
+      }
+    },
+    "202532838": {
+      "warn": {
+        "zh": "PG13，上段保护点稀。标注长度约 35 米，正好是 70 米绳的一半，没有余量。抓点非常脆，看样子没什么人爬过。",
+        "en": "PG13, with sparse placements on the upper face. The listed length of 35 m (115 ft) is exactly half of a 70 m rope, which leaves no margin. The holds are very brittle and the route seems to have had little traffic."
+      }
+    },
+    "202927375": {
+      "sum": {
+        "zh": "先是拳头大的岩洞夹着小边，约 9 米高处顶到一个陡鼓包，那就是难点，翻过去会轻松很多。",
+        "en": "The crux is a steep bulge about 9 m (30 ft) up, reached on fist-sized huecos and crimps. Above it the climbing is much easier."
+      },
+      "loc": {
+        "zh": "走廊主墙的尽头、快转过墙角的地方，Hanging Fifty 左边一条。",
+        "en": "One line left of Hanging Fifty, where the main corridor wall is about to turn the corner."
+      }
+    },
+    "125604206": {
+      "loc": {
+        "zh": "和 Climbing on Broken Choss 共用第一挂，过后两条线分开。认准一道明显的裂缝和一个容得下人的大岩洞，往那里爬。",
+        "en": "Shares its first bolt with Climbing on Broken Choss. The two lines part above it. Head for a distinct crack and a person-sized hueco."
+      },
+      "warn": {
+        "zh": "抓点看着要断，其实挺结实。它和 Climbing on Broken Choss 谁左谁右，现有说法互相矛盾：一处写过了第一挂往右拐，列表却排在左边。别按左右认，按裂缝和大岩洞认。",
+        "en": "The holds look breakable but have proved durable. Accounts disagree on which side of Climbing on Broken Choss it takes: one has it breaking right after the shared bolt, while the list puts it on the left. Go by the crack and big hueco, not by left or right."
+      }
+    },
+    "123768652": {
+      "sum": {
+        "zh": "难在第二挂前后，有三四个抓点可选：斜面、小边，或者右手高高塞进去卡拳，就是没有大把手。过了难点就降到 5.9。",
+        "en": "The crux is around the second bolt, with three or four options and no jug among them: a sloper, a crimp or a high right-hand fist lock. Above it the climbing eases to 5.9."
+      }
+    },
+    "122009612": {
+      "sum": {
+        "zh": "最难的大概就是起步：从第一挂右边上墙，再横过去挂它。往上都是扎手但结实的好点，挂片密得像有难关，其实没有。",
+        "en": "The hardest climbing is probably at the start: get on the wall right of the first bolt and work across to clip it. Above, the holds are sharp but strong, and the tight bolting does not signal another crux."
+      }
+    },
+    "120285985": {
+      "sum": {
+        "zh": "难点在低处，从粉色大石上起步后靠反拉过去，往上是裂缝和烟囱。",
+        "en": "The crux comes low, a layback off the pink boulder. Above it you climb crack and chimney."
+      },
+      "loc": {
+        "zh": "紧挨 Don’t Stop Belaying 右边的宽裂缝。",
+        "en": "Look for wide cracks immediately to the right of Don’t Stop Belaying."
+      }
+    },
+    "202369432": {
+      "sum": {
+        "zh": "从角落里撑开双脚爬到第一挂，再顺着挂片往上，头顶、右侧和脚下都是岩面，选择很多。快到顶时没有像样的脚点，只能靠摩擦踩住。",
+        "en": "Stem up the corner to the first bolt, then follow the line with rock overhead, underfoot and to your right. Options are plentiful until near the top, where the footholds run out and you have to smear."
+      }
+    },
+    "122036900": {
+      "warn": {
+        "zh": "顶上原先就有一组旧锚点，大概是给右边远处那道裂缝用的，上面没有绳降环。要是看到它，别拿来放人或绳降。",
+        "en": "An older set of anchors was already up there, probably for a crack well to the right, and it had no rappel rings. If you come across it, do not lower or rappel from it."
+      }
+    },
+    "127164240": {
+      "sum": {
+        "zh": "先翻一段往外鼓的陡墙，再上深色石板。难点很硬，在第 4 和第 5 挂之间。",
+        "en": "The wall bulges steeply before it lies back into a varnished slab. The crux is hard and sits between bolts 4 and 5."
+      }
+    },
+    "202943148": {
+      "sum": {
+        "zh": "先经过一小片酥烂的岩片，再爬上一块全是大把手的黑色岩皮，顶站在最上面微微鼓起的地方。",
+        "en": "The first landmark is a small rotten flake, followed by black varnish with a patch of jugs. Keep going above it to the anchor at the very top, where the wall bulges slightly."
+      }
+    },
+    "122128635": {
+      "sum": {
+        "zh": "难点靠使劲拉一个反提点过去，挂片就在旁边，掉不远。之后抓点清楚，沿岩面一路爬到顶。",
+        "en": "The crux takes a strong pull on an undercling, with the bolt close enough to keep a fall short. After it the holds are easy to spot and the face climbing is good to the top."
+      }
+    },
+    "106684601": {
+      "loc": {
+        "zh": "Viagra Corner 右边那根岩柱的正面。",
+        "en": "On the front of the pillar that stands right of Viagra Corner."
+      }
+    },
+    "106684613": {
+      "gear": {
+        "zh": "没有挂片，按顶绳爬。锚点是什么样没有写明，先核实。",
+        "en": "No bolts, so set it up as a top-rope. What the anchors consist of is not recorded, so check first."
+      },
+      "warn": {
+        "zh": "架绳要先下攀到锚点，这一段需要保护，可以借一丛结实的灌木绳降过去。",
+        "en": "Reaching the anchors means a downclimb that needs protecting. A sturdy bush can serve as the rappel point for it."
+      }
+    },
+    "111803892": {
+      "sum": {
+        "zh": "从第一挂右下方起步，石板几乎没有起伏，脚靠摩擦，手上只有又小又脆的浅窝。到第二挂处的黑色岩皮后，一路直上。",
+        "en": "The start is down and right of the first bolt. Smear up a nearly featureless slab, with only small, brittle divots for your hands. Black varnish arrives at the second bolt, and from there it goes straight up."
+      }
+    },
+    "111851366": {
+      "sum": {
+        "zh": "先上墙脚铺开的石板，反提一片空鼓的岩片，才好够到很高的第一挂。之后踩着小疙瘩，略往左上到站。",
+        "en": "The first bolt is high. Get to it up the slab apron, helped by underclinging a hollow flake. From there small knobs trend a little left to the anchor."
+      }
+    },
+    "114058257": {
+      "loc": {
+        "zh": "左起第四条。顶站从地上不好找，大约在最左两组链条和右边下一组看得见的链条正中间。",
+        "en": "Fourth from the left. You may struggle to see the anchor from the ground. It is roughly halfway from the two leftmost sets of chains to the next set you can make out on the right."
+      }
+    },
+    "114058293": {
+      "loc": {
+        "zh": "左起第五条，Slabby 右边约 4 米起步。顶站从地上不好找，在最左两组链条和第三组显眼链条的中间。",
+        "en": "Fifth from the left, about 4 m (12–14 ft) right of Slabby. The anchor does not show well from below. Look roughly halfway from the two leftmost sets of chains to the third obvious set."
+      }
+    },
+    "110182112": {
+      "sum": {
+        "zh": "真正要紧的是头两三挂：能抓的本来就少，抓到的还是会颤、敲着发空的岩片。过了第三挂轻松很多。",
+        "en": "The real business is getting through the first two or three bolts. There is little to hold, and what there is flexes and sounds hollow. Past the third bolt it eases a lot."
+      }
+    },
+    "110182166": {
+      "sum": {
+        "zh": "岩质比旁边几条好，适合新手。起步先往左，再沿石板直上，过了岩面上的断口就到站。",
+        "en": "A sound choice for beginners, on better rock than some of the routes beside it. Move left first, then go straight up the slab, past the break, to the anchor."
+      }
+    },
+    "110182185": {
+      "sum": {
+        "zh": "适合新手的石板，笔直往上，中途过一道小檐。",
+        "en": "A good beginner slab that goes straight up and passes an overlap on the way."
+      }
+    },
+    "110182204": {
+      "sum": {
+        "zh": "过第一挂时有几步抓点很小，之后沿岩面一直爬到顶站。",
+        "en": "Expect a few thin moves as you pass the first bolt. From there, stay on the face to the anchor."
+      }
+    },
+    "111803987": {
+      "sum": {
+        "zh": "沿石板上去，过了小檐往右斜着爬到站。",
+        "en": "Slab climbing with an overlap on the way. Once past it, bear right for the anchor."
+      }
+    },
+    "111334191": {
+      "sum": {
+        "zh": "难点在石板下段，和这面墙多数线路一样，过了就越来越容易。",
+        "en": "The hardest climbing is low down. As on most routes here, it eases off above."
+      }
+    },
+    "110182328": {
+      "loc": {
+        "zh": "墙最右端，从黑色水痕正下方起步，顺水痕直上，再往右偏到站。走到 Tuna and Chips Wall 就过头了。也叫 What R Streak。",
+        "en": "The black water streak at the far right end marks the route. Start beneath it, follow it up, then bear right to the anchor. If you have reached Tuna and Chips Wall, you have walked past it. Also known as What R Streak."
+      }
+    },
+    "114119364": {
+      "sum": {
+        "zh": "多数人在头几挂之内就觉得难了，更带劲的动作还在上面，得一直撑住。难点落在哪里因人而异。",
+        "en": "Most climbers find it hard within a few bolts, and the best moves are still higher up, so hang on. Where the crux falls depends on the person."
+      }
+    },
+    "111443420": {
+      "sum": {
+        "zh": "跟着一道弯裂缝往上，真正要塞手塞脚的动作却不多。岩质比旁边几条稍好。",
+        "en": "The line is a curving crack, but there is not much jamming to do. The rock is slightly better than on the routes beside it."
+      },
+      "loc": {
+        "zh": "在 Climb Bomb 主岩块左边的冲沟里。",
+        "en": "Left of the main Climb Bomb block, in the gully."
+      },
+      "gear": {
+        "zh": "单套塞子，最大到约 5 厘米。顶站和下撤都没有写明，先核实。",
+        "en": "Single rack to 5 cm (2 in). The anchor and descent are not documented, so check first."
+      }
+    },
+    "111443423": {
+      "sum": {
+        "zh": "开头几步很陡，拉上去是一道陡直的浅缝，顺着它爬，快到顶才轻松下来。",
+        "en": "The first few moves are steep, and so is the seam they lead into. It only eases off near the top."
+      }
+    },
+    "111443428": {
+      "sum": {
+        "zh": "先爬一段短而陡的左斜裂缝，到屋檐下的大横缝。翻檐后远远够到一个很可疑的抓点，再越过鼓包，沿深色仰壁上的几道裂缝到站。",
+        "en": "A short, steep crack trends left to a large break beneath the roof. Past the lip comes a long reach to a dubious hold, then a bulge, and the route finishes up overhanging cracks in dark varnish."
+      }
+    },
+    "114114219": {
+      "sum": {
+        "zh": "先沿石板和烟囱过几挂，再往右跨上棱，到站前还要翻一个小屋檐。",
+        "en": "The first several bolts follow a mix of slab and chimney. Then move right onto the arête itself, with a small roof to clear just before the anchor."
+      }
+    },
+    "114114281": {
+      "sum": {
+        "zh": "带裂缝和疙瘩状凸点的岩面，往上顶到一个陡鼓包，翻过去后沿钝棱和岩面到站。",
+        "en": "The lower face offers cracks and chickenheads. A steep bulge comes next, and the finish is up a blunt arête and face."
+      }
+    },
+    "107527227": {
+      "warn": {
+        "zh": "第一挂的挂耳是自制的，看着薄得像纸。抓点有些脆，落脚要轻。挂片往右走，好爬的方向却像是往左。",
+        "en": "The hanger on the first bolt is homemade and looks paper-thin. The holds are somewhat fragile, so move lightly. The bolts go right where the natural line seems to go left."
+      }
+    },
+    "107532118": {
+      "sum": {
+        "zh": "往左上穿过有点酥的岩石，抠小点到一大块供反拉的岩体，再反拉到鼓包。上面有好抠的小边，难点处满眼都像抓点，得摸出真能用的，再做一个大动作。",
+        "en": "Slightly crumbly rock and small holds trend up left to a huge layback, then more laybacks reach a bulge. Good edges above it lead to the crux, where you have to tell real holds from lookalikes and commit to a big move."
+      },
+      "warn": {
+        "zh": "那块巨大的反拉岩体像随时会掉下来。难点的大动作远在倒数第二挂上方，做完才能挂下一枚。",
+        "en": "The huge layback feature feels ready to come off at any moment. At the crux, the big move is a long way above the second-to-last bolt, and you only get the next clip after it."
+      }
+    },
+    "107527212": {
+      "sum": {
+        "zh": "离地就是一道刁钻的抱石难题，再抠小边翻过第一个鼓包，在第二个鼓包下短歇。往上又细又耗，从头到尾不松劲，慢了手臂先垮。",
+        "en": "The opening is a tricky boulder problem. Small crimps take you over the first bulge, and a short rest waits under the second. From there it is technical, crimpy and pumpy to the top, so keep moving."
+      }
+    },
+    "107527334": {
+      "sum": {
+        "zh": "头两三步和 Celebrity Roast 相同，随后往右，借一片岩片伸高去挂第三枚。浅内角里都是小点，收尾抓点变大，却很耗手臂。",
+        "en": "It leaves Celebrity Roast after two or three moves and goes right, where a flake gives you the reach to clip the third bolt. A shallow corner with small holds follows, then a pumpy finish on bigger ones."
+      }
+    },
+    "111443438": {
+      "sum": {
+        "zh": "岩质从头到尾都结实。起步容易，越往上抓点越细、姿势越别扭，难点就在顶站下面。",
+        "en": "The rock is solid all the way. It starts easy, then the holds get small and the moves awkward, and the hardest part is right under the anchor."
+      }
+    },
+    "111443442": {
+      "warn": {
+        "zh": "有两三个大把手不太可靠。",
+        "en": "A couple of the jugs are suspect."
+      }
+    },
+    "111443449": {
+      "sum": {
+        "zh": "贴着左侧的棱，爬一面朝南的陡墙。",
+        "en": "Steep climbing on the south face, close beside the arête at its left edge."
+      },
+      "gear": {
+        "zh": "6 个挂片到链站，顶站与 Isis 共用。",
+        "en": "Six bolts to chains, shared with Isis."
+      }
+    },
+    "120304540": {
+      "sum": {
+        "zh": "前面都好爬，一直到大岩洞和最后一挂。难点是下决心继续往上，在陡面上靠更小的点爬完最后几步。",
+        "en": "Nothing is hard until the last bolt, up by the big huecos. The crux is going for the finish above it, where the rock is steep and the holds get smaller."
+      }
+    },
+    "114128901": {
+      "sum": {
+        "zh": "起步陡，但抓点大，再往上转成直壁。",
+        "en": "It begins steep, but the holds are big, and the wall is vertical from there on."
+      }
+    },
+    "114128912": {
+      "sum": {
+        "zh": "微仰的岩面上有几个大跨度动作，最后往左还有一步硬的，过后是稍微容易些的直壁。",
+        "en": "The face overhangs gently and some of the moves are big. The last hard one goes left, and then the wall turns vertical and a little easier."
+      }
+    },
+    "120304512": {
+      "sum": {
+        "zh": "风格像 Tortuga Tower，只是没那么干净。抓着大点穿过碎岩，难点像抱石，要靠大幅度的动态动作够到最后一挂。",
+        "en": "It climbs much like Tortuga Tower, only dirtier. Big holds get you through the loose rock, then the crux is a boulder problem with large dynamic moves to gain the last bolt."
+      }
+    }
+  }
+}

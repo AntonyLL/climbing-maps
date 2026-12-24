@@ -1,0 +1,238 @@
+{
+  "crags": {
+    "great-red-roof-area": {
+      "way": {
+        "zh": "在 Panty Wall 和 Panty Prow 的左上方，先按 Panty Wall 的走法到墙下。往上有两条路，哪条好走说法不一。左路：手脚并用爬红色岩石里的沟缝，从 Panty Prow 那道棱的左右两侧都能上，有人觉得左侧（面向岩壁）更容易；但左边那条沟虽然走得通，却又烂又碎，也有人劝别走。右路：沿 Panty Wall 墙脚往右，走上一道上升的斜坡，再跟着石堆在岩石上折返往上，大方向朝北，对着大屋檐走。走右路要留心找石堆。",
+        "en": "Above Panty Wall and Panty Prow, to their left. Get to the base of Panty Wall first, then pick one of two ways up. Opinions differ on which is better. Left: scramble up a gully in the red rock. Both sides of the Panty Prow give access, and some find the left side (facing the wall) easier, but the left-hand gully, though passable, is loose and in bad shape, and others say to avoid it. Right: follow the foot of Panty Wall right onto a rising ramp, then switchback up the rock from cairn to cairn, heading north toward the roof. Keep an eye out for the cairns if you go this way."
+      }
+    },
+    "carlyquinn-crag": {
+      "warn": {
+        "zh": "新开的岩壁，很可能还有松石，爬的时候抓点也可能断，最好戴头盔。",
+        "en": "A newly developed crag, so expect loose rock and holds that may break. Wearing a helmet is a good idea."
+      }
+    }
+  },
+  "routes": {
+    "105811601": {
+      "loc": {
+        "zh": "到 Panty Wall 后往左一点，沿一条陡沟上去，线就在 Panty Prow 左边。",
+        "en": "From Panty Wall, go up a steep gully a little to the left. The route is just left of Panty Prow."
+      }
+    },
+    "105732320": {
+      "loc": {
+        "zh": "走到 Panty Wall 最左边，沿一条又宽又斜的沟上去，到一面很陡的墙。线在墙的左端，找靠近底部有块岩片的平整岩面。",
+        "en": "From the far left of Panty Wall, a wide sloping gully climbs to a very steep wall. The route takes the flat face at its left end, with a flake near the base."
+      },
+      "warn": {
+        "zh": "当抓点用的岩片会弯，有时连挂快挂时手里抓的那块也在动。",
+        "en": "The flakes you pull on flex, at times even the one in your hand as you clip."
+      }
+    },
+    "106200178": {
+      "loc": {
+        "zh": "在 Totally Clips 右边，走那面陡墙的正中间。",
+        "en": "Right of Totally Clips, up the center of the steep wall."
+      }
+    },
+    "106423068": {
+      "sum": {
+        "zh": "沿像窄楼梯一样的右斜岩片起步，踏上岩漆的那几步最难；上面的陡墙有几处微仰，爬到一个没有岩漆的小缺口，再上平台到站。",
+        "en": "A slim, stair-like flake leans right to the crux, where you move onto the varnish. The wall above tips slightly past vertical in places. Aim for a small notch bare of varnish, then climb onto the ledge and anchor."
+      },
+      "warn": {
+        "zh": "岩面可能偏脆，保护点离得远，也不好放。保护评级是 R，也有人评为 X，看法不一。挂顶绳爬很合适。",
+        "en": "The rock can be fragile, and the gear is runout and tricky to place. The protection rating is R, though some call it X and opinions differ. It makes a good toprope."
+      }
+    },
+    "202822265": {
+      "gear": {
+        "zh": "以岩塞为主，多带一些，顶站类型没有写明。5.9 左线再带 0.2–0.75 号机械塞，0.5 号带两个；也有说法只带到 0.5 号。5.10+/5.11a 右线用 0.1–0.5 号，可多带一个 0.4 号。",
+        "en": "Bring plenty of nuts; the top anchor type is not stated. For the 5.9 left line add #0.2–0.75 cams with two #0.5s, though another account stops at #0.5. The harder right line takes #0.1–0.5 cams, with an optional extra #0.4."
+      }
+    },
+    "108544422": {
+      "loc": {
+        "zh": "左边是 Boxer Rebellion，右边是 The Last Panty。",
+        "en": "Between Boxer Rebellion on the left and The Last Panty on the right."
+      }
+    },
+    "105732314": {
+      "loc": {
+        "zh": "靠近 Panty Wall 最右侧岩体的右端。沿墙脚斜坡往右上走，过了把墙分开的四级沟和一组 5.8 短裂缝，找离地不高、朝右的岩片。",
+        "en": "Near the right end of the rightmost buttress. Follow the ramp up right along the base, past the fourth-class gully that splits the wall and some short 5.8 cracks, to a low right-facing flake."
+      },
+      "warn": {
+        "zh": "高度说法不一：这里标的是 9 米，也有人凭记忆说只有 7 米左右。",
+        "en": "Shown here as 9 m (30 ft), though one climber remembers it as only about 7 m (23 ft)."
+      }
+    },
+    "105732311": {
+      "sum": {
+        "zh": "沿一条短裂缝上去，缝两边都有很正的抓点。",
+        "en": "A short crack climb with positive holds to either side."
+      },
+      "loc": {
+        "zh": "Panty Wall 最右端，右边还有共用保护站的 Tighty Whities 和 Granny Panties。",
+        "en": "At the far right of Panty Wall, just left of Tighty Whities and Granny Panties, which share its anchor."
+      },
+      "warn": {
+        "zh": "保护评级是 R，但哪一段保护稀没有写明。",
+        "en": "The protection rating is R, with no word on where the gear thins out."
+      }
+    },
+    "105926153": {
+      "loc": {
+        "zh": "岩壁最左端，和旁边那条挂片线（应是 Bottomless Pit）同一个起步点，但这条没有挂片。",
+        "en": "Far left end of the cliff. It starts at the same spot as the neighboring bolted line (apparently Bottomless Pit) but has no bolts of its own."
+      },
+      "gear": {
+        "zh": "常规一套器材，收在旁边那条挂片线的保护站。",
+        "en": "Standard rack. Ends at the anchor of that neighboring bolted line."
+      }
+    },
+    "105926164": {
+      "warn": {
+        "zh": "从顶站绳降距离长，普通一根绳子可能不够。",
+        "en": "The rappel is long, and one ordinary rope may not reach."
+      }
+    },
+    "123246249": {
+      "loc": {
+        "zh": "离 Black Bomber 约 6 米，再沿斜坡往上约 9 米。有记录说在它左边，地图上的编号顺序却把它排在右边。",
+        "en": "About 6 m (20 ft) from Black Bomber, then 9 m (30 ft) up a ramp. One account puts it to the left, but the numbering on this map has it on the right."
+      },
+      "warn": {
+        "zh": "在 Black Bomber 哪一侧还定不下来，到场先找起步那道窄烟囱，认准了再爬。",
+        "en": "Which side of Black Bomber it sits on is unresolved. Find the tight chimney at the start and make sure of the line before climbing."
+      }
+    },
+    "106686416": {
+      "sum": {
+        "zh": "岩漆石板过了小断口就立成直壁，抓点变得很小，过了最后一挂还得这么一路爬到站。",
+        "en": "Varnished slab leads to a small break. Above it the wall goes vertical and thin, and stays that way beyond the last bolt to the anchor."
+      }
+    },
+    "107155992": {
+      "sum": {
+        "zh": "看着是条细裂缝，爬起来更像 V3–V4 的抱石，好在保护不错。脚只能踩摩擦，手上还得飞快地把塞子放好。",
+        "en": "It looks like a crack climb but feels more like a V3–V4 boulder problem with good gear. The trick is placing it quickly while your feet smear."
+      }
+    },
+    "122372409": {
+      "loc": {
+        "zh": "西南面左起第一条挂片线，从岩体最低的一角起步，紧挨 Meerkat Manor 那条宽缝的右边。",
+        "en": "Southwest face, first bolt line from the left. It begins at the foot of the buttress, just to the right of Meerkat Manor's wide crack."
+      }
+    },
+    "109545922": {
+      "loc": {
+        "zh": "东南面三条线里中间的一条。",
+        "en": "The middle one of three lines on the southeast face."
+      }
+    },
+    "108975393": {
+      "gear": {
+        "zh": "带 8 把快挂，6 把用在线上，2 把用在保护站。起步要预挂；预挂到第几个、顶站是什么类型，都没有写明。",
+        "en": "Eight draws, six for the climb and two for the anchor. Bring a stick clip for the start. How many bolts to pre-clip and what type of anchor it has aren't stated."
+      }
+    },
+    "105939414": {
+      "gear": {
+        "zh": "保护点有些稀。该带什么器材、顶站什么样都没有写明，先核实。",
+        "en": "Placements are somewhat sparse. Neither the rack nor the top anchor is specified, so check before you go."
+      }
+    },
+    "105937169": {
+      "gear": {
+        "zh": "小号机械塞。从最右边走上去可以挂顶绳，但顶上是有现成的站还是要自己建，没有写清，先核实。线路长度也没有写明。",
+        "en": "Small cams. You can walk up at the far right to set a toprope, but it is unclear whether a fixed anchor is in place or you build your own, so check first. The length is not listed either."
+      }
+    },
+    "113887730": {
+      "gear": {
+        "zh": "缝太宽，放不了保护。可以挂顶绳，但用哪个保护站没有写明，先核实。",
+        "en": "The crack is too wide to protect. It can be toproped, but which anchor to use isn't stated, so check first."
+      }
+    },
+    "105973730": {
+      "warn": {
+        "zh": "上去的路说法不一：有人劝别走 Panty Wall 左边那条沟，能通，但又烂又碎，不如走右边的斜坡、跟着石堆上；也有人觉得左侧更容易。",
+        "en": "Advice on the way up differs. Some say to skip the gully on the left at Panty Wall, which goes but is loose and nasty, and to take the ramp to the right past cairns. Others find the left side easier."
+      }
+    },
+    "120563645": {
+      "sum": {
+        "zh": "开头几步不太好解，过去是较容易的石板，最后墙又变陡，在宽缝的右上方收尾。",
+        "en": "A few tricky moves open onto easier slab, then the wall steepens for a finish above and right of the wide crack."
+      }
+    },
+    "120563687": {
+      "warn": {
+        "zh": "第一挂强烈建议预挂。",
+        "en": "Pre-clip the first bolt. This is strongly recommended."
+      }
+    },
+    "120563697": {
+      "loc": {
+        "zh": "岩壁最右边的一条。",
+        "en": "The rightmost route on the crag."
+      }
+    },
+    "116248208": {
+      "gear": {
+        "zh": "头尾各有一个挂片，带 2 把快挂，中间放岩塞。小号机械塞也许用得上，凭记忆写的是 0.2 号和 0.5 号；0.2 号后面标着 X4，可能是塞子型号，也可能是要四个，先核实。",
+        "en": "One bolt at the start and another at the end, so bring 2 draws, plus nuts. A few small cams may help. From memory they were #0.2 and #0.5. The #0.2 is marked X4, which could be the cam model or a count of four, so check first."
+      }
+    },
+    "114171421": {
+      "sum": {
+        "zh": "难点在半路，抓点很小，好在只有一小段。在那之前先爬一段简单石板，再猛地发力，越过一个手枪柄形的抓点上到陡棱。",
+        "en": "After an easy slab, launch past a pistol-grip hold onto the steep arête. The crux is a short, thin section midway."
+      }
+    },
+    "202497979": {
+      "gear": {
+        "zh": "先挂 Owl's Delight 的头两个挂片，第 2 挂要接长，再挂烟囱左侧的两个。陡段以下的几挂都接长，拖绳会小些。总数写的是 12 个挂片，没说算不算共用的那两个，快挂多带两把。顶上是 Mussy 钩。",
+        "en": "Start by clipping the first two bolts on Owl's Delight, with an extended draw on the second, then another pair just left of the chimney. Extending everything below the steep section cuts rope drag. The total is given as 12 bolts, without saying whether the shared pair counts, so carry two extra draws. Mussy hooks on top."
+      }
+    },
+    "202498134": {
+      "sum": {
+        "zh": "沿钝棱往上，难点在中段，脚点很小。过难点时如果一直靠左，难度可能不一样。",
+        "en": "Follow the blunt arête to a mid-route crux on thin feet. Keeping far left through the crux may change how hard it feels."
+      }
+    },
+    "202498185": {
+      "loc": {
+        "zh": "Desert Alchemist 右上方，紧挨着。",
+        "en": "The next line up and right from Desert Alchemist."
+      }
+    },
+    "202498228": {
+      "sum": {
+        "zh": "从头到尾难度都适中。",
+        "en": "Moderate climbing throughout."
+      }
+    },
+    "202498369": {
+      "sum": {
+        "zh": "只有开头一小段要撑开爬，之后抓点都好，很轻松地到站。",
+        "en": "Stemming is only needed for a short stretch at the start. Good holds make the rest a relaxed climb to the anchor."
+      }
+    },
+    "202500000": {
+      "gear": {
+        "zh": "3 个挂片，裂缝里再放几件小号器材。最大尺寸写的是 0.75，单位前后不一致，按较大的算，带到 0.75 号机械塞。顶站没有写明，先核实。",
+        "en": "3 bolts, plus a few small pieces for the crack. The largest size is given as .75, once with no unit and once in inches, so plan on the bigger reading and carry up to a #0.75 cam. The top anchor isn't described, so check first."
+      }
+    },
+    "109868574": {
+      "sum": {
+        "zh": "沿大烟囱右边的棱，抓着岩漆大把手往上，看准位置翻上石板，几步之后又回到直壁，保护站就在那里。",
+        "en": "Follow big varnished jugs up the arête on the right side of the chimney, then choose your spot to pull onto the slab. A few slab moves lead back to vertical rock and the anchor."
+      }
+    }
+  }
+}

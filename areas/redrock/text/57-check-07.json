@@ -1,0 +1,390 @@
+{
+  "crags": {
+    "black-corridor": {
+      "warn": {
+        "zh": "别在走廊里大小便：入口有便袋发放箱，厕所在步道口，小便也请走远些。人多时把器材收拢，别挡着过道。",
+        "en": "Do not use the corridor as a toilet: wag bags are in the dispenser at the entrance, the bathroom is at the trailhead, and even to pee you should go well away. When it is crowded, keep gear together and out of the walkway."
+      }
+    },
+    "sweet-pain-wall": {
+      "way": {
+        "zh": "先按 Black Corridor 走。下到碎石沟后背对停车场一直往里，沟在一块不大的岩块和一丛灌木之间收窄，再往前碎石沟急转向左，别跟着拐，继续直走上光滑石板。石板走到一半有道约 1.5 米高的坎，坎下几乎常年有水，翻上去就能走出石板区，到长着矮灌木的细沙地。偏右露出的深色墙是 Black Corridor，你要往左，直奔遇到的第一条沟，沟里长满植物。进沟后靠左边手脚并用往上，穿过几丛灌木，左侧就是 Sweet Pain Wall。",
+        "en": "Start as for Black Corridor. In the gravel wash head directly away from the parking lot. The wash squeezes past a small boulder and a bush, then the gravel swings hard left. Do not follow it; keep straight onto smooth slickrock. Halfway across, pull over a 1.5 m (5 ft) step above a pool that holds water nearly all year, then walk off the slickrock into fine sand and low bushes. The dark wall showing off to the right is Black Corridor. Go left instead, to the first gully you reach, which is full of vegetation. Keep to its left edge and scramble up through more bushes to Sweet Pain Wall on the left."
+      }
+    },
+    "observatory": {
+      "way": {
+        "zh": "按 Gallery 或 Stone Wall 走，近崖脚再分路。上部主墙多从右端上：从 Stone Wall 左边绕上大平台，再过 Bewitched 到斜岩架，每条线脚下都有给保护员的双挂片站。最左的 Nociceptor 和 Shinigami 从 Gallery 右端沿石板走过去更好。底部走廊被巨石堆隔开。去左半边，按 Gallery 走，穿过坡顶的豁口下到沟里再往右。去石堆和右半边别穿豁口，爬上紧挨豁口右侧的岩架，走约 30 米再下去。",
+        "en": "Approach via The Gallery or Stone Wall, then split near the cliff. For most of the upper wall go in from the right: wrap around the left of Stone Wall, scramble onto a large terrace and on past Bewitched to a sloping ledge, where every route has a two-bolt anchor for the belayer. The two leftmost lines, Nociceptor and Shinigami, are better reached by walking the slab from the right end of The Gallery. A boulder jam splits the bottom corridor. For the left half follow the Gallery approach, pass through the notch above the scramble, drop into the gully and turn right. For the jam and the right half stay out of the notch. Climb onto the ledge just right of it, walk about 30 m (100 ft) and scramble down."
+      }
+    }
+  },
+  "sectors": {
+    "112893593": {
+      "note": {
+        "zh": "从窄沟走进走廊，左手（西南）这面墙就是。走到头有一堆大石，爬过去就是上层，不难。挂片线从 5.9 到 5.11d，一半多在 5.9 上下。有两条要当心：左起第三条还在掉石头，第八条是自己放保护的裂缝线，5.11+，X 级。",
+        "en": "The left (southwest) wall as you walk into the corridor. An easy scramble over the boulder pile at the far end leads to the upper level. The bolted lines run from 5.9 to 5.11d, and just over half of them are around 5.9. Two need extra care: the third from the left still sheds rock, and the eighth is a 5.11+ X crack on gear."
+      }
+    },
+    "127075594": {
+      "note": {
+        "zh": "Black Corridor 最高的一层，六条 9–12 米的短线，大多在 5.10 上下。从上层手脚并用上来，或先从 Sweet Pain Wall 旁爬到它上方那条沟，再往下走进来。近中午晒两个小时左右，下午全阴，基本挡风。多数线 2024 年夏天才开，有些抓点还带沙、发脆。",
+        "en": "The highest tier of the Black Corridor, with six short lines of 9–12 m (30–40 ft), mostly around 5.10. Scramble up from the upper level, or scramble past Sweet Pain Wall to the gully above it and hike down. It catches a couple of hours of sun late in the morning, stays shaded all afternoon and is largely out of the wind. Most of it was bolted in summer 2024, and some holds are still sandy or brittle."
+      }
+    }
+  },
+  "routes": {
+    "106876316": {
+      "warn": {
+        "zh": "不少抓点是空心的，还在往下掉石头，挂片间距也偏大。",
+        "en": "Plenty of the features are hollow, and rock still comes off the line. The gaps between bolts are a little wide too."
+      }
+    },
+    "105733052": {
+      "loc": {
+        "zh": "下层左墙，从走廊中间那堆大石往左约 6 米，右边紧挨着 Vagabonds。高处那条显眼的裂缝就是标志。",
+        "en": "Lower left wall, about 6 m (20 ft) left of the boulder pile in mid-corridor and next to Vagabonds on its right. The prominent crack up high marks it."
+      }
+    },
+    "106076218": {
+      "sum": {
+        "zh": "抓点大，中途能好好歇一次。经过一个大凹窝，翻过鼓包，再接一个小小的翻顶动作。",
+        "en": "Big holds and one good rest on the way. Above a large scoop you pull a bulge, and a small mantle rounds it off."
+      }
+    },
+    "106038110": {
+      "sum": {
+        "zh": "下面不难，中途还能好好歇一口气，随后的难点很短，但要使足全力。",
+        "en": "The climbing stays easier up to a good rest, and then comes one short, fierce crux."
+      },
+      "loc": {
+        "zh": "下层右墙，M & M 左边。过了小树（哪一棵没写明）约 0.6 米，找一道从地面往上延伸的小檐，还有离地约 2.4 米的显眼洞口。",
+        "en": "Lower right wall, left of M & M. About 0.6 m (2 ft) past a small tree (which one is not stated), look for a small lip that starts at the ground and an obvious hole 2.4 m (8 ft) up."
+      }
+    },
+    "105932137": {
+      "warn": {
+        "zh": "第 4 挂到第 7 挂之间的岩石还有点酥。",
+        "en": "Expect slightly chossy rock between bolts four and seven."
+      }
+    },
+    "106019787": {
+      "warn": {
+        "zh": "挂站那里原本不难，后来好些抓点没了，才成了难点。",
+        "en": "That anchor clip used to be easy. It became the hard part after many of the holds there disappeared."
+      }
+    },
+    "105826090": {
+      "sum": {
+        "zh": "第 3 挂以前都好爬，接着抠小边、脚靠摩擦往上，去够左手的大反提。右手再扣一个两指洞、过几个小边，后面到站就相对容易。",
+        "en": "The work starts at bolt three. With feet smearing, crimp up to a great left-hand undercling, find a two-finger pocket with the right and crimp on a little farther. From there to the anchor it is fairly easy."
+      }
+    },
+    "105732518": {
+      "sum": {
+        "zh": "顺着一串岩洞往上，最难的地方在低处。",
+        "en": "Links one hueco to the next, and the hardest moves come low down."
+      }
+    },
+    "105849180": {
+      "sum": {
+        "zh": "难点在高处，到站前要翻过一个鼓包，最后一挂挂起来也有点别扭。",
+        "en": "The crux is up high, pulling a bulge just below the anchor. The last bolt is a little awkward to clip."
+      }
+    },
+    "105849794": {
+      "warn": {
+        "zh": "PG13，第 2 挂到第 3 挂很远，好在这段稍微容易些。",
+        "en": "PG13. The gap between the second and third bolts is big, though the moves there are slightly easier."
+      }
+    },
+    "105732527": {
+      "sum": {
+        "zh": "从一个平台起步，马上就是沾满镁粉的岩洞，爬起来很陡。",
+        "en": "Steep huecos, thick with chalk, straight off a terrace."
+      }
+    },
+    "105732533": {
+      "sum": {
+        "zh": "中途会经过一个很显眼的月牙形抓点，不过第 1 把快挂就很难挂。",
+        "en": "The first clip is hard to make. Farther up you pass an unmistakable crescent-shaped hold."
+      }
+    },
+    "105849805": {
+      "sum": {
+        "zh": "底下那段小边又小又难抠，是全线最难的地方；接着一长段 5.10，快到顶时抓点又变薄，还要再难一次。",
+        "en": "Tiny, tough crimps at the bottom are the crux. A long stretch of 5.10 follows before one more thin section at the top."
+      },
+      "loc": {
+        "zh": "上层右墙第二条。先借右边的裂缝坡道挂好前两把，再直接移上抓点很薄的岩面。",
+        "en": "Second on the upper right wall. The first two clips come from the crack and ramp on the right; after them, step straight over onto a face with very thin holds."
+      }
+    },
+    "127076188": {
+      "sum": {
+        "zh": "沿坡道旁的岩面往左上，过黑色鼓包和一道短屋檐，上面坡度就缓了，保护站在平台上。",
+        "en": "The face beside the ramp leads up and left into a black bulge topped by a short roof. Once you are over that the angle relaxes, and the anchor is on a ledge."
+      }
+    },
+    "127076070": {
+      "sum": {
+        "zh": "贴着石片往上，经过一条往右斜的细缝和一片黑色岩面，难点是上面的陡鼓包。保护站要高高伸手才够得到。",
+        "en": "Keep beside the flake, through black varnish cut by a seam that slants right. The steep bulge above is the crux, and you still have to reach high for the anchor."
+      }
+    },
+    "127075712": {
+      "sum": {
+        "zh": "经过一个大岩洞，翻过一道往左斜、像屋檐的鼓包，再往上那段几乎没有抓点的岩面最难。",
+        "en": "A large hueco sits under a bulging, left-slanting roof. The crux is the blank section you meet once over it."
+      },
+      "warn": {
+        "zh": "清理过，仍要留意带沙的抓点和发脆的表面。",
+        "en": "Even after cleaning, some holds are sandy and the surface can be brittle."
+      }
+    },
+    "127075643": {
+      "sum": {
+        "zh": "第 2 挂旁边有个大凹窝，从它左边爬过，再上一段起伏多的陡壁，最后是光滑岩面和保护站。",
+        "en": "The second bolt sits by a big scoop, which you pass on its left. Then it is steep rock with plenty of features, and a smooth face before the anchor."
+      }
+    },
+    "105732530": {
+      "sum": {
+        "zh": "前面不难，真正难的只有短短一段，抓的是割手的内凹小边。",
+        "en": "One short crux on sharp incut edges, with easier climbing below it."
+      }
+    },
+    "105892056": {
+      "sum": {
+        "zh": "岩面很陡，沿着一连串大块的岩石结构往上，收尾的短直壁反而容易些。",
+        "en": "Steep moves from one big feature to the next, easing on the short headwall at the top."
+      }
+    },
+    "107983200": {
+      "sum": {
+        "zh": "先爬到石片，沿着它往上，再往右移到要抠小边的直壁上收尾。",
+        "en": "The first half follows a flake. Then the line shifts right to a headwall, where it is all crimps to the finish."
+      },
+      "warn": {
+        "zh": "前半段石片那里的岩质，比这面墙大部分地方差。",
+        "en": "Rock on the flake in the lower half is worse than on most of the wall."
+      }
+    },
+    "113139849": {
+      "loc": {
+        "zh": "先爬 Glitter Gulch 3 挂，右移进 The Grind 再爬 3–4 挂，最后接 Sister of Pain 末一两挂。",
+        "en": "Three clips of Glitter Gulch, then 3–4 on The Grind after stepping right, and finally the last clip or two of Sister of Pain."
+      },
+      "gear": {
+        "zh": "7–8 个挂片到下降站，至少带一把长快挂：挂上 The Grind 最后一挂，再退下来横移。也可直接横过去，Sister of Pain 最后一挂可以不挂。",
+        "en": "7–8 bolts to lower-offs, plus at least one extended draw. Put it on The Grind's final bolt, then step down and traverse. Or cross straight away and decide whether to clip Sister of Pain's final bolt."
+      }
+    },
+    "105939418": {
+      "sum": {
+        "zh": "开头要伸长手够到一道横棱，接着爬陡壁，第 3 挂附近的难点有些刁钻。到断口处歇一歇，后面一路到顶都很耗前臂。",
+        "en": "A big stretch gains a rail, and the wall is steep from there, with a tricky crux at about bolt three. Get your breath back at the break, because the rest is pumpy all the way up."
+      }
+    },
+    "105918047": {
+      "sum": {
+        "zh": "离地就有两步硬的，接着走几步石板。斜着的岩台上能松开双手歇一会，再去对付上面那段很耗前臂的仰壁。",
+        "en": "It is hard for a couple of moves straight off the deck, then turns slabby. Shake out hands-free on the slanting ledge, because the overhanging wall above is pumpy."
+      }
+    },
+    "105732344": {
+      "sum": {
+        "zh": "先钻进一个大圆碗，再往左上出来，动作不踏实，头两挂既难够到也难挂。再往上还有 3 挂，地形就容易多了。",
+        "en": "Climb into a big round bowl and out up left on insecure moves. The first two clips are awkward to reach and to make; the three more higher up are on easier ground."
+      },
+      "loc": {
+        "zh": "靠近墙的最右端，找岩面上凹进去的一个大圆碗。右边的 Pain Relief 也从一个大圆碗里上，是不是同一个没有写明，先认清再爬。",
+        "en": "Toward the far right of the wall, look for a large rounded bowl set into the rock. Pain Relief, the next line right, also goes through a big bowl. Whether it is the same one is not stated, so make sure which route you are on."
+      },
+      "gear": {
+        "zh": "带一套快挂就够，挂片总数没写明，顶上有固定站。",
+        "en": "Just a set of draws, total number of bolts not given. Fixed anchor on top."
+      },
+      "warn": {
+        "zh": "R 级。第 2 挂没挂上就掉会落地，个子矮的更难挂。往左上爬是 5.10c，多半也更安全；从右绕据说只有 5.10a，但岩面破碎，有个 1.57 米高的人就挂不到。别拿这条冲难度。",
+        "en": "R. Falling before the second clip is made means hitting the ground, and shorter climbers have a harder time with it. Going up and left is 5.10c but probably the safer way. Looping out right is reportedly 5.10a, yet the rock is broken and a climber 1.57 m (5'2\") tall could not clip from there. Not a route for pushing your grade."
+      }
+    },
+    "111636103": {
+      "sum": {
+        "zh": "前三挂里平衡、爆发力和抠小边全要用上，最难的是爬过第 2 挂；过了第 3 挂就明显轻松了。",
+        "en": "Delicate balance, a powerful bouldery bit and small edges all come in the first three clips, with the crux getting above the second. Past the third it eases a lot."
+      },
+      "loc": {
+        "zh": "从 Pain in the Neck 右边的大圆碗里穿过去，第 1 挂就在碗中间。再往右是 A-Cute Pain。",
+        "en": "The big bowl just right of Pain in the Neck is the way up, with bolt one in its center. A-Cute Pain is the next line right."
+      }
+    },
+    "105732341": {
+      "sum": {
+        "zh": "往右上过第 1 挂进一条斜裂缝，爬一小段就左跨到大把手和下一挂，再翻上更陡的岩面，又过一挂到站。",
+        "en": "Move up right past a bolt into a slanting crack. After a short way step left to jugs and the next bolt, then pull onto steeper rock and pass one more to the anchor."
+      },
+      "gear": {
+        "zh": "几个挂片，中间的裂缝可放 2.5–5 厘米的机械塞，配长扁带，免得塞子走位或绳子摩擦变大。顶上是固定站。",
+        "en": "A few bolts, plus 2.5–5 cm (1–2 in) cams for the crack between them. Extend the cams with a long sling so they don't walk or cause drag. Fixed anchor on top."
+      },
+      "warn": {
+        "zh": "只有 5.8 领攀非常稳的人，才适合在容易的那段不放塞、只靠挂片。",
+        "en": "Only very solid 5.8 leaders will be happy skipping the gear and trusting the bolts through the easier section."
+      }
+    },
+    "105927464": {
+      "sum": {
+        "zh": "岩面上抓点很薄，到站前会经过一个大岩洞。",
+        "en": "The holds on the face are thin, and a large hueco marks the last part before the anchor."
+      }
+    },
+    "105820173": {
+      "loc": {
+        "zh": "从入口数第二条，从岩洞下方一片朝左的石片起步。",
+        "en": "Second line as you arrive, starting at a left-facing flake below some huecos."
+      }
+    },
+    "105820177": {
+      "loc": {
+        "zh": "从入口数第三条，Haunted Hooks 右边约 1.5 米，从第二片朝左的石片起步。",
+        "en": "Third line in, 1.5 m (5 ft) right of Haunted Hooks, starting at the second left-facing flake."
+      }
+    },
+    "105927474": {
+      "sum": {
+        "zh": "从一个很深的岩洞起步，接着是陡峭的深色岩面，全靠凹窝和薄边往上。",
+        "en": "Scoops and thin edges on steep varnish, starting out of a deep hueco."
+      }
+    },
+    "125994736": {
+      "loc": {
+        "zh": "上部主墙左端两条挂片线里靠左的一条，起步有双挂片站。从 Gallery 右端过来最方便；从右边也能手脚并用横穿石板过来，但不太保险。",
+        "en": "The left of two bolted lines at the left end of the upper wall, with a two-bolt anchor at the start. Coming over from the Gallery's right end is simplest. Scrambling in across the slabs from the right is possible but sketchy."
+      }
+    },
+    "125994834": {
+      "sum": {
+        "zh": "先往上，再往右横到最后一挂，然后直上到站。",
+        "en": "The line jogs right: a traverse partway up takes you to the final bolt, and the anchor is directly above."
+      }
+    },
+    "125994971": {
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "过两个挂片到上部陡壁脚下的站。右边约 9 米是 Lesser, Greater...Middling 的站，也能通顶。",
+            "en": "Scramble past two bolts to the anchor under the headwall. The one about 9 m (30 ft) right is for Lesser, Greater...Middling, another way to the summit."
+          }
+        },
+        {},
+        {},
+        {}
+      ]
+    },
+    "125995057": {
+      "sum": {
+        "zh": "沿巨石堆和岩壁夹出的内角往上，再往右上移到石板上的保护站。",
+        "en": "The jammed boulders and the wall form a corner. Follow it, drifting up and right onto the slab where the anchor is."
+      }
+    },
+    "125995222": {
+      "sum": {
+        "zh": "从卡住的巨石堆中间起步，先略往右上，再回左到下降站。",
+        "en": "A short, kinked line off the middle of the boulder jam, going slightly right at first and then swinging back left to the lower-offs."
+      }
+    },
+    "125995672": {
+      "loc": {
+        "zh": "上部主墙脚下的斜岩架上有三条线，这是中间一条。从右边沿岩架手脚并用过来。",
+        "en": "Three lines leave the sloping ledge under the upper wall, and this is the middle one. Reach it by scrambling along the ledge from the right."
+      }
+    },
+    "125995718": {
+      "sum": {
+        "zh": "跟着挂片爬石板，到横缝和鼓包处变陡。过了鼓包往左，沿一条竖直的细缝到站。",
+        "en": "A bolted slab steepens into a horizontal seam and a bulge. Once above it, go left to a vertical seam and up that to the anchor."
+      }
+    },
+    "125996426": {
+      "sum": {
+        "zh": "石板接一个小鼓包，从一个洞穴的左边过，再沿两个大凹窝之间的细缝到一条横裂缝，往上坡度渐缓。",
+        "en": "The line passes left of a cave on slab with one slight bulge, then takes the seam dividing two big scoops as far as a horizontal crack. Above that the angle eases."
+      }
+    },
+    "105813498": {
+      "gear": {
+        "zh": "只有几个挂片，另外能放少量保护。顶上的挂片站和 Warlock 共用。",
+        "en": "A few bolts and a small amount of gear. The bolted anchor on top is shared with Warlock."
+      },
+      "descent": {
+        "zh": "据说有可供撤退的保护站，位置和所需绳长没有写明，先核实。也可以爬到岩体顶上，往东南边走边手脚并用下来，再绕回墙脚。",
+        "en": "There is reportedly an anchor to retreat from, but its position and the rope needed are not given, so check first. The other way down is to top out on the formation, walk and scramble off southeast, and circle back to the base."
+      }
+    },
+    "125995742": {
+      "sum": {
+        "zh": "贴着蜂窝状小洞的右边往上，翻过一道外倾的棱和岩洞到小平台，站前还有最后一个鼓包。",
+        "en": "Keep right of the honeycombed patch. An overhanging rib and a hueco take you out to a ledge, and one last bulge guards the anchor."
+      },
+      "loc": {
+        "zh": "岩壁右端的大平台上，Bewitched 起点的右下方。",
+        "en": "Look on the large ledge at the crag's right end. Bewitched starts above it to the left."
+      },
+      "warn": {
+        "zh": "小平台到上方鼓包之间有几处软岩。",
+        "en": "Soft rock turns up in places above the ledge, before the last bulge."
+      }
+    },
+    "125424927": {
+      "sum": {
+        "zh": "跟着胶栓直上，翻过两个鼓包，再往右越过一条左斜的裂缝，沿岩面到站。",
+        "en": "Glue-in bolts lead straight up over a couple of bulges. Higher up the line crosses to the right above a left-slanting crack and finishes on the face."
+      },
+      "gear": {
+        "zh": "10 个胶栓到快扣下降站。第二个鼓包下面的第 3 把快挂，过去后回手取掉能减少摩擦；从地面数还是从鼓包往下数没写清，取之前先确认。",
+        "en": "Ten glue-in bolts to clip-and-lower anchors. To cut rope drag, back-clean the third draw, below the second bulge. Whether that counts up from the ground or down from the bulge is not clear, so check before you unclip."
+      }
+    },
+    "121687336": {
+      "sum": {
+        "zh": "沿一片朝左的石片略往右上，从大灌木左侧绕过去，再直上翻过两个鼓包到站。",
+        "en": "A left-facing flake draws you slightly right, but stay on the left side of the big bush. From there the bolts go straight up over a couple of bulges."
+      },
+      "loc": {
+        "zh": "主岩面左侧，三条老线里最左的一条，从左端那个好爬的内角右边起步。",
+        "en": "The leftmost of three original lines on the main face. The easy corner at the crag's left end is just left of the start."
+      }
+    },
+    "121687351": {
+      "sum": {
+        "zh": "经过一大丛灌木和它上方的岩洞，过了岩洞略往右横，跟着挂片到站。从灌木哪一侧过没有写清，看挂片走。",
+        "en": "Climb past the big bush and the hueco above it, then drift slightly right with the bolts to the anchor. Which side of the bush to take is not clearly recorded, so go by the bolts."
+      }
+    },
+    "121687359": {
+      "warn": {
+        "zh": "经过横洞那一段，有些岩石偏软。第 3 挂和右边的 Gunwale 共用。",
+        "en": "Some of the rock beside the coffin hueco is soft. The third bolt is shared with Gunwale, the line to the right."
+      }
+    },
+    "125425005": {
+      "loc": {
+        "zh": "主岩面那几条线再往右，转过岩角就是，仍在同一个平台上。",
+        "en": "Stay on the ledge below the main face, go right past its climbs and round the corner."
+      }
+    },
+    "125425165": {
+      "sum": {
+        "zh": "短内角上去翻进凹窝，往右上走石板，再上直壁和又一段石板。接着沿裂缝和大把手爬陡岩角，途中有两处好岩台。岩角要正面翻过去，别绕，再沿岩面到站。",
+        "en": "A short corner and a mantle into a scoop lead to slab trending right, a vertical wall and more slab. Cracks and jugs then take you up the steep corner past a couple of good ledges. Go over it, not around, and finish on the face above."
+      },
+      "loc": {
+        "zh": "右端船头状大屋檐下方的石板上，比主岩面平台低约 4.6 米。从进场豁口下去，面朝下坡往左约 6 米，灌木后有个约 1.8 米高的浅内角。",
+        "en": "On the slab beneath the prow and its big roof at the right end, about 4.6 m (15 ft) lower than the main ledge. Scramble down at the approach notch, then go skier's left for 6 m (20 ft). The corner is shallow, 1.8 m (6 ft) high and tucked behind a bush."
+      }
+    }
+  }
+}

@@ -1,0 +1,397 @@
+{
+  "crags": {
+    "bearclaw-spire": {
+      "way": {
+        "zh": "从环线外 159 号公路边的 First Creek 停车处向西走 First Creek Trail，先在 Mount Wilson 东南侧认准尖峰。到 Lotta Balls 下方过溪，爬右侧向阳坡到 Slot Club Wall。沿墙脚向左横切，手脚并用上沟，到 The Maw 下方的平台。沿平台再走几百米到尖峰南壁。",
+        "en": "Take First Creek Trail west from First Creek parking on SR 159 outside the Scenic Drive loop and sight the sharp point on Mount Wilson’s southeast flank. Cross the creek below Lotta Balls and climb the sunny slope on the right to Slot Club Wall. Traverse left along its base and scramble up the gully to the terrace below The Maw. Follow the terrace several hundred meters to the south wall of the spire."
+      }
+    },
+    "the-rad-cliff": {
+      "warn": {
+        "zh": "停车位置未核实；从 160 号公路经 Late Night 转土路，建议高底盘车，干燥时普通车慢行通常可过，雨后别进，两处步道口均禁止露营。过沟后要爬岩坎，多数线路绳降需要双绳。",
+        "en": "Parking pin unverified; take the dirt road from SR 160 via Late Night (high clearance recommended, passable slowly by most cars when dry, stay out after rain), and no camping at either trailhead. Expect scrambling beyond the gully; most rappels require two ropes."
+      }
+    },
+    "whiskey-north-face": {
+      "warn": {
+        "zh": "停车位置未核实；从 160 号公路经 Late Night 转土路，建议高底盘车，干燥时普通车慢行通常可过，雨后别进。两处步道口均禁止露营。",
+        "en": "Parking pin unverified; take the dirt road from SR 160 via Late Night (high clearance recommended, passable slowly by most cars when dry, stay out after rain). No camping at either trailhead."
+      }
+    },
+    "black-velvet-wall": {
+      "warn": {
+        "zh": "停车位置未核实；从 160 号公路经 Late Night 转土路（建议高底盘车，干燥时普通车慢行通常可过，雨后别进），两处步道口均禁止露营。进山沟内有陡峭的三级攀爬。Epinephrine 出顶后要走很远，下撤务必留足日光。",
+        "en": "Parking pin unverified; take the dirt road from SR 160 via Late Night (high clearance recommended, passable slowly by most cars when dry, stay out after rain), with no camping at either trailhead. Expect steep class 3 scrambling in the approach wash. Save daylight for the long walk-off from Epinephrine."
+      }
+    },
+    "burlap-buttress": {
+      "warn": {
+        "zh": "停车位置未核实；从 160 号公路经 Late Night 转土路，建议高底盘车，干燥时普通车慢行通常可过，雨后别进。两处步道口均禁止露营。",
+        "en": "Parking pin unverified; take the dirt road from SR 160 via Late Night (high clearance recommended, passable slowly by most cars when dry, stay out after rain). No camping at either trailhead."
+      }
+    },
+    "the-monument": {
+      "warn": {
+        "zh": "停车位置未核实；从 160 号公路经 Late Night 转土路（建议高底盘车，干燥时普通车慢行通常可过，雨后别进），两处步道口均禁止露营。地图末段约 301 米只是直线，过沟细节来自攀登者记录。绳降站状况不一，许多线路需要双绳。",
+        "en": "Parking pin unverified; take the dirt road from SR 160 via Late Night (high clearance recommended, passable slowly by most cars when dry, stay out after rain), with no camping at either trailhead. The last 301 m (988 ft) on the map are a straight line only, and the wash crossing comes from a climber report. Anchor condition varies and many rappels require two ropes."
+      }
+    },
+    "windy-east": {
+      "warn": {
+        "zh": "停车位置未核实。也有人从南壁附近出发，两个起点是否相同未核实。末段约 326 米只是直线，陡坡无已核实的轨迹。",
+        "en": "Parking pin unverified. Some parties report starting near the south face, and it is unclear whether the two starts coincide. The last 326 m (1,070 ft) are a straight line with no verified track on the steep slope."
+      }
+    }
+  },
+  "routes": {
+    "105732398": {
+      "loc": {
+        "zh": "进山主路经过两块小屋大的巨石后，在黑面巨石背后左转，跟石堆上坡。绕过岩带左端再往右，认准巨檐下方的大斜板。对准斜板右边的裂缝，爬几处四级岩坎到平台，找有挂片的左向内角和脚下带裂缝的岩块。",
+        "en": "Pass two cabin-sized boulders on the main trail, turn left behind the black-faced boulder and follow cairns uphill. Round the left end of the cliff band and cut right toward a broad slab capped by a huge roof. Aim for the crack on its right edge and scramble several class 4 steps to a terrace below a split block and bolted left-facing corner."
+      },
+      "warn": {
+        "zh": "常排队，尽早出发；后 3 段保护间距大，第 4 段横切要兼顾跟攀保护。评论称各段绳降挂片已拆，不能靠固定站沿线撤退。有人评首段 5.8，第 2、6 段也可再拆，各段合计约 253 米（标称 213 米），按地形找站。",
+        "en": "Start early to beat queues; protection is spaced on the last three pitches, and protect the second across the pitch 4 traverse. Comments report that rappel bolts were removed on all pitches, so do not plan to retreat on fixed anchors. Some rate pitch 1 5.8 and split pitches 2 or 6; listed pitches total about 253 m (830 ft) versus 213 m (700 ft), so identify belays by terrain."
+      },
+      "gear": {
+        "zh": "机械塞带两套到 3 号，按全程自建站准备。首站可用树，第 4 站留约 3.8–7.6 厘米（2–3 号）的机械塞。按下列分段，记录者用一根 60 米绳爬完末段。",
+        "en": "Doubles through #3 and plan to build gear belays throughout. A tree serves the first stance, and save 3.8–7.6 cm (1.5–3 in, #2–3) cams for the fourth. The author climbed the final pitch as listed with a single 60 m rope."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "向右进较缓的左向内角侧拉上平台（这里常分段）。之后可左移接裂缝（评论称过挂片后保护一般），或直上外倾宽岩片到小平台。",
+            "en": "Move right into an easier left-facing corner and layback to a ledge where parties often split the pitch. Break left into a crack with reportedly tricky gear past a bolt, or climb the steep wide flake straight up to a small ledge."
+          }
+        },
+        {},
+        {},
+        {
+          "t": {
+            "zh": "先爬保护稀疏的岩面到挂片，再往左上钻过卡石背后、向右上进右向内角。平台上建站位置不太好找。",
+            "en": "Climb a runout face to a bolt, angle up left to tunnel behind the chockstone, then move up right into a right-facing corner. Belay gear on the ledge takes some searching."
+          }
+        },
+        {
+          "t": {
+            "zh": "长度为估值；右出上岩面，沿能放保护的地方翻过顶部鼓包接 5.2 到顶。留在内角爬约 5.7。",
+            "en": "Length approximate; step right onto the face, follow gear to turn a top bulge and finish on 5.2 terrain. Staying in the corner goes at about 5.7."
+          }
+        }
+      ]
+    },
+    "105732242": {
+      "descent": {
+        "zh": "上到墙顶后往攀爬方向左侧进东沟，从带降环的挂片站绳降 3 次，再手脚并用下沟。所需绳长和各降具体距离原文未写（未核实），评论只提到三次短降。第二降较短，找第三站可留意平台边的大树。",
+        "en": "From the top head climber’s left into the east gully for three rappels off ring-bolt anchors, then scramble down. Required rope length and exact drop distances are not stated in the route description (unconfirmed), though comments describe three short rappels. The second rappel is short; look near the tree on the ledge lip to find the third station."
+      }
+    },
+    "105732590": {
+      "warn": {
+        "zh": "第 2 段保护相隔较远，有人领攀时弄断过小凸点。四段长度合计约 149 米，与标称 177 米不符。",
+        "en": "Pitch 2 has runouts and a report of a pebble breaking off on lead. The pitch estimates total about 149 m (490 ft), short of the listed 177 m (580 ft)."
+      },
+      "gear": {
+        "zh": "岩塞、小号机械塞（TCU）及到手缝尺寸的机械塞。首站只记有一个挂片和旧绳套，准备自建补强。第 2 站双挂片，之后按自建站准备。",
+        "en": "Nuts, small TCUs and cams to hand size. Bring gear to back up the single bolt and old webbing described at the first stance. Two bolts at the second belay, then plan for gear anchors."
+      },
+      "descent": {
+        "zh": "同 Lotta Balls，出顶往攀爬方向左侧进东沟，从挂片站绳降 3 次后手脚并用下沟。所需绳长和各降具体距离原文未写（未核实）。第二降较短，找第三站可留意平台边的大树。",
+        "en": "As for Lotta Balls, head climber’s left into the east gully for three rappels off bolted anchors, then scramble down. Required rope length and exact drop distances are not stated in the route description (unconfirmed). The second rappel is short; look near the tree on the ledge lip for the third station."
+      }
+    },
+    "105732422": {
+      "warn": {
+        "zh": "不适合初学者，烟囱里背包易卡，拖慢进度很容易摸黑找下撤路。原分法 18 段，按挂片站可并成 11–12 段，技术段后还要爬约 183 米四级至 5.2 斜板。务必尽早出发，带照明和应急过夜用品，步行下撤不回墙脚，别把包留在起步处。",
+        "en": "Unsuitable for beginners; packs jam in the chimneys and delays can leave you route-finding in the dark. The original 18 pitches link into 11–12 at bolted belays, followed by about 183 m (600 ft) of class 4 to 5.2 exit slabs. Start early with lights and emergency overnight gear, and do not leave packs at the base since the walk-off bypasses it."
+      },
+      "gear": {
+        "zh": "指缝到 4 号机械塞，约 2.5–7.6 厘米（0.75–3 号）带双份，另带一套岩塞、至少 8 把快挂和吊包用长扁带。途中多挂片站，末段需自建站；若计划沿线绳降撤退须带双绳。",
+        "en": "Cams from fingers to #4 with doubles for 2.5–7.6 cm (1–3 in, #0.75–3), nuts, at least eight draws and a long sling to trail a pack. Many bolted belays with gear anchors on the exit; bring two ropes if you plan to rappel the route."
+      },
+      "descent": {
+        "zh": "右斜坡到内角顶端平台后向右绕棱，沿岩台再向右上到大松树。登 Black Velvet Peak 后顺石堆向东，过鞍部和一串小峰，到密集大石堆才左下，接 Whiskey Peak 下撤沟出谷。正常步行下撤不绳降，也不回墙脚。中途沿线撤退需双绳，合并分法第 11 段顶无绳降站。",
+        "en": "Follow the ramp up right through the corner, turn right on the ledge to round the rib, then take the next ramp right to the pine. From Black Velvet Peak follow cairns east over a saddle and several summits, waiting for a cluster of large cairns before dropping left to the Whiskey Peak descent gully. The walk-off needs no rappels and bypasses the base. Mid-route retreat takes two ropes, with no rap station atop linked pitch 11."
+      }
+    },
+    "105733007": {
+      "gear": {
+        "zh": "常规一套到约 10 厘米（4 号），屋檐下双挂片站。有人说指缝尺寸最常用，4 号也能放。",
+        "en": "Standard rack to about 10 cm (4 in, #4) with a two-bolt anchor below the roof. Climbers report frequent finger gear and an optional #4."
+      },
+      "descent": {
+        "zh": "檐下有双挂片站，没查到本站的绳降距离。这里部分线要双绳，别把左侧 Doobie Dance 的单绳说明套到这里。",
+        "en": "Two bolts below the roof, rappel length unknown. Some descents here require two ropes; do not apply the single-rope directions for Doobie Dance on the left."
+      }
+    },
+    "106355722": {
+      "gear": {
+        "zh": "常规一套，有人建议多带小号机械塞和岩塞。站点有绕小石和加岩塞的不同记录，现况未核实，使用前务必检查。",
+        "en": "Standard rack, with climbers suggesting extra small cams and nuts. Anchor reports range from a slung pebble to a nut-backed station. Check its condition before use."
+      }
+    },
+    "116623057": {
+      "gear": {
+        "zh": "单套到约 5 厘米（2 号），加岩塞和偏心岩塞。",
+        "en": "Singles to 5 cm (2 in, #2) plus nuts including offsets."
+      }
+    },
+    "116549966": {
+      "gear": {
+        "zh": "机械塞双套至约 3.8 厘米（约 1 号），加两个约 13 厘米（5 号）和一个约 15 厘米（6 号）宽缝大塞。全程自建站。",
+        "en": "Doubles to 3.8 cm (1.5 in, about #1), two 13 cm (5 in, #5) cams and one 15 cm (6 in, #6) cam. Gear belays."
+      }
+    },
+    "106965377": {
+      "pitches": [
+        {
+          "t": {
+            "zh": "过 Doobie Dance 站沿左斜缝翻两个屋檐到小凹处。",
+            "en": "Continue past Doobie Dance up the left-leaning crack through two roofs to a niche."
+          }
+        },
+        {},
+        {},
+        {}
+      ]
+    },
+    "118308527": {
+      "gear": {
+        "zh": "0.75–3 号，起步站留 1、2 号，宽处可放 6 号。顶端岩塞站曾有岩塞掉落，备扁带和机械塞补强。",
+        "en": "Cams #0.75–3 (reserving #1 and #2 for the lower belay) plus an optional #6 in the flare. Nuts have fallen out of the top anchor. Bring webbing and cams to reinforce it."
+      }
+    },
+    "114111481": {
+      "loc": {
+        "zh": "到 Slot Club Wall 前约 30 米向左横切几百米，爬上高一层的岩台找巨缝。",
+        "en": "About 30 m (100 ft) before Slot Club Wall traverse left several hundred meters and scramble up a tier to the huge slot."
+      }
+    },
+    "106551357": {
+      "gear": {
+        "zh": "到约 10 厘米（4 号），1 号及以下双份。第 2 站有扁带。",
+        "en": "Rack to 10 cm (4 in, #4), doubles through #1. Webbing at the second belay."
+      }
+    },
+    "200425543": {
+      "warn": {
+        "zh": "末段保护稀疏，有松石。两段各标 45 米，单根 80 米绳对折只有 40 米，不能假定每降都够。",
+        "en": "Spaced gear and loose rock on the last pitch. Two pitches are listed at 45 m (148 ft) each, while a doubled 80 m rope gives only 40 m (131 ft). Verify every drop before committing."
+      }
+    },
+    "111754544": {
+      "status": "unverified",
+      "warn": {
+        "zh": "两段攀爬分别标约 46 米和 43 米，单根 80 米绳对折仅 40 米，即便直降余量也极小。绳尾务必打结，不确定站距时改带双绳。",
+        "en": "Pitches are listed at 46 m (150 ft) and 43 m (140 ft), while a doubled 80 m rope reaches only 40 m (131 ft). Even on a straight line the margin is minimal; knot ends or bring two ropes."
+      }
+    },
+    "111754565": {
+      "warn": {
+        "zh": "第 2 段标约 52 米，而单根 80 米绳对折仅 40 米，直降能否每段都够站未核实。绳尾务必打结，不确定时改带双绳。",
+        "en": "Pitch 2 is listed at 52 m (170 ft), while a doubled 80 m rope gives only 40 m (131 ft). Whether two straight rappels reach on one 80 m rope is unconfirmed; knot ends or bring two ropes."
+      }
+    },
+    "105732389": {
+      "sum": {
+        "zh": "第 3 段长缝偶尔变宽，第 4 段在大内角前向左转上陡壁。通常在这段顶的挂片站折返。",
+        "en": "An occasional wide pod breaks up the long third-pitch crack. The usual turnaround is above the steep face left of the big corner on pitch 4."
+      },
+      "warn": {
+        "zh": "旧图分 6 段，正文分 4 段且末段约 55 米，与所称 50 米绳够用不符。别按段数找折返点，再上去缺可靠固定站。所列各段合计约 192 米，标称约 244 米。",
+        "en": "An older topo splits these four pitches into six, and the listed 55 m (180 ft) fourth pitch conflicts with a claim that a 50 m rope works. Identify the turnaround by terrain since reliable fixed anchors end there. Described pitches total about 192 m (630 ft) versus the listed 244 m (800 ft)."
+      },
+      "pitches": [
+        {},
+        {},
+        {
+          "t": {
+            "zh": "右出到岩面，沿多为 2.5–7.6 厘米（约 0.75–3 号）宽的裂缝到树旁。",
+            "en": "Step right and follow a crack mostly 2.5–7.6 cm (1–3 in, #0.75–3) wide to a tree."
+          }
+        },
+        {
+          "t": {
+            "zh": "过松块到大内角底，转左沿至少 4 个挂片上到站。可在棱上分段以防绳阻。",
+            "en": "Pass loose blocks, break left below the big corner and follow at least four bolts to the station. An intermediate belay on the arête reduces drag."
+          }
+        }
+      ]
+    },
+    "105732275": {
+      "sum": {
+        "zh": "长斜缝接临空右横切，第 4 段缝消失时靠小边向左过难点，第 5 段继续考验脚法。",
+        "en": "A long diagonal crack leads to an airy right traverse. Edge left where the crack disappears on pitch 4 and keep the precise footwork going on pitch 5."
+      },
+      "gear": {
+        "zh": "常规一套到约 7.6 厘米（3 号），加快挂、普通和长扁带。多数站有挂片。",
+        "en": "Rack to 7.6 cm (3 in, #3), draws, regular and long slings. Mostly bolted belays."
+      },
+      "warn": {
+        "zh": "通常爬 7 段（第 7 段也有 5.9、约 34 米的记录），上方另有 4 段延伸。第 9 段有卡绳记录，第 11 站不牢且距峰顶仍有至少约 305 米。所列各段合计约 396 米，标称约 213 米。",
+        "en": "Most stop after seven pitches (pitch 7 is also reported as 5.9, 34 m (110 ft)), with four extension pitches above. Rope snags are reported on pitch 9, and the pitch 11 anchor is suspect with at least 305 m (1,000 ft) left to the summit. Described pitches total about 396 m (1,300 ft) versus the listed 213 m (700 ft)."
+      },
+      "pitches": [
+        {},
+        {},
+        {
+          "t": {
+            "zh": "沿 5 个挂片右切（直上会进 Yellow Brick Road）。再沿宽缝上约 9 米找右侧站。",
+            "en": "Traverse right past five bolts (straight up is Yellow Brick Road). Climb 9 m (30 ft) of wide crack to a station on the right."
+          }
+        },
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "113719993": {
+      "warn": {
+        "zh": "第 3、6 段有空鼓岩片，烟囱绳降有卡绳记录。首段标约 61 米、第 3 段约 37 米，且 Epinephrine 沿线撤退要求双绳。单根 70 米绳是否够降及是否有中间站未核实，保守做法带双绳。",
+        "en": "Hollow rock on pitches 3 and 6, and rope snags reported in the chimney. Pitch 1 runs about 61 m (200 ft) and pitch 3 37 m (120 ft), while retreating on Epinephrine requires two ropes. Whether a single 70 m rope reaches via intermediate anchors is unconfirmed; bring two ropes to be safe."
+      }
+    },
+    "105732248": {
+      "gear": {
+        "zh": "偏小号到约 5 厘米（2 号），加快挂，多处挂片站。",
+        "en": "Mostly small gear up to 5 cm (2 in, #2) and draws. Many bolted stations."
+      },
+      "warn": {
+        "zh": "第 3 段跟攀也可能摔出檐外，需会沿绳上升。第 4 段挂片数量有出入，第 6 段高处有长冲坠记录。所列各段合计约 253 米，标称约 152 米。",
+        "en": "Even the second may fall free of the roof on pitch 3 and need to ascend the rope. Pitch 4 bolt counts differ, and a long fall was reported high on pitch 6. Described pitches total about 253 m (830 ft) versus the listed 152 m (500 ft)."
+      }
+    },
+    "106145798": {
+      "gear": {
+        "zh": "一套到约 5 厘米（2 号），指缝尺寸双到三份，平台上留 0.4 号。顶站有降环。",
+        "en": "Singles to 5 cm (2 in, #2) with doubles or triples in fingers, saving a #0.4 above the ledge. Rings at the top."
+      }
+    },
+    "118814619": {
+      "gear": {
+        "zh": "到 4 号的机械塞，0.5–2 号各两个，岩塞和多条扁带，全程自建站。下撤有 55 米单降，需带双绳（两根 60 米绳）。",
+        "en": "Cams to #4, doubles #0.5–2, nuts and plenty of slings; gear belays throughout. Bring two 60 m ropes for the 55 m rappel."
+      },
+      "descent": {
+        "zh": "面朝岩壁往左攀行约 30 米到套扁带的巨石，用两根 60 米绳绳降一次 55 米入沟。顺沟倒攀，5.4 烟囱可再降一次。接右沟走 Only the Good Die Young 下撤路，回到 Wholesome Fullback 进山路。",
+        "en": "Scramble 30 m (100 ft) climber’s left to a slung boulder and make one 55 m (180 ft) rappel into the gully with two 60 m ropes. Downclimb with an optional rappel at a 5.4 chimney. Take the right gully down the Only the Good Die Young walk-off to the Wholesome Fullback approach."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "右移撑开进烟囱，出口上方可沿宽缝放保护，或绕右侧保护稀疏的 5.7 岩面。沿横缝回到薄片，在手缝处半悬空设站。",
+            "en": "Stem right into the chimney, then stay in the protectable wide crack or take the runout 5.7 face right. Cut back at a horizontal to a flake and set a semi-hanging belay where it widens to hands."
+          }
+        },
+        {},
+        {}
+      ]
+    },
+    "125337282": {
+      "descent": {
+        "zh": "第 5 站可用一根 60 米绳分次退回。登塔后到平台后方靠山侧，用 70 米绳先降 35 米入峡谷，沿沟倒攀和绳降（次数未列）。底部沿墙攀回起点，有暴露感，也可过沟接 Only the Good Die Young 下撤路。",
+        "en": "A single 60 m allows retreat from station 5. From the tower find the uphill anchor at the back of the ledge for a 35 m (115 ft) rappel (needs the 70 m rope) into the canyon, then downclimb and rappel as needed (count unspecified). Scramble back along the exposed wall or cross to the Only the Good Die Young descent."
+      },
+      "warn": {
+        "zh": "清单列 8 段，正文把移站也算一段，共 9 段。第 3 段横移摔落会不会撞角，攀登者意见不一。所列各段合计约 256 米，标称约 305 米。",
+        "en": "Listed as eight pitches, though the description counts a belay move as a ninth. Climbers disagree on the risk of hitting the corner in a fall on pitch 3. Described pitches total about 256 m (840 ft) versus the listed 305 m (1,000 ft)."
+      },
+      "pitches": [
+        {},
+        {},
+        {},
+        {},
+        {
+          "t": {
+            "zh": "右向内角起步，向左横过无保护的 5.8 到裂缝和悬空站。可先在角里高放保护并延长，再倒攀回来。",
+            "en": "Start in the right-facing corner, then make an unprotected 5.8 traverse left to a crack and hanging belay. For protection, climb higher in the corner, extend a piece and downclimb."
+          }
+        },
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "107149327": {
+      "warn": {
+        "zh": "第 4 段首挂约高 9 米，旧挂片和站点有锈蚀记录。第 5 段有人爬近 70 米仍没找到站，上部段数和站况不明。",
+        "en": "First bolt is about 9 m (30 ft) up on pitch 4, with rust reported on old bolts and belays. One party found no anchor in nearly 70 m (230 ft) on pitch 5, leaving upper pitch count and hardware uncertain."
+      }
+    },
+    "105732458": {
+      "status": "unverified"
+    },
+    "126294367": {
+      "gear": {
+        "zh": "下部按 Dream of Wild Turkeys 配。上部带 3 个窄头 0.3 号及 0.4–1 号各一个，普通 0.3 号可能偏大。移站另需约 2.5–5 厘米（0.75–2 号）的机械塞配单挂片。",
+        "en": "Rack for Dream of Wild Turkeys below. Above, take three narrow #0.3 cams (standard #0.3s may be too big) and singles #0.4–1. Back up the single bolt at the transition with a 2.5–5 cm (1–2 in, #0.75–2) cam."
+      }
+    },
+    "105732806": {
+      "sum": {
+        "zh": "大檐正下方的小边岩面。有人在末段陡壁前大幅右移，直上偏左容易进更难的地形。",
+        "en": "Small edges beneath the big roof. Climbers report a sharp right traverse below the last headwall, as drifting left gets much harder."
+      }
+    },
+    "107504836": {
+      "gear": {
+        "zh": "微型机械塞到约 1.3 厘米（约 0.2 号），包括 00 和 0 号 TCU，另带岩塞、一个 2 号机械塞和快挂。中间有站可分段。",
+        "en": "Tiny cams to about 1.3 cm (0.5 in, about #0.2) including 00 and 0 TCUs, wires, one #2 and draws. Optional intermediate belay."
+      }
+    },
+    "105934919": {
+      "sun": {
+        "zh": "朝南，冬天约 14:00 后屋檐遮阳。",
+        "en": "South-facing with roof shade after about 14:00 in winter."
+      }
+    },
+    "107503520": {
+      "warn": {
+        "zh": "起步台难建站，尽早放保护。正文说顶站严重锈蚀，评论称已换成不锈钢挂片和双环，使用前务必现场核实。",
+        "en": "Little anchor gear on the starting ledge, so protect early. A comment reports stainless replacements and double rings for the badly rusted top bolts in the description. Inspect before use."
+      }
+    },
+    "120051824": {
+      "warn": {
+        "zh": "R 级。绕棱后的摩擦段缺可靠保护资料，滑落可能长距离冲坠，建议顶绳。",
+        "en": "Rated R. Reliable gear is undocumented on the smears beyond the arête, where a slip could mean a long fall. Favor a top-rope."
+      }
+    },
+    "105732449": {
+      "sum": {
+        "zh": "右向内角里爬宽缝过小檐，到凹室后转烟囱和手缝上大台。",
+        "en": "Take the offwidth in a right-facing corner over a small roof to an alcove, then chimney and jam hands to a big ledge."
+      },
+      "gear": {
+        "zh": "常规一套加约 15 厘米（6 号）宽缝器材。正文称难点加了挂片，但评论仍有用多个 4–6 号的记录。",
+        "en": "Standard rack plus wide gear around 15 cm (6 in, #6). A bolt was added at the crux, but climbers still report using multiple #4–6 cams."
+      }
+    },
+    "105732881": {
+      "gear": {
+        "zh": "常规一套，约 7.6–11.4 厘米（3–4 号）各两个，也有人建议再多带 3、4 号。",
+        "en": "Standard rack with doubles for 7.6–11.4 cm (3–4.5 in, #3–4) cracks; some recommend extra #3s and #4s."
+      }
+    },
+    "105732392": {
+      "descent": {
+        "zh": "从第 4 站先退到第 3 站，再降两次各约 46 米到地（需双绳）。若登顶，向东往停车处，三条沟取最右，绕回崖脚。",
+        "en": "Return from station 4 to station 3, then make two 46 m (150 ft) rappels to the ground (requires two ropes). From the summit head east toward parking, descend the rightmost of three gullies and contour back to the base."
+      }
+    },
+    "105732782": {
+      "warn": {
+        "zh": "R 级，树上方到挂片间距很大，失足会长距离冲坠。此处挂片数量说法不一，正文提 1 个、评论提 2 个。末段正文评 5.10，评论约 5.10d。",
+        "en": "Rated R: a long runout above the tree before the bolt risks a big fall. Bolt count is disputed, with one in the description and two in comments. The final pitch is rated 5.10 in the description and about 5.10d in comments."
+      }
+    }
+  }
+}

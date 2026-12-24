@@ -1,0 +1,1188 @@
+{
+  "crags": {
+    "wall-street": {
+      "warn": {
+        "zh": "有些线的顶站已经不见了，在下面看不到顶站的，要带一套塞子再上。Top 40 上方高处有一大摞很不稳的巨石，有人提醒要一直戴头盔，停车也要挑地方。雨后等砂岩完全干透再爬，不然机械塞可能被拉出来。停车图钉没核实，只是大概位置。别只带 50 米绳：按标的长度算，有二十多条线到不了地，还有十来条几乎没有余量。",
+        "en": "Anchors have gone missing from some climbs. If you cannot see one from the ground, carry a trad rack. A huge, unstable stack of blocks sits high above Top 40. One climber warns to keep a helmet on and park with care. Wait for the sandstone to dry completely after rain. Cams can pull out of wet rock. The parking pin is approximate. Do not rely on a 50 m rope. By the given lengths it will not reach the ground on more than twenty routes here, and about a dozen more leave almost no margin."
+      }
+    },
+    "bootleg-tower": {
+      "sun": {
+        "zh": "独立砂岩塔，什么时候晒得到太阳没人说过。",
+        "en": "Detached sandstone tower. Nobody says when it gets sun."
+      }
+    },
+    "longs-canyon-tower": {
+      "sun": {
+        "zh": "公路南侧的砂岩塔，什么时候晒得到太阳没人说过。",
+        "en": "Sandstone tower south of the road. Sun hours unknown."
+      }
+    },
+    "shackleton-boulder": {
+      "sun": {
+        "zh": "西侧是主线，东侧和南侧可以热身，也从那里倒攀下来。",
+        "en": "Main lines on the west, warm-ups and downclimbs on the east and south."
+      }
+    },
+    "pritchett-canyon": {
+      "sun": {
+        "zh": "谷里既有立在外面的岩塔，也有藏在山体里的烟囱，晒不晒得到太阳差别很大，哪面什么时候有太阳没人说过。",
+        "en": "The canyon holds both exposed towers and a chimney tucked inside the cliff, so the sun varies a lot. Nobody gives times."
+      }
+    },
+    "grave-wall": {
+      "warn": {
+        "zh": "平台有单独的下降站可回公路。两条线的站不共用，Grave 的低约 6 米。",
+        "en": "A separate rappel station on the ledge leads back to the road. The routes have separate anchors, with Grave about 6 m (20 ft) lower."
+      }
+    },
+    "the-convent": {
+      "warn": {
+        "zh": "来爬的人很少，有些地方石头很松。45 分钟从 Hallelujah Chimney 正下方的土路算起，那里能不能停车还没核实。地图上最后一段直线只表示方向，不能照着走。Hallelujah Chimney 有下降站，三降约 30 米、58 米和 37 米，要两条绳。58 米那一降，两条 60 米绳也只多出约 2 米，未必够。The Value of Audacity 左边（面朝岩壁算）那道大内角里另有一串下降站，别当成 Choir Boyz 的：要两条 60 米绳，第一站只有一枚好挂片，后两站多是靠不住的旧东西。",
+        "en": "Few parties climb here and some of the rock is loose. The 45 min starts on the dirt road below Hallelujah Chimney, where nobody has confirmed parking. The straight line at the end of the map track shows direction only. Do not follow it as a trail. Hallelujah Chimney has rappel anchors with drops of 30 m (100 ft), 58 m (190 ft) and 37 m (120 ft), which takes two ropes. On the 58 m drop 60 m ropes leave only about 2 m (7 ft), which may not be enough. The big corner left of The Value of Audacity (facing the wall) has another line of rappel stations. Do not take it for the one on Choir Boyz. It needs two 60 m ropes. The first station is one good bolt, and the next two are mostly old junk you cannot trust."
+      },
+      "src": [
+        "https://www.mountainproject.com/area/105717107/the-convent",
+        "https://www.mountainproject.com/area/105716784/castle-valley",
+        "https://www.mountainproject.com/area/105716949/sister-superior-group",
+        "https://www.mountainproject.com/route/111985137/west-face-dihedral",
+        "https://www.mountainproject.com/route/112014126/girls-gone-wild",
+        "https://www.mountainproject.com/route/112339245/choir-boyz",
+        "https://www.mountainproject.com/route/106049629/the-value-of-audacity"
+      ]
+    },
+    "garden-of-eden-unknown-tower-1": {
+      "way": {
+        "zh": "从 Garden of Eden 向 Windows 方向走到弯道。过弯往路北看，只知道是第一座塔，没有别的特征可认。",
+        "en": "From Garden of Eden head toward the bend on the way to Windows. Look north of the road just after the turn. The only identification given is the first tower."
+      }
+    },
+    "313-slabs": {
+      "sun": {
+        "zh": "砂岩板带沙但摩擦好，零星浅窝和小边，大块的薄岩板可能整片脱落。",
+        "en": "Gritty friction slab with shallow scoops and edges. Large plates can peel off."
+      },
+      "warn": {
+        "zh": "停车图钉未核实。有人踩落过一大块薄岩板，保护员避开正下方。雨后等砂岩彻底干透再爬，湿岩上机械塞可能脱出。",
+        "en": "The parking pin has not been checked. A large plate has broken underfoot; belay out of the fall line. Wait for sandstone to dry completely after rain, as cams can pull out of wet rock."
+      }
+    }
+  },
+  "routes": {
+    "105945424": {
+      "loc": {
+        "zh": "在 Static Cling 左边，找一道朝右的内角。原来的说法是从一棵树的正下方起步，有人说那棵树已经没了，认内角就好。",
+        "en": "Right-facing corner left of Static Cling. The start was described as directly below a tree, but one climber says the tree is gone, so look for the corner."
+      }
+    },
+    "105939455": {
+      "src": [
+        "https://www.mountainproject.com/route/105939455/static-cling",
+        "https://www.mountainproject.com/area/105716961/wall-street",
+        "https://www.mountainproject.com/route/106104201/potash-bong-hit"
+      ]
+    },
+    "110190724": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "110130879": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "106146660": {
+      "src": [
+        "https://www.mountainproject.com/route/106146660/frogs-of-a-feather",
+        "https://www.mountainproject.com/area/105716961/wall-street",
+        "https://www.mountainproject.com/route/105966226/shoot-up-or-shut-up"
+      ]
+    },
+    "106927403": {
+      "src": [
+        "https://www.mountainproject.com/route/106927403/flakes-of-wrath-direct",
+        "https://www.mountainproject.com/area/105716961/wall-street",
+        "https://www.mountainproject.com/route/105717511/flakes-of-wrath"
+      ]
+    },
+    "105717511": {
+      "warn": {
+        "zh": "屋檐底下原来有几块大石头不稳：有人抓着的时候，上半截约 14 公斤突然断了下来，还说剩下的也是松的。后来有人说，松的岩片到 2026 年 1 月 26 日已经没了。上去还是先看清楚再拉。",
+        "en": "The big blocks under the roof were unstable. About 14 kg (30 lb) snapped off in a climber’s hands, and the rest was said to be loose. A later note says the loose flakes were gone as of January 26, 2026. Look before you pull on anything there."
+      }
+    },
+    "107304086": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "112285312": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "106274763": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "105717901": {
+      "src": [
+        "https://www.mountainproject.com/route/105717901/astro-lad",
+        "https://www.mountainproject.com/area/105716961/wall-street",
+        "https://www.mountainproject.com/route/111857451/astro-dad"
+      ]
+    },
+    "111857451": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "106151932": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "123574384": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "112153499": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "112861489": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "114347229": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "106427959": {
+      "sum": {
+        "zh": "起步借 Eviscerate 的前 4 个挂片，然后往右横切，再直上到链条站。",
+        "en": "Clip the first 4 bolts on Eviscerate, then traverse right and climb to chains."
+      }
+    },
+    "105938664": {
+      "descent": {
+        "zh": "用两条绳沿原线绳降两次，中间停在哪一站没有写明，先核实。2006 年有人爬完 King's Hand Right，用两条 60 米绳这样下来，说保护站很牢，没出问题。现在什么样还没核实，每到一站先检查。爬那条线的人里也有人说，这样两降落在塔的右侧。",
+        "en": "Two double-rope rappels down the route. The stop between them is not given, so check first. In 2006 a party coming off King’s Hand Right did this with two 60 m ropes and found the anchors solid. Their present condition is unknown, so inspect each one. Another climber on that route says two such rappels land you on the right side of the tower."
+      }
+    },
+    "106120323": {
+      "sum": {
+        "zh": "爬完共用的那片长斜板，第 2 段往右进内角，难点就在这里。后两段转到塔的背面，沿烟囱和裂缝一直爬到岩指后方。",
+        "en": "Above the long slab, break right into a corner for the crux, then follow chimneys and cracks around the back to the fingers."
+      },
+      "descent": {
+        "zh": "用两条 60 米绳绳降两次，有人说落地的地方在塔的右侧。2006 年有人这样下来，说保护站很牢，没出问题，现在什么样还没核实，每到一站先检查。标的全长约 122 米，比两降加起来的 120 米还多一点，中间停在哪一站也没有写明，先核实，绳尾打结。",
+        "en": "Two rappels with two 60 m ropes. One climber says they land you on the right side of the tower. A party that came down this way in 2006 reported solid anchors and no trouble. Their present condition is unknown, so inspect each one. The listed length, 122 m (400 ft), is slightly more than the 120 m (394 ft) those two rappels can cover, and the stop between them is not given. Check first and knot the ends."
+      }
+    },
+    "117683073": {
+      "descent": {
+        "zh": "顶站的挂片上带快接环，收完器材请绳降下来。标的约 29 米，60 米绳对折只多出约 1 米，未必够，绳尾打结，先核实。",
+        "en": "Rap to clean from the linked bolts. At a listed 29 m (95 ft), a doubled 60 m rope has only about 1 m (3 ft) to spare and may not reach. Knot the ends and check first."
+      }
+    },
+    "108907261": {
+      "sum": {
+        "zh": "开头和 Skinwalker 是同一截，之后转进左边一道又陡又费力的指缝。快到顶还有一道难关：靠一排小边横移，回到右边的裂缝，可以光用手拉过去，也可以拿小边当脚点。",
+        "en": "Power up the left finger crack and use the high crimp rail for hands or feet to switch back right."
+      }
+    },
+    "105718459": {
+      "descent": {
+        "zh": "要用一条 70 米绳，或者两条绳。标的约 34 米，70 米绳对折只多出约 1.5 米，未必够，绳尾一定打结。左边的 Say Your Prayers 共用这个顶站，有人说那条 35 米，标的约 37 米，按哪个数算 70 米绳都不保险，带两条绳最稳。",
+        "en": "Use one 70 m rope or two ropes. At a listed 34 m (110 ft), a doubled 70 m rope has only about 1.5 m (5 ft) to spare and may not reach, so knot the ends. Say Your Prayers on the left shares this anchor. One climber gives it as 35 m (115 ft), and it is listed at 37 m (120 ft). By either figure a 70 m rope is a gamble, so two ropes are the safest choice."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105718459/skinwalker",
+        "https://www.mountainproject.com/route/108907261/say-your-prayers"
+      ]
+    },
+    "126581558": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "201159576": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "105718135": {
+      "sum": {
+        "zh": "几乎从头到尾都是宽手缝和拳缝，一条直缝分两段爬。在哪里分段没有写明。",
+        "en": "Two pitches of sustained wide hands and fists in a straight crack. Where they split is not given."
+      }
+    },
+    "127376564": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "112776317": {
+      "descent": {
+        "zh": "顶站和 Happily Ever Shafter 共用，也可以在这里给那条线架顶绳。那条线上有人用一条 60 米绳放下来过，刚好碰到地。可是标长约 30.5 米，60 米绳对折只有 30 米，按这个算不够。建议带 70 米绳，绳尾打结，先核实。",
+        "en": "Shares the Happily Ever Shafter anchor, handy for a top rope on that route. One party there lowered on a single 60 m rope that just touched the ground. But this is listed at 30.5 m (100 ft), and half of a 60 m rope is only 30 m, so it falls short on paper. Bring a 70 m rope, knot the ends and check first."
+      }
+    },
+    "112776297": {
+      "gear": {
+        "zh": "机械塞 0.5、1、3、5 号各 2 个，0.75 号 3 个，2、4 号各 1 个，多带扁带。横切时想让绳子走直，往顶站方向依次延长约 120、60、30、8 厘米。最后那枚一定要挂得这么短，不然绳子会被吸到顶站前那块大石头后面磨坏。",
+        "en": "Two each #0.5, #1, #3 and #5, three #0.75, singles #2 and #4, and plenty of slings. To keep the rope straight on the traverse, extend clips toward the anchor by about 120 cm (4 ft), 60 cm (2 ft), 30 cm (1 ft) and 8 cm (3 in). Keep the last one that short, or the rope gets pulled in behind the block just before the anchor and ruined."
+      },
+      "descent": {
+        "zh": "有人说放人下来要 70 米绳，在顶站保护跟攀的话，60 米绳也能绳降，但标长约 37 米，70 米绳对折 35 米，60 米绳对折 30 米，按这个算两样都不够。有人多带了一条拖绳防备，结果说 60 米绳到得了地，只是落点比起步的地方高约 6 米。先核实，绳尾一定要打结。\n不想横穿那道烟囱，可以接着往上，爬到 Happily Ever Shafter 的顶站再退下来，走法看 Total Eclipse。",
+        "en": "One party lowers with a 70 m rope, or belays from the top and rappels on a 60 m. The route is listed at 37 m (120 ft), though. Half of a 70 m rope is 35 m and half of a 60 m is 30 m, so both fall short on paper. One climber brought a tag line just in case and says the 60 m rope did make it, landing about 6 m (20 ft) higher than the start. Check first and always knot the ends.\nIf the chimney traverse looks like too much, keep going up to the Happily Ever Shafter anchor and bail from there. See Total Eclipse."
+      }
+    },
+    "112776340": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "109663424": {
+      "descent": {
+        "zh": "下来有两种办法，先认准站再降。\n只有一条 70 米绳，分两次降：\n① 从顶站降到老线原来的站。\n② 从那里降到地。\n多带一条拖绳，就能从顶站一次降到地。绳子要多长没有写明。标长约 61 米，两条 60 米绳按这个算差约 1 米。从变线 Jock Straps & Banana Hammocks 下来的人说要两条 70 米绳，先核实。\n两种办法都要在绳尾打结。\n只爬第 1 段的话，有人用一条 80 米绳从地面架过顶绳。",
+        "en": "Two ways down. Identify the anchor before you rappel.\nWith a single 70 m rope, make two rappels:\n① Rap from the top to the old route’s anchor.\n② Rap from there to the ground.\nWith a tag line you can rap from the top in one go. Nobody states the rope length. The route is listed at 61 m (200 ft), so on paper two 60 m ropes fall about 1 m (3 ft) short. The advice for its variation, Jock Straps & Banana Hammocks, is two 70 m ropes. Check first.\nKnot the ends either way.\nFor pitch 1 alone, one party top-roped from the ground with an 80 m rope."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/109663424/mini-skirts-and-halter-tops",
+        "https://www.mountainproject.com/route/110450229/jock-straps-banana-hammocks"
+      ]
+    },
+    "110473416": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "119605959": {
+      "descent": {
+        "zh": "从顶站绳降。2020 年有人看到的站是一枚老岩钉加两枚挂片，用扁带和一个快接环连着。现在什么样没核实，用之前先检查。",
+        "en": "Rappel from the top. In 2020 the anchor was webbing and a quick link on an old piton and two bolts. Its condition now is unknown, so inspect it before you trust it."
+      }
+    },
+    "108861648": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "108861599": {
+      "src": [
+        "https://www.mountainproject.com/route/108861599/the-mayor",
+        "https://www.mountainproject.com/route/108861629/ralph",
+        "https://www.mountainproject.com/route/106787971/done-lubin"
+      ]
+    },
+    "106787971": {
+      "sum": {
+        "zh": "前两段都要整个人挤进很紧的烟囱里往上蹭，到第 3 段裂缝才收窄成手缝和指缝。一共五段。",
+        "en": "Five pitches with two demanding squeezes before the crack narrows on P3."
+      }
+    },
+    "203823979": {
+      "warn": {
+        "zh": "石头很高，翻上平台以后还有不容易的动作，那时脚下已经很空。落地好不好没有写明，先看清楚再爬。从石头上怎么下来也没有写明，上去之前先看好。",
+        "en": "Highball with hard moves above the shelf. Nobody describes the landing, so check it before you climb. Nobody says how to get off the boulder either, so look before you go up."
+      }
+    },
+    "200226086": {
+      "sum": {
+        "zh": "起步左手塞进裂缝，右手按着岩棱上一处粗糙的地方。往上夹着爬，够到岩面上一个斜着的点，再捏住岩棱上凹进去的一块，够到好抓的平台，这里最难。",
+        "en": "Start left in the crack and right on rough texture on the edge. Compress to a diagonal hold, then pinch the scoop to reach the shelf, the crux."
+      }
+    },
+    "106571927": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "111851270": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "105718465": {
+      "sum": {
+        "zh": "大半是手缝，在一道很长的朝左内角里，底下宽，顶上窄。中途在一块卡住的大岩片旁边翻过屋檐。可以拆成两段，有人觉得一段爬完更好。",
+        "en": "Long left-facing corner, mostly hands, wide below and tighter above, with a roof by a huge flake. Can split into two, though one climber prefers a single pitch."
+      },
+      "loc": {
+        "zh": "在 Chalk is Cheap 左边约 15 米，抬头找约 20 米高处卡着的一块大岩片。内角从约 4.6 米高的平台上起步，有人说可以从左边手脚并用爬上去。",
+        "en": "15 m (50 ft) left of Chalk is Cheap. Large wedged flake 20 m (66 ft) up. The corner starts from a ledge about 4.6 m (15 ft) up, which one climber says you can reach by scrambling on the left."
+      }
+    },
+    "125329509": {
+      "sum": {
+        "zh": "第 1 段很短，只是爬到起步的平台，第 2 段是很长的内角和裂缝。一共三段，第 3 段最难，要用力反拉，再用指尖锁着，两脚撑开的那几步很难站稳。",
+        "en": "Three pitches including the approach pitch. A long corner leads to tips and insecure stems."
+      }
+    },
+    "121942073": {
+      "sum": {
+        "zh": "指缝和手缝都有，分两段一直爬到崖顶边缘。中间在哪里设站没有写明。",
+        "en": "Two pitches of fingers and hands to the rim. Where to belay in between is unclear."
+      }
+    },
+    "121790219": {
+      "descent": {
+        "zh": "沿线绳降，第 2 站要用自己带的扁带来搭。降几次、绳子要多长没有写明。第 1 段标长约 35 米，70 米绳对折正好 35 米，没有余量，先核实，绳尾打结。\n也可以往东走：跳过一道深沟，到一枚单独的挂片，再走到 Alien’s Head 或 Nightwalker 顶上的站绳降。怎么降、要多长的绳，看那两条线。",
+        "en": "Rap the route. Bring webbing for the second anchor. Nobody gives the number of drops or rope length. P1 is listed at 35 m (115 ft), exactly half of a 70 m rope, so there is no margin. Check first and knot the ends.\nThe other way goes east: jump a chasm to a lone bolt, then walk to the rappel atop Alien’s Head or Nightwalker. See those routes for the rappels and rope length."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/121790219/the-squiggly-line",
+        "https://www.mountainproject.com/route/121623495/the-aliens-head",
+        "https://www.mountainproject.com/route/121550904/nightwalker"
+      ]
+    },
+    "121623495": {
+      "sum": {
+        "zh": "第 1 段要翻一道宽缝屋檐，三段爬到塔顶。最后登顶有两种走法，都得拉着挂片上几步。",
+        "en": "Three pitches up the tower with a wide roof and two bolt-aid finishes."
+      }
+    },
+    "121550904": {
+      "sum": {
+        "zh": "第 1 段开头要用器械过一道极细的缝，第 2 段先是长长的宽手缝，再接一截 4 号宽的直缝，最费力。一共三段，爬到崖顶。",
+        "en": "Three pitches to the rim. Aid a hairline seam before the sustained wide jams and #4 splitter of P2."
+      }
+    },
+    "106594188": {
+      "warn": {
+        "zh": "第 2 站没有固定站。有人说根本搭不了站，也有人说能用 1 号搭个悬空的站，想站到上面的平台就要 6 号。缝里粉沙多，有人冲坠时塞子一个接一个脱出来，觉得该算 PG13。后两段加起来约 79 米，有人说 70 米绳能连着爬，按标长不够，别指望。",
+        "en": "P2 has no fixed belay. One party found nowhere to build one, another says #1 cams make a hanging belay and the ledge above needs #6. Silt is a problem: one climber’s falls pulled piece after piece, and that party calls it PG13. P2 and P3 total about 79 m (260 ft) on paper, so do not count on a reported 70 m rope link."
+      }
+    },
+    "121751652": {
+      "descent": {
+        "zh": "用一条 70 米绳：\n① 下降站在仰壁边沿的下方，从这里悬空降到第 3 站。\n② 再沿线一站一站往下降，一共几次没有写明。\n第 2 段标长约 35 米，70 米绳对折正好 35 米，没有余量，先核实，绳尾一定要打结。",
+        "en": "With one 70 m rope:\n① Find the rap anchor beneath the headwall lip and make a free-hanging rappel to the third belay.\n② Continue station by station. Nobody gives the total number of drops.\nP2 is listed at 35 m (115 ft), exactly half of a 70 m rope, so there is no margin. Check first and always knot the ends."
+      }
+    },
+    "110881980": {
+      "descent": {
+        "zh": "带两条 70 米绳。先在顶上走一小截，再绳降两次。\n① 到顶后往右走（左右按面朝岩壁算），从一块方形大石头的右侧手脚并用爬下去，找到第一个下降站。\n② 降到第 1 段屋檐上方的那个挂片站。\n③ 再降到地面。\n有人觉得两条 60 米绳也行，可按标的长度算，第一降可能超过 60 米，先核实。",
+        "en": "Bring two 70 m ropes. Walk a short way on top, then make two rappels.\n① Walk climber’s right, then climb down beside the right edge of a big square block to the first rappel station.\n② Rappel to the bolted anchor above the P1 roof.\n③ Rappel to the ground.\nOne climber thinks two 60 m ropes are enough, but by the listed lengths the first rappel could be over 60 m (200 ft), so check first."
+      }
+    },
+    "110881755": {
+      "sum": {
+        "zh": "起步那道窄缝挤着很别扭，上面接一小截指缝。缝收死后两脚撑开，过第 1 枚挂片，歇够了再爬一片很耗力的岩片。最后约 3 米有两枚挂片，要撑开还要伸长手，有人觉得这里最难。",
+        "en": "Squeeze into a short finger crack that dies out, stem past the first bolt and rest before a strenuous flake. The last 3 m (10 ft), with two bolts, needs stemming and long reaches, and one climber found it the crux."
+      }
+    },
+    "120541301": {
+      "sum": {
+        "zh": "两边岩面一高一低的指缝，墙上有些脚点能踩。爬到中间，高的那边会从一侧换到另一侧，最后沿朝右的内角爬到顶站。",
+        "en": "An offset finger crack with a few footholds on the face. The offset switches sides partway up, before a right-facing corner to the anchor."
+      }
+    },
+    "110499353": {
+      "sum": {
+        "zh": "开头一小截岩面容易，到横缝挂上头顶的挂片，接着是几步约 V4 的抱石动作，个子矮的更难。再沿细指缝穿过一道喇叭槽，翻过小屋檐。上面的指缝弯弯曲曲，到处能站稳了放塞子。",
+        "en": "Clip above a horizontal for a roughly V4 sequence, harder if short. Thin fingers lead through a flare and a small roof to a zigzag finger crack with frequent stances."
+      }
+    },
+    "114114965": {
+      "sum": {
+        "zh": "几步抱石动作上到平台，再沿朝右内角里的指缝往上。过鼓包那几步很费劲，上去有地方能歇。后面还有一处鼓包，翻进一个凹洞，再沿只放得下指尖的窄边横移，往上也不轻松。",
+        "en": "Boulder onto a ledge and follow fingers up a right-facing corner over a bulge to a rest. A second bulge leads to a pod and a sideways move along a fingertip rail, with hard climbing still to come."
+      }
+    },
+    "114115031": {
+      "sum": {
+        "zh": "踩着脚下现成的一块石头，手卡进喇叭形的缝里起步，先接上指尖缝。再往上缝变得极细，爬到一整片岩板上才有指锁。动作不好看懂，也很费力，最上面一截容易些。",
+        "en": "Use the stepping stone and a flared hand jam to reach tips. A very thin crack leads to powerful, hard-to-read finger locks in the shield. The top is easier."
+      }
+    },
+    "121707044": {
+      "sum": {
+        "zh": "朝右的内角里是一道细指缝，往上进到一个 V 形槽。过了槽，内角改成朝左，缝也变宽，从粗指缝爬到窄手缝。",
+        "en": "Thin fingers in a right-facing corner lead to a V-slot, then fat fingers and thin hands in a left-facing corner."
+      }
+    },
+    "121706869": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "112869553": {
+      "gear": {
+        "zh": "有人建议这样带：蓝色 Alien 一个，绿色 Alien 或 0.3 号两个，0.5 号两个，0.75 号三到五个，2 号 Friend 六到八个，1 号两三个，还可以加一个 4 号。中大号岩塞两个，快挂一把。再带些链条、快接环或扁带，换掉顶站的旧绳套。",
+        "en": "One climber’s advice: one blue Alien, two green Aliens or #0.3, two #0.5, three to five #0.75, six to eight size 2 Friends, two to three BD #1, optional #4. One draw, two medium to large nuts, and chain, quicklinks or webbing to replace the old slings at the anchor."
+      },
+      "descent": {
+        "zh": "最好带两条绳，70 米绳怎么算都不够。标的约 43 米，80 米绳对折只有 40 米，按这个算也不够。有人用一条 80 米绳放回地面，说还剩几米，和标的长度对不上，先核实，绳尾一定打结。\n顶站上挂的是旧绳套，下来前先检查，带上链条或快接环去换。",
+        "en": "Best to bring two ropes; a 70 m is too short by any account. The pitch is listed at 43 m (140 ft) and half of an 80 m rope is only 40 m, so that is too short on paper as well. One party lowered on a single 80 m and had a few meters left, which does not match the listed length, so check first and knot the end.\nThe anchor has old slings on it. Inspect them before coming down, and bring chain or quicklinks to replace them."
+      }
+    },
+    "105717607": {
+      "sum": {
+        "zh": "从平台往左上爬，接一条长长的正手缝，约 30 米都在卡手。难点下面能彻底歇一下，然后缝收窄，靠指锁翻过鼓包就到顶站。",
+        "en": "Jam up left from the ledge into about 30 m (100 ft) of hands. Rest before the crack narrows, then finger-lock through the final bulge."
+      }
+    },
+    "105717703": {
+      "sum": {
+        "zh": "下面是一道约 5.9 的烟囱，能放保护，爬上去就是大平台。再沿岩面上一条弯弯曲曲的裂缝往上，从窄手缝变成发松的指缝，最后收到能锁住手指。",
+        "en": "A protectable 5.9 chimney gains a big ledge. A zigzag crack above changes from thin hands to rattly fingers to locks."
+      }
+    },
+    "121850778": {
+      "sum": {
+        "zh": "从手缝一直爬进一道巨大的烟囱，一共四段。第 2 段要把手和拳头叠起来卡宽缝，最后一段和 Number One - Cavil 共用。",
+        "en": "Four pitches from hands to a huge chimney, with hand-fist stacks on pitch two and a shared finish with Cavil."
+      }
+    },
+    "121796427": {
+      "descent": {
+        "zh": "走路下来。顶站有三枚很结实的挂片，但位置高，没有降环，不能直接绳降。\n下山路上有一段约 5.3 的裂缝要倒攀，那里常挂着一条固定绳，有人觉得根本没必要。\n不想倒攀这一截，也可以从沟另一侧的一枚挂片绳降，上面带着快接环。但那里只有一枚挂片，降多长也没有写明，先核实。",
+        "en": "Walk off. The top anchor is three solid bolts, but it sits high and has no rappel rings.\nThe walk-off includes a 5.3 crack to downclimb. A fixed line often hangs there, which one climber calls unnecessary.\nTo avoid that downclimb you can rappel off one bolt, fitted with a quicklink, on the other side of the gully. It is a single bolt and the length is not given, so check first."
+      }
+    },
+    "121878435": {
+      "descent": {
+        "zh": "用一条 70 米绳沿线绳降，分几次没有写明。第 2 段标的约 30.5 米，第 1 段约 23 米，加起来比对折的 35 米长，中间要在第 1 站停一次，绳尾打结。\n也可以从顶上走下来，经过 Sidewinder，路上有 4 级地形。爬过 Sidewinder 的人说，那边下山有一段约 5.3 的裂缝要倒攀，是不是同一条路没有写明，先看那条线的下撤。",
+        "en": "Rappel the route with one 70 m rope; the number of rappels is not given. P2 is listed at 30.5 m (100 ft) and P1 at 23 m (75 ft), together longer than the 35 m you get from half the rope, so stop at the first anchor and knot the ends.\nYou can also walk off past Sidewinder, with Class 4 scrambling. A climber who did Sidewinder says the walk-off there includes downclimbing a crack of about 5.3. Whether it is the same way is not stated, so read that descent first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/121878435/alluvial-systems",
+        "https://www.mountainproject.com/route/121796427/sidewinder"
+      ]
+    },
+    "123677824": {
+      "descent": {
+        "zh": "用一条绳降两次。\n① 从顶上的小平台降回起步台，标的约 27 米。60 米绳对折 30 米，多出不到 3 米，绳尾打结。\n② 先检查起步台挂片上的连接件，再降到路面，落地前看清来往的车。这一降多长没有写明，先核实。\n有人建议带一段链条，至少带一个快接环和一个降环，补在起步台左边那枚挂片上。",
+        "en": "Two rappels on a single rope.\n① Rappel from the small ledge to the starting belay, listed at 27 m (90 ft). Half of a 60 m rope is 30 m, less than 3 m to spare, so knot the ends.\n② Inspect the hardware at the starting belay, then rappel to the road and check for traffic before landing. The length of this one is not given, so check first.\nOne climber suggests bringing chain, or at least a quicklink and a rappel ring, for the left bolt at the starting belay."
+      }
+    },
+    "105717913": {
+      "descent": {
+        "zh": "① 从塔顶换到另一面，沿 Sorcerer’s Apprentice Left 降到下面的平台。这一降多长没有写明，先核实。\n② 从平台上的固定站用两条绳再降一次到地。2011 年 9 月有人说，这个站有一枚挂片的螺母该换了，先检查。绳子有人用的是两条 60 米的，50 米的够不够说不准。也可以不降，沿着斜坡走下去，只是路很长。\n也有人说只带一条 60 米绳就应付得来，但没说怎么降，先核实。",
+        "en": "① From the top, rappel the far side of the pillar down Sorcerer’s Apprentice Left to the ledge. No length is given, so check first.\n② Rappel on two ropes from the fixed station on the ledge. In September 2011 one of its bolts was said to need a new nut, so inspect it. One party used 60 m ropes and did not know if 50 m ropes would reach. Or walk off down the ramp, which is very long.\nOne account says a single 60 m rope will do but not how, so check first."
+      }
+    },
+    "106787798": {
+      "descent": {
+        "zh": "怎么下来有两种说法，都要先核实。\n一种是从塔的左侧，沿 The Sorcerer 分 3 次降，绳子要多长没人说过。按那条线标的总长算，平均一降约 30 米，60 米绳对折没有余量。\n另一种是沿这条线降，有人说一条 70 米绳正好。可第 1 段标约 40 米，70 米绳对折只有 35 米，按这个算到不了地。\n各站 2010 年春天换过一遍，现在怎么样还得逐站检查。",
+        "en": "There are two accounts, so check both before you commit.\nOne is to rappel the left side of the tower, down The Sorcerer in three rappels; no rope length is given. Going by the total length of that route, each drop averages about 30 m (100 ft), which leaves a doubled 60 m rope nothing to spare.\nThe other is to rappel this route, where one climber calls a single 70 m rope perfect. But pitch 1 is listed at 40 m (130 ft), and a doubled 70 m rope covers only 35 m (115 ft).\nThe anchors were replaced in spring 2010. Inspect each one."
+      }
+    },
+    "106758611": {
+      "src": [
+        "https://www.mountainproject.com/route/106758611/the-sorcerer",
+        "https://www.mountainproject.com/area/106758604/the-sorcerer",
+        "https://www.mountainproject.com/route/106787798/sorcerers-crossing"
+      ]
+    },
+    "105717706": {
+      "warn": {
+        "zh": "下降站只是几条扁带，降之前先看它还牢不牢。一条 60 米绳够不够到地，说法对不上，先看下撤。刚离地那截石头质量也差。",
+        "en": "The rappel station is only slings, so inspect them first. Accounts differ on whether one 60 m rope reaches the ground; see the descent. Rock near the ground is poor."
+      }
+    },
+    "105718174": {
+      "descent": {
+        "zh": "走到塔顶另一头，用那边的站绳降。有人看到这个站只有一枚好挂片，上面缠着旧扁带，另一个固定点又老又旧，用之前仔细检查。两条 60 米绳一次就能下来，但最后约 3 米要倒攀，可见绳子没有余量，绳尾打结。落在塔的哪一侧没有写明，先核实。要是落在背后，还得走回 Lighthouse Tower 南边的缺口再降一次，看 Lonely Vigil 的下撤。绳子短的话，可以先停在 Dolomite Spire 和 Big Bend Butte 之间的高缺口，但从那里再怎么下也没有写明。",
+        "en": "Use the station on the far side of the summit. One climber found a single good bolt there, strung with old slings, plus one relic, so inspect it with care. One rappel on two 60 m ropes gets you down, but the last 3 m (10 ft) or so is a downclimb, so the ropes have nothing to spare. Knot the ends. Nobody says which side of the tower you land on, so check first. If it is the back, you still have to walk to the south notch of Lighthouse Tower and rap again; see Lonely Vigil. With shorter ropes, break the rappel at the upper notch shared with Big Bend Butte, but nobody says how to continue from there either."
+      },
+      "warn": {
+        "zh": "两段都有人评 R。有些手点会动，喇叭口里的机械塞放不稳。第 2 段挂片隔得很远，掉下来可能磕到台阶。有人爬到这段第 2 枚挂片时，挂耳是松的，在风里直晃。去起步平台的头一段石头松、保护差，有人评 5.7 R。",
+        "en": "Both pitches are considered R. Some holds flex, and cams are marginal in the flare. Bolts are far apart on pitch 2, where a fall could hit ledges. One climber reached the second bolt there and found its hanger loose and swinging in the wind. The first approach pitch is loose and poorly protected, rated 5.7 R by one account."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105718174/dolofright",
+        "https://www.mountainproject.com/area/105717164/dolomite-spire",
+        "https://www.mountainproject.com/route/105717637/lonely-vigil"
+      ]
+    },
+    "106024105": {
+      "descent": {
+        "zh": "绳子要多长、降几次，这条线没有写明。同一座塔的 Lonely Vigil 写得更细，先看那条的下撤。\n① 从塔顶那块石头上倒攀下来。\n② 往塔背后绳降。\n③ 走回塔南边的缺口，再朝公路一侧降约 15 米，回到放背包的地方。",
+        "en": "Rope lengths and the number of rappels are not given for this route. Lonely Vigil on the same tower has more detail, so read that descent first.\n① Downclimb the summit block.\n② Rappel the back of the tower.\n③ Return to the south notch and rap about 15 m (50 ft) toward the road to reach your packs."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106024105/iron-maiden",
+        "https://www.mountainproject.com/area/105716919/lighthouse-tower",
+        "https://www.mountainproject.com/route/105717637/lonely-vigil",
+        "https://www.mountainproject.com/route/105717754/poseidon-adventure"
+      ]
+    },
+    "105717637": {
+      "descent": {
+        "zh": "先从塔顶倒攀回第 3 站，往下有两种降法。\n走东北面，一条 70 米绳：\n① 面朝 Dolomite Spire 降 15 米到大平台，走约 6 米，到平台靠河那一边的站。有人说这个站后来换过新的。\n② 再降约 35 米到塔背后的地上，离起步处约 15 米。70 米绳对折正好 35 米，没有余量，绳尾打结。\n③ 走回南边缺口，再降约 15 米，回到西南面放背包的地方。\n沿原线，要两条绳，每条都要比 46 米长：\n① 降约 15 米，到第 2 站。\n② 降约 23 米，到第 2 段中间的站。\n③ 降约 46 米到地，再走回南边缺口，后面和一条 70 米绳的走法一样，照它的第 3 步下去。",
+        "en": "Downclimb from the summit to belay 3, then pick one of two ways.\nNortheast side, one 70 m rope:\n① Facing Dolomite, rap 15 m (50 ft) to the large ledge and walk about 6 m (20 ft) to the station on its river-facing edge. One climber says that station has since been updated.\n② Rap about 35 m (115 ft) to the ground behind the tower, about 15 m (50 ft) from the start. A doubled 70 m rope is exactly 35 m (115 ft), so nothing is spare; knot the ends.\n③ Walk back to the south notch and rap about 15 m (50 ft) to packs on the southwest side.\nDown the route, two ropes, each longer than 46 m (150 ft):\n① Rap about 15 m (50 ft) to belay 2.\n② Rap about 23 m (75 ft) to a station midway down pitch 2.\n③ Rap about 46 m (150 ft) to the ground, then return to the south notch and finish with step 3 of the single 70 m rope way."
+      }
+    },
+    "105717754": {
+      "src": [
+        "https://www.mountainproject.com/route/105717754/poseidon-adventure",
+        "https://www.mountainproject.com/area/105716919/lighthouse-tower",
+        "https://www.mountainproject.com/route/106024105/iron-maiden",
+        "https://www.mountainproject.com/route/105717637/lonely-vigil"
+      ]
+    },
+    "106960646": {
+      "sum": {
+        "zh": "起步抓低处转角的大把手，右手先够一个洞点，左手再抓旁边的边，然后靠小边一路爬到顶。有人说最难的是最后一下，右脚踩哪里也要想好。",
+        "en": "Pull on at the low corner jug, reach right into a pocket and catch the adjacent edge with the left before crimping to the top. Climbers call the last move the crux and say the right foot placement matters."
+      }
+    },
+    "107952266": {
+      "warn": {
+        "zh": "约 8 米高，快到顶时离地很远，而且越往上，底下的落地越差。多铺垫子，叫人在下面保护。上去之前先看好怎么下来。",
+        "en": "An 8 m (25 ft) highball with a worsening landing. Bring plenty of pads and a spotter. Work out the way down before you climb."
+      }
+    },
+    "121675932": {
+      "warn": {
+        "zh": "翻顶那截斜板离地高，叫人在下面保护。难度说法不一，旧指南里有 V3 也有 V4。上去之前先看好怎么下来。",
+        "en": "Spot the high slab finish. Older grades are reported as both V3 and V4. Work out the way down before you climb."
+      }
+    },
+    "200286074": {
+      "sum": {
+        "zh": "右脚踩远处一个好点，两只手并抓一条斜边，就这样起步。接着是几下大跨度的动作，翻顶也不能松懈。身高不同，难度可能差不少。",
+        "en": "Match a sloping edge with a good foot out right. Long reaches lead to an involved top-out. The grade probably depends on your height."
+      }
+    },
+    "106013793": {
+      "descent": {
+        "zh": "从石头顶上下来，有人说过的路只有一条：在 Circus Trick 和 Death Flakes 中间倒攀。上去之前先看好。",
+        "en": "The only way down anyone describes is a downclimb between Circus Trick and Death Flakes. Look it over before you go up."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106013793/chaos",
+        "https://www.mountainproject.com/area/106135564/chaos-boulder",
+        "https://www.mountainproject.com/route/114444130/death-flakes"
+      ]
+    },
+    "105717433": {
+      "descent": {
+        "zh": "从石头顶上下来，有人说过的路只有一条：在 Circus Trick 和 Death Flakes 中间倒攀。上去之前先看好。",
+        "en": "The only way down anyone describes is a downclimb between Circus Trick and Death Flakes. Look it over before you go up."
+      },
+      "warn": {
+        "zh": "有人拍到一个断下来的手点躺在线底下，是哪一个没说，爬法和难度可能都变了。",
+        "en": "One climber photographed a broken hold lying under the climb. Nobody says which one, so the moves and the grade may have changed."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105717433/circus-trick",
+        "https://www.mountainproject.com/area/106135564/chaos-boulder",
+        "https://www.mountainproject.com/route/105804658/phantom-fighter",
+        "https://www.mountainproject.com/route/114444130/death-flakes"
+      ]
+    },
+    "106127755": {
+      "descent": {
+        "zh": "从石头顶上下来，有人说过的路只有一条：在 Circus Trick 和 Death Flakes 中间倒攀。上去之前先看好。",
+        "en": "The only way down anyone describes is a downclimb between Circus Trick and Death Flakes. Look it over before you go up."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106127755/circus-trick-right",
+        "https://www.mountainproject.com/area/106135564/chaos-boulder",
+        "https://www.mountainproject.com/route/114444130/death-flakes"
+      ]
+    },
+    "109990646": {
+      "descent": {
+        "zh": "从石头顶上下来，有人说过的路只有一条：在 Circus Trick 和 Death Flakes 中间倒攀。上去之前先看好。",
+        "en": "The only way down anyone describes is a downclimb between Circus Trick and Death Flakes. Look it over before you go up."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/109990646/grim-reacher-direct",
+        "https://www.mountainproject.com/area/106135564/chaos-boulder",
+        "https://www.mountainproject.com/route/114444130/death-flakes"
+      ]
+    },
+    "106135578": {
+      "descent": {
+        "zh": "从石头顶上下来，有人说过的路只有一条：在 Circus Trick 和 Death Flakes 中间倒攀。上去之前先看好。",
+        "en": "The only way down anyone describes is a downclimb between Circus Trick and Death Flakes. Look it over before you go up."
+      },
+      "warn": {
+        "zh": "约 8 米高，多带垫子。有人说手点断过，现在可能比原来难得多，标的 V5 只能当参考。还有人提醒，最后翻顶千万别掉。",
+        "en": "An 8 m (25 ft) highball, so bring plenty of pads. Holds have reportedly broken, and it may now be much harder than the listed V5. One climber also warns not to fall on the top-out."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106135578/the-grim-reacher",
+        "https://www.mountainproject.com/area/106135564/chaos-boulder",
+        "https://www.mountainproject.com/route/114444130/death-flakes"
+      ]
+    },
+    "106379808": {
+      "descent": {
+        "zh": "从石头顶上下来，有人说过的路只有一条：在 Circus Trick 和 Death Flakes 中间倒攀。上去之前先看好。",
+        "en": "The only way down anyone describes is a downclimb between Circus Trick and Death Flakes. Look it over before you go up."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106379808/hell-belly",
+        "https://www.mountainproject.com/area/106135564/chaos-boulder",
+        "https://www.mountainproject.com/route/107957139/hell-belly-stand",
+        "https://www.mountainproject.com/route/114444130/death-flakes"
+      ]
+    },
+    "107957139": {
+      "sum": {
+        "zh": "左手抓岩片上的大把手，右手尽量高地抱住右边的棱，就这样站着起步。脚尖和脚跟换着勾，夹着棱往上，去抓几个小得几乎看不见的边。",
+        "en": "Stand with the left hand on the flake jug and the right high on the right arête. Alternate toe and heel hooks to squeeze up to tiny crimps."
+      },
+      "descent": {
+        "zh": "从石头顶上下来，有人说过的路只有一条：在 Circus Trick 和 Death Flakes 中间倒攀。上去之前先看好。",
+        "en": "The only way down anyone describes is a downclimb between Circus Trick and Death Flakes. Look it over before you go up."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107957139/hell-belly-stand",
+        "https://www.mountainproject.com/area/106135564/chaos-boulder",
+        "https://www.mountainproject.com/route/114444130/death-flakes"
+      ]
+    },
+    "105804658": {
+      "descent": {
+        "zh": "从石头顶上下来，有人说过的路只有一条：在 Circus Trick 和 Death Flakes 中间倒攀。上去之前先看好。",
+        "en": "The only way down anyone describes is a downclimb between Circus Trick and Death Flakes. Look it over before you go up."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105804658/phantom-fighter",
+        "https://www.mountainproject.com/area/106135564/chaos-boulder",
+        "https://www.mountainproject.com/route/114444130/death-flakes"
+      ]
+    },
+    "109990741": {
+      "descent": {
+        "zh": "从石头顶上下来，有人说过的路只有一条：在 Circus Trick 和 Death Flakes 中间倒攀。上去之前先看好。",
+        "en": "The only way down anyone describes is a downclimb between Circus Trick and Death Flakes. Look it over before you go up."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/109990741/phantom-fighter-stand",
+        "https://www.mountainproject.com/area/106135564/chaos-boulder",
+        "https://www.mountainproject.com/route/105804658/phantom-fighter",
+        "https://www.mountainproject.com/route/114444130/death-flakes"
+      ]
+    },
+    "106135567": {
+      "descent": {
+        "zh": "从石头顶上下来，有人说过的路只有一条：在 Circus Trick 和 Death Flakes 中间倒攀。上去之前先看好。",
+        "en": "The only way down anyone describes is a downclimb between Circus Trick and Death Flakes. Look it over before you go up."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106135567/rampage",
+        "https://www.mountainproject.com/area/106135564/chaos-boulder",
+        "https://www.mountainproject.com/route/114444130/death-flakes"
+      ]
+    },
+    "108179105": {
+      "warn": {
+        "zh": "有人说第二道横棱断过，现在更难一点，感觉像 V7。",
+        "en": "The second rail is said to have broken. It is a bit harder now, and one climber calls it closer to V7."
+      }
+    },
+    "107509741": {
+      "descent": {
+        "zh": "用一条 70 米绳沿原路绳降，有人说分 3 次，每次停在哪里没有写明，先核实。从上往下有这几个下降站：\n① 顶沿下面一点。\n② 第 2 站。\n③ 第 1 段快到站的地方，比第 1 站低。\n每段标约 33.5 米，70 米绳对折 35 米，只多出约 1.5 米，未必够。从第 2 站降到第 1 段那个下降站，比降到第 1 站还要长。绳尾一定打结。",
+        "en": "Rappel the route with one 70 m rope, in three rappels by one account. Which stations to stop at isn’t stated, so check first. From the top down, the rappel stations are:\n① Just below the rim.\n② The pitch 2 belay.\n③ Near the end of pitch 1, lower than the first belay.\nEach pitch is listed at 33.5 m (110 ft) and half of a 70 m rope is 35 m, only about 1.5 m to spare, so it may not reach. The drop from the pitch 2 belay to the station on pitch 1 is longer than the drop to the first belay. Knot the ends."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "跟着挂片往上，经过一个下降站后再挂一枚，就到一个宽敞的平台，站有两枚挂片。这段一共 11 枚挂片。",
+            "en": "Follow 11 bolts, the last one beyond a rappel station, to a two-bolt belay on a broad ledge."
+          }
+        },
+        {},
+        {
+          "t": {
+            "zh": "沿裂缝往上。有人第一枚保护放的是 0.75 到 1 号，说再往上约一人高有个很小的洞，塞得进 000 号 C3 或灰色 TCU，爬到一枚挂片以后就好放了。往左切进内角到顶。顶上有棵树和一枚挂片，下降站在顶沿下面。",
+            "en": "Follow the crack. One climber’s first piece was a #0.75–1, with a tiny pod about a body length higher that takes a #000 C3 or grey TCU, and good gear after the bolt. Cut left into a corner. A tree and 1 bolt mark the top above the rap station."
+          }
+        }
+      ]
+    },
+    "107618574": {
+      "warn": {
+        "zh": "下半段卡手很稳，脚点却很脆，踩的时候留神。有人进拳缝那里就踩断过一个。",
+        "en": "Jams are solid low down, but the footholds are brittle. One climber snapped one off going into the fist section."
+      }
+    },
+    "204254382": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "112254706": {
+      "warn": {
+        "zh": "高处有沙，有些石头很脆。有人说保护站不太安全，每到一站先检查扁带，最好带上替换的扁带，或者链条和快接环。下来要两条 60 米绳。",
+        "en": "Expect sand and fragile rock high up. One climber found the stations in need of work, so inspect the webbing and bring spare webbing, or chain and links, to replace it. Bring two 60 m ropes for the descent."
+      }
+    },
+    "110271158": {
+      "descent": {
+        "zh": "顶上有下降环。线长有 29 米和 32 米两种算法，60 米绳可能不够，70 米绳对折 35 米，两种都够得到。先核实，绳尾打结。",
+        "en": "There is a rap ring on top. The route is 29 m (95 ft) or 32 m (105 ft) depending on how you count. A 60 m rope may be short, while half of a 70 m rope is 35 m and covers both. Check first and knot the ends."
+      }
+    },
+    "106341805": {
+      "src": [
+        "https://www.mountainproject.com/route/106341805/the-screamin-demon",
+        "https://www.mountainproject.com/route/106341840/the-fuzzy-bunny-crack"
+      ]
+    },
+    "120475403": {
+      "src": [
+        "https://www.mountainproject.com/route/120475403/epitaph",
+        "https://www.mountainproject.com/route/105906545/playing-hooky"
+      ]
+    },
+    "108452960": {
+      "sum": {
+        "zh": "内角不长。下面的缝宽，手指塞进去还松，越往上越窄，到顶只容得下指尖。",
+        "en": "A short, clean corner narrows from baggy fingers to tips."
+      }
+    },
+    "106343976": {
+      "warn": {
+        "zh": "下塔要两条绳，单绳到不了地，就算两条 60 米绳也几乎没有余量。出发前先核实绳长。塔顶两枚挂片往上还有一段，有人爬过：带沙，要翻过一块堵在裂缝里的大松石，上面也没找到固定站。",
+        "en": "You need two ropes to get off. A single rope won’t reach, and even two 60 m ropes leave almost nothing to spare. Check rope length before you start. One party climbed an extra sandy pitch above the two summit bolts. It goes over a big loose block jammed in the crack, and they found no fixed anchor up there."
+      }
+    },
+    "110598594": {
+      "descent": {
+        "zh": "这条线的顶站比 Unleashed 的低约 6 米。从顶站怎么回到大平台、要多长的绳都没有写明，标的约 24 米，先核实。大平台上另有一个下降站，从那里降回公路，就不用倒攀下去。",
+        "en": "This anchor sits about 6 m (20 ft) below the one on Unleashed. How to get back to the ledge, and with what rope, is not given. The route is listed at about 24 m (80 ft), so check first. A separate station on the ledge lets you rap to the road instead of downclimbing."
+      }
+    },
+    "110598759": {
+      "descent": {
+        "zh": "顶站是单独的，比 Grave 的高约 6 米。要多长的绳没有写明。标的约 30 米，按这个算，60 米绳对折不够把人放回大平台，先核实。大平台上另有下降站，可以降回公路。",
+        "en": "It has its own anchor, about 6 m (20 ft) higher than the one on Grave. Rope length is not given. At a listed 30 m (100 ft), a doubled 60 m rope is too short to lower back to the ledge, so check first. A separate station on the ledge lets you rap to the road."
+      }
+    },
+    "119815523": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "105884209": {
+      "descent": {
+        "zh": "从第 3 站或第 4 站下，都要两条绳。\n只爬到第 3 站：降一次，约 60 米到地。两条 60 米绳刚好这么长，没有余量，先核实。\n爬到第 4 站：\n① 先降约 50 米，到第 3 段中间的下降站。\n② 再用两条绳降一次到地，多长没有写明。有人爬到这个站就撤，用两条 60 米绳下来过。\n标的全长约 67 米，和上面这几个数对不上，实际可能更高，绳子宁可带长的。",
+        "en": "You need two ropes from either the third or the fourth belay.\nFrom the third belay: one rappel of about 60 m (197 ft) to the ground. Two 60 m ropes would have nothing to spare, so check first.\nFrom the fourth belay:\n① Rap about 50 m (164 ft) to the station partway up pitch 3.\n② Rap to the ground on two ropes. The distance is not given, but one party bailed from here with two 60 m ropes.\nThe listed total of 67 m (220 ft) does not fit these figures. The real height may be greater, so err on the side of longer ropes."
+      },
+      "pitches": [
+        {},
+        {},
+        {
+          "t": {
+            "zh": "沿内角里的槽往上，撑开两脚过一枚挂片，那里动作很别扭，还能补几个小岩塞。越过中途的下降站，再沿一块带挂片的薄岩片往左上，到有两枚挂片的平台。",
+            "en": "Stem past a bolt in the slot, adding a few small nuts. Pass the rap station and follow a thin bolted flake up left to a ledge with two bolts."
+          }
+        }
+      ]
+    },
+    "108491462": {
+      "descent": {
+        "zh": "要两条绳，沿 Pandemic 绳降。\n① 上到崖顶后，按爬上来时的左右算，往右找 Pandemic 的下降站，就在缺口里，第一降从这里开始。它应该就是 Pandemic 的第 4 站，但没有人明确写过，先核实。照 Pandemic 的数，这一降约 50 米，落到它第 3 段中间的下降站。\n② 从那里再用两条绳降一次到地。多长没有写明，有人用两条 60 米绳下来过。",
+        "en": "Rap Pandemic with two ropes.\n① From the rim, look to climber’s right for the Pandemic rap station, which sits in the notch. The first rappel starts here. It should be the top belay of Pandemic, but nobody says so outright, so check. By the numbers for that route, this rappel is about 50 m (164 ft) and ends at the station partway up its third pitch.\n② From there, make one more two-rope rappel to the ground. The distance is not given, but one party did it with two 60 m ropes."
+      }
+    },
+    "107835785": {
+      "descent": {
+        "zh": "出顶以后往右上方走，找到第一个下降站，站上是挂片加辅绳。接下来怎么降，看你带了什么绳：\n一条 70 米绳：降三次。有人就是从每一段的站逐个降下来的。\n一条 60 米绳：降四次，中间停在哪些站没有写明。也有人说绳子要比 60 米长，先核实。\n两条 70 米绳：有人说能一次降到地。可标的全长就有约 70 米，按这个算一点余量都没有，先核实。",
+        "en": "Find the first rap station up and right of the top-out, bolts with cordelette. Then it depends on your rope.\nOne 70 m rope: three rappels. One party did it from the top of each pitch.\nOne 60 m rope: four rappels, with the stations not spelled out. Another climber says to bring more than 60 m of rope, so check first.\nTwo 70 m ropes: said to reach the ground in one go. The route is listed at 70 m (230 ft), though, so there is nothing to spare. Check first."
+      },
+      "warn": {
+        "zh": "有人提醒，第 3 段顶、屋檐底下有块大石头会整块掉出来，他当时用白粉画了叉，千万别碰。岩片顶上的平台、烟囱口和屋檐也都有松石，正下方就是最热闹的石板区，底下有人时更要小心。中途想撤，岩片顶上往右有下降站。",
+        "en": "One climber warns that a block below the roof at the top of pitch 3 will come straight out, and marked it with chalk X’s at the time. Do not touch it. There is also loose rock on the ledge above the flake, at the chimney entrance and on the roof, directly over a busy climbing area. If you need to retreat, use the rap station to the right at the top of the flake."
+      }
+    },
+    "107606557": {
+      "sum": {
+        "zh": "起步那截石头不太好，翻上去才够得到那枚孤零零的挂片，再想办法往右进内角。内角里又撑又卡，约 24 米后翻过一个小屋檐，最后还有约 6 米容易的岩面，但石头松，也放不了保护。",
+        "en": "Mantel up so-so rock to a lone bolt and solve the step right into the corner. Stem and jam for about 24 m (80 ft), pull a small roof, then finish on about 6 m (20 ft) of easier rock that is loose and takes no gear."
+      }
+    },
+    "108207425": {
+      "src": [
+        "https://www.mountainproject.com/route/108207425/the-jumbletron",
+        "https://www.mountainproject.com/route/106596078/t-rex"
+      ]
+    },
+    "106596078": {
+      "descent": {
+        "zh": "有人用单条 70 米绳降三次下来，还特别说第一降非得 70 米绳不可。\n① 出顶以后，按爬上来时的左右算，往右找下降站，它在崖沿往下一点的小凹洞里。从这里降到第 2 站。第 3、4 段加起来约 46 米，70 米绳对折只有 35 米，按段长算不够，能不能到先核实。\n② 从第 2 站降到第 1 站，约 30 米。\n③ 从第 1 站降到地，约 30 米。第 1 段是从一个小平台起步的，到地面可能还要再长一点。\n后两降按段长算，60 米绳对折也不够。",
+        "en": "One party got down in three rappels on a single 70 m rope and stressed that the first one needs the full 70 m.\n① From the top, look to climber’s right for the station in a small alcove just below the rim. Rap to the second belay. Pitches 3 and 4 add up to about 46 m (150 ft) and a doubled 70 m rope covers only 35 m (115 ft), so by pitch length it falls short. Check the reach first.\n② Second belay to first belay, about 30 m (100 ft).\n③ First belay to the ground, about 30 m (100 ft). Pitch 1 starts from a small ledge, so the ground may be a little farther.\nBy pitch length, a doubled 60 m rope is short on the last two as well."
+      }
+    },
+    "108711431": {
+      "descent": {
+        "zh": "① 出顶以后往左走约 9 米，找到第一个下降站。\n② 从那里连降两次到地。\n每一降多长、中间停在哪里、要几条绳都没有写明。标的全长约 91 米，平均一降约 46 米，80 米绳对折也只有 40 米，单条绳按这个算都不够，先核实。",
+        "en": "① From the top, walk about 9 m (30 ft) left to the first rappel station.\n② Make two rappels to the ground.\nThe length of each, the stop between them and the number of ropes are not given. The route is listed at about 91 m (300 ft), so each rappel averages about 46 m (150 ft). Even a doubled 80 m rope covers only 40 m (131 ft), so by that measure no single rope is enough. Check first."
+      }
+    },
+    "122031714": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "107150341": {
+      "sum": {
+        "zh": "和 Julie 从同样的点起步，但要往右走。右手先抓一个浅浅的斜窝，再去够捏点，左脚跟勾住，往上一扑抓顶沿上的大把手。",
+        "en": "Share Julie’s start and move right through a sloping dish to a pinch. Hook the left heel and dyno to the jug on the lip."
+      }
+    },
+    "105717817": {
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿 Kor-Ingalls 往上，过一个大下降站，再手脚并用爬 6 到 9 米容易的地形，到裂缝分岔的地方。",
+            "en": "Follow Kor-Ingalls past a big rappel station, then scramble 6–9 m (20–30 ft) to where the crack splits."
+          }
+        }
+      ]
+    },
+    "105717289": {
+      "descent": {
+        "zh": "从北壁绳降，别沿原路下。有人说原路用一条 70 米绳也降得了，但很容易卡绳，还会挡住下面爬上来的人。\n先在塔顶朝 The Rectory 的方向往高处走，到北边缘较高的那一侧。两块大石头中间有一组长链条，挂着约 10 厘米的大环，就是第一个下降站。下面的左右都按面朝岩壁算。\n用一条 70 米绳，分四次降：\n① 往左斜得很厉害，降约 12 米，顺着 Sacred Ground 最后一段的挂片走，到链条站。可能要在岩台上往左走几步，或者把自己拽过去，才够得到链条。别直着往下：直降到大平台约 38 米，70 米绳对折只有 35 米。\n② 略往右降约 27 米，到一个大平台。下降用的环在左边，右边有块大石头。\n③ 降约 27 米，到下一个平台。下降站设在平台的右端。\n④ 降约 34 米，到 North Face 起步的平台。70 米绳对折只多出约 1 米，盯住绳尾。再从平台右侧的烟囱倒攀约 6 米，就到地面。\n用一条 80 米绳可以分三次：第一降直着往下约 40 米到大平台，绳子正好用完，一点余量都没有。后面照上面第 3、第 4 步走。\n用两条 70 米绳可以直着降两次：先约 38 米到大平台，再约 69 米到地面，绳子也只多出约 1 米。\n有人说两条 60 米绳也能两次降完，可第二降光到起步平台就有约 61 米，比绳子还长。别照这个跳站，在上面第 3 步那个平台停一下，分三次降。",
+        "en": "Rappel the north face, not the route. Some say one 70 m rope also gets you down the route, but ropes stick there and you block parties below.\nOn top, walk uphill toward The Rectory to the higher side of the north rim. Between two boulders is a station of long chains with 10 cm (4 in) rings. Left and right below are as you face the rock.\nWith one 70 m rope, make four rappels:\n① Angle hard left 12 m (40 ft) along the last bolts of Sacred Ground to a chain station. You may have to walk or haul yourself along the ledge to reach it. Do not go straight down: the big ledge is 38 m (125 ft) below and half of a 70 m rope is only 35 m.\n② Go slightly right 27 m (90 ft) to a big ledge, with rings on the left and a boulder on the right.\n③ Drop 27 m (90 ft) to the next ledge. The station is at its right end.\n④ Drop 34 m (110 ft) to the platform where North Face starts. Half of a 70 m rope leaves only about 1 m (3 ft), so watch the ends. Then downclimb the chimney on the right side 6 m (20 ft) to the ground.\nWith one 80 m rope, make three: the first goes straight down 40 m (130 ft) to the big ledge and uses up the rope with nothing to spare. Then follow steps 3 and 4 above.\nWith two 70 m ropes, make two straight rappels: 38 m (125 ft) to the big ledge, then 69 m (225 ft) to the ground, again with only about 1 m (3 ft) to spare.\nSome say two 60 m ropes also do it in two, but the second drop is 61 m (200 ft) just to the start platform, longer than the rope. Do not skip a station: stop at the ledge in step 3 above and make it three."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿宽缝往上约 6 米，到第一个大平台。过一个鼓包，偏左挤上一道宽内角，又是一个大平台，右边有两枚挂片的下降站。别在这里停，再爬一小段烟囱，到下一个大平台自己搭站。",
+            "en": "Climb 6 m (20 ft) to a ledge, pass a bulge and squeeze up left. Pass a two-bolt station on the right and climb one more chimney to a gear belay."
+          }
+        }
+      ]
+    },
+    "106403367": {
+      "descent": {
+        "zh": "到大平台以后，去 Kor-Ingalls 第 1 段的下降站，应该就是那段右边有两枚挂片的那个。有人说，只有从这个站下，一条 70 米绳才回得到放包的地方。两段标长合计约 34 米，70 米绳对折只多出约 1 米，未必够，先核实，盯住绳尾。",
+        "en": "From the big ledge go to the Kor-Ingalls pitch 1 rappel station, which should be the two bolts on the right of that pitch. One climber says it is the only one from which a 70 m rope gets you back to the packs. The two pitches add up to 34 m (110 ft), so half of a 70 m rope leaves only about 1 m (3 ft) and may not reach. Check first and watch the ends."
+      }
+    },
+    "105718309": {
+      "descent": {
+        "zh": "爬完第 2 段可以从这里绳降：\n① 从顶站降约 30 米，到第 1 段顶上的平台。按标的长度算，60 米绳对折不够，绳子要更长，先核实。\n② 换到 Kor-Ingalls 第 1 段的下降站，应该就是那段右边有两枚挂片的那个，再降约 15 米到起步的平台。\n顶站很旧，只有一枚约 0.6 厘米粗的细挂片、一枚钻孔打进去的岩钉和旧扁带，用之前仔细检查。\n也可以接 Stardust Cowboy 上塔顶：一长串同样细的旧挂片，挂耳是自制的，要带细一点的锁扣，最后接上 North Chimney 的末段。有人说挂片到头的地方没有固定站，要自己搭，再往左绕过去的石头很松。到了塔顶走北壁绳降，步骤看 North Face。",
+        "en": "You can rappel after pitch 2:\n① Rap 30 m (100 ft) from the top anchor to the ledge above pitch 1. On paper half of a 60 m rope is slightly too short, so bring a longer one and check first.\n② Move to the Kor-Ingalls pitch 1 rappel station, which should be the two bolts on the right of that pitch, and rap another 15 m (50 ft) to the start ledge.\nThe top anchor is old: one thin 0.6 cm (1/4 in) bolt, a drilled pin and worn slings. Inspect it before you trust it.\nYou can also go on to the summit by Stardust Cowboy: a long ladder of equally thin old bolts with homemade hangers (carry slim carabiners) that joins the end of North Chimney. One climber found no fixed anchor where the bolts end, and loose rock on the way around to the left. From the summit rappel the north face; see North Face for the steps."
+      }
+    },
+    "105718357": {
+      "descent": {
+        "zh": "从 Stardust Cowboy 的下降站下。一条 70 米绳不够：标的约 43 米，对折只有 35 米。80 米绳对折 40 米，也短一点。从那个站到地面到底多少米没有写明，按两条绳准备，先核实。也可以接着往上爬 Stardust Cowboy。",
+        "en": "Rappel from a station on Stardust Cowboy. One 70 m rope is not enough: the pitch is listed at 43 m (140 ft) and half the rope is 35 m. Half of an 80 m rope is 40 m, also short. The exact drop from that station is not given, so plan on two ropes and check first. You can also carry on up Stardust Cowboy."
+      }
+    },
+    "105717307": {
+      "sum": {
+        "zh": "大多是手缝和两脚撑开的动作，一共四段。最考验先锋的有两处：第 1 段快到头的鼓包，还有第 2 段那截短宽缝。",
+        "en": "Four pitches of hand jams and stemming. The two tests for the leader are the bulge near the top of pitch 1 and a short offwidth low on pitch 2."
+      },
+      "descent": {
+        "zh": "从北壁绳降。\n先在塔顶朝 The Rectory 的方向往高处走，到北边缘较高的那一侧。两块大石头中间有一组长链条，挂着约 10 厘米的大环，就是第一个下降站。下面的左右都按面朝岩壁算。\n用一条 70 米绳，分四次降：\n① 往左斜得很厉害，降约 12 米，顺着 Sacred Ground 最后一段的挂片走，到链条站。可能要在岩台上往左走几步，或者把自己拽过去，才够得到链条。别直着往下：直降到大平台约 38 米，70 米绳对折只有 35 米。\n② 略往右降约 27 米，到一个大平台。下降用的环在左边，右边有块大石头。\n③ 降约 27 米，到下一个平台。下降站设在平台的右端。\n④ 降约 34 米，到 North Face 起步的平台。70 米绳对折只多出约 1 米，盯住绳尾。再从平台右侧的烟囱倒攀约 6 米，就到地面。\n用一条 80 米绳可以分三次：第一降直着往下约 40 米到大平台，绳子正好用完，一点余量都没有。后面照上面第 3、第 4 步走。\n用两条 70 米绳可以直着降两次：先约 38 米到大平台，再约 69 米到地面，绳子也只多出约 1 米。\n有人说两条 60 米绳也能两次降完，可第二降光到起步平台就有约 61 米，比绳子还长。别照这个跳站，在上面第 3 步那个平台停一下，分三次降。",
+        "en": "Rappel the north face.\nOn top, walk uphill toward The Rectory to the higher side of the north rim. Between two boulders is a station of long chains with 10 cm (4 in) rings. Left and right below are as you face the rock.\nWith one 70 m rope, make four rappels:\n① Angle hard left 12 m (40 ft) along the last bolts of Sacred Ground to a chain station. You may have to walk or haul yourself along the ledge to reach it. Do not go straight down: the big ledge is 38 m (125 ft) below and half of a 70 m rope is only 35 m.\n② Go slightly right 27 m (90 ft) to a big ledge, with rings on the left and a boulder on the right.\n③ Drop 27 m (90 ft) to the next ledge. The station is at its right end.\n④ Drop 34 m (110 ft) to the platform where North Face starts. Half of a 70 m rope leaves only about 1 m (3 ft), so watch the ends. Then downclimb the chimney on the right side 6 m (20 ft) to the ground.\nWith one 80 m rope, make three: the first goes straight down 40 m (130 ft) to the big ledge and uses up the rope with nothing to spare. Then follow steps 3 and 4 above.\nWith two 70 m ropes, make two straight rappels: 38 m (125 ft) to the big ledge, then 69 m (225 ft) to the ground, again with only about 1 m (3 ft) to spare.\nSome say two 60 m ropes also do it in two, but the second drop is 61 m (200 ft) just to the start platform, longer than the rope. Do not skip a station: stop at the ledge in step 3 above and make it three."
+      }
+    },
+    "105717319": {
+      "descent": {
+        "zh": "从北壁绳降。\n先在塔顶朝 The Rectory 的方向往高处走，到北边缘较高的那一侧。两块大石头中间有一组长链条，挂着约 10 厘米的大环，就是第一个下降站。下面的左右都按面朝岩壁算。\n用一条 70 米绳，分四次降：\n① 往左斜得很厉害，降约 12 米，顺着 Sacred Ground 最后一段的挂片走，到链条站。可能要在岩台上往左走几步，或者把自己拽过去，才够得到链条。别直着往下：直降到大平台约 38 米，70 米绳对折只有 35 米。\n② 略往右降约 27 米，到一个大平台。下降用的环在左边，右边有块大石头。\n③ 降约 27 米，到下一个平台。下降站设在平台的右端。\n④ 降约 34 米，到 North Face 起步的平台。70 米绳对折只多出约 1 米，盯住绳尾。再从平台右侧的烟囱倒攀约 6 米，就到地面。\n用一条 80 米绳可以分三次：第一降直着往下约 40 米到大平台，绳子正好用完，一点余量都没有。后面照上面第 3、第 4 步走。\n用两条 70 米绳可以直着降两次：先约 38 米到大平台，再约 69 米到地面，绳子也只多出约 1 米。\n有人说两条 60 米绳也能两次降完，可第二降光到起步平台就有约 61 米，比绳子还长。别照这个跳站，在上面第 3 步那个平台停一下，分三次降。",
+        "en": "Rappel the north face.\nOn top, walk uphill toward The Rectory to the higher side of the north rim. Between two boulders is a station of long chains with 10 cm (4 in) rings. Left and right below are as you face the rock.\nWith one 70 m rope, make four rappels:\n① Angle hard left 12 m (40 ft) along the last bolts of Sacred Ground to a chain station. You may have to walk or haul yourself along the ledge to reach it. Do not go straight down: the big ledge is 38 m (125 ft) below and half of a 70 m rope is only 35 m.\n② Go slightly right 27 m (90 ft) to a big ledge, with rings on the left and a boulder on the right.\n③ Drop 27 m (90 ft) to the next ledge. The station is at its right end.\n④ Drop 34 m (110 ft) to the platform where North Face starts. Half of a 70 m rope leaves only about 1 m (3 ft), so watch the ends. Then downclimb the chimney on the right side 6 m (20 ft) to the ground.\nWith one 80 m rope, make three: the first goes straight down 40 m (130 ft) to the big ledge and uses up the rope with nothing to spare. Then follow steps 3 and 4 above.\nWith two 70 m ropes, make two straight rappels: 38 m (125 ft) to the big ledge, then 69 m (225 ft) to the ground, again with only about 1 m (3 ft) to spare.\nSome say two 60 m ropes also do it in two, but the second drop is 61 m (200 ft) just to the start platform, longer than the rope. Do not skip a station: stop at the ledge in step 3 above and make it three."
+      }
+    },
+    "105717517": {
+      "sum": {
+        "zh": "第 1 段先是指缝，再换到岩面上爬，5.11 的动作一个接一个。一共四段，第 4 段最难，全是挂片，抓着方解石上的侧拉点和捏点过两处难点。",
+        "en": "Four pitches. Pitch 1 goes from a finger crack to face climbing, one 5.11 move after another. Pitch 4 is the hardest: all bolts, with two cruxes on calcite sidepulls and pinches."
+      }
+    },
+    "106616784": {
+      "src": [
+        "https://www.mountainproject.com/route/106616784/empirical-route",
+        "https://www.mountainproject.com/area/105716925/the-rectory",
+        "https://www.mountainproject.com/route/202171425/shelter-in-place-aka-the-rectumry",
+        "https://www.mountainproject.com/route/105717322/fine-jade"
+      ]
+    },
+    "106552165": {
+      "sum": {
+        "zh": "裂缝越往上越宽，从窄手缝开始，宽缝比想的多。一共四段，最后一段最难，要卡着拳缝翻出屋檐。",
+        "en": "Four pitches. Thin hands keep widening, with more offwidth than you might expect. The last pitch is the hardest: a fist crack through a roof."
+      }
+    },
+    "115004650": {
+      "src": [
+        "https://www.mountainproject.com/route/115004650/book-of-thunder",
+        "https://www.mountainproject.com/area/105716925/the-rectory",
+        "https://www.mountainproject.com/route/202171425/shelter-in-place-aka-the-rectumry",
+        "https://www.mountainproject.com/route/105717322/fine-jade"
+      ]
+    },
+    "108438166": {
+      "sum": {
+        "zh": "第 2 段很长，沿一道大内角往上，到一块发空的岩片处，内角从朝左变成朝右，难点就是这里的指缝。一共三段。",
+        "en": "Three pitches. The long second one follows a big corner that flips from left-facing to right-facing at a hollow flake, where the finger locks are the crux."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/108438166/sinners-and-infidels",
+        "https://www.mountainproject.com/area/105716925/the-rectory",
+        "https://www.mountainproject.com/route/202171425/shelter-in-place-aka-the-rectumry",
+        "https://www.mountainproject.com/route/105717322/fine-jade"
+      ]
+    },
+    "105819764": {
+      "sum": {
+        "zh": "指缝、窄手缝和点又薄又小的岩面换着来，四段都不轻松。比 Fine Jade 难一点，下午背阴。",
+        "en": "Four sustained pitches of fingers, thin hands and delicate face moves, a bit harder than Fine Jade. Afternoon shade."
+      },
+      "warn": {
+        "zh": "第 1 段难点是快到站的鼓包，比从下面看难得多，有人觉得不止 5.11+，好在两个 0 号 TCU 能保护好。第 1 站是悬空站，挂着很难受。第 2 段靠近起步有几块松石头。有人说线上断掉过一整块，现在是一道歪着往外张的槽，脚几乎没处踩，成了那一段新的难点，是哪一段没说。",
+        "en": "The pitch 1 crux is a bulge just below the anchor, much harder than it looks, and some think 5.11+ is low. Two #0 TCUs protect it well. The first belay hangs and is uncomfortable. There are a few loose bits near the start of pitch 2. One climber says a whole chunk has broken off, leaving a leaning flare with next to nothing for the feet, now the hardest part of its pitch. Which pitch is not stated."
+      }
+    },
+    "106616766": {
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "沿又细又别扭的内角往上，到第二个下降站。",
+            "en": "Awkward thin corners to the second rap station."
+          }
+        }
+      ]
+    },
+    "105717292": {
+      "descent": {
+        "zh": "沿原线下要两条绳，分三次降。别贪快并成两次，绳子会很难抽。\n① 从塔顶降到第 2 段顶上的平台，那里有两枚粗大的绳降挂片。\n② 降到第 1 站背后的下降站。\n③ 降到地面。落地的地方在塔的另一侧，和起步的平台相反，要绕一小段路回去。\n每一降多长没有写明。按两条 60 米绳准备，也有人说两条 50 米的就行。只有一条绳的话，第一降到不到得了平台说不准，从第 1 站到地面则一定要两条。\n还有一条更省事的路：从塔顶西北角靠边的保护站，沿 Excommunication 用一条 60 米或 70 米绳分四到五次降，一路垂直，不容易卡绳。一站一站降，别跳站，细节看那条线。两条路线的站和绳长不一样，别混着用。",
+        "en": "Rappelling the route takes two ropes and three rappels. Do not combine them into two, or the ropes will be very hard to pull.\n① Rap from the summit to the ledge above pitch 2, which has two fat rappel bolts.\n② Rap to the station behind the first belay.\n③ Rap to the ground. You land on the opposite side of the tower from the starting ledge and walk back around.\nThe length of each drop is not given. Plan on two 60 m ropes, though one climber says two 50 m ropes will do. With only one rope the first rappel may not reach, and from the first belay to the ground you must have two.\nThere is an easier way: from the anchors near the edge at the northwest corner of the summit, rappel Excommunication with one 60 m or 70 m rope in four or five drops, vertical and with little to snag on. Stop at every station and see that route for details. The two systems use different stations and rope lengths, so do not mix them."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105717292/honeymoon-chimney",
+        "https://www.mountainproject.com/area/105716853/the-priest",
+        "https://www.mountainproject.com/route/105718708/excommunication"
+      ]
+    },
+    "105718351": {
+      "src": [
+        "https://www.mountainproject.com/route/105718351/the-unforgiven",
+        "https://www.mountainproject.com/area/105717128/the-nuns",
+        "https://www.mountainproject.com/route/105718021/holier-than-thou"
+      ]
+    },
+    "105718606": {
+      "warn": {
+        "zh": "第 1 站靠不靠得住要自己看：有说是两枚挂片，也有说是个难受的悬空站，只有卡在缝里的两个岩塞、一枚岩钉和一枚老式挂片，要多带一个 0.75 号加固。也有人拍到那里装着供绳降用的 Metolius 挂片，说可以从那里下。第 2 段有人说又松又吓人，也有人说只是石头碎一点，保护很好。",
+        "en": "Judge the first anchor yourself. Some describe two bolts; another climber found an uncomfortable hanging belay on two stuck nuts, a pin and one old-style bolt, and wanted an extra #0.75 to back it up. Another photographed Metolius rappel bolts there and says you can rap from them. One party calls pitch 2 loose and scary; another found it broken but well protected."
+      }
+    },
+    "112339245": {
+      "sum": {
+        "zh": "刚离地那几米最难，裂缝细得只塞得进指尖。整条沿一道朝左的内角爬五段，第 3 段翻过大屋檐以后要往左横切，脚下一片空。",
+        "en": "Five pitches up a left-facing corner. The hardest climbing is the tips crack right off the ground. On pitch 3 an exposed traverse goes left after the big roof."
+      }
+    },
+    "111660506": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "202590586": {
+      "descent": {
+        "zh": "沿 Voodoo Child 绳降，要两条绳，或者一条绳加一条牵引绳。下面的长度来自旁边的 Super Natural。\n① 第 3 段顶上还不到台地顶，先往北走，爬一小截约 3 米的烟囱上去。再在顶上往北走约 5 分钟，找 Voodoo Child 的顶站。它朝南，上面的旧绳套老远就看得见。\n② 用一条 60 米绳，经过中间站，分两次降到 Voodoo Ledge，应该就是 Voodoo Child 第 2 站那个平台。每降多长没有写明，先核实。别跳过中间站，有人跳过以后绳子抽不下来。\n③ 用两条绳降约 61 米，到 Voodoo Child 第 1 段顶上的平台。这个数比 60 米绳还长约 1 米，降之前先确认两头都够得到平台。\n④ 再用两条绳降约 53 米到地。\n背包可以留在 Voodoo Child 墙脚，把走路的鞋带上去，下来就不用穿着攀岩鞋往回走。",
+        "en": "Rappel Voodoo Child with two ropes, or one rope and a tag line. The distances come from nearby Super Natural.\n① Pitch 3 ends below the true top. Walk north and scramble up a short chimney of about 3 m (10 ft) first. Then walk north along the top for about 5 min to the Voodoo Child top anchor. It faces south and its old slings show from far off.\n② With one 60 m rope, rappel twice to Voodoo Ledge, stopping at the station in between. Voodoo Ledge should be the ledge at the second belay of Voodoo Child. The length of each drop is not stated, so check. One party skipped that station and could not pull the ropes.\n③ With two ropes, rappel about 61 m (200 ft) to the ledge above pitch 1 of Voodoo Child. That is about 1 m (3 ft) more than a 60 m rope, so make sure both ends reach the ledge before you go.\n④ With two ropes, rappel about 53 m (175 ft) to the ground.\nLeave your packs below Voodoo Child and carry your walking shoes, so you need not hike back in climbing shoes."
+      }
+    },
+    "109589510": {
+      "sum": {
+        "zh": "爬的是 North Sister，前两段它还和 Sister Superior 连在一起，再往上才分成两座塔。一共四段。先靠很小的塞子保护，从右边绕过一道屋檐，后面还要挤过另一道屋檐，那里的缝宽到约 25 厘米。",
+        "en": "Four pitches up North Sister, which stays joined to Sister Superior for the first two. Tiny gear protects the way around the right side of one roof, then a crack that opens to about 25 cm (10 in) splits the next."
+      },
+      "descent": {
+        "zh": "① 顶上的下降站在东边，2014 年 10 月翻新过，但位置不适合保护跟攀。先在大石头后面搭站，把人接上来，再走过去。\n② 从东边的站用两条 60 到 70 米绳往下降。降几次、落在哪里都没有写明，先核实。这条线在西壁标的约 79 米，比一条绳还长，东边有多高没有写明，别指望一次就能到地。\n有人用两条 70 米绳从背面下来，说 60 米绳也够，50 米绳还得倒攀一截。那一面平台和石块多，绳子卡住用力拽的时候，防着石头掉下来。\n第 1 段顶上的平台也有一个固定下降站，可它在西壁，从东边降下来不一定经过，别把它算进去。",
+        "en": "① The rappel anchor is on the east side. It was refurbished in October 2014 but is badly placed for belaying. Bring your partner up from behind the big boulders first, then walk over.\n② Rappel from it with two 60–70 m ropes. The number of rappels and where you land are not stated, so check first. The climb on the west face is given as about 79 m (260 ft), longer than either rope, and the height of the east side is unknown. Do not count on reaching the ground in one rappel.\nOne party rappelled off the back with two 70 m ropes and says 60 m ropes also make it, while 50 m ropes mean some downclimbing. That side has many ledges and blocks, so watch for falling rock if you pull hard on a stuck rope.\nThe ledge above pitch 1 also has a fixed rappel station, but it is on the west face and you may not pass it coming down from the east. Do not plan on it."
+      }
+    },
+    "105717373": {
+      "descent": {
+        "zh": "沿这条线绳降，每一站都用最新的那组。\n降几次，说法对不上。第 1 段塌掉、重开以后的走法，说的是用一条 70 米绳降四次。另外还有一条 70 米绳降三次、一条 60 米绳降四次的说法，是塌之前还是之后的没有写明。\n标的全长约 107 米，70 米绳降三次最多 105 米，按这个算不够。带 70 米绳，先按四次准备。每一降多长没有写明，先核实。\n最要当心的是下半截。第 3 段顶上用左上方那个新站，别用旧站。再往下，第 2 站得自己搭，第 1 站的双挂片又横着隔了约 9 米。中间该停在哪里、能不能一次到地，都没有写明，上去之前先打听清楚。\n有人带两条绳下来过，看说法是塌之前的事：从峰顶一降到下半截那道窄缝的顶上，再一降到地，还说那里有两组站，要用新的。现在还行不行没有写明。\n有人说顶下面那一站是钻孔角钉，从那里往下降，力是往外拔的，不太放心。",
+        "en": "Rappel the route and use the newest anchor at each station.\nAccounts differ on the number. Pitch 1 collapsed, and the account of the rebuilt route gives four rappels with one 70 m rope. Three rappels with a 70 m rope, or four with a 60 m rope, are also mentioned, but it is not clear whether those date from before the collapse.\nThe route is given as about 107 m (350 ft), and three rappels on a 70 m rope cover at most 105 m, which falls short. Bring a 70 m rope and plan on four. The length of each drop is not stated, so check first.\nTake most care low down. On top of pitch 3 use the new anchor, up and left of the old one. Below it, the second belay is one you build yourself, and the two bolts of the first belay are about 9 m (30 ft) off to the side. Where to stop on the way, or whether one rappel reaches the ground, is not stated. Find out before you go up.\nOne party came down on two ropes, apparently before the collapse. The first rappel left the summit and stopped on top of the squeeze low on the route, where there were two sets of anchors and they say to use the newer. The second reached the ground. Nobody says whether that still works.\nOne climber says the station below the summit has drilled angles and was uneasy rappelling from it, because the pull is outward."
+      }
+    },
+    "105937546": {
+      "descent": {
+        "zh": "从 Jah Man 绳降，每一站都用最新的那组。\n降几次，说法对不上。Jah Man 的第 1 段塌过，重开以后的走法说的是用一条 70 米绳降四次。另外还有一条 70 米绳降三次、一条 60 米绳降四次的说法，是塌之前还是之后的没有写明。带 70 米绳，先按四次准备。每一降多长没有写明，先核实。\n下面的站已经换了地方。Jah Man 第 3 段顶上是新站，从那里往下该停在哪里、能不能一次到地，都没有写明，上去之前先打听清楚。\n有人带两条绳从峰顶分两次降下来过，看说法是塌之前的事，现在还行不行没有写明，细节看 Jah Man。",
+        "en": "Rappel Jah Man and use the newest anchor at each station.\nAccounts differ on the number. Pitch 1 of Jah Man collapsed, and the account of the rebuilt route gives four rappels with one 70 m rope. Three rappels with a 70 m rope, or four with a 60 m rope, are also mentioned, but it is not clear whether those date from before the collapse. Bring a 70 m rope and plan on four. The length of each drop is not stated, so check first.\nThe lower anchors have moved. There is a new one on top of pitch 3 of Jah Man. Where to stop below it, or whether one rappel reaches the ground, is not stated. Find out before you go up.\nOne party came down from the summit in two rappels on two ropes, apparently before the collapse. Nobody says whether that still works. See Jah Man."
+      },
+      "warn": {
+        "zh": "第 2 段起步那里原来有一块要命的大石头，有人说已经没了。",
+        "en": "A deadly loose block used to sit at the base of pitch 2. One climber says it is gone."
+      }
+    },
+    "105717301": {
+      "p": 5
+    },
+    "108720452": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "107399568": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "106090916": {
+      "descent": {
+        "zh": "沿原路绳降，第 3 个下降站后来多加了一枚挂片。一共降几次、绳子要多长都不清楚，先核实。最长的一段是第 7 段，约 55 米，按这个算要两条 60 米绳接起来降，只多出约 5 米。",
+        "en": "Rappel the route. One party added a bolt at the third rappel station. The number of rappels and rope length are not stated, so check first. The longest pitch is the seventh, about 55 m (180 ft). By that measure you need two 60 m ropes tied together, with only about 5 m (17 ft) to spare."
+      }
+    },
+    "105917588": {
+      "sum": {
+        "zh": "这座塔上最容易的一条，可也不轻松，在 The Oracle 南面爬八段。前五段在挂片梯、脏裂缝和山脊上绕。第 6 段沿一道脚下很空的岩台走到两枚藏着的挂片，从那里绳降到鞍口。第 7 段自由攀 5.10-，最后靠挂片梯上顶。",
+        "en": "Eight pitches on the south side, the easiest way up The Oracle but still serious. Bolt ladders, dirty cracks and a ridge lead to pitch 6, where you follow an airy ledge to two hidden bolts and rappel into a notch. Pitch 7 is 5.10- free climbing and a bolt ladder finishes."
+      }
+    },
+    "110529478": {
+      "warn": {
+        "zh": "第 4 段要把冰镐抛上去挂住，再沿绳子升上去，中间补几枚鸟嘴钉做后备。标 A3 到 A4，就看抛得准不准。有人改用便宜的抛钩，抛了约 15 次才挂住，只有一个钩齿勾在泥沿上，人就这样吊了约 10 分钟。第 5 段要在泥柱之间跳过去，末尾再绳降到山脊最低的豁口。",
+        "en": "On pitch 4 you throw an ice axe until it catches, then jug the rope, adding a few beaks as backup. It goes at A3 to A4 depending on the throw. One climber used a cheap grappling hook instead. It caught after about 15 throws, and a single tooth on a mud edge held body weight for some 10 minutes. Pitch 5 needs jumps between mud hoodoos and ends with a rappel to the lowest notch in the ridge."
+      }
+    },
+    "108688905": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "120549799": {
+      "descent": {
+        "zh": "这条线怎么下来、要多长的绳子，没人说过，先核实。The Titan 上说得清楚的下撤路在 Finger of Fate 和 Sundevil Chimney，可以先看那两条，都要带两条绳。",
+        "en": "No descent or rope length is given for this line. Check first. Finger of Fate and Sundevil Chimney both have a described way off The Titan, so read those. Both call for two ropes."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120549799/naked-lunch",
+        "https://www.mountainproject.com/area/105717006/the-titan",
+        "https://www.mountainproject.com/route/105717568/finger-of-fate",
+        "https://www.mountainproject.com/route/105717388/sundevil-chimney"
+      ]
+    },
+    "105717397": {
+      "descent": {
+        "zh": "从塔顶沿 Sundevil Chimney 或者 Finger of Fate 绳降，两条都行，都要带两条绳：Sundevil Chimney 头两段每段都超过 46 米，Finger of Fate 那边沿沟下去也是用两条绳降。在哪里接过去不清楚，先看那两条线的下撤，再核实。",
+        "en": "From the summit rappel either Sundevil Chimney or Finger of Fate. Bring two ropes for both: the first two pitches of Sundevil Chimney are over 46 m (150 ft) each, and the gully on Finger of Fate also takes double-rope rappels. Where to join them is not stated. Read the descents for those two routes, then check."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105717397/worlds-end",
+        "https://www.mountainproject.com/area/105717006/the-titan",
+        "https://www.mountainproject.com/route/105717568/finger-of-fate",
+        "https://www.mountainproject.com/route/105717388/sundevil-chimney",
+        "https://www.mountainproject.com/route/116150592/sundevil-chimney-free"
+      ]
+    },
+    "108067136": {
+      "warn": {
+        "zh": "要先爬 Sandbag 到大平台，再横切两段。Sandbag 现在的两个站都在大平台下面，有人说平台那里的石头太软，打不住保护站，上去之前先想好在哪里设站。",
+        "en": "You first climb Sandbag to the big ledge, then traverse it for two pitches. Both current anchors on Sandbag are below that ledge, and the rock up there is said to be too soft to hold one. Work out your belays before you go."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/108067136/weapons-of-love",
+        "https://www.mountainproject.com/area/125395172/ne-crag",
+        "https://www.mountainproject.com/route/105963815/sandbag"
+      ]
+    },
+    "107528638": {
+      "pitches": [
+        {},
+        {},
+        {
+          "t": {
+            "zh": "先往南挪到有大石头的平台，从那里起步。爬很沙的裂缝上到石台。有人说这道缝也能绕，走紧挨着的右边，或者左边远处，两边都没有保护。上了石台，再爬一道明显的 5.6 烟囱，到顶上那块大石头。最后手脚并用走一小段 3 级，就到峰顶。",
+            "en": "Move south to a ledge with a big boulder and start there. Take the sandy crack to a shelf. One climber says you can also pass it just to the right or well to the left, both without protection. Then the obvious 5.6 chimney to a block at the top. A short third-class scramble reaches the summit."
+          }
+        }
+      ]
+    },
+    "106674255": {
+      "gear": {
+        "zh": "一条 60 米绳，再带备用扁带或辅绳，下降站可能要自己补。短墙不放保护也行，有人说能放一点，但不太牢。不放心的话，让先爬上去的人坐着保护后面的人。",
+        "en": "One 60 m rope plus spare webbing or cord in case a rappel anchor needs it. The short wall can go without gear. One climber found some, none of it great. Whoever climbs it first can give the others a seated belay."
+      },
+      "descent": {
+        "zh": "① 沿石板往第一次绳降落到的那个山谷下，对准正下方一座小尖塔。有人提醒，要先贴着一道小直墙的底下横着走，过了那道明显的豁口再往下。\n② 沿小尖塔旁边的沟往下，走到断崖，用两枚胶栓带链条的站绳降到底，整个人是悬空的。\n③ 沿沟走出去，右转，走回停车场。\n算上去时那次，全程一共绳降两次，各多长没有写明，先核实。有人带一条 60 米绳走完。",
+        "en": "① Go down the slabs toward the valley where the first rappel landed, aiming for a small pinnacle straight below. One climber adds that you traverse under a short vertical wall, past an obvious gash, before you head down.\n② Follow the gully beside it to a cliff and make a free-hanging rappel from two glue-ins with chains.\n③ Walk out along the gully, turn right and return to the car.\nCounting the one on the way up there are two rappels. Their lengths are not stated, so check first. One party used a single 60 m rope."
+      },
+      "warn": {
+        "zh": "石板湿了很危险，走不惯陡石板的人会很难受。有人给下降站换过新绳带，后来发现被人拿走，换成了破旧的，所以要自己带扁带或辅绳。下山时认准那座小尖塔，别走过了。",
+        "en": "The slabs are dangerous when wet and unpleasant if steep slabs bother you. One climber rebuilt the rappel anchors and later found the new webbing swapped for junk, so bring your own. On the way down, do not miss the small pinnacle."
+      }
+    },
+    "126371276": {
+      "sum": {
+        "zh": "右边有个把手，双手并在上面起步。左手远远够到顶沿，右手并上去，脚慢慢走高，再翻上去。底下是软沙地。",
+        "en": "Match the right hold, reach far left to the lip, match, and walk feet high to mantel. Soft sand landing."
+      }
+    },
+    "105968051": {
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "沿宽缝往上，过一枚钻孔岩钉，后面还是宽缝，一直到下降站。",
+            "en": "Pass a drilled pin in the offwidth and continue to the rap station."
+          }
+        }
+      ]
+    },
+    "106592924": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "108752805": {
+      "descent": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "200567324": {
+      "loc": {
+        "zh": "认线看挂片：都是胶栓，螺栓又粗又大，末端露着螺母。",
+        "en": "Look for big bolts with nuts on the ends, glued into the rock."
+      }
+    }
+  }
+}

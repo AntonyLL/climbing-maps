@@ -1,0 +1,232 @@
+{
+ "crags": {
+  "abraxas-wall": {
+   "warn": {
+    "zh": "停车位置未核实。地图末段约 314 米只是方向示意，得先找到过溪点。雨后等砂岩彻底干透再爬。",
+    "en": "Parking location unverified. The last 314 m (1,030 ft) on the map are a bearing only—find the crossing first. After rain, wait until the sandstone is completely dry."
+   }
+  },
+  "isolated-climbs": {
+   "way": {
+    "zh": "从 Amasa Back 先沿公路认 Abraxas Wall，去 Farm 要在对面无路上坡找朝右开的内角。去 The Kind 从 Kane Springs 下方的发卡弯顺冲沟往下游走，在右壁找内角。Bounce Test 远在柏油路那一段，隔河正对 Wall Street，找第三片薄岩脊。",
+    "en": "From Amasa Back, locate Abraxas Wall along the road. For Farm, head uphill off trail on the opposite side to a right-facing corner. For The Kind, follow the drainage downstream from the lower switchback at Kane Springs to the right wall. Bounce Test is back on the paved stretch opposite Wall Street across the river, on the third thin fin."
+   }
+  },
+  "stimulants-wall": {
+   "warn": {
+    "zh": "地图末段约 323 米只是方向示意，沿公路找墙，别横切山坡。",
+    "en": "The last 323 m (1,060 ft) are a bearing only. Stay on the road to find the wall."
+   }
+  },
+  "ice-cream-parlor": {
+   "warn": {
+    "zh": "柏油路结束后沿土路进 Kane Creek 峡谷约 5.8 公里到这里，全地形车多、灰尘大（据 Mountain Project 区域页）。雨后等砂岩彻底干透再爬。",
+    "en": "After the pavement ends, drive about 5.8 km (3.6 mi) into Kane Creek Canyon on dirt; expect heavy ATV traffic and dust (per Mountain Project). After rain, wait until the sandstone is completely dry."
+   }
+  },
+  "camalot-wall": {
+   "warn": {
+    "zh": "停车位置未核实。图上末段约 319 米只是方向示意。谷对面还有一处也叫 Camalot。",
+    "en": "Parking location unverified. The last 319 m (1,047 ft) are a bearing only. There’s another Camalot across the valley."
+   }
+  },
+  "ledge-c-boulders": {
+   "warn": {
+    "zh": "停车位置未核实，步道起点距图钉约 128 米，石块旁曾有碎玻璃。过 Ledges 营地后很快需要高底盘四驱车。雨后等砂岩彻底干透再爬。",
+    "en": "Parking is unverified, the trail starts about 128 m (420 ft) from the pin, and broken glass has been reported by the boulders. Beyond Ledges Campground the road soon requires high clearance and 4WD. After rain, wait until the sandstone is completely dry."
+   }
+  },
+  "invert-offwidth-boulder-circuit": {
+   "warn": {
+    "zh": "停车位置未核实；图钉只代表第一站，各石头分散在沿路多处，不能顺着编号一路走。过 Ledges 营地后很快需要高底盘四驱车。雨后等砂岩彻底干透再爬。",
+    "en": "Parking is unverified; the pin marks only the first stop and the problems are scattered along the road, not in walking order. Beyond Ledges Campground the road soon requires high clearance and 4WD. After rain, wait until the sandstone is completely dry."
+   }
+  }
+ },
+ "routes": {
+  "105717451": {
+   "descent": {
+    "zh": "从双挂片站绳降或放人下来，约 23 米。",
+    "en": "Rap or lower about 23 m (75 ft) from the two bolts."
+   }
+  },
+  "105717556": {
+   "loc": {
+    "zh": "据 Mountain Project 线路页，从 Moab 沿 Kane Creek Road 过 Moab Rim 步道口，在柏油路结束前左转上土路，沿崎岖支路靠左去岩壁。隔河正对 Wall Street，找第三片薄岩脊脚下的两枚挂片。",
+    "en": "Per the Mountain Project route page, pass the Moab Rim trailhead on Kane Creek Road, turn left onto the uphill dirt road before the pavement ends, and keep left on rough tracks toward the cliffs opposite Wall Street. Look for two bolts at the foot of the third thin fin."
+   }
+  },
+  "105717586": {
+   "gear": {
+    "zh": "原记录为 0.5–3 号 Friend 两套、小型三凸轮机械塞一套、中号岩塞数枚，第一站可能用到约 10 厘米的塞（约 4 号 Camalot）。顶上有固定站，评论提到主壁第一段顶有链站。",
+    "en": "Original rack lists double #0.5–3 Friends, a set of TCUs and medium nuts, plus a 10 cm (4 in, roughly Camalot #4) piece for the first belay. Fixed anchors at the top; a comment also mentions chains on the main wall at pitch 1."
+   },
+   "descent": {
+    "zh": "从固定站拉长保护绳扣触顶后返回，绳降约 50 米到地面（需要双绳，单绳够不到地）。",
+    "en": "Stay on a long tether to tag the summit, return to the fixed anchors and make a 50 m (164 ft) rappel to the ground (requires two ropes; a single rope will not reach)."
+   },
+   "warn": {
+    "zh": "下撤绳降约 50 米，必须带双绳，单绳下不到地。上部砂岩松脆，进出高处挂片前后保护间隔大。有人连成一段，正文建议分两段减少绳阻。",
+    "en": "The 50 m (164 ft) rappel requires two ropes; a single rope will not reach the ground. Upper rock is brittle with runouts on both sides of the high bolt. Some climbers link the pitches, but the description favors two to limit drag."
+   }
+  },
+  "105717799": {
+   "warn": {
+    "zh": "评论称可用单根 60 米绳下撤，但第二降据报约 30.5 米，单根 60 米绳余量极险，保守做法带 70 米绳或双绳。第四段站旁有人报告一大片可疑岩片。末段正文写 5.12，线路总评 5.12-。",
+    "en": "Comments report using a single 60 m rope, but the second rappel is given as about 30.5 m (100 ft)—conservatively bring a 70 m rope or two ropes. A large suspect flake is reported at the fourth belay. The last pitch is described as 5.12 against an overall 5.12-."
+   }
+  },
+  "105718264": {
+   "gear": {
+    "zh": "正文列小机械塞一套、约 6 枚 0.75 号和 1 枚 1 号，但多条评论称 0.75 号用不上、主缝实为多枚 0.4–0.5 号，起步及下段另需 2 号和 4 或 5 号。尺寸有分歧，多备小号。双挂片站。",
+    "en": "Description lists small cams, about six #0.75s and a #1, but multiple comments say #0.75 doesn’t fit—the main crack takes multiple #0.4–0.5s, plus #2 and #4 or #5 low down. Sizes are disputed; bring extra small cams. Two-bolt anchor."
+   }
+  },
+  "105718417": {
+   "descent": {
+    "zh": "未查到保护站情况和下撤方式（保护栏仅列一根约 61 米的绳）。",
+    "en": "Anchor and descent method are undocumented (Protection lists only a single 61 m (200 ft) rope)."
+   },
+   "warn": {
+    "zh": "有张照片左右翻转，按右开内角认线。溪里有水时可能要涉水，评论提到墙脚有碎玻璃。",
+    "en": "A photo is mirrored—look for a right-facing corner. Expect wading if the creek is running, and a comment notes broken glass at the base."
+   }
+  },
+  "105873622": {
+   "descent": {
+    "zh": "全线标长约 182 米，双绳长降 3 次，单根所需长度未注明，出发前核对绳长。",
+    "en": "Listed at about 182 m (600 ft) with three long double-rope rappels; individual rope lengths are unspecified—verify before starting."
+   }
+  },
+  "105884209": {
+   "descent": {
+    "zh": "①第三段顶可用双绳降约 60 米到地。②若爬到第四段顶，同样用双绳先降约 50 米到第三段中途的绳降站，再双绳降回地面。",
+    "en": "① From the third belay a 60 m (197 ft) double-rope rappel reaches the ground. ② From the fourth belay make a 50 m (164 ft) double-rope rappel to the intermediate station on pitch 3, then another double-rope rappel to the ground."
+   }
+  },
+  "105906545": {
+   "descent": {
+    "zh": "可从顶上沿步道走下（据同线自由攀版 Epitaph），也可绳降。评论称顶上第一降容易卡绳，建议先单绳降第一段，之后再接双绳下撤；各站位置和所需绳长未核实。",
+    "en": "Walk off via the trail from the top (per the free version, Epitaph) or rappel. A comment flags sticky ropes on the top rappel and advises a single-rope first rap before doubling up the ropes; stations and rope lengths are unverified."
+   },
+   "warn": {
+    "zh": "左起步横移很长，注意绳阻和平台松石。评论称第四段局部岩质松散如沙。全线标长约 114 米，绳降各站距离和所需绳长均未核实。",
+    "en": "Expect drag and loose blocks on the long traverse from the left start. A comment notes sugary rock in spots on pitch 4. Listed at about 114 m (375 ft); rappel distances and required rope lengths are unverified."
+   }
+  },
+  "105938866": {
+   "gear": {
+    "zh": "0.4–5 号机械塞，原记录 1–旧款 3.5 号各三枚、4 号两枚，出口要旧款 4.5 号或更大。前两段挂片站，另带副绳下撤。",
+    "en": "Cams #0.4–5 with triples from #1 through old #3.5, two #4s, and an old #4.5 or larger for the exit. Bolted belays on pitches 1 and 2. Bring a tag line for descent."
+   },
+   "warn": {
+    "zh": "全线标长约 55 米，悬空双绳下降很可能够不到第二站，出发前核对双绳长度。全线标 5.11a/b，有人觉得接近 5.11b/c。",
+    "en": "Listed at about 55 m (180 ft); the free-hanging double-rope rappel likely misses the second belay—verify rope lengths before starting. Rated 5.11a/b, though one climber suggested 5.11b/c."
+   }
+  },
+  "106096516": {
+   "warn": {
+    "zh": "保护评级 PG13，保护间隔大，见到可靠的塞位就用。",
+    "en": "Rated PG13. Gear is spaced; take sound placements when they appear."
+   }
+  },
+  "106341805": {
+   "descent": {
+    "zh": "①直接沿原线绳降 3 次到地。②若要上真正的顶峰，先下攀短烟囱，横移进 The Fuzzy Bunny Crack 登顶，再从临河面绳降 3 次到地。两种下法均未注明所需绳长。",
+    "en": "① Rap the route directly in three rappels. ② To reach the true summit, downclimb a short chimney, traverse into The Fuzzy Bunny Crack to summit, then make three rappels down the river side. Rope length is unspecified for both."
+   },
+   "warn": {
+    "zh": "末段有大块松石，留意下方绳伴。全线标长约 121 米、分 3 次绳降但未注明绳长，单根 60 米绳可能不够，出发前核对绳长。",
+    "en": "Watch for large loose blocks above your partner on the final pitch. Listed at about 121 m (400 ft) with three rappels and no rope length given; a single 60 m rope may fall short—verify rope length."
+   },
+   "pitches": [
+    {},
+    {},
+    {
+     "t": {
+      "zh": "沿槽卡宽手，绕过大松石，最后卡指翻顶。",
+      "en": "Jam wide hands in a groove past loose blocks and top out on fingers."
+     }
+    }
+   ]
+  },
+  "106341840": {
+   "gear": {
+    "zh": "0.5–6 号机械塞两套（至少备两枚大号塞），另带一套岩塞、长扁带和 1 把快挂（第四段有 1 枚挂片）。塔顶有挂片站。",
+    "en": "Double cams #0.5–6 (at least two big cams), nuts, long slings and one draw for the pitch 4 bolt. Bolted summit station."
+   },
+   "warn": {
+    "zh": "部分岩块松动，尤其留意第一段平台。全线标长约 121 米但未注明绳长，出发前核对下撤所需绳长和是否需双绳。",
+    "en": "Watch for loose blocks, particularly at the first ledge. Listed at about 121 m (400 ft) with no rope length given; verify required rope length and whether two ropes are needed."
+   }
+  },
+  "106341873": {
+   "descent": {
+    "zh": "①从第二段顶站可直接绳降到地面。②登顶后向左转到 The Fuzzy Bunny Crack，从顶站绳降到该线第二段顶，再沿该线降回地面。两种下法所需绳长都未注明。",
+    "en": "① From the pitch 2 belay you can rappel to the ground. ② From the summit move left to The Fuzzy Bunny Crack, rap from its summit station to the top of its pitch 2, then continue down that route. Rope lengths for both options are unspecified."
+   },
+   "warn": {
+    "zh": "线路分类只列传统攀，正文写有器械动作。末段内角松动，戴头盔。全线标长约 121 米但未注明绳长，出发前核对两种下撤所需绳长。",
+    "en": "Listed as trad, but the description includes aid. Wear a helmet for loose rock in the final corner. Listed at about 121 m (400 ft) with no rope length given; verify rope length for either descent."
+   }
+  },
+  "106343976": {
+   "warn": {
+    "zh": "全线标长约 61 米，评论称用两根 60 米绳绳降也几乎没有余量，单绳下不到地，出发前核对双绳长度。",
+    "en": "Listed at about 61 m (200 ft); a comment reports almost no margin even with two 60 m ropes—a single rope will not reach. Verify double-rope lengths before starting."
+   }
+  },
+  "106596078": {
+   "warn": {
+    "zh": "保护评级 PG13，第三段出站难放塞，失手可能撞平台。正文末段标 5.11c，评论有人评到 5.12b，线路总评 5.12-。",
+    "en": "Rated PG13; poor gear off the third-pitch ledge creates ledge-fall potential. The final pitch is described as 5.11c, with a comment suggesting 5.12b (overall 5.12-)."
+   }
+  },
+  "107606557": {
+   "warn": {
+    "zh": "保护评级 PG13，岩架上难给保护员建站，最初几步约 5.8，失手可能把绳伴带下去。末段附近的挂片属 Linda’s Way。",
+    "en": "Rated PG13; there’s little to anchor the belayer on the ledge, and a slip on the opening 5.8 moves could pull both climbers off. The bolt near the finish belongs to Linda’s Way."
+   }
+  },
+  "108452971": {
+   "warn": {
+    "zh": "正文列 3 枚挂片，评论称难点中间一枚已缺失，只剩两枚。岩面可能积沙。标长约 42 米，60 米绳放不到地，据报 80 米绳也仅勉强够，核对绳长。",
+    "en": "Three bolts are described, but a climber reports the middle crux bolt is missing, leaving two. Expect sand. Listed at about 42 m (140 ft); a 60 m rope will not reach the ground and even an 80 m rope reportedly barely reaches—verify rope length."
+   }
+  },
+  "108711431": {
+   "warn": {
+    "zh": "标长约 91 米、仅分两次绳降且未注明绳长，单根 60 米绳不够，出发前核对是否需双绳及绳长。",
+    "en": "Listed at about 91 m (300 ft) with only two rappels and no rope length given; a single 60 m rope is not enough—verify double-rope setup and rope length."
+   }
+  },
+  "110598759": {
+   "warn": {
+    "zh": "保护评级 PG13，起步无保护，第一处塞子放在岩片后，过岩片前有跌回平台的危险。标长约 30 米且未注明绳长，60 米绳放人回平台可能不够，核对绳长。",
+    "en": "Rated PG13; no gear at first and initial placements go behind a flake, with ledge-fall danger before clearing it. Listed at about 30 m (100 ft) with no rope length given; a 60 m rope may not reach the ledge on lowering—verify rope length."
+   }
+  },
+  "116171082": {
+   "gear": {
+    "zh": "机械塞一套和足量快挂（第二段共 9 枚挂片），第一段尤其要放塞，段末双挂片站。",
+    "en": "Single cams and enough draws for pitch 2’s 9 bolts; place gear especially on pitch 1, which ends at two bolts."
+   },
+   "warn": {
+    "zh": "接近石板的挂片数有一枚和三枚两种说法。评论提到第二段前半岩点空响，站上扁带严重褪色。全线标长约 76 米，若不步行而改从第二段绳降，须先核对绳长。",
+    "en": "Accounts count one or three bolts on the approach slab. A climber reports hollow holds early on pitch 2 and badly faded anchor webbing. Listed at about 76 m (250 ft); if rappelling from pitch 2 instead of walking off, verify rope length first."
+   }
+  },
+  "120893250": {
+   "warn": {
+    "zh": "未查到塔顶保护站和下撤方式，标长约 30 米，出发前核对如何下塔及所需绳长。",
+    "en": "Summit anchor and descent are undocumented on this 30 m (100 ft) tower; verify how to get down and required rope length before starting."
+   }
+  },
+  "125386717": {
+   "warn": {
+    "zh": "起步岩石松，第一枚挂片高，别只带快挂。标长约 29 米且未注明绳长，60 米绳放人余量很小，核对绳长。",
+    "en": "Loose start and a high first bolt—draws alone won’t cover it. Listed at about 29 m (95 ft) with no rope length given; a 60 m rope leaves very little margin on lowering—verify rope length."
+   }
+  }
+ }
+}

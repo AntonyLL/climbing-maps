@@ -1,0 +1,284 @@
+{
+  "crags": {
+    "chrysler-crack-buttress": {
+      "warn": {
+        "zh": "进山要绕行，途中有两处五级攀爬。回程也可从所有运动线右侧的链条站绳降到 Chrysler Crack 下方大平台，再沿石板走回步道，所需绳长未注明。",
+        "en": "Allow extra time for the detour and two fifth-class steps. To avoid reversing them, a chain station right of all the sport lines rappels to the broad ledge below Chrysler Crack (rappel length unspecified), where you can walk down slabs."
+      }
+    }
+  },
+  "routes": {
+    "105732302": {
+      "warn": {
+        "zh": "R，最后一个挂片上方约 6 米才有机械塞位，且中途站的岩质与所需塞号存在不同说法（有松石报告）。连爬几乎用尽 70 米绳，跟攀需留意绳子延展。只有线路描述一个来源。",
+        "en": "R: expect about 6 m (20 ft) from the last bolt to a cam placement, with conflicting notes on gear and loose rock at the intermediate stance. Linking nearly uses up a 70 m rope and leaves significant stretch for the second. Only the route description is available."
+      }
+    },
+    "105732305": {
+      "warn": {
+        "zh": "R，具体缺保护的位置未说明。指南分两段，这里按一次连爬记为一段，70 米绳没有余量。只有线路描述一个来源。",
+        "en": "R, with no specific runout identified. The guidebook splits it into two pitches, while the single-pitch linkup listed here leaves no spare on a 70 m rope. Only the route description is available."
+      }
+    },
+    "105732647": {
+      "warn": {
+        "zh": "第二段标 PG。这里发生过致命绳降事故，线路描述只给步行下撤，未提供原线绳降方案。只有线路描述一个来源。",
+        "en": "Pitch two is rated PG. A fatal rappel accident happened here; the description gives a walk-off only, with no rappel plan. Only the route description is available."
+      },
+      "gear": {
+        "zh": "全套传统攀装备，最大到 Black Diamond 4 号（约 10 厘米宽的缝）。第一站是挂片站，第二段岩面有 2 个挂片，顶站配置未写明。",
+        "en": "Full rack to 10 cm (4 in, #4). The first belay is bolted, pitch two has two bolts on the face, and the summit anchor is unspecified."
+      },
+      "descent": {
+        "zh": "步行下撤：从顶上先向右下走，再向左折回穿过豁口。跟着沿途的石堆标记进沟，沿沟手脚并用下回墙脚。",
+        "en": "Walk off: head down and right from the top, then double back left through a notch. Follow frequent cairns into a gully and scramble down to the base."
+      }
+    },
+    "105813481": {
+      "gear": {
+        "zh": "机械塞从指缝尺寸到 3 号（约 7.5 厘米），带几个快挂和长扁带，用来延长第一枚挂片等处的保护。屋檐上方有固定站。",
+        "en": "Cams from fingers to 7.5 cm (3 in, #3), a few draws, and long slings to extend placements including the first bolt. Fixed anchor above the roof."
+      }
+    },
+    "105813502": {
+      "gear": {
+        "zh": "常规一套，偏重岩塞和 2.5 厘米以内（约到 0.75 号）的小号装备。4 个挂片，灌木旁可自设站。",
+        "en": "Standard rack with nuts and plenty of small gear to 2.5 cm (1 in, around #0.75). Four bolts; gear belay by the bush."
+      }
+    },
+    "105813507": {
+      "warn": {
+        "zh": "R。最后一个挂片到中途站约 8 米没有保护，第二段没有挂片，放塞机会也少。只有线路描述一个来源。",
+        "en": "R. Expect about an 8 m (25 ft) runout from the last bolt to the midway station, and no bolts with few placements on pitch two. Only the route description is available."
+      },
+      "gear": {
+        "zh": "起步用 0.4 或 0.5 号机械塞，另带快挂、岩塞和 2.5 厘米以内（约到 0.75 号）的小号装备。中途有绳降站，上段在灌木旁自设站。",
+        "en": "A #0.4 or #0.5 cam for the start, draws, nuts, and small gear to 2.5 cm (1 in, around #0.75). Midway rappel anchor, then a gear belay near a bush."
+      }
+    },
+    "105818849": {
+      "warn": {
+        "zh": "挂第 3 把快挂时仍可能落地，常有人预挂前两枚。旧评论报告第一把固定快挂的锁门有问题，现状未核实。",
+        "en": "Ground-fall risk remains at the third clip, so many climbers stick-clip the first two. An older report flags a faulty gate on the first fixed draw, and its current condition is unknown."
+      }
+    },
+    "105851602": {
+      "gear": {
+        "zh": "两段分别约 5–6 个和 5 个挂片，另带一套岩塞和小号三凸轮机械塞补保护。两站配置都未注明。",
+        "en": "About five or six bolts on pitch one and five on pitch two, plus nuts and TCUs to supplement the bolts. Neither anchor is described."
+      }
+    },
+    "105887571": {
+      "warn": {
+        "zh": "评论估宽处约 23–30 厘米，对是否必须带超大号装备说法不一。普通宽缝装备未必能保护全程，评论提醒尽量不要脱落。",
+        "en": "Comments estimate the widest sections at 23–30 cm (9–12 in) and differ on whether extra-wide gear is needed. A typical offwidth rack may not protect the whole crack, and commenters advise against falling."
+      }
+    },
+    "105912624": {
+      "gear": {
+        "zh": "常规一套到 2 号（约 5 厘米），另带小号三凸轮机械塞，顶端可用 0 号 TCU。挂片站。",
+        "en": "Standard rack to 5 cm (2 in, #2) plus TCUs, including a #0 for the finish. Bolted anchor."
+      }
+    },
+    "106339705": {
+      "warn": {
+        "zh": "标为 3 段，但正文只写到第二站；第二段指南写 5.5，描述者觉得难得多。两枚挂片之间不要向外拉裂缝左侧的薄岩片。只有线路描述一个来源。",
+        "en": "Listed as three pitches though only two are described, and the author found pitch two much harder than the guidebook’s 5.5. Avoid pulling outward on the flake left of the crack between the bolts. Only the route description is available."
+      }
+    },
+    "108523672": {
+      "gear": {
+        "zh": "一套机械塞到约 2.5 厘米（约 0.75 号），另带岩塞和长扁带，用来套石角和延长内角里的保护。终点在中央凹面左边的站。",
+        "en": "Single rack of cams to 2.5 cm (1 in, around #0.75), nuts, and long slings for horns and extending gear in the corners. Anchor on the left rim of the central scoop."
+      }
+    },
+    "109940237": {
+      "warn": {
+        "zh": "PG13，容易路段挂片间距大。用 70 米绳架顶绳仅勉强够，务必留意两端。只有线路描述一个来源。",
+        "en": "PG13 for runouts on easier ground. A 70 m rope barely works for top-roping, so watch both ends. Only the route description is available."
+      }
+    },
+    "112815283": {
+      "warn": {
+        "zh": "能否从堆石上安全挂第一把快挂有争议，失足可能跌入冲沟，有攀登者建议预挂。第二枚挂片附近的点可能已断。",
+        "en": "Reports disagree on clipping the first bolt safely from stacked rocks, and a fall could send you down the gully; some climbers recommend a stick clip. A hold near bolt two may have broken."
+      }
+    },
+    "117902326": {
+      "warn": {
+        "zh": "PG13，最后一个石角上方约 12 米的 5.6 石板没有保护，顶端岩架易碎。Seams Novel 补过挂片，延长段从哪个站起步、沿途有几个挂片需现场核对。只有线路描述一个来源。",
+        "en": "PG13: expect 12 m (40 ft) of unprotected 5.6 slab above the last horn and brittle rock on the belay ledge. Seams Novel has been rebolted, so confirm which anchor and bolt count apply. Only the route description is available."
+      },
+      "gear": {
+        "zh": "描述列 3 个挂片、一套机械塞和扁带。延长段用 0.75 号，顶上斜缝自设站提到 0.75、1、2、3 号。",
+        "en": "The account lists three bolts, a single rack, and slings. A #0.75 protects the extension, and sizes mentioned for the slanting belay seam include #0.75, #1, #2, and #3."
+      }
+    },
+    "118346479": {
+      "warn": {
+        "zh": "第二段标约 37 米，第一次绳降用 70 米绳几乎没有余量，先确认绳子两端都到站。上段第一、二枚挂片之间还有约 6 米无保护的 5.7。",
+        "en": "Pitch two is listed at 37 m (120 ft), leaving almost no margin on the first rappel with a 70 m rope; confirm both ends reach the station. Expect 6 m (20 ft) of unprotected 5.7 between the first two bolts on pitch two."
+      }
+    },
+    "119858268": {
+      "warn": {
+        "zh": "第二站下方岩石偏软。第二段标约 40 米，超过 70 米绳对折长度，不要假定能直接降回第一站。只有线路描述一个来源。",
+        "en": "Soft rock lies below the second belay. Pitch two is listed at 40 m (130 ft), longer than half a 70 m rope, so do not assume a direct rappel reaches the first anchor. Only the route description is available."
+      }
+    },
+    "120354177": {
+      "warn": {
+        "zh": "全线标 5.9+，但原线第三段正文为 5.10a/b，按设站和选线可分 2–4 段。第二段第 7 个挂片附近岩质偏软。只有线路描述一个来源。",
+        "en": "Listed at 5.9+ overall, though the original third pitch is described as 5.10a/b, with two to four pitches depending on linking and variations. Watch for soft rock near bolt seven on pitch two. Only the route description is available."
+      }
+    },
+    "120354298": {
+      "warn": {
+        "zh": "本线标 5.10a，Collaborative Overlap 的描述称此线为 5.10b。连爬到顶，绳阻大。只有线路描述一个来源。",
+        "en": "Listed at 5.10a here and 5.10b in the Collaborative Overlap account. Linking to the top adds rope drag. Only the route description is available."
+      }
+    },
+    "120582630": {
+      "gear": {
+        "zh": "第一段 8 个挂片，带快扣的下降站。第二段带机械塞一套到 2 号（约 5 厘米）。",
+        "en": "Eight bolts to clip-in lower-offs on pitch one. Single rack to 5 cm (2 in, #2) for pitch two."
+      }
+    },
+    "123591523": {
+      "warn": {
+        "zh": "R，第一枚挂片离地约 12 米，有落地风险。第二段只有一枚挂片，近顶有松石。只有线路描述一个来源。",
+        "en": "R: the first bolt is 12 m (40 ft) up with ground-fall potential. Pitch two has only one bolt and loose rock near the top. Only the route description is available."
+      }
+    },
+    "124853458": {
+      "gear": {
+        "zh": "机械塞一套到 3 号（约 7.5 厘米），2–3 号（约 5–7.5 厘米）可多带一套。顶站配置未注明。",
+        "en": "Single rack to 7.5 cm (3 in, #3), with optional doubles in 5–7.5 cm (2–3 in, #2–3). Anchor unspecified."
+      }
+    },
+    "125710131": {
+      "warn": {
+        "zh": "PG13。第一段烟囱顶缝容易夹绳；第二段起步几步无保护（建议先扶护），粉色岩塔易碎且塔底大塞位不可靠，保护者宜站开避让落石。连爬后两段绳阻大，装备可能不够。",
+        "en": "PG13. The rope can pinch at the top of pitch one’s chimney, and pitch two begins unprotected before the first small cam (a spot helps). The pink tower is fragile with a marginal large placement at its base, so the belayer should stand clear; linking pitches two and three risks drag and running short of gear."
+      },
+      "gear": {
+        "zh": "机械塞一套到 3 号（约 7.5 厘米），建议加带 0.75–5 号（约 2.5–13 厘米），第三段可带两个 4 号，岩塞用处不大。第一段 2 个挂片、出口用中号塞，双挂片站；第二段 2 个挂片。塔顶和线路顶端都需自设站。",
+        "en": "Single rack of cams to 7.5 cm (3 in, #3) with extras from 2.5–13 cm (1–5 in, #0.75–5), including two #4s for pitch three; nuts are of little use. Pitch one has two bolts, a medium cam at the exit, and a two-bolt belay; pitch two has two bolts. Build gear anchors atop the tower and at the summit."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "往缝里走约 6 米，上右侧黑岩，沿窄坡右上。借后墙撑上粉色岩塔，沿左缘裂缝放塞，到塔顶自设站。",
+            "en": "Walk 6 m (20 ft) deeper and gain the polished wall on the right. Follow a narrow ramp right, chimney up the pink tower using cracks along its left edge, and build a gear belay on top."
+          }
+        },
+        {}
+      ]
+    },
+    "125994971": {
+      "warn": {
+        "zh": "全线标 5.9，但正文第三段为 5.10a，且登顶处岩石偏软。描述称从顶站跳过第四站直降第三站，70 米绳要靠延展才能勉强够到，别指望有余量。只有线路描述一个来源。",
+        "en": "Listed at 5.9 overall, but pitch three is described as 5.10a and the lip has soft rock. Skipping station four to rappel directly from the top to station three stretches a 70 m rope to its limit, leaving no margin. Only the route description is available."
+      },
+      "descent": {
+        "zh": "可沿线绳降。步行下撤则沿顶层岩架向左往西北，背面下攀约 3 米到 Stratocaster 岩架最右端。继续向西北约 30 米，过右手巨石，沿斜坡和岩架下到 Wall of Confusion 左侧，有几处暴露感较强的四级下攀。",
+        "en": "Rappel the route or go left (northwest) on the summit ledge. Scramble down 3 m (10 ft) on the back to the right end of the Stratocaster ledge. Continue northwest 30 m (100 ft) past a huge boulder on the right. Descend ramps and ledges to the left of Wall of Confusion, including exposed fourth-class steps."
+      }
+    },
+    "125996417": {
+      "gear": {
+        "zh": "常规一套到 3 号（约 7.5 厘米），另带扁带。中途可用手缝尺寸的机械塞自设站，上段有 2 个挂片，顶上有绳降站。",
+        "en": "Standard rack to 7.5 cm (3 in, #3) and slings. Hand-size cams for the optional belay, two bolts above, and rappel anchors on top."
+      }
+    },
+    "200406687": {
+      "warn": {
+        "zh": "第一段中部与右边线路靠得很近。第三段约 34 米，不要假定 60 米绳能从顶站直接对折降回第二站。只有线路描述一个来源。",
+        "en": "Pitch one runs close to the line on the right. The final pitch is 34 m (110 ft), so do not assume a doubled 60 m rope reaches the second station. Only the route description is available."
+      }
+    },
+    "200406887": {
+      "warn": {
+        "zh": "第一段标约 34 米，直接放下会穿过 Zero Shot 难点且 60 米绳可能不到底。描述称用 60 米绳下降需要向左移，但未写明落点，不要假定能直降到地面。只有线路描述一个来源。",
+        "en": "Pitch one is 34 m (110 ft): a straight lower crosses the crux of Zero Shot and may fall short on a 60 m rope. The description notes moving left to descend on a 60 m rope without specifying the landing, so do not assume a direct descent to the ground. Only the route description is available."
+      }
+    },
+    "200407144": {
+      "warn": {
+        "zh": "第一段约 38 米，用 70 米绳直接放下不到地面，务必留意绳尾。只有线路描述一个来源。",
+        "en": "Pitch one is 38 m (125 ft), so a 70 m rope falls short on a straight lower; watch both ends. Only the route description is available."
+      }
+    },
+    "200797348": {
+      "warn": {
+        "zh": "有松动、易碎的岩块。描述发布时尚未有人用传统装备先锋。只有线路描述一个来源。",
+        "en": "Watch for loose, fragile rock. The author reported no trad lead at the time of writing. Only the route description is available."
+      }
+    },
+    "202822265": {
+      "gear": {
+        "zh": "以岩塞为主，多带一些，顶站类型未说明。5.9 左线机械塞用 0.2–0.5 号（0.5 号带两个），正文上限写到 0.75 号。5.10+/5.11a 右线用 0.1–0.5 号，可多带一个 0.4 号。",
+        "en": "Bring plenty of nuts; top anchor type is unspecified. For the 5.9 left line, the protection section lists #0.2–0.5 cams (double #0.5) while the description goes to #0.75. The harder right line takes #0.1–0.5 cams, with an optional extra #0.4."
+      }
+    },
+    "202929136": {
+      "warn": {
+        "zh": "从 Night Patrol 绳降时，60 米绳靠延展才勉强触及下方岩架，几乎没有余量，别按 60 米绳稳够准备。第三段偏离挂片线有软岩。只有线路描述一个来源。",
+        "en": "The Night Patrol rappel barely reaches the lower ledge on a stretched 60 m rope; do not count on a 60 m rope being enough. Watch for soft rock off the bolts on pitch three. Only the route description is available."
+      },
+      "descent": {
+        "zh": "登顶后先绳降第三段或向左下攀，再走到 Night Patrol 所在的大平台绳降，落到岩架后直接向外下攀回墙脚。如果只爬第一段，从第一站左侧沿短窄道向上，借 Night Patrol 站绳降。",
+        "en": "From the top, rappel pitch three or scramble off left, then walk down to the big Night Patrol ledge to rappel; from the lower shelf, scramble straight out to the base. After pitch one only, scramble up left through the short corridor to rappel Night Patrol."
+      }
+    },
+    "202929487": {
+      "warn": {
+        "zh": "过了第一站就很难原路退回，要按爬完三段做准备。第一段避开棱左侧的空心岩片。只有线路描述一个来源。",
+        "en": "Retreating beyond the first belay is complicated, so plan on finishing all three pitches. Avoid the hollow flake left of the arête on pitch one. Only the route description is available."
+      }
+    },
+    "202929673": {
+      "warn": {
+        "zh": "第一次绳降 35 米，70 米绳对折没有余量。第二段上半部挂片两侧岩质偏软。只有线路描述一个来源。",
+        "en": "The 35 m (115 ft) first rappel leaves no margin on a doubled 70 m rope. Watch for soft rock off the upper bolt line on pitch two. Only the route description is available."
+      },
+      "gear": {
+        "zh": "各段分别 7、12、11、4、3 个挂片，第二段带扁带延长保护。第四站和顶站只有挂片，没有下降钩。西壁绳降需 70 米绳。",
+        "en": "Bolt counts are 7, 12, 11, 4, and 3, with slings helpful for drag on pitch two. The last two anchors have bolts without lower-offs. The west-face rappels require a 70 m rope."
+      },
+      "descent": {
+        "zh": "沿顶岩架靠左高处向西北走 37 米，向西下攀 15 米到最低岩架，向南过树找首站。① 降 35 米到大平台，末 9 米悬空。② 平台边降 30 米到朝左内角岩架。③ 略左沿缝降 30 米。④ 朝巨石顶仙人掌，先右绕仰角再左降 30 米到 Stratocaster 岩架，过 Gallery 回主路。",
+        "en": "Head northwest along the high left side of the summit ledge for 37 m (120 ft), scramble west down 15 m (50 ft) to the lowest ledge, and double back south under a tree to the first anchor. R1: 35 m (115 ft) to a broad shelf, last 9 m (30 ft) free-hanging. R2: from the lip, 30 m (98 ft) to a lower ledge in a left-facing corner. R3: slightly left down a seam for 30 m (98 ft). R4: toward the barrel cactus atop a boulder, right of the overhang then back left for 30 m (98 ft) to the Stratocaster ledge; descend past Gallery to the main trail."
+      },
+      "pitches": [
+        {},
+        {},
+        {
+          "t": {
+            "zh": "从站左进角爬约 9 米，再向左横移约 6 米翻上石板，过裂缝交点上方的小鼓包。倒数第二个挂片藏在裂缝交点右侧的仰角里。",
+            "en": "Climb the corner left of the anchor for 9 m (30 ft), traverse left 6 m (20 ft), mantel onto slab, and cross the bulge above the seams. The penultimate bolt hides in the overhang right of the seam junction."
+          }
+        },
+        {},
+        {}
+      ]
+    },
+    "202929743": {
+      "sum": {
+        "zh": "第一段有两个难点，先在黑斑上方过光面，再沿左斜缝翻鼓包。最后可爬内角或选陡峭的挂片变线登顶。",
+        "en": "Two cruxes on pitch one: a blank face above dark varnish and a bulge on a left-slanting seam. Finish by a corner scramble or a steep bolted variation."
+      },
+      "loc": {
+        "zh": "先爬 Knighthood 等下部线路，再走约 46 米三、四级地形。向后靠右下约 2.4 米，爬过约 1.8 米烟囱，沿岩架和缓板到陡壁，找左斜缝和右侧屋檐之间的挂片。",
+        "en": "Climb a lower route such as Knighthood, then scramble 46 m (150 ft) on third- and fourth-class terrain. Drop back and right 2.4 m (8 ft), climb a 1.8 m (6 ft) chimney, and cross shelves and slabs to bolts between a left-slanting seam and a roof on the right."
+      }
+    },
+    "204356493": {
+      "warn": {
+        "zh": "PG13，挂第 2、3 把快挂时不能失手。评论引用指南为 5.11d，页面列 5.12a，线路名称和位置仍待核对。",
+        "en": "PG13: a missed second or third clip could have serious consequences. A comment cites 5.11d versus 5.12a on the page, and route identification remains uncertain."
+      }
+    }
+  }
+}

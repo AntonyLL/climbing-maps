@@ -1,0 +1,1613 @@
+{
+  "crags": {
+    "big-boy-area": {
+      "sun": {
+        "zh": "",
+        "en": ""
+      },
+      "warn": {
+        "zh": "这片的石头比谷里多数地方松，有些岩块不结实。地图上最后一段线只指方向，不代表有路。",
+        "en": "The rock is more friable than in most of the valley, and some of it is loose. The last map segment is a bearing only."
+      }
+    },
+    "loose-boulders": {
+      "warn": {
+        "zh": "这片多是高球，别一个人来。地图上画的线，不代表能直接走上山脊。"
+      }
+    },
+    "the-crackity-project": {
+      "warn": {
+        "zh": "这片多是高球，别一个人来。地图上画的线，不代表能直接走上山脊。"
+      }
+    },
+    "metallic-medusa": {
+      "warn": {
+        "zh": "这片多是高球，别一个人来。地图上画的线，不代表能直接走上山脊。"
+      }
+    },
+    "the-overlooker": {
+      "warn": {
+        "zh": "这片多是高球，别一个人来。地图上画的线，不代表能直接走上山脊。"
+      }
+    },
+    "shell-rock": {
+      "warn": {
+        "zh": "地图上的步道走约 280 米就断了，再往后的线只指方向，不代表有路。"
+      }
+    },
+    "turtle-boulder": {
+      "warn": {
+        "zh": "地图上的步道走约 280 米就断了，再往后的线只指方向，不代表有路。这里的落地区都不平。"
+      }
+    },
+    "toadstool": {
+      "warn": {
+        "zh": "地图上的步道走约 280 米就断了，再往后的线只指方向，不代表有路。"
+      }
+    },
+    "skinny-love": {
+      "warn": {
+        "zh": "地图上的步道走约 280 米就断了，再往后的线只指方向，不代表有路。"
+      }
+    },
+    "plantain-paradise": {
+      "warn": {
+        "zh": "地图上的步道走约 280 米就断了，再往后的线只指方向，不代表有路。Desayuno Tipico 左边的岩块有大裂纹，可能松动。"
+      }
+    },
+    "power-up-boulder": {
+      "warn": {
+        "zh": "地图上的步道走约 280 米就断了，再往后的线只指方向，不代表有路。"
+      }
+    },
+    "habitat-for-humanity": {
+      "warn": {
+        "zh": "地图上的步道走约 280 米就断了，再往后的线只指方向，不代表有路。"
+      }
+    },
+    "lemonberry": {
+      "warn": {
+        "zh": "地图上的步道走约 280 米就断了，再往后的线只指方向，不代表有路。"
+      }
+    },
+    "record-deal-boulder": {
+      "warn": {
+        "zh": "地图上的步道走约 280 米就断了，再往后的线只指方向，不代表有路。"
+      }
+    }
+  },
+  "routes": {
+    "125693261": {
+      "sum": {
+        "zh": "坐着起步，双手抓低处的大把手，往右上爬，顶棚底下和正面的手点都能用。过了几个大洞点，最后一把要甩得很开才够到外沿。"
+      },
+      "loc": {
+        "zh": "从 Device Ignitor 走过来，就在 Israil 前面一点。",
+        "en": "Just before Israil as you walk over from Device Ignitor."
+      }
+    },
+    "114080017": {
+      "sum": {
+        "zh": "一条全靠平衡的缓板，岩质结实。从岩面正中起步，先踩进墙上的一个洞点站起来。",
+        "en": "A balance slab on solid rock. Start in the middle of the face by stepping up into a pocket."
+      },
+      "loc": {
+        "zh": "从 Israil 往左绕过拐角就是。",
+        "en": "Around the corner to the left of Israil."
+      },
+      "warn": {
+        "zh": "有人建议带两块垫子。"
+      }
+    },
+    "106708599": {
+      "sum": {
+        "zh": "Israil 的直上版。从左边那道横条的正下方起步，直接往上爬，省掉 Israil 从右往左移的那一段。落地区平坦，比较安全。",
+        "en": "Pull on directly below the left rail and climb straight through it, skipping the traverse on Israil. The landing is flat and safe."
+      },
+      "descent": {
+        "zh": "从石头东南侧倒攀下来。",
+        "en": "Downclimb the southeast side."
+      }
+    },
+    "106707592": {
+      "sum": {
+        "zh": "从右下方起步，双手并在斜面点上，挂着脚跟往左上爬，直到右手扣住一个小边。再从这里甩到另一侧的横条，往上翻顶。落地区平坦，很安全。",
+        "en": "Match the low right sloper and heel-hook up left. Set the right crimp for a throw across to the far rail, then climb to the top. The landing is flat and very safe."
+      },
+      "loc": {
+        "zh": "Device Ignitor 往南一点，有小路直接走到跟前。",
+        "en": "A short way south of Device Ignitor. A path leads straight to it."
+      },
+      "descent": {
+        "zh": "从石头东南侧倒攀下来。",
+        "en": "Downclimb the southeast side."
+      }
+    },
+    "200226262": {
+      "sum": {
+        "zh": "前几步和 Israil 一样，沿横条爬一小段就直接往上，不再一路往左移。横条正上方有个很深的内扣点，抓住它，上到顶部缓板就不难了。",
+        "en": "Pull on as for Israil, climb a few moves along the rail, then go straight up. A very deep incut knob above the rail gives easy moves onto the top slab."
+      },
+      "descent": {
+        "zh": "从石头东南侧倒攀下来。",
+        "en": "Downclimb the southeast side."
+      },
+      "warn": {
+        "zh": "带两块垫子。",
+        "en": "Bring two pads."
+      }
+    },
+    "200226219": {
+      "sum": {
+        "zh": "爬 Israil 那块石头的东南面。起步在最左边，抓内扣的大把手，旁边就是平时倒攀下来的地方。沿外沿一路往右（东）横移，到东侧突出的岩角翻顶。",
+        "en": "On the southeast face of the Israil boulder. Start on an incut jug at the far left by the downclimb. Traverse right along the lip and top out on the prow at the east end."
+      },
+      "warn": {
+        "zh": "横移很长，落点一路在变，多带几块垫子。"
+      }
+    },
+    "123838508": {
+      "sum": {
+        "zh": "坐着起步，贴着很低的外沿往左横移，再沿圆钝的岩棱往上爬。",
+        "en": "Sit start. Traverse left along the low lip, then climb the blunt arête."
+      },
+      "loc": {
+        "zh": "在另一块石头上，从 Israil 那块往东南走约 4 米。",
+        "en": "On a separate block, about 4 m (12 ft) southeast of the Israil boulder."
+      },
+      "warn": {
+        "zh": "最好带两块垫子。"
+      }
+    },
+    "108746394": {
+      "sum": {
+        "zh": "左手抓侧拉点，右手捏住岩棱，坐着起步。先爬到一块松动的岩块，再沿岩棱往上。最难的是离地，或者从松块换到岩棱那一步。上段跨度大，个子小的吃亏。",
+        "en": "Sit with a left sidepull and the right hand pinching the arête. Climb to a loose block, then follow the arête. The crux is leaving the ground or moving off the loose block. Reaches near the top are long for shorter climbers."
+      },
+      "loc": {
+        "zh": "Gas-hole 那块石头北面的岩棱，就在 Gas-hole 这条线右边。",
+        "en": "The north arête of the Gas-hole boulder, just right of Gas-hole itself."
+      },
+      "descent": {
+        "zh": "从石头西侧走下来。",
+        "en": "Walk off the west side."
+      },
+      "warn": {
+        "zh": "中途那块岩块是松的。快到顶时身子容易往外甩开，在这一带也算高的，多铺垫子，找人在下面保护。落地区有人整理过，现在还不错。",
+        "en": "The block partway up is loose. Near the top you can swing outward, and the line is tall for Moe's. Pad it well and bring a spotter. The landing has been improved and is fairly good."
+      }
+    },
+    "114042294": {
+      "sum": {
+        "zh": "双手并在岩洞里起步，沿横条一路移到尽头，再一把甩到外沿，这一下跨得最远。翻顶不难。"
+      },
+      "loc": {
+        "zh": "背靠 Fin Arete 往前看，约 27 米外就是。",
+        "en": "Put your back to Fin Arete and look about 27 m (90 ft) ahead."
+      },
+      "warn": {
+        "zh": "带 2 到 3 块垫子。",
+        "en": "Bring 2–3 pads."
+      }
+    },
+    "118602002": {
+      "sum": {
+        "zh": "先爬 Whiskey Rail，到横条尽头压低身子，接进右边的 Safe Word Whiskey，再沿它的岩棱翻过鼓包。",
+        "en": "Follow Whiskey Rail to its end, drop low into Safe Word Whiskey on the right and climb its arête over the bulge."
+      },
+      "warn": {
+        "zh": "横移很长。一个人来要多带几块垫子，有人跟着挪的话，带一两块就行。",
+        "en": "The traverse is long. Bring several pads if you are alone. With a spotter moving them, one or two will do."
+      }
+    },
+    "116134803": {
+      "sum": {
+        "zh": "坐着起步，左手扣一个两三指宽的洞点，右手抓岩棱。沿岩棱往上，手点大，动作也大，最后翻过鼓包到顶。",
+        "en": "Sit with the left hand in a two- or three-finger pocket and the right on the arête. Long moves between good holds lead to a top-out over the bulge."
+      },
+      "loc": {
+        "zh": "Whiskey Rail 右边，Drunken Knees 那块石头的东北角。",
+        "en": "Right of Whiskey Rail, on the Drunken Knees boulder's northeast corner."
+      }
+    },
+    "113938018": {
+      "sum": {
+        "zh": "这块大石的样子像鲨鱼鳍。起步扣小边，第一步最难，很讲技术。往上手点越来越好，但一直要使劲。"
+      },
+      "loc": {
+        "zh": "过了 Israil、快到 Pink Lady 的地方，在 Boris 左边。",
+        "en": "Past Israil and just before Pink Lady, left of Boris."
+      },
+      "warn": {
+        "zh": "铺好垫子，找人在下面保护。",
+        "en": "Bring pads and have a partner spot you."
+      }
+    },
+    "113937981": {
+      "sum": {
+        "zh": "双手并在离地约 1 米的凸点上起步，沿小边和斜面点往上，翻顶不好爬。左边那块石头一般不算在内，别借它的力。",
+        "en": "Match the knob about 1 m (3–4 ft) up. Link edges and slopers to a hard top-out. The block to the left is usually considered off."
+      },
+      "loc": {
+        "zh": "Fin Arete 右边，两块石头中间的凹处。",
+        "en": "In the gap between two blocks, right of Fin Arete."
+      },
+      "warn": {
+        "zh": "多带几块垫子。",
+        "en": "Bring several pads."
+      }
+    },
+    "117339110": {
+      "sum": {
+        "zh": "Boris 的坐起版。坐在它正下方，抓着大洞点起步，先换到凸点底下的几个小边，再够到凸点，这一步最难。之后照 Boris 爬完。",
+        "en": "The sit start to Boris. Sit below it with hands in the big pocket and bump to the crimps under the knob. The crux is the move to the knob. Finish on Boris."
+      }
+    },
+    "118283060": {
+      "sum": {
+        "zh": "和 Boris Sit 同一个坐起，双手并在岩洞里，爬到大把手。然后不往左接 Boris，改往右过几个小边，去抓 Sortie de Piscine 的大把手。"
+      },
+      "warn": {
+        "zh": "小边受潮容易断，等石头干透再爬。有人说有个小边用胶粘过，后来又断了一截，线还能爬，只是动作要变。至少带两块垫子。",
+        "en": "The crimps can snap when damp, so wait for dry rock. One crimp was reportedly glued and then broke again. The line still goes with different moves. Bring at least two pads."
+      }
+    },
+    "120222129": {
+      "sum": {
+        "zh": "坐着起步，双手抓 High Value Target 左边岩洞的大把手，直上够到一个很差的小边。再往左过反提点和小边，有一步两臂要张得很开。到外沿后横移翻顶。",
+        "en": "Sit with hands in the hueco left of High Value Target. Pull to a thin edge and move left on an undercling and crimps, with one wide-armed span. Follow the lip to a good place to mantle."
+      },
+      "warn": {
+        "zh": "右手那个小边像是断过，现在很薄。指南书上写 V7，现在难得多，有人觉得在 V9 到 V10 之间。",
+        "en": "The right-hand crimp appears to have broken and is now very thin. The guidebook says V7, but it climbs much harder now, around V9–V10."
+      }
+    },
+    "118264727": {
+      "sum": {
+        "zh": "从很低的岩洞起步，手点好抓，先往右走两步再直上。仰角不大，全靠小边和侧拉点。",
+        "en": "Pull on in a good low hueco and make a couple of moves right. Then turn up the gentle overhang on edges and sidepulls."
+      },
+      "loc": {
+        "zh": "Boris 那块石头的右侧，在 Pink Lady 和 Booka Booka Booka 左边。",
+        "en": "On the Boris boulder's right side, just left of Pink Lady and Booka Booka Booka."
+      },
+      "warn": {
+        "zh": "带两块垫子。"
+      }
+    },
+    "200478952": {
+      "sum": {
+        "zh": "虽然是缓板，却很吃力气。起步的横条很高，先大幅够到上面的薄边，也可以先抓低处更差的边。踩着很差的脚点，把左手翻过来改成侧拉，再站起来。",
+        "en": "A power slab. Start on a high rail and reach for a thin edge, or settle for a worse one lower down. Trust poor feet as you turn the left hand into a sidepull and stand up."
+      },
+      "loc": {
+        "zh": "Pink Lady 那块石头上，Project 31 左边。",
+        "en": "On the Pink Lady boulder, to the left of Project 31."
+      }
+    },
+    "118241350": {
+      "sum": {
+        "zh": "从 Israil 走过来，在 Pink Lady 那块石头上最先看到的就是它。沿最左边的岩棱爬，手点很差，还有一步跨度很大。",
+        "en": "Take the far left arête of Pink Lady, the first line you reach from Israil. The challenge is setting up for a long move on marginal holds."
+      },
+      "warn": {
+        "zh": "至少带 3 块垫子。",
+        "en": "Bring at least 3 pads."
+      }
+    },
+    "108250606": {
+      "sum": {
+        "zh": "在仰角最里面坐着起步，顺着一串岩洞往外爬，右手够到两三指宽的洞点，再大幅去抓一个不显眼的边，过了就好爬了。有人觉得够那个洞点最难。",
+        "en": "Sit deep in the overhang and work through the huecos to a right-hand finger pocket. The long reach to a hidden edge is the key, and it eases after that. One climber found the pocket itself the crux."
+      },
+      "loc": {
+        "zh": "Spectro 左边，从很陡的洞里爬出来的那条。",
+        "en": "Left of Spectro, climbing out of the steep cave."
+      },
+      "warn": {
+        "zh": "线路要横着走一段，带 3 块垫子。"
+      }
+    },
+    "120078431": {
+      "sum": {
+        "zh": "和 Pink Lady 同一个坐起，到外沿后往右，先抓另一个洞点，再扣着外沿的小边一直移，脚跟一路挂着。二十多步后快到 Spectro 时翻上去，这一下很难。",
+        "en": "Sit into Pink Lady and turn right at the lip. Trail a heel across the crimps and save strength for a hard rock-over after more than twenty moves, just before Spectro."
+      }
+    },
+    "108139543": {
+      "sum": {
+        "zh": "很短，动作也直接。坐着起步抓大把手，爬几步就一把甩向外沿。有人觉得换左手去甩更容易。",
+        "en": "Sit with hands on the jug. A short setup leads straight into a long throw for the lip. One climber found it easier with the left hand."
+      },
+      "warn": {
+        "zh": "甩外沿时身子可能荡出去摔下来，最好有人在下面保护。"
+      }
+    },
+    "122035171": {
+      "sum": {
+        "zh": "站着起步，双手抓大洞点，往左上横移，手点都不错。够到反提点后借它的力抓住外沿，再撑上去。",
+        "en": "Stand with hands in the juggy pockets and traverse up left on good holds. Use the undercling to reach the lip and mantle."
+      },
+      "loc": {
+        "zh": "面对石头时，在 Spectro 右边、坡下一点。",
+        "en": "Downhill and to climber's right of Spectro."
+      }
+    },
+    "116385660": {
+      "sum": {
+        "zh": "起步很低，在顶棚底下抓一道内扣的边，连着两步都很难，才够到和头差不多高的斜面大把手。从右边翻顶。",
+        "en": "Pull on low with an incut edge under the roof. Two hard moves lead to good slopers at head height. Exit right."
+      },
+      "warn": {
+        "zh": "起步那道边可能快断了，先看看再拉。",
+        "en": "The starting hold may break soon. Check it before you pull."
+      }
+    },
+    "118293427": {
+      "sum": {
+        "zh": "坐着起步抓大把手，沿岩棱和旁边的岩面往上，手点很脆，翻顶时脚下很空。",
+        "en": "Sit with hands on good jugs, then climb fragile holds on the arête and face to an airy top-out."
+      },
+      "loc": {
+        "zh": "站在 Spectro 朝 Spider Drum 看，右手边那块石头就是。走到靠 Spider Drum 那头的低处，线在石头右侧的岩棱上。",
+        "en": "From Spectro, face Spider Drum. The boulder is on your right. Walk to its lower end and find the arête on the right side."
+      },
+      "warn": {
+        "zh": "手点会掉渣。有人说有个关键手点像是断了，比 V3 难。还有人说起步处掉了块大石头，可能挡住头几步，落地区也不如从前好。先看清楚，带两块垫子。",
+        "en": "Holds crumble. One climber thinks a key hold has broken, making it harder than V3. Another says a large fallen block may obstruct the first moves and the landing is no longer good. Inspect it first. Bring two pads."
+      }
+    },
+    "108139554": {
+      "sum": {
+        "zh": "双手放进最左边的大岩洞起步，一个洞接一个洞往右移，穿过最后一个再从右边翻顶。也有人从头两个洞中间起步。坐起版叫 The Ugly Duckling（V6）。",
+        "en": "Start in the leftmost hueco and traverse the big holes to the right. Climb through the last one and top out on the right. Some people start between the first two. The sit is The Ugly Duckling (V6)."
+      },
+      "loc": {
+        "zh": "过了 Spectro 就是，和 The Swan 同一块石头，在另一头。",
+        "en": "Just past Spectro, on The Swan's boulder but at the opposite end."
+      }
+    },
+    "122052994": {
+      "sum": {
+        "zh": "起步和 The Goose 一样，两手抓着方向相反的侧拉点。沿大把手从石头底下爬到另一侧，够到还算好抓的斜小边，再翻进顶上的凹坑，坑大得能坐人。",
+        "en": "Start on the opposing sidepulls of The Goose. Follow jugs underneath, catch a sloping edge on the far side and climb into the summit dish, which is big enough to sit in."
+      }
+    },
+    "108139526": {
+      "sum": {
+        "zh": "坐着起步，双手伸进马蹄形的岩洞，都用反向侧拉，再朝自己身后爬出低矮的顶棚，一把甩到外沿翻顶。顶棚离地很近，一般不用人保护。",
+        "en": "Sit with both hands gastoning in the horseshoe-shaped hole. Work backward under the low roof and launch to the lip. The roof is so low that a spotter is rarely needed."
+      },
+      "loc": {
+        "zh": "过了 Spectro 的下一块石头，差不多就在小径上。",
+        "en": "The next boulder past Spectro, almost on the trail."
+      }
+    },
+    "112482788": {
+      "sum": {
+        "zh": "从大石片起步，爬到月牙形的洞点，把脚抬高，用鞋底蹭住岩面，再看准上面的窄槽一把甩过去，最后撑上去翻顶。"
+      },
+      "loc": {
+        "zh": "The Swan 和 Pink Lady 东北边坡上的 Spider Drum 石头，爬北面。",
+        "en": "On the north face of Spider Drum, uphill to the northeast of The Swan and Pink Lady."
+      },
+      "descent": {
+        "zh": "Drum Line 右边有一面好爬的岩面，从那里倒攀下来。",
+        "en": "Downclimb the easy face to the right of Drum Line."
+      },
+      "warn": {
+        "zh": "撑上去那一下离地已经不低了，带 1 到 2 块垫子，找人在下面保护。",
+        "en": "The mantle feels high. Bring 1–2 pads and a spotter."
+      }
+    },
+    "112482800": {
+      "sum": {
+        "zh": "从一个好洞点起步，往右一路都是好洞点，脚也踩得稳。往上换成小边，越靠近顶越难。",
+        "en": "Start on a good pocket and move right on more of them with good feet. Save strength for the crimps, as the hard moves come near the top."
+      },
+      "loc": {
+        "zh": "和 The Drum 在同一面，都在 Spider Drum 石头的北面。",
+        "en": "On the north face of Spider Drum, the same side as The Drum."
+      },
+      "descent": {
+        "zh": "Drum Line 右边有一面好爬的岩面，从那里倒攀下来。",
+        "en": "Downclimb the easy face to the right of Drum Line."
+      },
+      "warn": {
+        "zh": "难的几步在高处，带好垫子，找人在下面保护。",
+        "en": "The hard moves are high up. Bring pads and a spotter."
+      }
+    },
+    "118356010": {
+      "sum": {
+        "zh": "沿岩棱往上，左手抓旁边的石片，翻顶很容易。适合爬 The Spider 和 The Drum 之前热身。",
+        "en": "Climb the arête with your left hand on the flake. The top-out is easy. It makes a good warm-up for The Spider and The Drum."
+      },
+      "loc": {
+        "zh": "Spider Drum 石头上的那道岩棱。",
+        "en": "The arête on the Spider Drum boulder."
+      },
+      "descent": {
+        "zh": "从右边好爬的岩面倒攀下来。",
+        "en": "Downclimb the easy face on the right."
+      }
+    },
+    "121948407": {
+      "sum": {
+        "zh": "坐着起步，往上抓住斜面点，再用反向侧拉稳住身子，一把甩到外沿。"
+      },
+      "loc": {
+        "zh": "过了 Lobehole 那块石头就到，石头也叫 Bench。",
+        "en": "On the Bench boulder, just past Lobehole."
+      }
+    },
+    "121948425": {
+      "sum": {
+        "zh": "起步和 Bench 一样，然后往左横移，抓的都是好边，最后翻过鼓包。",
+        "en": "Start as for Bench, then traverse left on good edges and over the bulge."
+      },
+      "warn": {
+        "zh": "外沿上有几个手点像是断了，爬起来比原来难一点。横移要带两块垫子。",
+        "en": "Some holds on the lip look broken, so it climbs a little harder now. Bring two pads for the traverse."
+      }
+    },
+    "118244965": {
+      "sum": {
+        "zh": "从仰角底下往外爬，动作都很费力，越往上岩面越直。",
+        "en": "Pull through a strenuous overhang that eases toward vertical near the top."
+      },
+      "loc": {
+        "zh": "在一面大缓板背后，右边还挨着一块小一点的石头。",
+        "en": "Behind a large slab, with a smaller boulder to its right."
+      },
+      "warn": {
+        "zh": "带 2 到 3 块垫子，找人在下面保护。",
+        "en": "Bring 2–3 pads and a spotter."
+      }
+    },
+    "123827725": {
+      "sum": {
+        "zh": "起步很低，从一道小边横条往上够到石片。",
+        "en": "Start low on a crimpy rail and move up to a flake."
+      },
+      "loc": {
+        "zh": "Big Boy 的背面。那是附近最大的石头之一，很好认。",
+        "en": "On the back of Big Boy, one of the largest boulders around."
+      },
+      "warn": {
+        "zh": "带两块垫子就够了。",
+        "en": "Two pads should be enough."
+      }
+    },
+    "112524677": {
+      "sum": {
+        "zh": "从低处起步，沿很陡的岩阶往上，石头一路掉渣，外沿那里最碎。有人往左从凹窝里出去，石头没那么烂，也容易一点。",
+        "en": "Start low and climb steep, crumbling ledges. The rock at the lip is the worst. One climber exited left through the dish on better rock and found it a bit easier."
+      },
+      "loc": {
+        "zh": "Big Boy 东北边那块石头的右侧。",
+        "en": "Right side of the block just northeast of Big Boy."
+      },
+      "warn": {
+        "zh": "岩阶会碎，正下方又有块石头，这条线上千万别摔。",
+        "en": "The ledges crumble and there is a rock right below you. Do not fall here."
+      }
+    },
+    "121948269": {
+      "sum": {
+        "zh": "在顶棚底下抓反提点起步，爬出来抓住倾斜的外沿，再从岩面上最好走的豁口翻出去。",
+        "en": "Start on an undercling in the roof. Move out to the sloping lip and exit through the weakness."
+      },
+      "loc": {
+        "zh": "紧挨着 Big Boy，石头也叫 Ostrich。",
+        "en": "On the Ostrich boulder, next to Big Boy."
+      },
+      "warn": {
+        "zh": "带两块垫子。",
+        "en": "Bring two pads."
+      }
+    },
+    "123827780": {
+      "sum": {
+        "zh": "胸口高的地方有个很明显的反提点，从那里起步，够到斜着的大把手后直上，抓住一个大反提点。站起来，再顺着大石片到顶。",
+        "en": "Start on the obvious chest-high undercling and move to sloping jugs. Climb straight up to a large undercling, stand, and finish on the big flakes."
+      },
+      "loc": {
+        "zh": "Big Boy 背面，在 Green Heart 起步处右边约 1.5 米。",
+        "en": "On the back of Big Boy, about 1.5 m (5 ft) right of where Green Heart starts."
+      },
+      "warn": {
+        "zh": "有两块垫子就够。",
+        "en": "Two pads should be enough."
+      }
+    },
+    "121948638": {
+      "sum": {
+        "zh": "坐着起步，沿着形状奇特的岩石往上爬。",
+        "en": "Sit start and climb up through unusual rock formations."
+      },
+      "loc": {
+        "zh": "就在 Escape Artist 那块石头下面，石头也叫 The Worm。",
+        "en": "The Worm boulder, right below Escape Artist."
+      },
+      "warn": {
+        "zh": "带两块垫子。",
+        "en": "Bring two pads."
+      }
+    },
+    "121948651": {
+      "sum": {
+        "zh": "爬 The Worm 右边那道鼓出来的竖岩条。",
+        "en": "Climb the tufa to the right of The Worm."
+      },
+      "warn": {
+        "zh": "爬的人很少，自己多小心。带两块垫子。",
+        "en": "Few people climb this one, so take care. Bring two pads."
+      }
+    },
+    "200748770": {
+      "sum": {
+        "zh": "蹲着起步算 V4，躺着起步算 V5。先像 Stone-Loner 那样沿岩漆小边往上，到一半改往左，这一步最难。再沿岩角爬到三角形的尖顶，撑上去。",
+        "en": "A squat start is V4 and a lie-down start V5. Follow the varnished edges of Stone-Loner, break left at mid-height for the crux, then climb the corner and mantle at the apex."
+      },
+      "loc": {
+        "zh": "Stone-Loner 那块石头仰角面的左侧，仰角 30 到 40 度。",
+        "en": "Left side of the overhanging face on the Stone-Loner boulder, which leans 30–40 degrees."
+      },
+      "warn": {
+        "zh": "下面有块大石头，多带几块垫子把它盖住。小边很薄，受潮容易断，下过雨要等石头干透再爬。"
+      }
+    },
+    "122032322": {
+      "sum": {
+        "zh": "坐着起步抓小边，一个大动作够到岩洞里的大把手，然后沿大小不一的小边往上，靠左靠右都行，翻顶处是大把手。"
+      },
+      "warn": {
+        "zh": "起步的小边会掉渣。落地区大体平坦，不过靠左 Stone Partner 那边，下面有块大石头。",
+        "en": "The starting edges are friable. The landing is mostly flat, but there is a large rock below the left side by Stone Partner."
+      }
+    },
+    "122032288": {
+      "sum": {
+        "zh": "站着起步，左手扣小边，右手抓低处的侧拉点。换到更高的侧拉点后，踩着很差的脚点一路扣小边，翻顶处是大把手。石头高，落地区大体平坦。",
+        "en": "Stand with a left crimp and a low right sidepull. Bump to a higher sidepull and follow crimps on poor feet to a juggy top-out. The boulder is tall, with a mostly flat landing."
+      },
+      "descent": {
+        "zh": "从石头西北面倒攀，下到紧挨着的另一块石头上，这一段不太好下。"
+      },
+      "warn": {
+        "zh": "下来比较麻烦，爬之前先到西北面看好怎么倒攀。"
+      }
+    },
+    "125988887": {
+      "sum": {
+        "zh": "爬缓板正中，起步容易，越往上边越薄，还得靠鞋底蹭着岩面。翻顶有点吓人，不过该有的手点脚点都有。",
+        "en": "Climb the center of the slab from an easy start. The edges thin out and you rely on smears. The top-out is heady, but the holds are there."
+      },
+      "loc": {
+        "zh": "Blueballs 石头靠上坡的那一面。",
+        "en": "On the uphill side of the Blueballs boulder."
+      },
+      "descent": {
+        "zh": "同一块石头上的 Balls of Steel，是从西北面倒攀到旁边的石头上，不太好下。",
+        "en": "Balls of Steel, on the same boulder, uses a tricky downclimb off the northwest side onto a neighboring block."
+      },
+      "warn": {
+        "zh": "上段不好往回退，跳下来也别扭，高度又不低，最好有人帮着挪垫子。带两块垫子。",
+        "en": "The upper section is committing. Jumping off is awkward, and it is tall enough to want a friend shifting the pads. Bring two."
+      }
+    },
+    "118590733": {
+      "sum": {
+        "zh": "各种形状的手点都有，抓法要跟着换，不过每一步都踏实。"
+      }
+    },
+    "118590853": {
+      "sum": {
+        "zh": "从低处起步往右横移，绕开那块爪子形的突起，别抓它。"
+      },
+      "warn": {
+        "zh": "那块爪子形的岩石非常脆，手脚都别压上去。"
+      }
+    },
+    "123907344": {
+      "sum": {
+        "zh": "几乎躺着起步，双手抓洞点，往左做一个大动作，再顺着岩棱往左绕过拐角，那边有几个位置很好的朝左大把手。",
+        "en": "Start nearly flat on your back with hands in pockets, reach far left and follow the arête around the corner to good left-facing jugs."
+      },
+      "loc": {
+        "zh": "从小径走过来在左手边，紧挨着 Dollhouse。",
+        "en": "On the left from the trail, right beside Dollhouse."
+      },
+      "warn": {
+        "zh": "旁边那块爪子形的岩石很脆，碰都别碰，本来也用不上。",
+        "en": "Do not touch the fragile claw. You do not need it."
+      }
+    },
+    "118590915": {
+      "sum": {
+        "zh": "坐着起步，双手放在一个形状古怪的岩洞里，再沿岩面往左上爬。高约 7.6 米。",
+        "en": "Sit with hands in the odd-shaped hueco, then climb up left across the face. It is about 7.6 m (25 ft) tall."
+      },
+      "warn": {
+        "zh": "标的是 R，高处摔下来可能重伤。先看好会落在哪里再爬。"
+      }
+    },
+    "118590553": {
+      "sum": {
+        "zh": "主山脊岩壁上一道很显眼的裂缝，沿着它一直爬上去，高约 7.6 米。脚下全是乱石，失手后果很严重。",
+        "en": "Follow the distinct crack in the main ridge wall, about 7.6 m (25 ft) tall, above a jumble of rocks where a fall could be serious."
+      },
+      "warn": {
+        "zh": "标的是 X。落地区到处是石头，摔下来可能送命。垫子能带多少带多少，但也未必护得住。",
+        "en": "Rocky landing rated X. Bring as many pads as you can, though a fall could still be fatal."
+      }
+    },
+    "118590699": {
+      "sum": {
+        "zh": "Crackity Jones 右侧一道极细的裂缝，动作很细腻，手点没有看上去那么好抓，重心要一点点挪。高约 7.6 米。",
+        "en": "On the right side of Crackity Jones, balance through a very thin crack with less purchase than it promises. It is about 7.6 m (25 ft) tall."
+      },
+      "warn": {
+        "zh": "隔壁 Crackity Jones 的落地区全是石头。这条线下面怎么样，先看清楚再爬。",
+        "en": "The landing at neighboring Crackity Jones is very rocky. Check what lies below this line before you climb."
+      }
+    },
+    "200798865": {
+      "sum": {
+        "zh": "左手抓好侧拉点，右手按住几乎抓不住的斜小边起步。右手往上换到锋利的小边，再往左上爬，到顶前还有一步大动作，最后撑上去。",
+        "en": "Start with a good left sidepull and a nearly useless sloping right crimp. Move the right hand to a sharp edge, climb up left, and make one last long reach before the mantle."
+      },
+      "loc": {
+        "zh": "紧挨着 Dragonfly，在它右边。指南书上叫 Crackity Project。",
+        "en": "The line directly right of Dragonfly. The guidebook calls it the Crackity Project."
+      },
+      "warn": {
+        "zh": "高约 6 米，带两块垫子。",
+        "en": "It is about 6 m (20 ft) tall. Bring two pads."
+      }
+    },
+    "118590610": {
+      "sum": {
+        "zh": "大石头背面最右边的一条。岩面很陡，手点好抓，但每一步跨度都大。"
+      },
+      "warn": {
+        "zh": "标的是 R，高约 9 米，从上面摔下来可能重伤。先看好落点再爬。",
+        "en": "Rated R for serious fall potential on a 9 m (30 ft) line. Assess the landing before climbing."
+      }
+    },
+    "118590592": {
+      "sum": {
+        "zh": "沿大石头缓板的左侧一直爬到顶。手点比这块石头上别的线都好，但岩质松，好手点也可能松动，抓之前先看准。",
+        "en": "Follow the left side of the slab to the top. The holds are the best on this boulder, but even good ones can be loose, so choose carefully."
+      },
+      "warn": {
+        "zh": "岩质松，标的是 R，高约 9 米，多带垫子。虽然叫 Downclimb，别当成可以放心下来的路。",
+        "en": "Loose rock and an R rating on a 9 m (30 ft) line. Bring plenty of pads. The name alone is no assurance of a safe descent."
+      }
+    },
+    "118590576": {
+      "sum": {
+        "zh": "空地里那块大石头最右边的高球缓板，高约 9 米，快到顶时有一片巨大的石片。",
+        "en": "The highball slab at the far right of the big boulder in the field, about 9 m (30 ft) tall. There is a huge flake near the top."
+      },
+      "warn": {
+        "zh": "线很高，多带几块垫子。",
+        "en": "This one is tall. Bring plenty of pads."
+      }
+    },
+    "203772922": {
+      "sum": {
+        "zh": "和 Man's Work 同一个坐起，抓顶棚底下的大把手，然后一直压低身子往左横移，最后往上转到缓板上。"
+      },
+      "loc": {
+        "zh": "和 Man's Work 同一块石头，在山脊高处。从老路走过去的话，右手边会有一条很淡的小路上坡，岔口不好找。",
+        "en": "On the Man's Work boulder, high on the ridge. From the old road, look for a faint trail climbing on your right. The turnoff is easy to miss."
+      },
+      "warn": {
+        "zh": "带 3 到 4 块垫子。",
+        "en": "Bring 3–4 pads."
+      }
+    },
+    "125632027": {
+      "sum": {
+        "zh": "坐着起步，双手在顶棚底下一个沾沙的大把手上，往左上转到岩面。手点都大，可惜朝向全都别扭。翻顶抓的是斜面点，也有点沙。",
+        "en": "Sit with hands on a sandy jug under the roof and turn up left onto the face. The holds are big but pull in awkward directions, all the way to a sandy sloping exit."
+      },
+      "loc": {
+        "zh": "在 Settlers of Catan 上方的山脊上。过了 Settlers 沿弯弯曲曲的小路上坡，穿过脊顶的豁口，到另一侧右转（往南），再走约 30 米。",
+        "en": "On the ridge above Settlers of Catan. Take the winding trail uphill to the notch, go through it and turn right (south). The boulder is about 30 m (100 ft) ahead."
+      },
+      "warn": {
+        "zh": "多带几块垫子，找人在下面保护。"
+      }
+    },
+    "200413323": {
+      "sum": {
+        "zh": "站着起步，左手抓一道边，右手扣住和脸差不多高的好洞点。往上每个洞点都隔得远，最难的一步要很小心地把脚跟搭稳。",
+        "en": "Stand with a left edge and a good right pocket at face height. Long reaches between pockets lead to the crux, a delicate heel placement."
+      },
+      "loc": {
+        "zh": "就在 Settlers of Catan 旁边。",
+        "en": "Right beside Settlers of Catan."
+      },
+      "warn": {
+        "zh": "高约 6 米，带两块垫子。",
+        "en": "It is about 6 m (20 ft) tall. Bring two pads."
+      }
+    },
+    "118238994": {
+      "sum": {
+        "zh": "起步低，双手各扣一个小边，看准洞点一把抓住，这一下很难。接着往左甩到横条，再往左上爬到顶。"
+      },
+      "loc": {
+        "zh": "进 South End 后，左手边先有一块没有粉印的大石，绕到它背面，往左走的那条有粉的线就是。",
+        "en": "As you enter South End, find a large unchalked boulder on your left. Walk behind it to the chalked line that trends left."
+      },
+      "warn": {
+        "zh": "带 2 到 3 块垫子。",
+        "en": "Bring 2–3 pads."
+      }
+    },
+    "112450624": {
+      "sum": {
+        "zh": "坐着起步，手扣着斜口的洞点，离地就很难。接着一个大动作够到小边，再往上爬。"
+      },
+      "loc": {
+        "zh": "走进 South End 最先看到的那块大石，爬东南面，和 Settlers of Catan 挨着。",
+        "en": "On the southeast face of the first big boulder as you enter South End, next to Settlers of Catan."
+      },
+      "warn": {
+        "zh": "翻顶处有沙，找人在下面保护。"
+      }
+    },
+    "118268568": {
+      "sum": {
+        "zh": "双手并在洞点里坐着起步，甩到斜面点，再接两指洞和左手的大洞点，脸贴着岩面撑上去。也有站起版，左手抓大洞点，右手按斜边，约 V3 到 V4。",
+        "en": "Sit matched in the pocket and slap up to a sloper. A two-finger pocket and a left-hand jug pocket lead to a mantle with your face against the rock. The stand starts with the left hand in that jug pocket and is around V3–V4."
+      },
+      "loc": {
+        "zh": "Settlers 那几块石头上一面很高的墙，上面满是洞点。",
+        "en": "On the tall pocketed wall at the Settlers boulders."
+      },
+      "warn": {
+        "zh": "落地区不平，洞点边缘还会掉渣，带 2 到 3 块垫子。"
+      }
+    },
+    "120231636": {
+      "sum": {
+        "zh": "从右侧岩棱附近的斜边起步，双手差不多并着，沿横条往左移。快到头时最难，要用一两下反向侧拉过小边，抓到内扣的大把手，再上一层岩阶翻顶。",
+        "en": "Start nearly matched on the sloping edge near the right arête. Traverse left and gaston through the late crimp crux to incut jugs, then gain the ledge above and top out."
+      },
+      "loc": {
+        "zh": "从主区往 Settlers of Catan 走，快要穿过空地时右转，沿两边摆着石头的小路走到起步处。",
+        "en": "Head toward Settlers of Catan from the main area. Just before the open ground, turn right along a path edged with rocks."
+      },
+      "warn": {
+        "zh": "难点上有个小边已经崩掉一块，再崩会更难。中段最要紧，垫子重点铺那里，带 3 块。",
+        "en": "Part of a crux crimp has broken off, and it will get harder if the rest goes. Pad the middle most carefully. Bring 3 pads."
+      }
+    },
+    "120160482": {
+      "sum": {
+        "zh": "坐着起步，双手反提，往左上过几个捏点，这里最难。接着是小凸点和侧拉点，一直很耗劲，最后轻松撑上去。",
+        "en": "Sit on underclings. Move up left through the pinches, the crux, then keep fighting on small knobs and sidepulls to an easy mantle."
+      },
+      "loc": {
+        "zh": "Settlers of Catan 正上方坡上最大的那块石头背面，藏在几块大石围成的洞里。",
+        "en": "Behind the largest boulder straight uphill from Settlers of Catan, inside a cave formed by other big blocks."
+      },
+      "warn": {
+        "zh": "线长，还要横着走一段，带两块垫子。洞里有道深槽，有人见过蝙蝠在里面睡觉，别惊动它们。",
+        "en": "The line is long with some traversing. Bring two pads. Bats have been seen sleeping in a deep slot. Leave them undisturbed."
+      }
+    },
+    "114079975": {
+      "sum": {
+        "zh": "手扣右下方那个有点滑的洞点，坐着起步，使劲往左上拉到几个很差的手点，调好脚再换到好点。然后沿斜面横条往上，抓岩漆小边到顶。"
+      },
+      "loc": {
+        "zh": "和 Dustbowl 同一块石头，挨着 Chicken Soup。有人当它是 Chicken Soup 的坐起，也有人说是右边单独的一条。",
+        "en": "On the Dustbowl boulder beside Chicken Soup. Some call it the sit start to Chicken Soup, others a separate line to its right."
+      },
+      "warn": {
+        "zh": "两块垫子就能盖住落地区。",
+        "en": "Two pads cover the landing."
+      }
+    },
+    "108139473": {
+      "sum": {
+        "zh": "从一道小岩棱起步，两手各捏住它的一侧。往上过斜面点，抓进槽里，再够到大石片翻顶。顶棚低，一般不用人保护。",
+        "en": "Start on opposing pinches at the little arête. Keep pressure through the slopers to gain a slot and then the big flake. The roof is low, so a spotter is rarely needed."
+      },
+      "loc": {
+        "zh": "石头很长，线在南端。沿谷往南走，在 Settlers of Catan 之后、Show of Hands 之前。",
+        "en": "At the south end of a long boulder. Walking south, it lies between Settlers of Catan and Show of Hands."
+      }
+    },
+    "114079993": {
+      "sum": {
+        "zh": "在右下方坐着起步，扣小边往上抓捏点，再往左上够侧拉点，最后右手抡一大圈甩到顶沿的好斜面点。有人先用右手抓小侧拉点，就不用甩。",
+        "en": "Sit low right on edges. Pull through the pinch into a high left sidepull and swing the right hand to the sloping lip. One climber used a small right sidepull to avoid the throw."
+      },
+      "loc": {
+        "zh": "Dustbowl 和 Show of Hands 之间那面赭黄色的矮墙，高约 2.4 到 3 米。",
+        "en": "On the short ochre wall, 2.4–3 m (8–10 ft) tall, that sits between Dustbowl and Show of Hands."
+      },
+      "warn": {
+        "zh": "带 2 到 3 块垫子。",
+        "en": "Bring 2–3 pads."
+      }
+    },
+    "123847057": {
+      "sum": {
+        "zh": "小边抓着都舒服，爬几步就到顶，最后靠摩擦撑上去，脚点很好。",
+        "en": "A few moves on comfortable crimps lead to a friction mantle with great feet."
+      },
+      "loc": {
+        "zh": "离 High Noon 约 1.5 米，有人说在它左边。",
+        "en": "About 1.5 m (5 ft) from High Noon, reportedly on its left."
+      },
+      "warn": {
+        "zh": "带两块垫子。",
+        "en": "Bring two pads."
+      }
+    },
+    "118607876": {
+      "sum": {
+        "zh": "从最右边起步，往左横移，一开始别爬得太高。前段有几下要伸得很远，才够得到好洞点。",
+        "en": "Start at the far right and head left, staying low at first. Long early reaches gain good pockets."
+      },
+      "warn": {
+        "zh": "带 3 到 4 块垫子。",
+        "en": "Bring 3–4 pads."
+      }
+    },
+    "112450664": {
+      "sum": {
+        "zh": "坐在石头左侧起步，抓的是好边，沿南面一路往右横移，手点都不错，尽量移到最右边再翻顶。"
+      },
+      "loc": {
+        "zh": "Dustbowl 西南边紧挨着的石头，爬南面。",
+        "en": "On the south side of the boulder just southwest of Dustbowl."
+      }
+    },
+    "125963770": {
+      "sum": {
+        "zh": "坐着起步，前面和 Steamfunk 一样。到最后的大把手不翻顶，压低身子绕过拐角，双手并到一道横条上。再爬一小块没什么手点的缓板，从右侧翻顶。",
+        "en": "Sit as for Steamfunk. At the last jugs, stay low and go round the corner to a rail you can match. Climb the short, fairly blank slab and top out on the right."
+      },
+      "warn": {
+        "zh": "多带几块垫子。",
+        "en": "Bring several pads."
+      }
+    },
+    "118268586": {
+      "sum": {
+        "zh": "在一个很暗的洞里，反提一根长条形的突起起步，往左上爬。前面几步有意思，收尾要靠岩漆小边。",
+        "en": "In a dark cave, start by underclinging a long protruding feature and work up left. The opening moves are fun, but the finish is on varnished edges."
+      },
+      "warn": {
+        "zh": "顶上的岩漆小边有的已经断了，剩下的也快断，底下落地区又差。带 3 到 4 块垫子，摆的时候多花点心思。"
+      }
+    },
+    "125374427": {
+      "sum": {
+        "zh": "从石头侧面的洞口钻进去，难在洞很窄，要一点点挤着转出来，才能翻到石头上。"
+      },
+      "loc": {
+        "zh": "The Fridge 往坡下走，紧挨着 The Implication。",
+        "en": "Downhill from The Fridge, right beside The Implication."
+      }
+    },
+    "114014069": {
+      "sum": {
+        "zh": "坐在石头正前方起步，两手抱住左右两侧，一路夹着往上拍，直到能扣住岩面高处的小边，再往左翻顶。"
+      },
+      "loc": {
+        "zh": "Steamfunk 往东一点。",
+        "en": "A little east of Steamfunk."
+      },
+      "sun": {
+        "zh": "朝西北，早晨晒不到太阳。"
+      },
+      "warn": {
+        "zh": "多带几块垫子，找人在下面保护。落地区还算安全。",
+        "en": "Bring multiple pads and a spotter. The landing is fairly safe."
+      }
+    },
+    "118607920": {
+      "sum": {
+        "zh": "双手并在显眼的横条上起步，开头几乎没有脚点。够到第一个小边，脚下才好踩，再一路扣小边，抓住顶上的尖角。"
+      },
+      "loc": {
+        "zh": "从 The Fridge 往右绕过拐角就是。",
+        "en": "Around the corner to the right of The Fridge."
+      },
+      "warn": {
+        "zh": "带 2 到 3 块垫子。",
+        "en": "Bring 2–3 pads."
+      }
+    },
+    "118607973": {
+      "sum": {
+        "zh": "起步很低，几个大动作往上够到裂缝，手点不多。高约 6 米。",
+        "en": "Start low and make big moves up to the crack. Holds are sparse. It is about 6 m (20 ft) tall."
+      },
+      "loc": {
+        "zh": "Show of Hands 那块石头的左边。",
+        "en": "To the left of the Show of Hands boulder."
+      },
+      "warn": {
+        "zh": "带 3 到 4 块垫子。",
+        "en": "Bring 3–4 pads."
+      }
+    },
+    "112481437": {
+      "sum": {
+        "zh": "在仰角最里面坐着起步，双手并在反提的边上，一把甩到身后那两个内扣点，再拍到外沿，翻顶有点别扭。"
+      },
+      "loc": {
+        "zh": "沿沟往 UnderWhelmed 和 Loose Cannon 走，左边正对着你的那块石头。",
+        "en": "In the wash toward UnderWhelmed and Loose Cannon, it is the boulder facing you on the left."
+      }
+    },
+    "121959176": {
+      "sum": {
+        "zh": "坐在洞的最里面，抓一个三角形的手点起步，先爬到 Show of Hands 的反提起步点，再照它爬完。给最后甩向外沿那几下留点力气。"
+      },
+      "warn": {
+        "zh": "多带几块垫子。",
+        "en": "Bring several pads."
+      }
+    },
+    "120275115": {
+      "sum": {
+        "zh": "在 Show of Hands 那块石头的南面，要站在另一块石头上起步。岩质一般，可以拿来热身。",
+        "en": "Start from another rock on the south side of Show of Hands. The stone is mediocre, but it works as a warm-up."
+      },
+      "warn": {
+        "zh": "落地区的石头之间有个空洞。带一块垫子，最好再加一块把洞填上。",
+        "en": "A gap between rocks interrupts the landing. Bring one pad, plus another to fill the hole."
+      }
+    },
+    "116385672": {
+      "sum": {
+        "zh": "从那块显眼的大石块低处起步，沿凹进去的缓板往上，抓的是小边，靠一点点挪重心保持平衡。"
+      },
+      "loc": {
+        "zh": "Show of Hands 那块石头的背面。",
+        "en": "On the back of the Show of Hands boulder."
+      },
+      "warn": {
+        "zh": "缓板下面的落地区一级一级的，不平。"
+      }
+    },
+    "115429818": {
+      "sum": {
+        "zh": "在 Loose Cannon 左边坐着起步，左手扣小洞点，右手扣小边。往右上甩到一个好点，再往右换到高处的小边，最后一把冲顶。",
+        "en": "Sit just left of Loose Cannon with the left hand in a small pocket and the right on a crimp. Throw up right to a good hold, bump right to a high crimp, then go for the top."
+      },
+      "warn": {
+        "zh": "两块垫子就够。",
+        "en": "Two pads are enough."
+      }
+    },
+    "200739387": {
+      "sum": {
+        "zh": "Loose Cannon 的站起版。双手先在难点下方的横条上摆好，一把往上够到小边，再抓着好点从正上方翻顶。",
+        "en": "The stand start to Loose Cannon. Set up on the rail below the crux and fire up to the edge. Good holds lead straight over the top."
+      },
+      "loc": {
+        "zh": "South End 快到头的地方，UnderWhelmed 前面一点。",
+        "en": "Near the end of South End, just before UnderWhelmed."
+      },
+      "warn": {
+        "zh": "多带几块垫子，背后最好有人保护。",
+        "en": "Bring multiple pads and someone to spot your back."
+      }
+    },
+    "108635832": {
+      "sum": {
+        "zh": "坐着起步，抓一个竖着的特大把手，沿横条往左移，直到能往上够岩面正中唯一的小边，它比横条高出约 1.2 米。抓住后再够外沿翻顶。",
+        "en": "Sit with hands on the vertical jug and traverse left along the rail. Pull up to the lone edge in the middle of the face, about 1.2 m (4 ft) above the rail, then go to the lip."
+      },
+      "loc": {
+        "zh": "South End 快到头的地方，UnderWhelmed 前面一点。",
+        "en": "Near the end of South End, just before UnderWhelmed."
+      },
+      "warn": {
+        "zh": "身后有块大石头，一般碍不着，摔的时候还是要留神。",
+        "en": "There is a large block behind you. It is rarely in the way, but watch for it when you fall."
+      }
+    },
+    "124149503": {
+      "sum": {
+        "zh": "从 Loose Cannon 起步，然后往右走，沿岩棱往上爬，岩漆手点都很好抓。",
+        "en": "Start on Loose Cannon, then head right and climb the arête on good varnished holds."
+      },
+      "warn": {
+        "zh": "带两块垫子就够了。",
+        "en": "Two pads should be enough."
+      }
+    },
+    "116491484": {
+      "sum": {
+        "zh": "和 UnderWhelmed 同一个坐起，但往石头背面爬，过一段几乎水平的顶棚到外沿。挂住脚跟，去够翻顶用的洞点。"
+      },
+      "warn": {
+        "zh": "有些手点看着不太牢，用力之前先试试。带 1 到 2 块垫子。",
+        "en": "Some holds may be fragile. Check before weighting them. Bring 1–2 pads."
+      }
+    },
+    "204124187": {
+      "sum": {
+        "zh": "夹在 UnderWhelmed 和 Gravity Breach 中间的一条，坐起和它们一样。顶棚反而容易，难在翻过外沿、站上缓板，那里很局促，个子小的占便宜。",
+        "en": "Sit as for UnderWhelmed, then exit between it and Gravity Breach. The roof is the easy part. The crux is turning the lip onto the slab, in a cramped position that suits smaller climbers."
+      },
+      "warn": {
+        "zh": "多带几块垫子。",
+        "en": "Bring several pads."
+      }
+    },
+    "106705980": {
+      "sum": {
+        "zh": "在顶棚最底下坐着起步，爬到岩面上第一个好点，难的从这里开始：左脚尖勾在顶棚下，一把甩到岩棱，再沿岩棱翻顶。",
+        "en": "Sit under the roof and climb to the first good face hold. The crux starts there: toe-hook the left foot under the roof, throw to the arête and follow it to the top."
+      },
+      "loc": {
+        "zh": "差不多是 South End 最后一块石头，很好认。",
+        "en": "Nearly the last boulder in South End and hard to miss."
+      },
+      "warn": {
+        "zh": "多带几块垫子，摔下来不算太糟。",
+        "en": "Bring several pads. The fall is not too bad."
+      }
+    },
+    "122196299": {
+      "sum": {
+        "zh": "坐起和 UnderWhelmed 一样，还没碰到最左边的岩棱就往右翻出去。别和更难的 Underachiever 弄混，那条一直留在岩面上。",
+        "en": "Sit into UnderWhelmed and commit to the right exit before touching the far left arête. Do not confuse it with the harder Underachiever, which stays on the face."
+      }
+    },
+    "111764081": {
+      "sum": {
+        "zh": "低处起步和 UnderWhelmed 一样，再抓着凸点拉到岩面上。左手过斜面点换到方块小边，右手扣细缝上的小边。最后跳抓平沿，或者右手反向侧拉，再挪一把上去。",
+        "en": "Start low on UnderWhelmed and pull onto the face via the knob. Bump the left hand through slopers to a blocky edge and set the right on a small crimp in the seam. Then dyno to the flat lip, or gaston with the right and bump up to it."
+      }
+    },
+    "122000589": {
+      "sum": {
+        "zh": "在一个大凹洞里低处起步，抓的是圆鼓鼓的大把手。往上岩面前倾，岩漆小边隔得很远，要一把接一把地大幅够点。"
+      },
+      "loc": {
+        "zh": "在 UnderWhelmed 右边、Whelmed 左边。",
+        "en": "Right of UnderWhelmed and left of Whelmed."
+      }
+    },
+    "118268744": {
+      "sum": {
+        "zh": "从 Inertia（V2）起步往右爬，抓着岩棱左边的大把手和岩棱本身翻顶。",
+        "en": "Begin as for Inertia (V2), then go right. Finish on the big holds left of the arête and on the arête itself."
+      },
+      "loc": {
+        "zh": "在 UnderWhelmed 右边。岩面前有块小石头，起步处就在它右边一点。",
+        "en": "Right of UnderWhelmed. A small boulder sits in front of the face, and the start is just right of it."
+      },
+      "warn": {
+        "zh": "带两块垫子。",
+        "en": "Bring two pads."
+      }
+    },
+    "120275028": {
+      "sum": {
+        "zh": "和 Rona Free 同一处起步，双手并在一道约 30 厘米宽的横条上，把右脚跟甩上去挂住，再沿岩棱往上。",
+        "en": "Start as for Rona Free, matched on a rail about 30 cm (1 ft) wide. Throw up the right heel and climb the arête."
+      },
+      "loc": {
+        "zh": "从 UnderWhelmed 那块石头往南约 18 米。",
+        "en": "About 18 m (60 ft) south of the UnderWhelmed boulder."
+      },
+      "warn": {
+        "zh": "带 1 到 2 块垫子，其中一块铺在岩棱右边，翻顶时用得上。",
+        "en": "Bring 1–2 pads. Put one to the right of the arête for the top-out."
+      }
+    },
+    "113938786": {
+      "sum": {
+        "zh": "从那道很薄的岩边最低处起步，挂着脚跟沿这道锋利的边往上横移，绕过拐角抓到黑色大把手。这时松开右脚跟，换左脚尖勾住，再翻顶。",
+        "en": "Start as low as you can on the thin, sharp edge. Heel-hook up along it and around the corner to black jugs. Swap the right heel for a left toe hook and top out."
+      },
+      "loc": {
+        "zh": "紧挨着 UnderWhelmed，在它东边。",
+        "en": "Just east of UnderWhelmed."
+      },
+      "warn": {
+        "zh": "落地区有石头，带 1 到 2 块垫子盖住。",
+        "en": "Bring 1–2 pads to cover the rocks in the landing."
+      }
+    },
+    "118590518": {
+      "sum": {
+        "zh": "难在敢不敢相信那些小边，把体重放心压上去。高约 6 米。",
+        "en": "The challenge is committing to the crimps. It is about 6 m (20 ft) tall."
+      },
+      "loc": {
+        "zh": "藏在别的石头后面，不过有小路通到跟前。",
+        "en": "On a hidden face behind other blocks. A trail leads there."
+      }
+    },
+    "118590535": {
+      "sum": {
+        "zh": "一路都是好洞点和石片。高约 6 米。",
+        "en": "A line of good pockets and flakes, about 6 m (20 ft) tall."
+      },
+      "loc": {
+        "zh": "在 Burt Reynolds 右边，也藏得比较隐蔽。",
+        "en": "Right of Burt Reynolds, also tucked out of sight."
+      }
+    },
+    "116385614": {
+      "sum": {
+        "zh": "在低矮的顶棚底下，双手并在一道边上起步，沿好抓的内扣点爬出来。真正难的是翻过外沿。"
+      }
+    },
+    "108638645": {
+      "sum": {
+        "zh": "从很显眼的大石片起步，爬到顶棚中间的大把手，之后一直靠右，直到从陡面上翻出去。"
+      },
+      "loc": {
+        "zh": "过了 The Swan 和 Spider Drum 再往上走，在 Magic Touch 那块石头下方一段距离。",
+        "en": "Up past The Swan and Spider Drum, well below the Magic Touch boulder."
+      }
+    },
+    "116385631": {
+      "sum": {
+        "zh": "两手分在岩棱两边起步，右手抓最低的那道边，左手绕过拐角抓小边。沿内扣点往上，最后一段大约是 V4，力气要留到那里。高约 6 米。",
+        "en": "Start with a hand on each side of the arête, the right on the lowest edge and the left on a small edge around the corner. Climb the incuts with enough left for the V4 exit. It is about 6 m (20 ft) tall."
+      }
+    },
+    "121894813": {
+      "sum": {
+        "zh": "坐着起步，双手抓一个沾沙的反提大把手，顺着内扣点直上，做一个大动作够到很好捏的捏点，再翻顶。"
+      },
+      "loc": {
+        "zh": "面对 Spiral Helix 转过身，后面坡上那块大石头就是。",
+        "en": "Turn around from Spiral Helix and look for the big boulder uphill behind you."
+      },
+      "warn": {
+        "zh": "翻顶的大把手有的结实，有的会掉渣，先试再用力。"
+      }
+    },
+    "116385622": {
+      "sum": {
+        "zh": "45 度的黑色仰角。从低处的大把手起步，沿小边往左上爬，抓到反提点，最后翻顶很考验胆量。高约 6 米。",
+        "en": "From low jugs, climb edges up left on the black 45-degree face to the underclings. The exit takes nerve. It is about 6 m (20 ft) tall."
+      }
+    },
+    "118241339": {
+      "sum": {
+        "zh": "Meatbag 的加长版。从顶棚的另一头低处起步，也就是 Meatbag 翻顶处的对面，先爬几步接上它的起步点，再照它爬完，外沿那关照样难。"
+      },
+      "loc": {
+        "zh": "过了 Spiral Helix 再上坡一点，在顶棚底下。",
+        "en": "Just uphill past Spiral Helix, under the roof."
+      },
+      "warn": {
+        "zh": "顶棚很长，落点有好几处。带 3 块垫子，再加几张薄垫。",
+        "en": "The long roof has several fall zones. Bring 3 pads plus a few thin sliders."
+      }
+    },
+    "118590493": {
+      "sum": {
+        "zh": "大石头最左边那道显眼的岩棱。手点又少又远，仰角从头难到尾，全程都得使劲。"
+      },
+      "warn": {
+        "zh": "标的是 R，高处摔下来可能重伤。先看好会落在哪里再爬。"
+      }
+    },
+    "118590480": {
+      "sum": {
+        "zh": "这块石头上最容易的一条高球，高约 7.6 米。",
+        "en": "The easiest highball on this block, about 7.6 m (25 ft) tall."
+      },
+      "loc": {
+        "zh": "在 Captain Hammer's Hammer 右边。",
+        "en": "Right of Captain Hammer's Hammer."
+      },
+      "warn": {
+        "zh": "标的是 PG13。爬之前先看好，从高处摔下来会落在哪里。",
+        "en": "Highball rated PG13. Check where a fall from the upper section would land."
+      }
+    },
+    "118590462": {
+      "sum": {
+        "zh": "一条高约 9 米的高球，岩面上的手点比较割手。",
+        "en": "A highball about 9 m (30 ft) tall, with rather sharp holds on the face."
+      },
+      "warn": {
+        "zh": "标的是 PG13，线又高，先想好从上面摔下来会落在哪里。",
+        "en": "Highball rated PG13. Check where a fall from the upper section would land."
+      }
+    },
+    "118590451": {
+      "sum": {
+        "zh": "坐着起步，从底部顶棚最陡的地方直接穿出去。高约 9 米。",
+        "en": "Sit start and pull straight through the steepest part of the bottom roof. It is about 9 m (30 ft) tall."
+      },
+      "warn": {
+        "zh": "标的是 R，高处摔下来可能重伤，爬之前先把落点看清楚。"
+      }
+    },
+    "118590430": {
+      "sum": {
+        "zh": "在很陡的仰角下坐着起步，横过去抓到大把手，再一路爬到高处翻顶。高约 9 米。",
+        "en": "Sit start under a steep overhang. Cross to the jugs and follow them to a high top-out, about 9 m (30 ft) up."
+      },
+      "loc": {
+        "zh": "面对石头时最右边的一条。",
+        "en": "The farthest right line as you face the boulder."
+      },
+      "warn": {
+        "zh": "标的是 R，在翻顶那里摔下来会很严重。带 3 到 4 块垫子。",
+        "en": "Highball rated R, with a serious fall at the lip. Bring 3–4 pads."
+      }
+    },
+    "113677350": {
+      "sum": {
+        "zh": "在小顶棚底下起步，把手塞进粗糙的裂缝，往外沿爬。最难的是借几个别扭的岩面点拉进竖直的裂缝，之后沿缓板上的裂缝到顶。",
+        "en": "Start on gritty jams under the small roof and work out to the lip. The hardest move swings into the vertical crack on odd face holds. A slab crack leads to the top."
+      },
+      "descent": {
+        "zh": "面对石头时，从右边走下来。"
+      },
+      "warn": {
+        "zh": "带一块垫子和缠手的胶布。从粉印看，大家多半往右绕，借一个大把手翻过顶棚。有人说全程老实塞手的话，比 V2 难不少。",
+        "en": "Bring a pad and tape for your hands. Most of the chalk goes right to a jug to pass the roof. One climber found jamming straight through much harder than V2."
+      }
+    },
+    "120177541": {
+      "sum": {
+        "zh": "抓大把手起步，先往左移，再沿岩面直上。爬之前先把顶上刷干净。",
+        "en": "Start on the jug, move left, then climb straight up the face. Brush the top before you go."
+      },
+      "loc": {
+        "zh": "Turtle Boulder 这片最里面那块石头，靠右的那条线。",
+        "en": "The right-hand line on the boulder at the back of the Turtle area."
+      },
+      "warn": {
+        "zh": "落地区有高差。带一块好垫子，再加一块小的垫平。",
+        "en": "The landing is uneven. Bring one good pad and a small one to level it."
+      }
+    },
+    "122072367": {
+      "sum": {
+        "zh": "在西北面高处起步，右手插进槽里，左手扣小凸点。先往下够到石头底下两三指宽的好洞点，再移到洞中间的横条，接着照 Pipe Warp 爬完。"
+      }
+    },
+    "117311960": {
+      "sum": {
+        "zh": "在洞里靠左的地方抓横条大把手起步，爬几步就从洞顶出来，翻过去到顶，很短。",
+        "en": "Start on the jug rail at the left side inside the cave. The action comes quickly as you pull out of the roof and over the edge."
+      },
+      "loc": {
+        "zh": "Turtle Boulder 往南或西南一点，从 Koopa's Revenge 和 March of the Turtles 那边很容易看到。",
+        "en": "Just south or southwest of Turtle Boulder, easy to spot from Koopa's Revenge and March of the Turtles."
+      },
+      "warn": {
+        "zh": "这一带的落地区不平，带好垫子。",
+        "en": "The landings here are uneven. Bring pads."
+      }
+    },
+    "122067700": {
+      "sum": {
+        "zh": "和 Pipe Warp 方向相反。在洞里抓朝东北的那道低横条起步，穿到南侧再翻顶，比看上去难。",
+        "en": "The opposite of Pipe Warp. Start on the low jug rail facing northeast inside the cave, cross to the south side and top out. It is trickier than it looks."
+      }
+    },
+    "200410047": {
+      "sum": {
+        "zh": "从大裂缝下面的小横条起步，它在一大片黑色岩面的左侧。先往左够到好侧拉点，再往右上抓大把手翻顶，手点都好抓。",
+        "en": "Start on the small rail below the big crack, at the left side of the black scoop. Move left to a good sidepull, then up right to a jug and top out. The holds are easy."
+      },
+      "loc": {
+        "zh": "Turtle Boulder 的最右边，过了 Revenge of the Yoshi。",
+        "en": "At the far right of Turtle Boulder, past Revenge of the Yoshi."
+      },
+      "descent": {
+        "zh": "石头顶上很好走，走下来就行。",
+        "en": "Easy walk-off."
+      },
+      "warn": {
+        "zh": "摔下来会先碰到一道窄台阶，再掉到地上。多带几块垫子，找人保护。",
+        "en": "A fall hits a small ledge first, then the ground. Bring several pads and a spotter."
+      }
+    },
+    "112517488": {
+      "sum": {
+        "zh": "在北面大仰角底下抓大把手起步，随着地势往右上横移，到西北角那段水平的顶棚最难。再沿外沿绕到西面翻顶。"
+      },
+      "descent": {
+        "zh": "顶上很好走，走下来就行。",
+        "en": "Easy walk-off."
+      }
+    },
+    "112517537": {
+      "sum": {
+        "zh": "先爬 Toadstool Traverse，到顶棚的难点后往下降，抓着很差的小边往右远远够一把，再继续横移，从最右边翻顶。"
+      },
+      "descent": {
+        "zh": "顶上很好走，走下来就行。",
+        "en": "Easy walk-off."
+      },
+      "warn": {
+        "zh": "横移很长，让同伴跟着你挪垫子。"
+      }
+    },
+    "116104380": {
+      "sum": {
+        "zh": "坐着起步，和 Toadstool Traverse 同一个大把手。往右横移，过了它的翻顶处不上，接着爬 Dinosaur direct。线长，给最后并手留点力。"
+      },
+      "descent": {
+        "zh": "顶上很好走，走下来就行。",
+        "en": "Easy walk-off."
+      }
+    },
+    "112517549": {
+      "sum": {
+        "zh": "起步的斜面点贴着地，很难抓。先费劲够到右边的手点，收紧身子别蹭到地，过几个小边后右手捏住很差的捏点，再冲到外沿。并手很难，翻顶倒容易。",
+        "en": "Pull on a very low, poor sloper. Make a hard move right and stay tight to avoid dabbing. Go from small crimps to a bad right pinch, bump to the lip and fight to match it. The top-out is easy."
+      },
+      "loc": {
+        "zh": "Toadstool Traverse 翻顶处的正下方。",
+        "en": "Directly below the Toadstool Traverse top-out."
+      },
+      "descent": {
+        "zh": "顶上很好走，走下来就行。",
+        "en": "Easy walk-off."
+      }
+    },
+    "116524464": {
+      "sum": {
+        "zh": "从右侧低处起步，往左爬，手点什么样的都有，最后一把甩到外沿的大把手。要是提前从左边出去，难度大概只有 V4 到 V5。",
+        "en": "Start low on the right and move left on mixed holds, then throw for the jug at the lip. Bailing out left drops it to about V4–V5."
+      },
+      "warn": {
+        "zh": "有人发现第一个大石片洞点会晃，根部有道大裂缝，可能快断了。别抓它，压低用别的点，或者直接跨过去。带两块垫子。",
+        "en": "One climber found the first big flake pocket flexing, with a large crack at its base. It may break soon. Avoid it: keep low on other holds, or span past it. Bring two pads."
+      }
+    },
+    "116524484": {
+      "sum": {
+        "zh": "起步和 Skinny Love 一样，爬到一半就直接上外沿。反提一道槽，换进裂缝，挪到斜面点，再甩到大把手。翻顶抓的是斜面点。",
+        "en": "Start as for Skinny Love but gain the lip about halfway. Undercling the slot, move into the crack, bump to a sloper and throw to jugs. Top out on slopers."
+      },
+      "warn": {
+        "zh": "有人说小边割手，顶上的斜面点有沙。和 Skinny Love 共用的那段，还有个大石片洞点会晃，别抓。带两块垫子。",
+        "en": "Climbers report sharp crimps, sandy slopers at the top and a flexing flake pocket on the section shared with Skinny Love. Stay off that flake. Bring two pads."
+      }
+    },
+    "125298021": {
+      "sum": {
+        "zh": "和旁边的 Music Box 一样，从横条大把手起步，但不往左，改往右走斜面点。上面的墙更陡，手点不太好抓，动作也绕。",
+        "en": "Begin on the jug rail of Music Box, then break right on slopers rather than left. The wall above is steeper, with a tricky sequence on so-so holds."
+      },
+      "loc": {
+        "zh": "过了 Skinny Love 沿小路往左上走，过第一块石头后，从一个小豁口上去就到。",
+        "en": "Go past Skinny Love and follow the trail up left. After the first boulder, climb through a small gap."
+      },
+      "warn": {
+        "zh": "顶上的斜面点有沙，多带几块垫子。"
+      }
+    },
+    "124905699": {
+      "sum": {
+        "zh": "双手并在一片朝右的舌头状石片上起步，往左上翻过鼓包到顶。在这个难度里算很陡，手点好，但身子要缩着，高个子更难受。",
+        "en": "Match the tongue-shaped flake that faces right. Climb up left through the bulge to the top. It is very steep for the grade, with good holds but cramped moves for tall climbers."
+      },
+      "loc": {
+        "zh": "突出的岩角上靠左的一条。",
+        "en": "The left line on the protruding prow."
+      },
+      "warn": {
+        "zh": "左边那块岩石有大裂纹，看着不结实，别碰。多带几块垫子。",
+        "en": "The rock to the left has large cracks and looks fragile. Stay off it. Bring several pads."
+      }
+    },
+    "124905762": {
+      "sum": {
+        "zh": "抓着一个巨大的尖角把手起步，双手并在上面，脚踩得很低。沿只够放手指的窄横条往右上，过斜面点继续往右，再顺着细缝往上，翻顶很刺激。",
+        "en": "Match the huge horn with low feet. Follow narrow finger rails up right to slopers, keep going right, then climb the seam to a spicy top-out."
+      },
+      "warn": {
+        "zh": "先横移再翻顶，到了顶上不好往回退。有人说比看上去难。多带几块垫子。",
+        "en": "A committing top-out follows the traverse, and it may feel harder than it looks. Bring several pads."
+      }
+    },
+    "125298113": {
+      "sum": {
+        "zh": "躺着起步，脚跟挂高，右手抓大把手，左手在它左边 13 到 15 厘米处反提或侧拉。横穿 Concussfun，往下接 Desayuno Tipico，很耗耐力。",
+        "en": "Lie down with a high heel, right hand on the jug and left on an undercling or sidepull 13–15 cm (5–6 in) to its left. Save endurance for the traverse across Concussfun and down into Desayuno Tipico."
+      },
+      "warn": {
+        "zh": "起步贴着地，小心屁股蹭到地上。外沿底下深处的石头又松又软，线上用的手点还算结实。横移长，多带几块垫子。",
+        "en": "The start is low, so keep your backside off the ground. The rock deep under the roof is soft, though the holds you use are fairly solid. Bring several pads for the traverse."
+      }
+    },
+    "125298125": {
+      "sum": {
+        "zh": "起步和 Radnana 一样要躺下：脚跟挂高，右手抓大把手，左手在旁边反提或侧拉。前半段约 V3，不费劲，最难的是把重心压到脚上，撑过外沿。",
+        "en": "Same lie-down start as Radnana, with a high heel, the right hand on the jug and the left on an undercling or sidepull. Easier climbing, about V3, leads to the crux, rocking over the heel to mantle."
+      },
+      "warn": {
+        "zh": "离地很近，起步时别蹭到地。低顶深处的石头松软，线上用的手点还算结实。还要横移一段，多带几块垫子。",
+        "en": "The start is low, so avoid dabbing. The rock deep under the roof is soft, though the holds you use are fairly solid. Bring several pads for the traverse."
+      }
+    },
+    "125298073": {
+      "sum": {
+        "zh": "也是躺着起步，脚跟挂高，右手抓大把手，左手在旁边反提或侧拉。难在绕过拐角、把重心压上缓板，之后是轻松的 V0 缓板。",
+        "en": "Lie down with a high heel, right hand on the jug and left on an undercling or sidepull. The tricky part is rocking around the corner onto the slab. Mellow V0 slab climbing leads to the top."
+      },
+      "loc": {
+        "zh": "Plantain 石头的最右边。",
+        "en": "At the far right of the Plantain boulder."
+      },
+      "warn": {
+        "zh": "标的是 PG13。上了缓板千万别摔，摔了会顺着缓板一路滚下去。先看好落点，多带几块垫子。",
+        "en": "Rated PG13. A high fall could send you rolling down the slab. Check the landing and bring several pads."
+      }
+    },
+    "125298089": {
+      "sum": {
+        "zh": "跳过 Turon (sit) 的躺起，直接站上缓板。往上容易，但要小心，翻顶处的内扣点沾着沙，不过抓得住。",
+        "en": "Skip the lie-down start of Turon (sit) and step straight onto the slab. Careful but easy moves lead to sandy, secure incuts at the top."
+      },
+      "loc": {
+        "zh": "Plantain 石头的最右边，和 Turon (sit) 同一处。",
+        "en": "At the far right of the Plantain boulder, the same spot as Turon (sit)."
+      },
+      "warn": {
+        "zh": "标的是 PG13。爬高了千万别摔，摔了会顺着缓板滚进带刺的灌木。多带几块垫子。",
+        "en": "Rated PG13. A high fall could send you down the slab into thorny bushes. Bring several pads."
+      }
+    },
+    "112849677": {
+      "sum": {
+        "zh": "在洞里起步，双手反提高处的点，往上抓洞点，再一把甩到大把手。过几个还算好抓的斜面点后，在离地很高的缓板上小心收尾。"
+      },
+      "warn": {
+        "zh": "标的是 PG13，高约 7.6 米。最后的缓板讲究脚法，离地又高，摔下来很严重。",
+        "en": "Rated PG13 and about 7.6 m (25 ft) tall. The technical slab moves come high up, with serious fall potential."
+      }
+    },
+    "112517683": {
+      "sum": {
+        "zh": "在洞的最左边贴着地起步，沿洞点往右再往外，接上长横条。过小凹处抓住 C 形岩洞的下沿，卡住膝盖或者硬拉翻出仰角，再扣小边横移到最右端，往上翻顶。"
+      },
+      "descent": {
+        "zh": "从石头左边倒攀很容易，也可以穿过顶上的烟囱缝走下来。",
+        "en": "Downclimb easily on the left, or go through the chimney on top to a walk-off."
+      }
+    },
+    "118175925": {
+      "sum": {
+        "zh": "从洞的最左边、最里面起步，位置很低，手点很好。爬到那道大横条就改往上，抓大把手到外沿翻顶，别再往右横移去找小边。"
+      },
+      "descent": {
+        "zh": "从石头左边倒攀很容易，也可以穿过顶上的烟囱缝走下来。",
+        "en": "Downclimb easily on the left, or go through the chimney on top to a walk-off."
+      },
+      "warn": {
+        "zh": "新一点的指南书把这条错标成了 Habitat for Humanity。真正那条还要继续往右，过了小边才翻顶。收尾的地方铺一块垫子。",
+        "en": "A newer guidebook mislabels this line as Habitat for Humanity, which keeps going right on crimps before its top-out. Put a pad under the finish."
+      }
+    },
+    "112517734": {
+      "sum": {
+        "zh": "在洞的最左边躺着起步，沿长横条移到 C 形岩洞，再往右抓大凸点翻顶，不去碰后面的小边。很耗前臂。直接从横条起步的话约 V4。",
+        "en": "Lie down at the far left and follow the rail to the C-shaped hole. Fight the pump and exit on the knob to the right before the crimps. Starting on the rail makes it about V4."
+      },
+      "descent": {
+        "zh": "从石头左边倒攀很容易，也可以穿过顶上的烟囱缝走下来。",
+        "en": "Downclimb easily on the left, or go through the chimney on top to a walk-off."
+      }
+    },
+    "118228050": {
+      "sum": {
+        "zh": "坐着起步，一路都是小边。想爬长一点，可以从 Habitat for Humanity 起步，再从这条翻顶。",
+        "en": "Sit start and climb small crimps. For a longer version, begin on Habitat for Humanity and finish here."
+      },
+      "loc": {
+        "zh": "Habitat 石头的最右侧。",
+        "en": "At the far right end of the Habitat wall."
+      },
+      "descent": {
+        "zh": "从石头左边倒攀很容易，也可以穿过顶上的烟囱缝走下来。",
+        "en": "Downclimb easily on the left, or go through the chimney on top to a walk-off."
+      },
+      "warn": {
+        "zh": "落地区有石头，带两块垫子盖住。"
+      }
+    },
+    "112517710": {
+      "sum": {
+        "zh": "从仰角中间那道横条的右端起步，往左横移，再往左上远远够到一个好槽。抓住左边的大石块，绕过拐角进小凹处翻顶。",
+        "en": "Start at the right end of the rail in the middle of the overhang. Traverse left and reach far up left to a good slot. Grab the big block, round the corner into a small alcove and top out."
+      },
+      "descent": {
+        "zh": "从左侧倒攀下来，也可以走到石头背后，穿过两块石头之间的空隙绕回来。"
+      }
+    },
+    "125292306": {
+      "sum": {
+        "zh": "从洞里左后方那道岩条起步，位置很低，和 Habitat for Humanity 一样。爬到大横条就直接接 Left V4 翻出顶棚，没有在横条上休息的机会。"
+      },
+      "descent": {
+        "zh": "从石头左边倒攀很容易，也可以穿过顶上的烟囱缝走下来。",
+        "en": "Downclimb easily on the left, or go through the chimney on top to a walk-off."
+      },
+      "warn": {
+        "zh": "多带几块垫子。",
+        "en": "Bring several pads."
+      }
+    },
+    "125292336": {
+      "sum": {
+        "zh": "从 Habitat 大横条的左侧起步，往左上直爬仰角岩面，小边、反提点、斜面点都有。开头几下跨得大，收尾时要缩在一个很小的落脚处。",
+        "en": "Start on the left side of the big Habitat rail. Go straight up and left through the overhang on crimps, underclings and slopers. Long reaches lead to a cramped perch at the finish."
+      },
+      "descent": {
+        "zh": "从石头左边倒攀很容易，也可以穿过顶上的烟囱缝走下来。",
+        "en": "Downclimb easily on the left, or go through the chimney on top to a walk-off."
+      },
+      "warn": {
+        "zh": "多带几块垫子。",
+        "en": "Bring several pads."
+      }
+    },
+    "118007105": {
+      "sum": {
+        "zh": "从岩面正中直上，全程都是小边，难在一把接一把，中间停不下来。"
+      },
+      "warn": {
+        "zh": "石头之间的通道很窄。带 1 到 2 块垫子。",
+        "en": "The corridor is narrow. Bring 1–2 pads."
+      }
+    },
+    "118007097": {
+      "sum": {
+        "zh": "从岩面中间起步，左手侧拉，右手扣小边，先往右够到大把手，再往上。岩漆小边很结实，翻顶也容易。",
+        "en": "Start mid-face with a left sidepull and a right crimp. Go right to a jug, then up solid varnished edges to an easy top-out."
+      },
+      "warn": {
+        "zh": "落地区很窄，身后就是灌木和石头。带 1 到 2 块垫子。",
+        "en": "Narrow landing with bushes and rocks behind you. Bring 1–2 pads."
+      }
+    },
+    "123859210": {
+      "sum": {
+        "zh": "The Record Deal 的简单版，在同一块矮仰角上。具体从哪里起步、难在哪一步没有写明，到了现场再看。",
+        "en": "An easier variation of The Record Deal on the same short overhang. Where it starts and where the crux lies are unclear, so work it out on site."
+      },
+      "warn": {
+        "zh": "带两块垫子。",
+        "en": "Bring two pads."
+      }
+    },
+    "123603826": {
+      "sum": {
+        "zh": "坐着起步，双手抓那一片岩洞大把手，几个大动作爬到外沿附近。最难的就在这里，最后按着斜面点撑上去。",
+        "en": "Sit with hands on the cluster of hueco jugs. Big moves take you to the hardest part by the lip and a sloping mantle."
+      },
+      "loc": {
+        "zh": "仰角的右侧。",
+        "en": "On the right side of the overhang."
+      },
+      "warn": {
+        "zh": "带 2 到 3 块垫子。",
+        "en": "Bring 2–3 pads."
+      }
+    }
+  }
+}

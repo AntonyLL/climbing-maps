@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="robots" content="noindex,nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="{{name}}">
+<meta name="theme-color" content="{{theme}}">
+<title>{{title}}</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-180.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="map"></div>
+<div id="mapNotice" class="warn" role="status" hidden><div id="mapMessage"></div><button id="retryMap" hidden></button></div>
+
+<header id="top">
+  <button id="place" disabled></button>
+  <button id="openInfo"></button>
+</header>
+
+<div id="mapOverlay">
+  <div id="tools">
+    <button id="btn3d"></button>
+    <button id="btnBase"></button>
+    <button id="btnMe"></button>
+  </div>
+  <section id="card" hidden>
+    <button id="handle" aria-controls="cardBody"></button>
+    <div id="cardBody"></div>
+  </section>
+</div>
+
+<section id="panel" class="page" hidden>
+  <header><button id="panelBack"></button><h2 id="panelTitle"></h2></header>
+  <div id="panelBody"></div>
+</section>
+<section id="info" class="page" hidden>
+  <header><button id="infoBack"></button><h2 id="infoTitle"></h2><div id="infoLanguage" hidden></div></header>
+  <div id="infoBody"></div>
+</section>
+<dialog id="drawer">
+  <header><h2></h2><button id="cancel"></button></header>
+  <div id="options"></div>
+  <footer><button id="reset"></button><button class="primary" id="apply"></button></footer>
+</dialog>
+<div id="light" hidden><img alt=""><p></p><button id="lightClose"></button></div>
+<div id="toast" role="status" hidden></div>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

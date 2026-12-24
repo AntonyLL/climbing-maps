@@ -1,0 +1,406 @@
+{
+  "crags": {
+    "rift": {
+      "sun": {
+        "zh": "上午阴、下午晒；走廊底部一天只晒半小时到一小时，六月里是上午 10–11 点。旁边的 Router Wall 和 Bowling Ball Wall 朝东北，正好相反，早上晒、下午阴。50 米绳加 10 把快挂够用，但 Bowling Ball Wall 上的 Take the Skinheads Bowling 约 30 米，不适用这句，绳长要先核实。",
+        "en": "Morning shade, afternoon sun. The corridor floor gets only 30–60 min of sun a day, around 10–11 am in June. Router Wall and Bowling Ball Wall next to it face northeast and are the reverse, sunny early and shaded later. A 50 m rope and 10 quickdraws suffice, but not for Take the Skinheads Bowling on Bowling Ball Wall. That one is about 30 m (100 ft), so confirm the rope length first."
+      }
+    }
+  },
+  "sectors": {
+    "201335586": {
+      "note": {
+        "zh": "离停车点约 5 分钟，在 Circus Wall 下冲沟的右手边，比 Rift 和 Bowling Ball Wall 先到。灰黑色的墙朝东北，早上晒、下午阴，右端墙脚有块约 4 米高的大石。线短，石板间夹着鼓包、小内角、小屋檐和光秃的难点，不少线很难头一次就爬过。40 米绳、8 把快挂加做站装备够用。",
+        "en": "About 5 minutes from the pullout, on the right-hand side of the wash below Circus Wall, before you get to The Rift or Bowling Ball Wall. The gray and black wall faces northeast, so it has morning sun and afternoon shade, and a 4 m (12 ft) boulder sits at the foot of its right end. Short slabs are interrupted by bulges, little corners and roofs, and blank cruxes, and many routes are tough to onsight for the grade. Bring a 40 m rope, 8 draws and anchor gear."
+      }
+    }
+  },
+  "routes": {
+    "105991662": {
+      "sum": {
+        "zh": "多数人觉得最难的就是起步：一道抱石题，抠的指洞像保龄球上的孔。平时很少有人来爬。",
+        "en": "For most people the crux is leaving the ground, a boulder problem on pockets like the finger holes in a bowling ball. It rarely sees climbers."
+      },
+      "loc": {
+        "zh": "这面墙上最早的一条线，按顺序排在最左边。起步的具体位置没有写明，先找到那几个指洞再上。",
+        "en": "The wall’s original route, listed farthest left. The exact start isn’t described, so find those pockets before you commit."
+      },
+      "descent": {
+        "zh": "顶上有保护站，爬 Open Frame 登顶的人也可以从它下来。站是什么样、要多长的绳，都没有写明。",
+        "en": "There is an anchor on top, and parties topping out on Open Frame can use it too. Neither its type nor the rope length needed is stated."
+      }
+    },
+    "202928269": {
+      "loc": {
+        "zh": "进走廊后手脚并用，爬到岩壁左侧的上层平台，台上有块斜着的大石。正对石头的墙上，约 4 米高、光滑黑岩之上，有道 L 形的岩片内角。",
+        "en": "Enter the corridor and scramble to the upper ledge at the left side of the wall, where a boulder lies at an angle. On the wall in front of it, look 4 m (12 ft) up for an L-shaped flake over slick black rock."
+      }
+    },
+    "202928218": {
+      "gear": {
+        "zh": "下半段大约有 5 个挂片，往上的裂缝要自己放，带一套常规器材。到顶自己搭保护站，或者收在左右运动线的站上。",
+        "en": "About five bolts low down, then a standard rack for the cracks above. Build your own anchor on top or stop at the anchor of the sport route on either side."
+      },
+      "descent": {
+        "zh": "登顶后可以手脚并用走下来，也可以用 Take the Skinheads Bowling 的保护站下。那条线约 30 米，50 米绳未必够，先核实绳长。",
+        "en": "From the top, scramble off or go down from the Take the Skinheads Bowling anchor. That route is about 30 m (100 ft), so a 50 m rope may not reach. Confirm the length first."
+      }
+    },
+    "202928198": {
+      "sum": {
+        "zh": "过了朝右的软岩片就一直在陡面上往上，直到一道向左斜的屋檐。绕着翻上去，角度缓了，后面就轻松。",
+        "en": "Beyond the soft right-facing flake the rock stays steep as far as a roof slanting left. Pull around that and both the angle and the climbing ease off."
+      }
+    },
+    "202928159": {
+      "loc": {
+        "zh": "进走廊 3–4.5 米，抬头约 6 米高处有道朝右的内角。先撑着两边爬到内角下的台子。",
+        "en": "3–4.5 m (10–15 ft) in from the mouth of the corridor. The corner you want faces right and starts 6 m (20 ft) up. Stem and scramble to the ledge under it."
+      }
+    },
+    "202928148": {
+      "loc": {
+        "zh": "右数第二条，刚进走廊就是。先爬到一棵小矮橡树左边的台子上。",
+        "en": "Just into the corridor, one route left of the right-hand end. Scramble up to a ledge that has a little scrub oak on its right."
+      }
+    },
+    "202928138": {
+      "sum": {
+        "zh": "绕过灌木爬到一道横缝，翻过上面的小鼓包，再贴着圆钝棱的左侧往上，最后一截是漂亮的黑色岩漆。",
+        "en": "A bush, a horizontal crack and a slight bulge come one after another. Above them you climb the face beside a blunt arête, keeping left of it, and end on lovely black varnish."
+      }
+    },
+    "201335715": {
+      "sum": {
+        "zh": "沿圆钝棱的左边爬上墙面，收尾比前面陡，留点力气。",
+        "en": "Stay on the left of a blunt arête until you reach the main wall. Keep something in reserve, because the finish is steeper."
+      }
+    },
+    "201335757": {
+      "sum": {
+        "zh": "起步别扭，摸到小檐上的好点再爬一段石板，近顶从一个装得下人的凹坑往外翻，又陡起来。以 5.10b 来说，头一回爬很难一把过。",
+        "en": "Getting off the ground is awkward until you reach the good holds on the overlap. Then you have a stretch of slab, and near the top a steep exit from a pod big enough to hold a person. Hard to onsight for 5.10b."
+      }
+    },
+    "126661474": {
+      "sum": {
+        "zh": "沿裂缝爬过一棵矮橡树，再跟着鼓包里的另一条缝翻上去。经过黑色岩漆上的一个洞，往后就容易了，到站前点细，但动作不难。",
+        "en": "Two cracks in a row: the first passes a scrub oak, the second splits a bulge. Beyond a hole in the black varnish it gets easier, and the finish is thin but not hard."
+      }
+    },
+    "126661531": {
+      "loc": {
+        "zh": "就在走廊入口外面。入口左侧有道斜台，这条在斜台的左边。",
+        "en": "Still outside the entrance. The corridor’s left wall begins at a sloping ledge, and this line is on the left of it."
+      }
+    },
+    "126661609": {
+      "loc": {
+        "zh": "走廊入口处，从左边斜坡上去的第一条线。",
+        "en": "As you enter the corridor a ramp rises on the left, and this is the first route up it."
+      }
+    },
+    "126661754": {
+      "sum": {
+        "zh": "起步是一道约 2 米高、一级级错开的裂缝，拉上墙面后用烟囱动作穿过黑色岩漆，到它最高处翻上斜台，再沿墙面到站。",
+        "en": "A stepped crack 2 m (6 ft) high gets you onto the wall. From there it’s chimney climbing up black varnish until the varnish ends at a sloping ledge, with open face above."
+      }
+    },
+    "126661834": {
+      "sum": {
+        "zh": "圆钝的陡棱上抓点都不错，就是隔得远。拉进走廊的烟囱里，再爬出来到墙面，先往右、后往上到站。",
+        "en": "Good holds but long reaches up a steep, blunt arête. You then move into the corridor’s chimney and back out onto the face, trending right at first and then up."
+      },
+      "loc": {
+        "zh": "走廊窄段刚到头的地方，前面紧接着是下一座岩柱。",
+        "en": "Exactly where the narrow section ends, before the next buttress starts."
+      }
+    },
+    "126661894": {
+      "sum": {
+        "zh": "在内角和烟囱里往上，一到能换到右边墙面的地方就翻过去，后面好爬得多。",
+        "en": "The work is in the corner and chimney. Move onto the right-hand wall as soon as it lets you, and the rest is easier."
+      },
+      "warn": {
+        "zh": "低处右边的岩面有点软、带沙。",
+        "en": "Down low, expect slightly soft, sandy rock on the right-hand wall."
+      }
+    },
+    "126661938": {
+      "sum": {
+        "zh": "紧贴缓坡的左边起步，穿过蜂窝似的一片岩洞，出来就一直守着黑色岩漆的左缘往上。",
+        "en": "Start tight against the left edge of a low-angle ramp. Honeycombed huecos come next, and from there the line hugs the left margin of the black varnish."
+      },
+      "loc": {
+        "zh": "走廊最宽处的中间，Mixed Victory 那道内角右边的第一条。",
+        "en": "In the middle of the corridor’s widest stretch, the next line right of the Mixed Victory corner."
+      }
+    },
+    "126662023": {
+      "loc": {
+        "zh": "靠近走廊尽头，离大石堆约 3 米。灰色岩柱约 3 米高处有个台子，上方黑色岩漆正中有道约 3 米长的裂口。",
+        "en": "Look 3 m (10 ft) short of the boulder jam at the corridor’s far end for a gray buttress with a ledge 3 m (10 ft) up. The black varnish above it is split down the middle for 3 m (10 ft)."
+      }
+    },
+    "126662038": {
+      "sum": {
+        "zh": "抓着大块的黑色岩漆板一路往上，过了岩板还要翻一个小鼓包才到保护站。",
+        "en": "The climbing is on big plates of black varnish. One slight bulge still stands between the last of them and the anchor."
+      }
+    },
+    "126660971": {
+      "sum": {
+        "zh": "线很短，却又陡又耗臂力，想踩的地方偏偏没什么脚点，手上倒有带沙的大点和小边。沿岩漆板右边上到顶，再往左横切到站。",
+        "en": "Short but steep and pumpy, with hardly a foothold where you’d like one. The hands get sandy buckets and crimps. The line takes the right edge of the varnish panel, then cuts left at the top to the anchor."
+      }
+    },
+    "126660884": {
+      "sum": {
+        "zh": "跟着一条左斜的裂缝往上，最后换到缝右边的陡面收尾。和右边的 Hangry Demon 一样，又陡又猛。",
+        "en": "The crack leans left. Stay with it until the end, then move onto the steep face on its right. Expect the same steep, punchy climbing as Hangry Demon next door."
+      }
+    },
+    "126660785": {
+      "loc": {
+        "zh": "走廊刚开始变宽处的右墙。两条平行的竖缝相隔约 0.6 米，离地约 4.5 米有个约 0.6 米大的岩洞。",
+        "en": "The corridor is just beginning to widen here. On the right wall, two parallel cracks run 0.6 m (2 ft) apart, with a 0.6 m (2 ft) hueco 4.5 m (15 ft) up."
+      }
+    },
+    "126663350": {
+      "loc": {
+        "zh": "Upper Rift 最左边，紧挨着左端那堆大石的右侧。",
+        "en": "The leftmost route at Upper Rift. The pile of large boulders marking that end is immediately on its left."
+      }
+    },
+    "126663372": {
+      "sum": {
+        "zh": "先爬光滑的白岩，到一个弯得像笑嘴的岩洞，从它左边绕过，穿过岩漆，再上陡鼓包到站。夏天整片墙就数它阴得最久。",
+        "en": "The first landmark is a hueco curved like a smile, in smooth white rock. Keep to its left, then it’s varnish up to the steep bulge where the anchor is. In summer this is the last route here to lose its shade."
+      }
+    },
+    "126663392": {
+      "sum": {
+        "zh": "头顶的陡鼓包被一道细缝劈成两半，爬到缝里就一直跟着它，直到保护站。",
+        "en": "Everything leads to the steep bulge overhead, which a seam cuts in two. Stay with that seam to the anchor."
+      },
+      "loc": {
+        "zh": "第二、第三棵矮橡树之间靠左的那条，抬头能看到劈开鼓包的那道缝。",
+        "en": "Two routes share the gap between the second scrub oak and the third. This is the left one, and you can see its seam cutting the bulge above."
+      }
+    },
+    "126663419": {
+      "loc": {
+        "zh": "第二、第三棵矮橡树之间靠右的那条，对准陡鼓包的右端。再往右就是 Grave Peril 的光滑宽槽。",
+        "en": "Two routes sit between the second scrub oak and the third, and this is the right one. It heads for the right end of the bulge. The smooth trough to the right of that is Grave Peril."
+      }
+    },
+    "126663442": {
+      "sum": {
+        "zh": "从一道弯弯的内角左侧绕过，再经过一道又短又浅的朝右内角，往后就是轻松的石板。",
+        "en": "There are two corners to pass: a big curving one, which you keep on your right, and then a short, shallow one that faces right. After them it’s easy slab to the anchor."
+      }
+    },
+    "126663455": {
+      "loc": {
+        "zh": "Upper Rift 右侧。找一个左端带弧形朝右内角的台子，台子上方有片棕色岩漆。",
+        "en": "Right side of Upper Rift. You want the ledge with brown varnish just above it and a sweeping, right-facing corner at its left end."
+      },
+      "sum": {
+        "zh": "先靠一片约 0.6 米大小的岩漆大把手上台子，紧接着就是棕色岩漆，再翻过一个鼓包，坡度缓下来直到保护站。",
+        "en": "A 0.6 m (2 ft) patch of huge varnished jugs gets you onto the ledge. The wall turns to brown varnish straight away, then bulges, then eases off all the way to the anchor."
+      },
+      "warn": {
+        "zh": "在棕色岩漆附近脱落，人容易被绳子缠住。保护员可以先爬到台子右端、End On A High Note 的下面，就能避开这个问题。",
+        "en": "A fall near the brown varnish can tangle you in the rope because of the shape of the wall. To prevent it, the belayer can scramble onto the ledge and belay from its right end, under End On A High Note."
+      }
+    },
+    "126663470": {
+      "sum": {
+        "zh": "伸手够到两个岩洞起步，拉过去就是一串岩片。岩片到头以后换成小边，保护站前还有一截陡岩。",
+        "en": "Two huecos overhead start you off, and flakes carry you up from there. Once those end you’re on crimps, with one last steep bit below the anchor."
+      }
+    },
+    "122022084": {
+      "loc": {
+        "zh": "走廊入口，左墙第一条。",
+        "en": "The first line on the left wall, just as you enter the corridor."
+      }
+    },
+    "203953154": {
+      "loc": {
+        "zh": "过了挡在入口的矮橡树，走廊里左墙第一条。紧挨着树的右边起步，腰那么高有几片朝左的岩片。",
+        "en": "Once past the scrub oaks that block the entrance, this is the left wall’s first line. It starts tight against the right side of the tree, at waist-high flakes facing left."
+      }
+    },
+    "203953273": {
+      "loc": {
+        "zh": "走廊里左墙第二条，从矮橡树往里约 2 米起步。左邻 Uncut Gems 爬起来很像。",
+        "en": "The left wall’s second line inside the corridor, starting 2 m (6 ft) beyond the scrub oak. Uncut Gems, just left, climbs much the same."
+      }
+    },
+    "203953375": {
+      "warn": {
+        "zh": "鼓包下面的内角里，右边有些岩石偏软。",
+        "en": "Watch the corner under the bulge, where some of the rock on the right is softer."
+      },
+      "loc": {
+        "zh": "走廊里面，一块约 1.5 米长、往走廊深处指的石头跟前。",
+        "en": "Inside the corridor, just short of a 1.5 m (5 ft) boulder that points farther in."
+      }
+    },
+    "122022239": {
+      "loc": {
+        "zh": "走廊往里 9–12 米。有块大石半挡着路，翻过去或绕过去就到。",
+        "en": "9–12 m (30–40 ft) into the corridor, just beyond a large stone that half blocks the way. You can go over it or around."
+      }
+    },
+    "108590229": {
+      "sum": {
+        "zh": "3 个挂片挨得很近，点也不错，过了以后就是大把手和一片岩片。",
+        "en": "The three bolts come close together, on decent holds. Big jugs and a flake take over above them."
+      }
+    },
+    "107603093": {
+      "gear": {
+        "zh": "5 个挂片，顶站没写明。另有给保护员用的固定点，攀登者比较重，或者挂第一把时可能脱落，就用得上。",
+        "en": "Five bolts. The top anchor isn’t described. There’s a separate anchor for the belayer, useful if the climber is heavier or comes off at the first clip."
+      }
+    },
+    "105915030": {
+      "loc": {
+        "zh": "进走廊后左墙第二条，在 Serious Libation 右边。",
+        "en": "Left wall, second line from the entrance, right of Serious Libation."
+      },
+      "gear": {
+        "zh": "5 个挂片，顶站没写明。",
+        "en": "Five bolts. The anchor isn’t described."
+      }
+    },
+    "105915034": {
+      "gear": {
+        "zh": "5 个挂片，顶站没写明。",
+        "en": "Five bolts. The anchor isn’t described."
+      }
+    },
+    "105915042": {
+      "sum": {
+        "zh": "难的就是离地那几步，个子矮更吃亏。过了以后，中段和上段都好爬。",
+        "en": "The hard part is leaving the ground, and shorter climbers will feel it most. Things ease off through the middle and top."
+      }
+    },
+    "105915047": {
+      "sum": {
+        "zh": "头两步是仰角动作，过了就容易，适合先热身，再去爬旁边更难的线。",
+        "en": "Warm up here before trying the harder lines alongside. Only the opening moves overhang, and the climbing is easier from there to the chains."
+      }
+    },
+    "127268229": {
+      "sum": {
+        "zh": "起步是直壁，不难，过了岩面上的断口就很快变陡。抓完最后一个台沿大点，就是连续抠小边的难点，中途还要费力挂一把。",
+        "en": "Vertical and easier at first, then it steepens fast above a break in the rock, still on big holds. The last of these is a shelf-like jug. Beyond it is the crux, relentless crimping with a tiring clip halfway through."
+      }
+    },
+    "105915060": {
+      "sum": {
+        "zh": "短而猛，仰角上一路大把手，岩质不错。以 5.10c 来说算陡的。",
+        "en": "An overhang full of jugs, on good rock. It’s short but hits hard, and it’s steep for 5.10c."
+      }
+    },
+    "121863071": {
+      "sum": {
+        "zh": "墙面满是岩漆，爬上去接一段缓石板。石板到头进一道浅内角，顺着里面的裂缝和岩片往上、略偏左到站。",
+        "en": "Plenty of varnish on the lower wall, then the angle drops to a slab. At its top you step into a shallow corner and let the crack and flake guide you up and a touch left to the anchor."
+      }
+    },
+    "125604973": {
+      "loc": {
+        "zh": "岩壁左侧，一块约 3 米高的大石旁边，岩片离地不高。",
+        "en": "Toward the left side of the crag, with a 3 m (10 ft) boulder close by. The flakes begin just off the ground."
+      }
+    },
+    "116697730": {
+      "sum": {
+        "zh": "先在左边细缝旁拉几步陡的大把手，上到石板可以歇。之后略偏右，黑色岩漆越来越陡，近顶有个小难点。",
+        "en": "Steep but juggy for the first few moves beside the left-hand seam, then a slab where you can rest. Above, the line bears slightly to the right on black varnish that keeps steepening, with a small crux near the top."
+      }
+    },
+    "116697801": {
+      "sum": {
+        "zh": "难点来得很快：浅内角里过 2 个挂片，再偏右从小檐的缺口翻出去。往上顺着片状岩漆间的细缝直上，快到站时还有一处难的。",
+        "en": "Be ready early. The first crux is down low, where a shallow corner with two bolts leads slightly right through a notch in the overlap. A seam then runs straight up plated varnish to a second one just below the anchor."
+      }
+    },
+    "125605083": {
+      "loc": {
+        "zh": "主墙中间偏左，Cactus Pete 和 Straight to the Point 两条缝之间。离地约 1 米有个浅洞，洞上方就有挂片。",
+        "en": "Look between the cracks of Cactus Pete and Straight to the Point, a little left of the middle of the main face. A bolt marks the shallow cave, which opens 1 m (3 ft) off the ground."
+      },
+      "sum": {
+        "zh": "从浅洞翻上斜台，马上进正题：陡面上抠小边，中间穿插几道好抓的横缝。过了陡段再翻一道檐，直壁到站。",
+        "en": "Mantle out of a shallow scoop and the work begins, steep crimps broken up by good horizontal slots. A second mantle gets you over the overlap to a vertical finish."
+      }
+    },
+    "116697694": {
+      "loc": {
+        "zh": "紧挨着中央浅色陡墙的左边，深色岩面上的第一条，用的是胶栓。",
+        "en": "The pale, steep center wall gives way to dark rock on its left. This is the first line on the dark side, protected with glue-ins."
+      }
+    },
+    "114115286": {
+      "sum": {
+        "zh": "岩壁正中那面灰色陡墙上的一条 5.11c，难点在哪没有写明。",
+        "en": "A 5.11c up the steep gray wall in the middle of the crag. Where the crux lies isn’t stated."
+      }
+    },
+    "116697604": {
+      "sum": {
+        "zh": "先抠指洞进朝左内角，爬完内角是一段有 3 个挂片的陡墙，最后沿仰角细缝到顶。",
+        "en": "It changes character as you go: pockets, a left-facing corner, a steep wall with three bolts, and at last an overhanging seam to the top."
+      }
+    },
+    "116697646": {
+      "loc": {
+        "zh": "Cactus Killa 左边一条。从 Cactus Root 右侧起步，或者直接借它的起步，然后挂靠右的那个胶栓。",
+        "en": "One route left of Cactus Killa. Borrow the start of Cactus Root or begin just to its right, and in both cases clip the glue-in on the right."
+      }
+    },
+    "116697532": {
+      "sum": {
+        "zh": "难点在第 1 到第 2 挂之间，靠技巧过。之后大把手一路带你上越来越陡的墙，到屋檐先往左上，再折回右边到站。",
+        "en": "The technical crux is between the first and second bolts. From there it’s jugs up a wall that keeps getting steeper. At the roof, good holds take you left and up, then the line swings back right to the anchor."
+      }
+    },
+    "116697487": {
+      "sum": {
+        "zh": "几步费力的陡岩接浅内角，再上陡壁，这是下半段的难点，过后能坐在斜台上歇。最后的大仰角走右边容易些，再用手横移 2.5–3 米回左边到站。",
+        "en": "The lower crux is a headwall, reached by a few steep, pumpy moves and a shallow corner. Above it you can sit down on a sloping ledge before the big overhang. Going a touch right is easier there. Then hand-traverse 2.5–3 m (8–10 ft) back left to the anchor."
+      }
+    },
+    "116697386": {
+      "loc": {
+        "zh": "Never Kiss a Cactus 左边约 4.5 米的浅内角，里面有一串岩片和小边。略偏右穿过小檐的浅槽，上石板和陡壁，再略偏左到站。",
+        "en": "Find the shallow corner 4.5 m (15 ft) left of Never Kiss a Cactus, with flakes and edges in it. The line goes slightly right through a slot in the overlap, then up slab and headwall, then drifts left to the anchor."
+      },
+      "sum": {
+        "zh": "起步要点技巧。真正的难点很明确，在过半高一点的陡壁上，过了那里也还有得爬。",
+        "en": "Technique matters a little at the start. The one obvious crux is on the headwall just past halfway, and there’s still interesting climbing either side of it."
+      }
+    },
+    "116694502": {
+      "gear": {
+        "zh": "10 个挂片到下降站。第 4 挂用一把可延长快挂。",
+        "en": "Ten bolts to lower-offs. Put a long alpine draw on the fourth."
+      }
+    },
+    "114114380": {
+      "sum": {
+        "zh": "沿圆钝棱往上。到站前最后一挂在一段小烟囱里，有点暴露，但人进去以后很稳。",
+        "en": "The route follows a rounded arête. Its last bolt sits in a mini chimney that feels a little exposed but is very secure once you’re in it."
+      },
+      "loc": {
+        "zh": "岩壁最右端那道明显的圆钝棱。",
+        "en": "Far right end of the crag, a rounded arête you can’t miss."
+      }
+    }
+  }
+}

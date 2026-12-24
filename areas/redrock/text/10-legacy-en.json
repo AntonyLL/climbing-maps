@@ -1,0 +1,706 @@
+{
+ "crags": {
+  "classic-rock-wall": {
+   "walk": {
+    "en": "about 5 min"
+   },
+   "sun": {
+    "en": "Right wall (SW section) in the corridor faces northeast and stays shaded nearly all day; left wall (NE section) faces south and gets sun most of the day. Sheltered from wind on all sides."
+   },
+   "way": {
+    "en": "Descend the pullout steps and stay right toward Viagra Towers; pass it and continue east about 90 m to the corridor entrance. Facing the corridor, Left (NE) is on your left and Right (SW) is on your right."
+   }
+  },
+  "upper-rift": {
+   "walk": {
+    "en": "about 10 min"
+   },
+   "sun": {
+    "en": "Shaded in the morning; gets sun after about 10:00–11:00."
+   },
+   "way": {
+    "en": "At the end of The Rift corridor, scramble over the wedged boulder pile; to bypass it, go around outside the corridor's right side and hike up below Bowling Ball Wall. Easy routes are on the left, moderate in the middle, hardest on the right. Continue 1 min farther and slightly lower for Classic Rock Upper."
+   }
+  },
+  "cactus-massacre": {
+   "walk": {
+    "en": "about 10 min"
+   },
+   "sun": {
+    "en": "Sunny from mid-morning onward. Steep gray wall."
+   },
+   "way": {
+    "en": "Walk straight downhill from the pullout to the base of Circus Cliff, then head up slabs and boulders from the right end of that wall. Cross a gully and climb a short slabby slope; the crag is on your left, right beside the left side of a large wash."
+   }
+  },
+  "civilization-crag": {
+   "walk": {
+    "en": "10–15 min"
+   },
+   "sun": {
+    "en": "Marked by a large black northwest-facing dihedral; shaded in the morning, sunny in the afternoon. Visible from the pullout."
+   },
+   "way": {
+    "en": "Take the lower right fork at the first split on the main trail and climb through the notch to the right of Circus Wall. Hold elevation traversing east, roughly parallel to the road, crossing one or two washes until you spot a black northwest-facing wall below the steep slab of The Black Hole."
+   }
+  },
+  "watchtower": {
+   "walk": {
+    "en": "about 22 min"
+   },
+   "sun": {
+    "en": "Alcove and Lone Pine Wall face west with afternoon sun; The Chasm chimney stays shaded nearly all day. Helmet recommended."
+   },
+   "way": {
+    "en": "Follow the Civilization Crag approach to the wall, enter the narrow slot left of the main wall (containing Mongol Hoarde, 5.10a), and top out through a bouldery saddle. Past the saddle, cross a gully and angle up and left for about 5 min to the base of Watchtower (start of the Sand Whispers blunt arete, surrounded by barrel cacti). Alcove and Lone Pine Wall are about 15 m right of Watchtower's rightmost route."
+   }
+  },
+  "dantes-wall": {
+   "walk": {
+    "en": "about 20 min"
+   },
+   "sun": {
+    "en": "Tall, hidden wall not visible from the pullout."
+   },
+   "way": {
+    "en": "Start with the Civilization Crag approach, continue uphill below the slot route, and follow cairns uphill east through a notch. Keep heading east to The Chasm; at that wall, wrap downward around the rock mass to a short, steep narrow slot and climb up it to the wall. This is the easternmost crag from Pullout 1."
+   }
+  },
+  "black-corridor": {
+   "walk": {
+    "en": "5–10 min (about 500 m, 15 m gain)"
+   },
+   "sun": {
+    "en": "Shaded almost all day except when midday sun hits directly into the corridor; wind-sheltered and climbable year-round. Very crowded."
+   },
+   "way": {
+    "en": "Follow the pullout trail down into the wash below, hike up the wash, and cross a smooth slab (passing a few water pools) to a second sandy wash. Cross it, go over another slab rib, and enter a narrow wash leading to the lower corridor entrance. Walk to the end of the lower section and scramble over a boulder pile for the upper section; above the upper section is Heat Wave Wall."
+   }
+  },
+  "stone-wall": {
+   "walk": {
+    "en": "15–20 min"
+   },
+   "sun": {
+    "en": "East-facing with morning sun. Quieter than Black Corridor."
+   },
+   "way": {
+    "en": "Follow the first half of the Black Corridor approach. At the flat sandy area, turn left (toward the gully to Sweet Pain); walk 15–30 m while still in the sand and look for the second fork to the left. This trail looks like it dead-ends in brush after 30 m, but soon climbs onto rock and enters a narrow gully. The gully bends 90 degrees right and leads up to the left end of Stone Wall, with routes on your left. Continuing straight through the sand goes to Black Corridor."
+   }
+  },
+  "great-red-book": {
+   "walk": {
+    "en": "20–25 min"
+   },
+   "sun": {
+    "en": "Large west-facing slab baking in full sun after noon. Visible from the pullout, up and right of Hunter S. Thompson Dome."
+   },
+   "way": {
+    "en": "Approach Black Corridor, walk through the corridor, then make a sharp right up a slope hugging the base of Hunter S. Thompson Dome. Pass the Dome and Poser Crag, then head up and left over a talus slope to the wall base. Note: the namesake route Great Red Book is a 2-pitch 5.8 trad climb, not a sport route."
+   }
+  },
+  "rift": {
+   "walk": {
+    "en": "about 5 min"
+   },
+   "sun": {
+    "en": "Morning shade, afternoon sun; the corridor floor only gets 30–60 min of sun around midday. A 50 m rope and 10 quickdraws suffice."
+   },
+   "way": {
+    "en": "Take the main dirt trail straight down, angling slightly down and right into the wash below Circus Wall. Turn right in the wash and stay along the right side until near its end, squeeze through a gap in the brush to the left side of the wash (below Flying Whale), and follow the left wall about 6 m to The Rift corridor entrance. Upper Rift is listed separately."
+   }
+  },
+  "circus-cliff": {
+   "walk": {
+    "en": "about 3 min"
+   },
+   "sun": {
+    "en": "Sunny from mid-morning to late afternoon; sits low and blocks some wind."
+   },
+   "way": {
+    "en": "Take the most direct line down and right from the pullout to the lowest point of the wash below—the wall with the huge natural arch in the wash is Circus Cliff. All downhill, just a few minutes."
+   }
+  },
+  "dog-wall": {
+   "walk": {
+    "en": "about 5 min"
+   },
+   "sun": {
+    "en": "Southeast-facing, baking from mid-morning onward; good for cold days. Close to the pullout with heavy foot traffic."
+   },
+   "way": {
+    "en": "Follow the trail down to the overlook boulders, drop right (east) into the wash, and walk upstream (west) to a north–south side gully. Turn right into the side gully for about 20 m, then climb out up the first small side gully on your right."
+   }
+  },
+  "tuna-and-chips-wall": {
+   "sun": {
+    "en": "Longer routes with a mix of trad and top-rope climbs."
+   },
+   "way": {
+    "en": "Follow the Dog Wall approach into the side gully, but do not turn out—keep hiking up the side gully all the way to its end."
+   }
+  },
+  "fixx-cliff": {
+   "sun": {
+    "en": "Southwest-facing, sunny from late morning onward. Mostly trad, with only a few sport routes."
+   },
+   "way": {
+    "en": "Follow the Dog Wall approach, but continue all the way to the top of that small side gully; it opens onto a bench with Fixx Cliff on your right."
+   }
+  },
+  "oasis": {
+   "sun": {
+    "en": "Left wall and upper tier get sun until late afternoon; right wall stays shaded until noon, with both sides sunny in early afternoon. Fairly sheltered from north winds."
+   },
+   "way": {
+    "en": "Follow the Tuna and Chips Wall approach up the bouldery gully past Dog Wall and Fixx Cliff; just before reaching the wall base, the corridor is up and to the right. Climb in on either side (5th-class on the left, 4th-class on the right); exit by downclimbing or rappelling from the two-bolt anchor on the left wall."
+   }
+  },
+  "tiger-stripe-wall": {
+   "walk": {
+    "en": "3–5 min"
+   },
+   "sun": {
+    "en": "Sunny most of the day in winter. Pale wall with diagonal stripes; four routes, mostly 5.10."
+   },
+   "way": {
+    "en": "Look down and left from Pullout 1—the pale wall with offset striped bands is the closest major crag to the pullout. Follow a small trail down and left directly to it."
+   }
+  },
+  "slab": {
+   "sun": {
+    "en": "Large slab with 5.5–5.10 climbs, mostly on the easier side; good for beginner leading."
+   },
+   "way": {
+    "en": "Walk downhill to the signed fork and go left; where the trail turns sharply left at a small wash, head up and right with Tiger Stripe Wall on your right. At the top of the slope, join a clear ridge trail with a large wash on your right—The Slab is nearby. Alternatively, walk to Tuna and Chips Wall and traverse left from its base to a large water streak, which marks the far right end of The Slab."
+   }
+  },
+  "panty-wall": {
+   "sun": {
+    "en": "Mostly southwest-facing, sunny from mid-morning onward. Very popular with many moderate routes."
+   },
+   "way": {
+    "en": "Follow the trail down to the overlook boulders, turn left (west), and follow the path downhill across the wash and back uphill. The Hamlet, The J Wall, and Amusement Park are along the way; The Office and Great Red Roof are a few minutes farther."
+   }
+  },
+  "amusement-park": {
+   "walk": {
+    "en": "about 15 min"
+   },
+   "sun": {
+    "en": "North-facing, shaded after about 13:00; cold in winter, pleasant in warm weather. Beginner sport climbs, with several routes sharing hook anchors."
+   },
+   "way": {
+    "en": "Follow the Panty Wall approach; before turning left at the top of the long hill, look down and right for a short white rock ramp dropping into the gully below Panty Wall—it leads straight to Amusement Park, directly beneath and facing Panty Wall."
+   }
+  },
+  "hamlet": {
+   "walk": {
+    "en": "15–20 min"
+   },
+   "sun": {
+    "en": "Concentrated moderate 5.5–5.10 routes on rock cleaned by years of traffic; good for beginners and intermediates."
+   },
+   "way": {
+    "en": "Turn left at the fork halfway down the slope and continue to the lowest point of the wash; climb up and right across several intersecting trails with Tiger Stripe Wall on your right. At the top, join the ridge trail with a large wash on your right; from the ridge, spot the wall on the right with a distinct recessed arch on its left and the black face of The J Wall below it. The most direct line crosses the brushy wash ahead (passing a climbers' coalition wag bag box) and climbs up to the base."
+   }
+  },
+  "j-wall": {
+   "walk": {
+    "en": "15–20 min"
+   },
+   "sun": {
+    "en": "Southwest-facing, sunny from mid-morning onward; wind-sheltered and good for cold days. Easy to combine with The Hamlet and Panty Wall."
+   },
+   "way": {
+    "en": "Follow the Hamlet approach—this is the black rock face directly below The Hamlet. To set up the top-rope routes on the right side, walk up to The Hamlet base and find the anchors on the slope to its right."
+   }
+  },
+  "office": {
+   "sun": {
+    "en": "Mostly southwest-facing, sunny from mid-morning onward."
+   },
+   "way": {
+    "en": "Follow the Panty Wall approach to the left side of the wall, then continue past the left side of the Panty Mime slab toward a small crag tucked behind a large boulder."
+   }
+  },
+  "great-red-roof-area": {
+   "sun": {
+    "en": "A large horizontal roof split by a thin crack down the middle."
+   },
+   "way": {
+    "en": "Located up and left of Panty Wall and Panty Prow. Scramble up a gully in the red rock on either side of the Panty prow; going up the left side (facing the wall) may be easier."
+   }
+  },
+  "ultraman-wall": {
+   "sun": {
+    "en": "Sunny large slab, mostly 5.7–5.9 with runout protection requiring solid slab footwork; some routes need light trad gear and two ropes."
+   },
+   "way": {
+    "en": "Follow the Panty Wall approach out of the pullout heading west, hike uphill then drop into the wash, and pick your way uphill through boulders toward the wall with the \"smiley face\" ledge."
+   }
+  },
+  "wall-of-death": {
+   "walk": {
+    "en": "about 15 min"
+   },
+   "sun": {
+    "en": "12–15 m routes, closely bolted on good rock (the name is a joke)."
+   },
+   "way": {
+    "en": "Follow the Ultraman Wall approach; this wall sits directly below Ultraman."
+   }
+  },
+  "newcastle-crag": {
+   "walk": {
+    "en": "about 15 min"
+   },
+   "sun": {
+    "en": "Northeast-facing, shaded after mid-morning. Rock is looser near the bottom and cleaner higher up; many top-rope lines."
+   },
+   "way": {
+    "en": "Sits roughly halfway between the two pullouts. Follow the Hamlet approach, but before climbing up and right toward The Hamlet, stay low in the left-hand wash and enter the narrow gully; the wall is at the gully floor directly below Ultraman Wall and right of Tsunami Wall."
+   }
+  },
+  "iron-man-wall": {
+   "walk": {
+    "en": "about 20 min"
+   },
+   "sun": {
+    "en": "Due south-facing, sunny all day most seasons. Gray rock with a right-facing dihedral on the right, roughly level with the Ultraman slab and a few dozen meters to its left."
+   },
+   "way": {
+    "en": "Follow the Newcastle Crag approach; from the wash in front of it, look due north (uphill) to spot a pocketed, fractured wall and scramble up about 5 min to the base."
+   }
+  },
+  "trundle-wall": {
+   "sun": {
+    "en": "Southwest-facing, sunny from mid-morning onward. Rarely climbed, uncleaned rock with loose sections and potentially aging bolts—treat as an adventure crag."
+   },
+   "way": {
+    "en": "Follow the Newcastle Crag approach, scramble north up rock slopes and small gullies, and drop to the base from the right. Or approach from Pullout 2: pass the left side of Tsunami Wall, keep scrambling uphill, and reach the base from the left."
+   }
+  },
+  "janes-wall": {
+   "sun": {
+    "en": "Sunny from mid-morning onward and exposed to wind. Mostly steep routes, 5.10–5.12+."
+   },
+   "way": {
+    "en": "Follow the Trundle Wall or Iron Man Wall approach and keep climbing up through the notch between those two walls."
+   }
+  },
+  "tsunami-wall": {
+   "walk": {
+    "en": "10–15 min (about 800 m)"
+   },
+   "sun": {
+    "en": "Sunny from late morning until sunset. Short, crimpy routes on an overhanging black face."
+   },
+   "way": {
+    "en": "Roughly equidistant from both pullouts, though Pullout 1 has more parking and is the usual choice. Follow the main trail (Calico Hills Trail) down and left heading northwest; after climbing the big hill, stay on the highest fork. Once you spot the wall and are level with its far right end, descend a slab on the right, cross the wash, and climb slabs to the left end of the wall."
+   }
+  },
+  "meat-puppets-wall": {
+   "walk": {
+    "en": "15–20 min"
+   },
+   "sun": {
+    "en": "South-southwest-facing, baking from mid-morning onward. Two-tone wall, black below and pale above. Good alternative when Dog Wall is crowded."
+   },
+   "way": {
+    "en": "Follow the Cactus Massacre approach to its base, then take the easiest line up and left (northwest) to the wall."
+   }
+  },
+  "cactus-corridor": {
+   "sun": {
+    "en": "Shaded inside the corridor."
+   },
+   "way": {
+    "en": "Walk 6–7 m left of the leftmost route on Cactus Massacre to enter a deep, large corridor; all routes are on the left wall starting at the entrance."
+   }
+  },
+  "chuck-wall": {
+   "sun": {
+    "en": "Black face looking toward the pullout, topped on the right by a prominent perched boulder visible from the pullout. Sport, mixed, and trad routes."
+   },
+   "way": {
+    "en": "Go to Cactus Massacre, head left past Cactus Corridor and Meat Puppets Wall, and at the scramble for Meat Puppets continue left (northwest) and up about 15 m to the right end of the wall."
+   }
+  },
+  "sundial-wall": {
+   "en": "The Sundial (crag)",
+   "sun": {
+    "en": "Morning shade, sunny after noon. Short, steep black wall with two routes so far."
+   },
+   "way": {
+    "en": "Hike about 15 m up the wash from the right end of Cactus Massacre; the clean, steep black wall on your right is The Sundial."
+   }
+  },
+  "childs-play-wall": {
+   "sun": {
+    "en": "Southeast-facing, sunny most of the day and shaded near dusk. 5.5–5.8 face climbs with plenty of holds."
+   },
+   "way": {
+    "en": "Hike up the wide wash from the right end of Cactus Massacre, pass The Sundial's black wall on your right, and continue another 20–30 m uphill—the wall is on your left."
+   }
+  },
+  "universal-city": {
+   "walk": {
+    "en": "about 15 min"
+   },
+   "sun": {
+    "en": "West-facing, morning shade and afternoon sun; somewhat windy. Crimpy, endurance-style 5.10+ to 5.12 routes. Very quiet, with some sand and loose rock."
+   },
+   "way": {
+    "en": "Follow the Cactus Massacre approach, hike up the wash on the right side of the wall past The Sundial on your right and Child's Play Wall on your left, then scramble uphill a few more minutes to the wall on your right."
+   }
+  },
+  "climb-bomb": {
+   "sun": {
+    "en": "Southwest-facing, shaded in early morning and full sun in the afternoon. Two trad routes and two re-bolted sport routes; uncrowded."
+   },
+   "way": {
+    "en": "Follow the Cactus Massacre approach to its base, head slightly up the wash to its right, and cross slabs to the upright boulder."
+   }
+  },
+  "velvet-elvis": {
+   "sun": {
+    "en": "Right-side routes face south and get sun most of the day; left-side routes sit in a west-facing gully with morning shade and afternoon sun."
+   },
+   "way": {
+    "en": "Follow the Climb Bomb approach; this wall lies slightly farther on in the next gully higher up, with a clean black rock face."
+   }
+  },
+  "black-hole": {
+   "sun": {
+    "en": "Shaded, with a cool base even on hot days. Good warmup near Velvet Elvis and Cactus Massacre."
+   },
+   "way": {
+    "en": "Sits up and left of Civilization Crag. Walk straight down from the pullout, turn right on the stepped trail past Circus Wall (the big arch) into the wash, and take the narrow left corridor through a shoulder-width squeeze into an easy scramble. Soon head up and left through light brush onto an eastbound broad ledge and trail, which quickly reaches the wall. Scramble up the left side of the wall and drop into the \"hole.\""
+   }
+  },
+  "amigos-wall": {
+   "walk": {
+    "en": "about 10 min"
+   },
+   "sun": {
+    "en": "A few bolted routes whose cruxes sit near the final third transitioning onto slab; rock is still somewhat sandy and loose, so climb with care."
+   },
+   "way": {
+    "en": "Follow the main Pullout 1 trail down, turn right at the first fork, and descend the loose, gravelly switchbacks. At the bottom, turn right down the main wash with several short down-hops; the wall is on your right, directly across the wash from CarlyQuinn Crag at roughly the same height."
+   }
+  },
+  "carlyquinn-crag": {
+   "walk": {
+    "en": "about 10 min"
+   },
+   "sun": {
+    "en": "Designed for beginner lead climbing, with mostly closely spaced bolts."
+   },
+   "way": {
+    "en": "Follow the Classic Rock Wall approach, pass it, and keep hiking southeast down the main wash. After 2–3 min, more rock formations appear on the right and two blocky black boulders on the left; the crag sits about 50–90 m up the slope to their upper left."
+   }
+  },
+  "tortuga-tower": {
+   "sun": {
+    "en": "Southwest-facing (toward the road), sunny most of the day in winter. Four routes on better rock than it looks."
+   },
+   "way": {
+    "en": "Follow the Classic Rock Wall approach, walk through its corridor, and look straight ahead and up for the clean arete. Scramble up the boulder pile from the end of the corridor to the base of the arete—just a few minutes past Classic Rock Wall."
+   }
+  },
+  "jessicas-wall": {
+   "walk": {
+    "en": "15–20 min"
+   },
+   "sun": {
+    "en": "East-southeast-facing with morning sun. Short routes on a clean black face."
+   },
+   "way": {
+    "en": "Go to Civilization Crag, wrap around the south side of the wall, and head toward a flat-topped rock formation. Step across onto a rock to reach it (above a narrow 9 m chimney), squeeze through the obvious slot underneath it, and emerge a few minutes below a huge chimney (The Chasm). Cross one more gully; Jessica's Wall is right below."
+   }
+  },
+  "ghost-wall": {
+   "sun": {
+    "en": "The only white sandstone wall at Pullout 1; rock is less solid than surrounding crags."
+   },
+   "way": {
+    "en": "Follow the Jessica's Wall approach, but do not drop down at the end—traverse straight across. It sits above and slightly east of Jessica's Wall, directly below Dante's Wall."
+   }
+  },
+  "meisters-edge": {
+   "walk": {
+    "en": "about 5 min (or less)"
+   },
+   "sun": {
+    "en": "Northeast-facing, shaded after mid-morning; the namesake route Meister's Edge on the left side of the arete gets sun until mid-afternoon."
+   },
+   "way": {
+    "en": "Take the main trail down from Pullout 2, turn right at the first fork, then immediately left onto a climbers' trail dropping into the wash. Follow slabs and dirt trail above the wash to the prominent arete."
+   }
+  },
+  "hackers-crag": {
+   "walk": {
+    "en": "5–10 min"
+   },
+   "sun": {
+    "en": "Shaded corridor where you can find sun or shade almost any time; left wall is lower-angle and easier, right wall is steep and harder."
+   },
+   "way": {
+    "en": "Drop into the wash and head left (north) as for Black Corridor; almost immediately you will see this corridor on the right (east) side of the wash, directly opposite Meister's Edge. Scramble up a notch and small corridor about 6 m above the wash, push through some brush at its end to the corridor entrance; a sidewalk-like ledge on the right leads to the upper routes."
+   }
+  },
+  "magic-bus": {
+   "sun": {
+    "en": "A giant boulder across from the pullout."
+   },
+   "way": {
+    "en": "Follow the trail to the fork, turn right, then take the next left fork down into the wash. Walk upstream about 45 m, turn right into the second side gully, follow it to the top, and continue up the slab—Magic Bus is on your right at the top of the slab."
+   }
+  },
+  "arena": {
+   "sun": {
+    "en": "Northeast-facing, shaded after mid-morning and usually windy. Overhanging face on the back side of Magic Bus."
+   },
+   "way": {
+    "en": "Follow the Magic Bus approach, walk past it around the corner to the right, and hike up the wash to the base. Also visible and reachable from California 12a."
+   }
+  },
+  "rescue-wall": {
+   "sun": {
+    "en": "East-facing, fully shaded in the afternoon. Three 5.11+ to 5.12- routes; uncrowded."
+   },
+   "way": {
+    "en": "Drop from the pullout to the Grand Circle trail and hike east toward Pullout 1 for a few hundred meters (just past Magic Bus up above) to a bouldery gully on your left. Drop across the wash and head uphill as the gully narrows straight to the wall base."
+   }
+  },
+  "california-12a": {
+   "sun": {
+    "en": "Steep cave beside Tsunami Wall, covered in large pockets."
+   },
+   "way": {
+    "en": "Follow the Tsunami Wall approach and walk west in the wash; the cave appears on your right."
+   }
+  },
+  "uss-crag": {
+   "walk": {
+    "en": "15–20 min"
+   },
+   "sun": {
+    "en": "Sunny all day most seasons. Six routes from 5.7 to 5.10d with clip-and-lower anchors; a 50 m rope suffices, and it is usually quiet."
+   },
+   "way": {
+    "en": "Follow the California 12a approach, continue past it, and hike uphill at a handsome large boulder."
+   }
+  },
+  "guardian-angel-west": {
+   "sun": {
+    "en": "Several walls on the west side of the pass linking Pullout 2 and Calico Basin."
+   },
+   "way": {
+    "en": "Follow the Black Corridor approach, and just before entering the corridor turn right (east) into the obvious wash on a good trail."
+   }
+  },
+  "sweet-pain-wall": {
+   "walk": {
+    "en": "about 15 min"
+   },
+   "sun": {
+    "en": "Afternoon shade, comfortable year-round (especially summer), though less sheltered from wind and rain than Black Corridor. Mostly overhanging 5.11s, with a few easier routes added in recent years."
+   },
+   "way": {
+    "en": "Follow the Black Corridor approach; after crossing the smooth slab and water pools, turn left (away from Black Corridor). Take the first gully on the left—Sweet Pain Wall is on the left side of that gully."
+   }
+  },
+  "hunter-s-thompson-dome": {
+   "walk": {
+    "en": "about 15 min"
+   },
+   "sun": {
+    "en": "Recognizable from the pullout by a roughly 15 m-wide roof halfway up its right half. Taller \"adventure\" wall with sport and trad climbs; newer lines are fully bolted."
+   },
+   "way": {
+    "en": "Start like Sweet Pain: drop into the wash, go left (north) about 30 m, then climb up and right past the water pools to a brushy sandy area. Scramble up the Sweet Pain gully and base; at the top of the base, spot the Dome across the large wash to the right (east). Cross that wash (down and right leads to Black Corridor's upper exit) to the middle of the wall, just left of the big roof."
+   }
+  },
+  "pet-rock": {
+   "sun": {
+    "en": "Afternoon shade. Short wall with four steep, juggy sport routes on somewhat loose rock."
+   },
+   "way": {
+    "en": "Follow the Hunter S. Thompson Dome approach; this wall sits directly opposite it."
+   }
+  },
+  "meetup-wall": {
+   "sun": {
+    "en": "Routes sit on a southwest-facing wall with afternoon sun. All routes have bolts and lowering anchors."
+   },
+   "way": {
+    "en": "Pass Sweet Pain and keep hiking up the gully left of Hunter S. Thompson Dome; just past the Dome, find a large pine tree on your right—the wall is right there. A set of chains at the top allows rappelling to set top-ropes."
+   }
+  },
+  "gallery": {
+   "sun": {
+    "en": "South-facing and warm on cold days. Routes from 5.8 to 5.13, home to the classic The Gift (5.12d)."
+   },
+   "way": {
+    "en": "Take the Pullout 2 trail to the fork, go left, and hike up over the hill to a pine tree in the wash directly below The Gallery. Cross the wash and climb the slab to the wall."
+   }
+  },
+  "wall-of-confusion": {
+   "sun": {
+    "en": "Sunny and warm. Directly beside The Gallery and frequently absorbs its overflow crowds."
+   },
+   "way": {
+    "en": "Follow the Gallery approach; when you reach where routes begin on The Gallery, head left."
+   }
+  },
+  "battle-wall": {
+   "sun": {
+    "en": "Lots of sun. Mostly lower-angle rock with occasional steep bulges; a 40 m rope and 8 quickdraws suffice."
+   },
+   "way": {
+    "en": "Located in the gully below The Gallery. Descend the trail from Pullout 2, go left at the switchback (Grand Circle Loop) over the hill, drop into and cross the wash at the first of two large dead trees before the wash, and scramble toward the cliff to find a notch near the base (going to The Gallery follows the left ledge before the notch). Go through the notch into the gully and follow the clear trail northwest about 30 m to the first routes, with the rest also on your right."
+   }
+  },
+  "observatory": {
+   "sun": {
+    "en": "Essentially a rightward (south) extension of The Gallery; the broad rounded arete on the right has a large \"one-eye\" hole near the top visible from the pullout. Single- and multi-pitch sport climbs."
+   },
+   "way": {
+    "en": "Approach via The Gallery or Stone Wall. Reach the upper main wall near Bewitched on the right end: wrap around the left of Stone Wall, scramble up onto a large terrace, then scramble past Bewitched onto a sloping ledge. Enter the lower corridor from the left: follow the Gallery approach, go through the notch at the top of the scramble down into the gully, and turn right into the corridor."
+   }
+  },
+  "calico-south-view-area": {
+   "sun": {
+    "en": "Sits above The Observatory, The Gallery, and Wall of Confusion; single- and multi-pitch sport climbs with many boulders at the base, so route-finding takes a little time."
+   },
+   "way": {
+    "en": "Pass Wall of Confusion and scramble up and right to the right end of the Stratocaster tier to a house-sized boulder; many routes start on the wall immediately behind it. Alternatively, climb a route to the top of The Observatory, walk northwest along the top, and scramble down toward that boulder."
+   }
+  },
+  "highland": {
+   "sun": {
+    "en": "West-southwest-facing, morning shade and afternoon sun; good for cool days. Tan-and-black vertically striped wall with a large right-facing dihedral in the middle. Long approach."
+   },
+   "way": {
+    "en": "Follow the Sweet Pain and Meetup Wall approach and continue north up the gully above Meetup to Middle Pass (views of Calico Basin and the Las Vegas Strip). Skip the western steep narrow gully with a pine at its base; keep the cliff on your left and climb up to the next steep narrow gully with a pine at its base (about 9 m down and left of the gully floor is a lone bolted route starting up a 2.5 m steep rock with stacked rocks beside it), and ascend that gully."
+   }
+  },
+  "sorange": {
+   "walk": {
+    "en": "about 8 min"
+   },
+   "sun": {
+    "en": "Southeast-facing with morning sun."
+   },
+   "way": {
+    "en": "Most direct: take the northwest-bound trail from the west end (or middle) of the parking lot into West Cluster. Or take the main trail and turn left (west) onto a fork between the lot and The Cube and keep going. Look for a clean southeast-facing face with a prominent chalk streak—that is Sorange."
+   }
+  },
+  "hound-dog": {
+   "walk": {
+    "en": "about 9 min"
+   },
+   "way": {
+    "en": "First head to Main Area: take the main trail from the east end of the lot, turn right (east) at the junction before The Cube, hike the improved trail a few minutes, and take the signed left fork into the boulder field. Hound Dog Arete sits downhill of $600 Boulder as three clustered small boulders."
+   }
+  },
+  "potato-chip": {
+   "walk": {
+    "en": "about 8 min"
+   },
+   "sun": {
+    "en": "North face stays shaded all day; back side gets sun until late afternoon."
+   },
+   "way": {
+    "en": "In the middle of Main Area, right along the main trail (south edge of the boulder field). Fairly large boulder with a crescent-shaped overhanging north face lined along the lip with potato-chip-like flakes."
+   }
+  },
+  "angel-dyno": {
+   "walk": {
+    "en": "about 10 min"
+   },
+   "sun": {
+    "en": "All problems are on the south face, staying sunny until the sun drops behind the mountain in late afternoon."
+   },
+   "way": {
+    "en": "Near the east end of Main Area, one of the last few boulders in the cluster and just before Bubble Butt Boulder. Easily identified by the smooth sloping slab on top."
+   }
+  },
+  "prowler": {
+   "walk": {
+    "en": "about 10 min"
+   },
+   "sun": {
+    "en": "Sunny most of the day."
+   },
+   "way": {
+    "en": "Right next to Angel Dyno, slightly up the slope to its upper left (northwest). Small boulder with a very distinct ship's-prow sharp arete."
+   }
+  },
+  "pearl": {
+   "walk": {
+    "en": "about 10 min"
+   },
+   "sun": {
+    "en": "Problems are mainly on the northeast face (almost no sun) and southeast face (sunny until around 15:00)."
+   },
+   "way": {
+    "en": "Start on the main trail from the northeast corner of the lot, walk north briefly to the east–west main trail in front of The Cube, turn right (east), and continue past the warmup boulders. The Pearl is on your left right beside the trail, with its classic problem on the smooth southeast face."
+   }
+  },
+  "wave": {
+   "walk": {
+    "en": "about 11 min"
+   },
+   "sun": {
+    "en": "Afternoon sun."
+   },
+   "way": {
+    "en": "Continue slightly past The Pearl on the main trail and turn left. Low boulder."
+   }
+  },
+  "monkey-bar": {
+   "walk": {
+    "en": "about 20 min (about 1.3 km, 30 m gain)"
+   },
+   "way": {
+    "en": "Follow the main trail north from the east end of the lot toward The Cube; just before reaching it, turn right (east) onto the Kraft Mountain Loop Trail, pass several boulder clusters on your left, and hike another 15 min. Near the boulder the trail splits to wrap around both sides. Kraft's most famous boulder—usually has climbers in good weather."
+   }
+  },
+  "turtle-shell": {
+   "walk": {
+    "en": "about 6 min"
+   },
+   "sun": {
+    "en": "All of Red Spring falls into shade in the afternoon once the sun drops behind the mountain."
+   },
+   "way": {
+    "en": "Follow the improved trail left (southwest) from the parking lot for a few minutes and climb a short hill; the boulders sit on the hillside to the right (west) of the trail. Turtle Shell is the largest boulder near the southeast end of this cluster, with problems on all four sides and several roof problems on the east side."
+   }
+  },
+  "sundial": {
+   "walk": {
+    "en": "about 6 min"
+   },
+   "sun": {
+    "en": "All of Red Spring falls into shade in the afternoon once the sun drops behind the mountain."
+   },
+   "way": {
+    "en": "In the same cluster as Turtle Shell, a dozen or so meters to its west. Head uphill for a sundial-shaped boulder whose front is a roughly 4 m-tall overhanging face with black desert varnish."
+   }
+  },
+  "cirque-du-soleil": {
+   "walk": {
+    "en": "about 10 min"
+   },
+   "sun": {
+    "en": "All of Red Spring falls into shade in the afternoon once the sun drops behind the mountain."
+   },
+   "way": {
+    "en": "From the parking lot, take the well-worn trail on the right (north) side of the boardwalk heading north toward Cannibal Crag. Leave the trail when you spot Tsunami Boulder (with a prominent overhanging arete), climb slabs about 15 m to it, then hike straight up the hillside about 90 m. Cirque Du Soleil is a freestanding boulder."
+   }
+  }
+ }
+}

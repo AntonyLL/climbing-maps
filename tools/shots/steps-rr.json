@@ -1,0 +1,16 @@
+[
+  { "name": "01-home", "wait": 200 },
+  { "name": "02-parking", "eval": "__rr.setView('p1')", "wait": 500 },
+  { "name": "03-collapsed", "click": "#handle", "wait": 400 },
+  { "name": "04-crag", "eval": "__rr.selectCrag('panty-wall')", "wait": 500 },
+  { "name": "05-approach", "click": "#cWay", "wait": 400 },
+  { "name": "06-routes", "click": "#cFind", "wait": 1200 },
+  { "name": "07-sport", "click": ".rt.pick>summary", "wait": 1100 },
+  { "name": "08-trad", "eval": "document.querySelector('[data-action=\"show:all\"]').click();document.querySelector('#r106423068>summary').click()", "wait": 1200 },
+  { "name": "09-filters", "eval": "document.querySelector('[data-action=\"show:pick\"]').click();document.querySelector('#panelBack').click();__rr.setView('p1');document.querySelector('#cardBody .summary').click()", "wait": 500 },
+  { "name": "10-trad58", "eval": "for(let i=0;i<2;i++)document.querySelector('#cap-t button:last-child').click();document.querySelector('#apply').click()", "wait": 600 },
+  { "name": "11-info", "click": "#openInfo", "wait": 500 },
+  { "name": "12-recommended", "eval": "document.querySelector('#infoBack').click();__rr.setView('drive');document.querySelector('[data-action=\"picks\"]').click()", "wait": 500 },
+  { "name": "13-kraft", "eval": "document.querySelector('#infoBack').click();__rr.setView('pk')", "wait": 500 },
+  { "name": "14-boulder", "eval": "__rr.selectCrag('potato-chip');document.querySelector('#cFind').click()", "wait": 1400 }
+]

@@ -1,0 +1,39 @@
+{
+  "crags": {
+    "namaste-wall": {
+      "warn": {
+        "zh": "最好带 80 米绳，再备一条绳，绳尾一定打结。墙往外仰 15 到 25 度，下来很吃绳长，落地可能离起步很远。按标长算，70 米绳只在 1/2 Route 和 Dost Mitra 上有余量，有几条连 80 米绳也不够，先看那条线写的绳长再上。\n雨雪后这面墙干得比附近慢，洞点边缘又薄又脆，拿不准干没干透就别爬。有一点下雨的可能都要格外小心，有人提醒山洪说来就来。\n地图上最后一段只指方向。",
+        "en": "Best to bring an 80 m rope and a second rope, and always knot the end. The wall overhangs by 15 to 25 degrees, so getting down takes a lot of rope and you may land far from the start. By the given lengths, a 70 m rope leaves a margin only on 1/2 Route and Dost Mitra, and on some lines even an 80 m rope falls short, so read the rope note for your line first.\nThis wall dries more slowly than its neighbors after rain or snow, and the thin rims of the pockets break easily. If you are not sure the rock is dry, do not climb. Be very careful if there is any chance of rain. One climber warns that flash floods come without notice.\nThe last map segment shows direction only."
+      }
+    }
+  },
+  "routes": {
+    "105717895": {
+      "warn": {
+        "zh": "带 70 米绳，从中间站下来。标长 24.4 米，按数字算 60 米绳对折 30 米也到得了地，不过这面墙通用的说法是 70 米绳才勉强够。要接着爬上面的延长段，最好换 80 米绳，60 米绳肯定不够。站上的固定快挂，请别拿来架顶绳。",
+        "en": "Bring a 70 m rope and lower from the first anchor. By the numbers, half of a 60 m rope is 30 m and covers the given 24.4 m (80 ft), but the advice for the whole wall is that a 70 m rope only just makes it. If you go on up the extension, an 80 m rope is the safe choice and a 60 m rope is certainly too short. Please do not top-rope through the permadraws on the anchor."
+      }
+    },
+    "105717892": {
+      "warn": {
+        "zh": "至少带一条 80 米绳，最好再备一条，绳尾打结。有说法是 70 米绳勉强能放到地，也有人说一条就行。可按标长 42.7 米算，70 米绳对折 35 米、80 米绳对折 40 米都不够，两边对不上，先核实绳长和落点再下。",
+        "en": "Bring at least one 80 m rope, ideally with a second rope, and knot the end. A 70 m rope is said to only just reach the ground, and one climber found a single one enough. By the given 42.7 m (140 ft), though, half of a 70 m rope is 35 m and half of an 80 m rope is 40 m, so neither should reach. Check the rope and the landing before lowering."
+      }
+    },
+    "107892400": {
+      "sum": {
+        "zh": "中段最难。爬的是一道内角裂缝，从底下一直通到塔顶，也可以拆成两段爬。"
+      }
+    },
+    "107892472": {
+      "sum": {
+        "zh": "有人掰断过几个点，斜板上也少了一些点，那一截变得很难。整条都沿着塔身那道棱走，一直到顶。"
+      }
+    },
+    "107892587": {
+      "sum": {
+        "zh": "从塔顶沿挂片往左横移的一段。得先爬到塔顶才能开始，所以按两段算，这条线本身是第 2 段。"
+      }
+    }
+  }
+}

@@ -1,0 +1,190 @@
+{
+ "crags": {
+  "sand-traverse": {
+   "sun": {
+    "zh": "大手点很多。",
+    "en": "Plenty of large holds."
+   },
+   "warn": {
+    "zh": "这块石头的砂岩很松碎。",
+    "en": "The sandstone on this boulder is very friable."
+   }
+  },
+  "split-decision": {
+   "sun": {
+    "zh": "南面有一道裂缝。",
+    "en": "A crack splits the south face."
+   },
+   "warn": {
+    "zh": "有些地方岩质松。",
+    "en": "Some of the rock is suspect."
+   }
+  }
+ },
+ "routes": {
+  "106389546": {
+   "pitches": [
+    {},
+    {
+     "t": {
+      "en": "Angle up and left until you are under a right-facing corner."
+     }
+    }
+   ]
+  },
+  "106412192": {
+   "gear": {
+    "en": "5 fixed pieces, some of them bolts and some drilled angles. The anchor is two bolts with chains."
+   }
+  },
+  "107557785": {
+   "loc": {
+    "en": "First line left of Knapping With The Alien, with a long gap between two pairs of bolts."
+   }
+  },
+  "105964117": {
+   "loc": {
+    "en": "About 9 m (30 ft) left of Pinhead. An old aid line scarred by pins lies to its left."
+   }
+  },
+  "112776241": {
+   "sum": {
+    "en": "The pillar's left side and the main wall form a downward flare. Start inside it, with the crux at bolt one. Above, the chimney widens between two edges."
+   }
+  },
+  "119857103": {
+   "descent": {
+    "en": "① Cross from the tower back to the rim, then go left 6 m (20 ft) to bolts in a recess. ② Rap 6 m (20 ft) to a project anchor. ③ With an 80 m rope make three more rappels via the second and first belays. Four drops total."
+   }
+  },
+  "114462937": {
+   "pitches": [
+    {},
+    {},
+    {},
+    {
+     "t": {
+      "en": "Keep squeezing until the chimney opens up, with a few bolts along the way. Place #0.75 and #1 in the roof, exit awkwardly right onto a shelf and finish up a short hand crack."
+     }
+    }
+   ]
+  },
+  "105718519": {
+   "loc": {
+    "en": "Look up the right slope about 1.4 km (0.9 mi) in for a square black block. The splitter is in a left-facing corner, 9 m (30 ft) up a mound."
+   }
+  },
+  "204100211": {
+   "sum": {
+    "en": "Pull on the bolts to gain the central panels, then traverse right with dips and rises until your feet reach the bike path. The middle panels are hardest."
+   }
+  },
+  "106777929": {
+   "loc": {
+    "en": "On Molar Tower. It is the chimney that faces the river, to the left of the main corners."
+   }
+  },
+  "105718177": {
+   "loc": {
+    "en": "Find where Big Bend Butte meets Dolomite Spire. The first crack system on its left is the start. Aim for the rightmost of three splitters high on the wall."
+   }
+  },
+  "105717637": {
+   "pitches": [
+    {},
+    {},
+    {},
+    {
+     "t": {
+      "en": "Climb up under the summit block, which overhangs, and mantle it."
+     }
+    }
+   ]
+  },
+  "105717754": {
+   "descent": {
+    "en": "① Downclimb from the summit to the lower station near the shelf (not the upper intermediate anchor). ② Rappel on two 60 m ropes to the south notch on the east side. ③ Finish with a 15 m (50 ft) rappel down the west side to the ground."
+   }
+  },
+  "107931862": {
+   "warn": {
+    "en": "Tall, and a fall could put you on the flat rock at left. Pad well and station a spotter there."
+   }
+  },
+  "203749270": {
+   "loc": {
+    "en": "Look for the pillar in the right rear corner. The upper rappel lands just to its left."
+   }
+  },
+  "126957650": {
+   "loc": {
+    "en": "Walk a few steps right from Life Is A Banquet."
+   }
+  },
+  "106341840": {
+   "descent": {
+    "en": "Rappel off the summit bolts to the pitch 2 belay, then keep rappelling the line of the route. Rope length unspecified."
+   }
+  },
+  "110598594": {
+   "loc": {
+    "en": "Below the flared chimney is a big ledge. From its left side, move left past a drilled angle."
+   }
+  },
+  "119815523": {
+   "sum": {
+    "en": "A tips crack climbs a corner that faces right. At the break, traverse left to a second right-facing tips corner."
+   }
+  },
+  "111381997": {
+   "sum": {
+    "en": "Protect the corner with gear, then angle up left to clip the first bolt on Brush Your Teeth. Step over the ledge and climb the next corner to the arête."
+   },
+   "gear": {
+    "en": "Cams from fingers to fists before the first clip, then 7 bolts. The anchor is on the arête."
+   }
+  },
+  "108207425": {
+   "loc": {
+    "en": "High and right of the car, at the far right end of the crag. The start is immediately left of T-Rex, at the formation's left side."
+   }
+  },
+  "106403367": {
+   "loc": {
+    "en": "The vertical face beside the Kor-Ingalls approach corner, on its right."
+   }
+  },
+  "106587101": {
+   "loc": {
+    "en": "On the north face. From Holier Than Thou, it is the first overhanging corner to the left."
+   }
+  },
+  "105717310": {
+   "gear": {
+    "en": "Singles to 7.6 cm (3 in, BD #3), a set of nuts, draws, and two alpine draws. A drilled angle supplements gear on pitch 2, with no cams needed above. The summit pitch has two glue-ins and a dubious relic. The rest of the bolts and anchors have been updated."
+   },
+   "descent": {
+    "en": "① Lower off the summit to the Diving Board, then go back along The Sidewalk to the three-bolt anchor. ② Single-rope rappel to the big ledge atop pitch 2 (distance unspecified). ③ Double-rope rappel with two 60 m ropes to the alcove left of pitch 1 (reported around 57 m / 187 ft; verify both ends reach). Alternative: a single-70 m three-rappel line via pitch 2 and 1 anchors is listed but disputed and crosses climbers below (see warning)."
+   }
+  },
+  "120549799": {
+   "sum": {
+    "en": "Eight mixed pitches. Rope drag means pitch 2 has to be rope soloed, lowering 9 m (30 ft) and swinging left into a seam. Many bolts lack hangers."
+   }
+  },
+  "105956533": {
+   "loc": {
+    "en": "Right side of the wall, in a dihedral that faces left."
+   }
+  },
+  "119943411": {
+   "pitches": [
+    {
+     "t": {
+      "en": "Climb loose ledges into the first corner, which faces right, and on to the shelf below the splitter."
+     }
+    }
+   ]
+  }
+ }
+}

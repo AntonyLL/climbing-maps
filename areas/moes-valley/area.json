@@ -1,0 +1,203 @@
+{
+ "order": 4,
+ "name": "Moe's Valley",
+ "place": {
+  "zh": "犹他 · St. George",
+  "en": "Utah · St. George"
+ },
+ "title": {
+  "zh": "Moe's Valley 抱石地图",
+  "en": "Moe's Valley Bouldering Map"
+ },
+ "built": "2026-12-24",
+ "accent": "#5a4a8c",
+ "map": {
+  "center": [
+   -113.627,
+   37.073
+  ],
+  "zoom": 14,
+  "minZoom": 10,
+  "terrainMin": 300,
+  "bounds": [
+   37.03,
+   -113.69,
+   37.13,
+   -113.55
+  ]
+ },
+ "zones": [
+  {
+   "key": "south",
+   "lat": 37.069955,
+   "lng": -113.622615,
+   "name": {
+    "zh": "南侧临时停车场",
+    "en": "South lot"
+   },
+   "short": {
+    "zh": "南侧临时停车场",
+    "en": "South lot"
+   },
+   "note": {
+    "zh": "主区 · 距市区 {south} 公里",
+    "en": "Main area · {south} km from town"
+   },
+   "warn": {
+    "zh": "老停车场已关闭，别停。停在围栏内的临时停车场，不要堵路和跨栏门；这里开不到北侧。（当地攀岩协会 2026 版地图）",
+    "en": "The old lot is closed. Park inside the fenced temporary lot, clear of the road and step-over gates. You cannot drive through to the north side. (Local climbers’ 2026 map)"
+   },
+   "src": [
+    "https://www.moesvalley.com/moesparking.html"
+   ],
+   "checked": "2026-12-12",
+   "status": "verified",
+   "unverified": true,
+   "group": {
+    "zh": "从 St. George 市区出发",
+    "en": "From downtown St. George"
+   }
+  },
+  {
+   "key": "zen",
+   "lat": 37.083485,
+   "lng": -113.627455,
+   "name": {
+    "zh": "北侧 Zen 停车场",
+    "en": "North Zen lot"
+   },
+   "short": {
+    "zh": "北侧 Zen 停车场",
+    "en": "North Zen lot"
+   },
+   "note": {
+    "zh": "Mario Land · 距市区 {zen} 公里",
+    "en": "Mario Land · {zen} km from town"
+   },
+   "warn": {
+    "zh": "从 Green Valley 沿 Power Station Road 进，末段按现场标牌走；这里开不到南侧主区。（当地攀岩协会 2026 版地图）",
+    "en": "Drive in from Green Valley on Power Station Road and follow signs for the last stretch. You cannot drive through to the main area. (Local climbers’ 2026 map)"
+   },
+   "src": [
+    "https://www.moesvalley.com/moesparking.html"
+   ],
+   "checked": "2026-12-12",
+   "status": "verified",
+   "unverified": true,
+   "group": {
+    "zh": "从 St. George 市区出发",
+    "en": "From downtown St. George"
+   }
+  }
+ ],
+ "drive": {
+  "origin": [
+   -113.5937444,
+   37.1099304
+  ],
+  "title": {
+   "zh": "从 St. George 市区出发",
+   "en": "From downtown St. George"
+  }
+ },
+ "offline": {
+  "boxes": {
+   "valley": [
+    37.0605,
+    -113.637,
+    37.085,
+    -113.621
+   ],
+   "sentinel": [
+    37.0675,
+    -113.6291,
+    37.0703,
+    -113.6265
+   ],
+   "central": [
+    37.0643,
+    -113.6345,
+    37.0682,
+    -113.6299
+   ],
+   "pink": [
+    37.0623,
+    -113.6361,
+    37.0659,
+    -113.6301
+   ],
+   "mario": [
+    37.076,
+    -113.6326,
+    37.0794,
+    -113.6292
+   ]
+  },
+  "plan": [
+   [
+    "sat",
+    "big",
+    10,
+    15
+   ],
+   [
+    "sat",
+    "valley",
+    16,
+    18
+   ],
+   [
+    "sat",
+    "sentinel",
+    19,
+    19
+   ],
+   [
+    "sat",
+    "central",
+    19,
+    19
+   ],
+   [
+    "sat",
+    "pink",
+    19,
+    19
+   ],
+   [
+    "sat",
+    "mario",
+    19,
+    19
+   ],
+   [
+    "topo",
+    "big",
+    10,
+    14
+   ],
+   [
+    "topo",
+    "valley",
+    15,
+    16
+   ],
+   [
+    "dem",
+    "big",
+    10,
+    14
+   ]
+  ]
+ },
+ "checks": {
+  "rope": 0,
+  "boulder": 51,
+  "zones": 2,
+  "minRoutes": 0,
+  "minProblems": 456,
+  "maxApproach": 2500,
+  "maxOff": 400,
+  "minDrivePoints": 194
+ }
+}

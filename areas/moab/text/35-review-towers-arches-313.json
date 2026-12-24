@@ -1,0 +1,655 @@
+{
+ "crags": {
+  "parriot-mesa": {
+   "warn": {
+    "zh": "两条线路记的巨石里程分别约 1.6 和 2.4 公里，须看地标辨认且步行从巨石起算；土路需高底盘，停车点未核实。Mountaineers Route 从台地南面另行接近。地图末段直线只示方向，不能照走。",
+    "en": "Reports place the boulder 1.6 or 2.4 km (1 or 1.5 mi) up the wash; identify it by sight since walk time starts there, and expect high clearance and unconfirmed parking. Mountaineers Route uses a separate southern approach. The straight line at the end of the map track shows direction only; do not follow it as a trail."
+   }
+  },
+  "sister-superior-group": {
+   "warn": {
+    "zh": "时间从沟内下车处估算（停车未核实，桥头起步须另加沿沟时间），别走 Castleton 步道。地图末段直线只示方向，不能照走。雨后等砂岩彻底干透再爬，湿岩上机械塞可能脱出。",
+    "en": "Time starts up the wash (parking unconfirmed; add the road walk from the bridge), and do not take the Castleton approach. The straight line at the end of the map track shows direction only; do not follow it as a trail. Wait for sandstone to dry completely after rain, as cams can pull out of wet rock."
+   }
+  },
+  "the-dragons-tail": {
+   "sun": {
+    "zh": "Kingfisher 东北侧约 61 米高的小塔，东壁先晒。",
+    "en": "Morning light hits the east side of this 61 m (200 ft) northeast satellite of Kingfisher."
+   }
+  },
+  "the-three-penguins": {
+   "warn": {
+    "zh": "直上要多爬一段碎岩；本塔有季节性猛禽封闭。雨后等砂岩彻底干透再爬，湿岩上机械塞可能脱出。Arches 规定：每组限 5 人，建议在游客中心外免费登记并查封闭公告，禁爬 Balanced Rock 及开口大于 0.9 米的拱门（含行走、绕绳、绳降），禁用白色镁粉，宠物须牵绳且禁离铺装区。",
+    "en": "Going straight up adds a loose pitch, and seasonal raptor closures apply to this tower. Wait for sandstone to dry completely after rain, as cams can pull out of wet rock. Arches rules: groups max 5, free kiosk registration and closure checks recommended, no climbing Balanced Rock or arches with openings over 0.9 m (3 ft) (including walking, slinging, or rappelling), rock-colored chalk only, and pets leashed on pavement only."
+   }
+  },
+  "zippy-zebra-wall": {
+   "warn": {
+    "zh": "雨后等砂岩彻底干透再爬，湿岩上机械塞可能脱出。Arches 规定：每组限 5 人，建议在游客中心外免费登记并先查猛禽封闭，禁爬 Balanced Rock 及开口大于 0.9 米的拱门（含行走、绕绳、绳降），禁用白色镁粉，宠物须牵绳且禁离铺装区。",
+    "en": "Wait for sandstone to dry completely after rain, as cams can pull out of wet rock. Arches rules: groups max 5, free kiosk registration and seasonal raptor closure checks recommended, no climbing Balanced Rock or arches with openings over 0.9 m (3 ft) (including walking, slinging, or rappelling), rock-colored chalk only, and pets leashed on pavement only."
+   }
+  },
+  "the-100-yard-wall": {
+   "warn": {
+    "zh": "只核到公路里程，步行离路点不详；地图末段直线只示方向，不能照走。Arches 规定：每组限 5 人，建议在游客中心外免费登记并先查猛禽封闭，禁爬 Balanced Rock 及开口大于 0.9 米的拱门（含行走、绕绳、绳降），禁用白色镁粉，宠物须牵绳且禁离铺装区。",
+    "en": "Only the road mileage is documented and the turnoff on foot is unclear; the straight line at the end of the map track shows direction only, not a trail. Arches rules: groups max 5, free kiosk registration and seasonal raptor closure checks recommended, no climbing Balanced Rock or arches with openings over 0.9 m (3 ft) (including walking, slinging, or rappelling), rock-colored chalk only, and pets leashed on pavement only."
+   }
+  },
+  "cleopatras-rock": {
+   "warn": {
+    "zh": "南端图钉未核实；进山时间只到下层，上层退出须绳降。雨后等砂岩彻底干透再爬，湿岩上机械塞可能脱出。Arches 规定：每组限 5 人，建议在游客中心外免费登记并先查猛禽封闭，禁爬 Balanced Rock 及开口大于 0.9 米的拱门（含行走、绕绳、绳降），禁用白色镁粉，宠物须牵绳且禁离铺装区。",
+    "en": "South access pin unconfirmed; walk time is to the lower tier only and exiting the upper tier requires rappelling. Wait for sandstone to dry completely after rain, as cams can pull out of wet rock. Arches rules: groups max 5, free kiosk registration and seasonal raptor closure checks recommended, no climbing Balanced Rock or arches with openings over 0.9 m (3 ft) (including walking, slinging, or rappelling), rock-colored chalk only, and pets leashed on pavement only."
+   }
+  },
+  "not-tierdrop-canyon": {
+   "warn": {
+    "zh": "南端停车图钉未核实。Arches 规定：每组限 5 人，建议在游客中心外免费登记并先查猛禽封闭，禁爬 Balanced Rock 及开口大于 0.9 米的拱门（含行走、绕绳、绳降），禁用白色镁粉，宠物须牵绳且禁离铺装区。",
+    "en": "South parking pin unconfirmed. Arches rules: groups max 5, free kiosk registration and seasonal raptor closure checks recommended, no climbing Balanced Rock or arches with openings over 0.9 m (3 ft) (including walking, slinging, or rappelling), rock-colored chalk only, and pets leashed on pavement only."
+   }
+  },
+  "la-sal-mountain-viewpoint-area": {
+   "warn": {
+    "zh": "过路后未核实到连续步道；地图末段直线只示方向，不能照走。雨后等砂岩彻底干透再爬，湿岩上机械塞可能脱出。Arches 规定：每组限 5 人，建议在游客中心外免费登记并先查猛禽封闭，禁爬 Balanced Rock 及开口大于 0.9 米的拱门（含行走、绕绳、绳降），禁用白色镁粉，宠物须牵绳且禁离铺装区。",
+    "en": "No continuous path is confirmed beyond the road, and the straight line at the end of the map track shows direction only, not a trail. Wait for sandstone to dry completely after rain, as cams can pull out of wet rock. Arches rules: groups max 5, free kiosk registration and seasonal raptor closure checks recommended, no climbing Balanced Rock or arches with openings over 0.9 m (3 ft) (including walking, slinging, or rappelling), rock-colored chalk only, and pets leashed on pavement only."
+   }
+  },
+  "mars-hotel": {
+   "warn": {
+    "zh": "图上步道起点偏离停车点约 182 米，绕去东壁的路未核实。Arches 规定：每组限 5 人，建议在游客中心外免费登记并先查猛禽封闭，禁爬 Balanced Rock 及开口大于 0.9 米的拱门（含行走、绕绳、绳降），禁用白色镁粉，宠物须牵绳且禁离铺装区。",
+    "en": "The mapped trail starts about 182 m (597 ft) from the lot, and the way around to the east face is unconfirmed. Arches rules: groups max 5, free kiosk registration and seasonal raptor closure checks recommended, no climbing Balanced Rock or arches with openings over 0.9 m (3 ft) (including walking, slinging, or rappelling), rock-colored chalk only, and pets leashed on pavement only."
+   }
+  },
+  "the-organ": {
+   "warn": {
+    "zh": "Arches 规定：每组限 5 人，建议在游客中心外免费登记并先查猛禽封闭，禁爬 Balanced Rock 及开口大于 0.9 米的拱门（含行走、绕绳、绳降），禁用白色镁粉，宠物须牵绳且禁离铺装区。",
+    "en": "Arches rules: groups max 5, free kiosk registration and seasonal raptor closure checks recommended, no climbing Balanced Rock or arches with openings over 0.9 m (3 ft) (including walking, slinging, or rappelling), rock-colored chalk only, and pets leashed on pavement only."
+   }
+  },
+  "the-three-gossips": {
+   "warn": {
+    "zh": "东壁下方光板比看起来难走；地图末段直线只示方向，不能照走。Arches 规定：每组限 5 人，建议在游客中心外免费登记并先查猛禽封闭，禁爬 Balanced Rock 及开口大于 0.9 米的拱门（含行走、绕绳、绳降），禁用白色镁粉，宠物须牵绳且禁离铺装区。",
+    "en": "The slabs below the east face are deceptively difficult, and the straight line at the end of the map track shows direction only, not a trail. Arches rules: groups max 5, free kiosk registration and seasonal raptor closure checks recommended, no climbing Balanced Rock or arches with openings over 0.9 m (3 ft) (including walking, slinging, or rappelling), rock-colored chalk only, and pets leashed on pavement only."
+   }
+  },
+  "argon-tower": {
+   "warn": {
+    "zh": "地图末段直线只示方向，不能照走。Arches 规定：每组限 5 人，建议在游客中心外免费登记并先查猛禽封闭，禁爬 Balanced Rock 及开口大于 0.9 米的拱门（含行走、绕绳、绳降），禁用白色镁粉，宠物须牵绳且禁离铺装区。",
+    "en": "The straight line at the end of the map track shows direction only; do not follow it as a trail. Arches rules: groups max 5, free kiosk registration and seasonal raptor closure checks recommended, no climbing Balanced Rock or arches with openings over 0.9 m (3 ft) (including walking, slinging, or rappelling), rock-colored chalk only, and pets leashed on pavement only."
+   }
+  },
+  "park-avenue-ne": {
+   "warn": {
+    "zh": "离开主步道的岔口未核实；地图末段直线只示方向，不能照走。Arches 规定：每组限 5 人，建议在游客中心外免费登记并先查猛禽封闭，禁爬 Balanced Rock 及开口大于 0.9 米的拱门（含行走、绕绳、绳降），禁用白色镁粉，宠物须牵绳且禁离铺装区。",
+    "en": "The turn off the main trail is unconfirmed, and the straight line at the end of the map track shows direction only, not a trail. Arches rules: groups max 5, free kiosk registration and seasonal raptor closure checks recommended, no climbing Balanced Rock or arches with openings over 0.9 m (3 ft) (including walking, slinging, or rappelling), rock-colored chalk only, and pets leashed on pavement only."
+   }
+  },
+  "owl-rock": {
+   "warn": {
+    "zh": "图钉未核实；别爬斜坡北侧的松沙台阶，失手可能从约 6 米处直摔到地面。雨后等砂岩彻底干透再爬，湿岩上机械塞可能脱出。Arches 规定：每组限 5 人，建议在游客中心外免费登记并先查猛禽封闭，禁爬 Balanced Rock 及开口大于 0.9 米的拱门（含行走、绕绳、绳降），禁用白色镁粉，宠物须牵绳且禁离铺装区。",
+    "en": "Pin unconfirmed; avoid the sandy steps north of the ramp, where a fall could go 6 m (20 ft) to the ground. Wait for sandstone to dry completely after rain, as cams can pull out of wet rock. Arches rules: groups max 5, free kiosk registration and seasonal raptor closure checks recommended, no climbing Balanced Rock or arches with openings over 0.9 m (3 ft) (including walking, slinging, or rappelling), rock-colored chalk only, and pets leashed on pavement only."
+   }
+  },
+  "devils-golf-ball": {
+   "warn": {
+    "zh": "停车图钉未核实。Arches 规定：每组限 5 人，建议在游客中心外免费登记并先查猛禽封闭，禁爬 Balanced Rock 及开口大于 0.9 米的拱门（含行走、绕绳、绳降），禁用白色镁粉，宠物须牵绳且禁离铺装区。",
+    "en": "Parking pin unconfirmed. Arches rules: groups max 5, free kiosk registration and seasonal raptor closure checks recommended, no climbing Balanced Rock or arches with openings over 0.9 m (3 ft) (including walking, slinging, or rappelling), rock-colored chalk only, and pets leashed on pavement only."
+   }
+  },
+  "harkonnen-castle": {
+   "warn": {
+    "zh": "资料另从岔口前约 183 米处接近且停车未核实；Grumpies 起步前须先爬短石板和四级斜坡。Arches 规定：每组限 5 人，建议在游客中心外免费登记并先查猛禽封闭，禁爬 Balanced Rock 及开口大于 0.9 米的拱门（含行走、绕绳、绳降），禁用白色镁粉，宠物须牵绳且禁离铺装区。",
+    "en": "Another approach starts about 183 m (600 ft) before the turnoff with unconfirmed parking, and Grumpies requires a short slab climb and fourth-class ramp to reach the start. Arches rules: groups max 5, free kiosk registration and seasonal raptor closure checks recommended, no climbing Balanced Rock or arches with openings over 0.9 m (3 ft) (including walking, slinging, or rappelling), rock-colored chalk only, and pets leashed on pavement only."
+   }
+  },
+  "bullwinkle-tower": {
+   "warn": {
+    "zh": "弯道边另有停车带的说法未核实；地图末段直线只示方向，不能照走。Arches 规定：每组限 5 人，建议在游客中心外免费登记并先查猛禽封闭，禁爬 Balanced Rock 及开口大于 0.9 米的拱门（含行走、绕绳、绳降），禁用白色镁粉，宠物须牵绳且禁离铺装区。",
+    "en": "The reported pullout at the bend is unconfirmed, and the straight line at the end of the map track shows direction only, not a trail. Arches rules: groups max 5, free kiosk registration and seasonal raptor closure checks recommended, no climbing Balanced Rock or arches with openings over 0.9 m (3 ft) (including walking, slinging, or rappelling), rock-colored chalk only, and pets leashed on pavement only."
+   }
+  },
+  "garden-of-eden-unknown-tower-1": {
+   "warn": {
+    "zh": "停车带和塔名均未核实，易与 Bullwinkle 混淆；地图末段直线只示方向，不能照走。Arches 规定：每组限 5 人，建议在游客中心外免费登记并先查猛禽封闭，禁爬 Balanced Rock 及开口大于 0.9 米的拱门（含行走、绕绳、绳降），禁用白色镁粉，宠物须牵绳且禁离铺装区。",
+    "en": "Pullout and tower name are unconfirmed and easy to confuse with Bullwinkle; the map track's straight end shows direction only, not a trail. Arches rules: groups max 5, free kiosk registration and seasonal raptor closure checks recommended, no climbing Balanced Rock or arches with openings over 0.9 m (3 ft) (including walking, slinging, or rappelling), rock-colored chalk only, and pets leashed on pavement only."
+   }
+  },
+  "elephant-butte": {
+   "warn": {
+    "zh": "估时只到沟口，上顶途中和下山各要绳降一次；停车图钉未核实，地图末段直线只示方向，不能照走。Arches 规定：每组限 5 人，建议在游客中心外免费登记并先查猛禽封闭，禁爬 Balanced Rock 及开口大于 0.9 米的拱门（含行走、绕绳、绳降），禁用白色镁粉，宠物须牵绳且禁离铺装区。",
+    "en": "Walk time is to the gully only and the route requires one rappel going up and one coming down; parking pin is unconfirmed and the map track's straight end is not a trail. Arches rules: groups max 5, free kiosk registration and seasonal raptor closure checks recommended, no climbing Balanced Rock or arches with openings over 0.9 m (3 ft) (including walking, slinging, or rappelling), rock-colored chalk only, and pets leashed on pavement only."
+   }
+  },
+  "sand-dune-wall": {
+   "warn": {
+    "zh": "雨后等砂岩彻底干透再爬，湿岩上机械塞可能脱出。Arches 规定：每组限 5 人，建议在游客中心外免费登记并先查猛禽封闭，禁爬 Balanced Rock 及开口大于 0.9 米的拱门（含行走、绕绳、绳降），禁用白色镁粉，宠物须牵绳且禁离铺装区。",
+    "en": "Wait for sandstone to dry completely after rain, as cams can pull out of wet rock. Arches rules: groups max 5, free kiosk registration and seasonal raptor closure checks recommended, no climbing Balanced Rock or arches with openings over 0.9 m (3 ft) (including walking, slinging, or rappelling), rock-colored chalk only, and pets leashed on pavement only."
+   }
+  },
+  "big-block": {
+   "warn": {
+    "zh": "Arches 规定：每组限 5 人，建议在游客中心外免费登记并先查猛禽封闭，禁爬 Balanced Rock 及开口大于 0.9 米的拱门（含行走、绕绳、绳降），禁用白色镁粉，宠物须牵绳且禁离铺装区。",
+    "en": "Arches rules: groups max 5, free kiosk registration and seasonal raptor closure checks recommended, no climbing Balanced Rock or arches with openings over 0.9 m (3 ft) (including walking, slinging, or rappelling), rock-colored chalk only, and pets leashed on pavement only."
+   }
+  },
+  "red-sand-wall": {
+   "warn": {
+    "zh": "Arches 规定：每组限 5 人，建议在游客中心外免费登记并先查猛禽封闭，禁爬 Balanced Rock 及开口大于 0.9 米的拱门（含行走、绕绳、绳降），禁用白色镁粉，宠物须牵绳且禁离铺装区。",
+    "en": "Arches rules: groups max 5, free kiosk registration and seasonal raptor closure checks recommended, no climbing Balanced Rock or arches with openings over 0.9 m (3 ft) (including walking, slinging, or rappelling), rock-colored chalk only, and pets leashed on pavement only."
+   }
+  },
+  "broken-arch": {
+   "warn": {
+    "zh": "只爬能确认独立于拱体的石块，分不清就不要爬。Arches 规定：每组限 5 人，建议在游客中心外免费登记并先查猛禽封闭，禁爬 Balanced Rock 及开口大于 0.9 米的拱门（含行走、绕绳、绳降），禁用白色镁粉，宠物须牵绳且禁离铺装区。",
+    "en": "Climb only if the block is clearly separate from the arch; skip it if unsure. Arches rules: groups max 5, free kiosk registration and seasonal raptor closure checks recommended, no climbing Balanced Rock or arches with openings over 0.9 m (3 ft) (including walking, slinging, or rappelling), rock-colored chalk only, and pets leashed on pavement only."
+   }
+  },
+  "313-slabs": {
+   "warn": {
+    "zh": "停车图钉未核实。有人踩落大片岩皮，保护员避开正下方。雨后等砂岩彻底干透再爬，湿岩上机械塞可能脱出。",
+    "en": "Parking pin unconfirmed. A large plate has broken underfoot; belay out of the fall line. Wait for sandstone to dry completely after rain, as cams can pull out of wet rock."
+   }
+  }
+ },
+ "routes": {
+  "105717289": {
+   "gear": {
+    "zh": "机械塞一套从小号到 BD 4 号，第二段建议多带一个 4 号交替上移，另带中大号岩塞（留几枚给第二段上端）、快挂和长扁带。第三段有三枚挂片，烟囱深处和卡石背后可放小机械塞。第一站自建，其余各段为挂片站，每站都建议加备份。",
+    "en": "One set of cams from small to BD #4 with a second #4 to leapfrog on pitch 2, plus medium-to-large nuts (save a few for top of pitch 2), draws, and long slings. Pitch 3 has three bolts and takes small cams deep inside and behind chockstones. Belay 1 is gear and the rest are bolted; back up every belay."
+   },
+   "descent": {
+    "zh": "沿北壁降：顶上朝 The Rectory 上坡，高侧两巨石间找长链大环（左右按面向岩壁算）。单根 70 米绳四降：① 大幅向左斜降 12 米，沿 Sacred Ground 挂片到链站。② 略向右降 27 米到大平台（左环右巨石）。③ 降 27 米到下台右端站。④ 降 34 米到 North Face 起步台，沿右烟囱下攀 6 米落地。备选：两根 70 米绳直降两次，先 38 米到大平台，再 69 米落地。",
+    "en": "Rappel the North Face: walk uphill toward The Rectory to long chains with large rings between two boulders on the high north rim (rappeller's left/right). Single 70 m (4 raps): ① Angle hard left 12 m (40 ft) along Sacred Ground bolts to chains. ② Go slightly right 27 m (90 ft) to a broad ledge (rings left, boulder right). ③ Drop 27 m (90 ft) to the next ledge's right end. ④ Drop 34 m (110 ft) to the North Face start platform; downclimb the right chimney 6 m (20 ft). Alternative: two 70 m ropes in 2 straight raps, 38 m (125 ft) to the broad ledge then 69 m (225 ft) to the ground."
+   },
+   "warn": {
+    "zh": "第二段末约 8 米有松动大石切勿拉拽；春秋常排队，午后转阴起风会骤冷。器材栏写带双绳而下撤栏和北壁资料另列单根 70 米方案；两根 60 米绳两降说法中第二降标约 61 米已超绳长，不要据此跳站。原线绳降易卡绳且挡住下方攀登者，改走北壁。",
+    "en": "Avoid pulling on shifting blocks in the last 8 m (25 ft) of pitch 2; expect spring/fall queues and sudden wind chill in afternoon shade. The gear list calls for two ropes while descent accounts also give one 70 m; a reported two-60 m shortcut puts the second drop at 61 m (200 ft), beyond nominal rope length, so do not skip a station. Do not rappel Kor-Ingalls due to stuck ropes and parties below."
+   },
+   "pitches": [
+    {},
+    {
+     "t": {
+      "zh": "约 6 米后走右缝，左缝挂片通 Black Sun。上端从岩面绕开松块，到挂片站。",
+      "en": "Take the right crack after 6 m (20 ft); the bolt on the left leads to Black Sun. Pass loose blocks on the face to a bolted stance."
+     }
+    },
+    {},
+    {}
+   ]
+  },
+  "105717301": {
+   "sum": {
+    "zh": "南壁中央五段器械攀，清单只计一段。第三段向右摆荡后有撞平台危险，第四段靠薄岩钉和铜头过陡檐。",
+    "en": "Five aid pitches up the center of the south face despite a single-pitch listing. Ledge fall potential on the rightward pitch 3 pendulum and thin nailing to a steep roof on pitch 4."
+   }
+  },
+  "105717307": {
+   "descent": {
+    "zh": "沿北壁降：顶上朝 The Rectory 上坡，高侧两巨石间找长链大环（左右按面向岩壁算）。单根 70 米绳四降：① 大幅向左斜降 12 米，沿 Sacred Ground 挂片到链站。② 略向右降 27 米到大平台（左环右巨石）。③ 降 27 米到下台右端站。④ 降 34 米到 North Face 起步台，沿右烟囱下攀 6 米落地。备选：两根 70 米绳直降两次，先 38 米到大平台，再 69 米落地。",
+    "en": "Rappel the North Face: walk uphill toward The Rectory to long chains with large rings between two boulders on the high north rim (rappeller's left/right). Single 70 m (4 raps): ① Angle hard left 12 m (40 ft) along Sacred Ground bolts to chains. ② Go slightly right 27 m (90 ft) to a broad ledge (rings left, boulder right). ③ Drop 27 m (90 ft) to the next ledge's right end. ④ Drop 34 m (110 ft) to the North Face start platform; downclimb the right chimney 6 m (20 ft). Alternative: two 70 m ropes in 2 straight raps, 38 m (125 ft) to the broad ledge then 69 m (225 ft) to the ground."
+   },
+   "warn": {
+    "zh": "别依赖第二段旧挂片（须用大号机械塞保护），冲坠可能撞岩台和保护员。常有队伍跟上，第三段拖绳易扫落碎石，且按 5.9 准备（旧资料给 5.8）。北壁下撤有两根 60 米绳两降说法，但第二降约 61 米已超绳长，不要据此跳站。",
+    "en": "Do not trust the old pitch 2 bolt (protect the offwidth with a big cam); a fall could hit the ledge and belayer. Expect crowds, rope-induced rockfall on pitch 3, and 5.9 climbing despite older 5.8 ratings. A reported two-60 m North Face descent puts the second drop at 61 m (200 ft), beyond nominal rope length, so do not skip a station."
+   },
+   "pitches": [
+    {},
+    {},
+    {
+     "t": {
+      "zh": "手缝上方撑开出烟囱，过约 6 米后保护渐稀，沿缓岩到 Kor-Ingalls 交会处。",
+      "en": "Stem out above the hand crack; placements thin after about 6 m (20 ft). Continue on easier ground to Kor-Ingalls."
+     }
+    },
+    {}
+   ]
+  },
+  "105717310": {
+   "gear": {
+    "zh": "机械塞一套到 BD 3 号（约 7.6 厘米）、岩塞一套、快挂和两把可延长快挂。第二段有一枚钻孔角钉，之上两段不用机械塞。顶段有两枚胶栓和一个不可靠老点，其余挂片和保护站已更新。",
+    "en": "Singles to 7.6 cm (3 in, BD #3), a set of nuts, draws, and two alpine draws. A drilled angle supplements gear on pitch 2, with no cams needed above. The summit pitch has two glue-ins and a dubious relic; all other bolts and anchors have been updated."
+   },
+   "descent": {
+    "zh": "① 从尖顶放回 Diving Board，沿 Sidewalk 原路横回三挂片站。② 单绳降至第二段顶大平台（降距未注明）。③ 用两根 60 米绳直降至第一段左侧凹处（评论估约 57 米，务必确认两端落地）。备选：下撤栏另列单根 70 米绳经第二、第一段顶站分三降，但有争议且挡路，见警告。",
+    "en": "① Lower from the summit to the Diving Board and reverse The Sidewalk to the three-bolt anchor. ② Single-rope rappel to the big ledge atop pitch 2 (distance unspecified). ③ Double-rope rappel with two 60 m ropes to the alcove left of pitch 1 (reported around 57 m / 187 ft; verify both ends reach). Alternative: a single-70 m three-rappel line via pitch 2 and 1 anchors is listed but disputed and crosses climbers below (see warning)."
+   },
+   "warn": {
+    "zh": "常排队且起步和烟囱有松石，每段都有不能摔的地方，拉挂片也须有扎实的 5.10 能力。下撤绳长有争议：烟囱长度说法不一，有人称烟囱段须双绳且单根 70 米三降会穿过上攀队伍；保守做法是带两根 60 米绳，别按攀爬长度推算降距。",
+    "en": "Expect queues, loose rock at the start and in the chimney, and no-fall terrain on every pitch; be solid at 5.10 even when pulling on bolts. Descent rope reports conflict: chimney length is disputed, one account requires two ropes for it, and a single-70 m three-rappel line crosses ascending parties. Bring two 60 m ropes and do not infer rappel distances from pitch lengths."
+   },
+   "pitches": [
+    {},
+    {},
+    {},
+    {
+     "t": {
+      "zh": "横走约 6 米的 Sidewalk，翻上 Diving Board 或从左下绕。撑开上螺旋塔，抓浅窝翻过鼓包。",
+      "en": "Cross 6 m (20 ft) of The Sidewalk and mantel onto the Diving Board or skirt low left. Stem up the corkscrew and use dishes over the bulge."
+     }
+    }
+   ]
+  },
+  "105717319": {
+   "gear": {
+    "zh": "两套机械塞，BD 3 号多带几个（第一段常要三个以上），岩塞一套和若干 60 厘米扁带。末段宽缝如带大塞建议用 5 号（旧 4.5 号略小）。",
+    "en": "Double cams with extra BD #3s (three or more for pitch 1), a set of nuts, and several 60 cm (2 ft) slings. If bringing wide gear for the last pitch, take a #5 (old #4.5 is slightly too small)."
+   },
+   "descent": {
+    "zh": "沿北壁降：顶上朝 The Rectory 上坡，高侧两巨石间找长链大环（左右按面向岩壁算）。单根 70 米绳四降：① 大幅向左斜降 12 米，沿 Sacred Ground 挂片到链站。② 略向右降 27 米到大平台（左环右巨石）。③ 降 27 米到下台右端站。④ 降 34 米到 North Face 起步台，沿右烟囱下攀 6 米落地。备选：两根 70 米绳直降两次，先 38 米到大平台，再 69 米落地。",
+    "en": "Rappel the North Face: walk uphill toward The Rectory to long chains with large rings between two boulders on the high north rim (rappeller's left/right). Single 70 m (4 raps): ① Angle hard left 12 m (40 ft) along Sacred Ground bolts to chains. ② Go slightly right 27 m (90 ft) to a broad ledge (rings left, boulder right). ③ Drop 27 m (90 ft) to the next ledge's right end. ④ Drop 34 m (110 ft) to the North Face start platform; downclimb the right chimney 6 m (20 ft). Alternative: two 70 m ropes in 2 straight raps, 38 m (125 ft) to the broad ledge then 69 m (225 ft) to the ground."
+   },
+   "warn": {
+    "zh": "末段宽缝保护稀疏，北壁终日背阴、冷季很冷。下撤有两根 60 米绳两降说法，但第二降约 61 米已超绳长，不要据此跳站。",
+    "en": "Gear is spaced in the final wide crack, and the shaded north face stays cold in cool seasons. A reported two-60 m descent puts the second drop at 61 m (200 ft), beyond nominal rope length, so do not skip a station."
+   }
+  },
+  "105717322": {
+   "pitches": [
+    {},
+    {},
+    {},
+    {},
+    {
+     "t": {
+      "zh": "直上挂片线，或走原线左切约 8–9 米爬陡角缝。",
+      "en": "Take bolts straight up or traverse left 8–9 m (25–30 ft) to the original steep corner."
+     }
+    }
+   ]
+  },
+  "105717373": {
+   "gear": {
+    "zh": "机械塞两套覆盖 BD 0.3–3 号，另带红 C3 和快挂（第一段 1 挂、末段 4 挂）。第二站自建，留 0.75、3 号和红 C3；第五段多用 0.75、1 号。",
+    "en": "Two sets of cams covering BD #0.3–3, plus red C3s and draws (one bolt on pitch 1, four on pitch 6). Build the second anchor with #0.75, #3, and a red C3; pitch 5 favors #0.75 and #1."
+   }
+  },
+  "105717388": {
+   "sum": {
+    "zh": "南壁槽状烟囱七段混合线，清单只计一段。第三段泥多，已有不用锤子的攀登记录。",
+    "en": "Seven mixed pitches up the fluted south chimney despite a single-pitch listing. Expect a muddy pitch 3; clean ascents are reported."
+   }
+  },
+  "105717397": {
+   "sum": {
+    "zh": "七段器械线，清单只计一段。第三段细缝靠一连串铝头，连续失效会长距离坠落，末两段接 Sundevil Chimney。",
+    "en": "Seven aid pitches despite a single-pitch listing, finishing on two pitches of Sundevil Chimney. A string of aluminum heads on pitch 3 could unzip for a long fall."
+   }
+  },
+  "105717448": {
+   "gear": {
+    "zh": "机械塞一套到 BD 4 号，约 3.8–7.6 厘米（约 BD 1–3 号）另加两个机械塞或六角塞，带约 90 厘米扁带套岩角、延长缝内保护。顶下约 3 米有三挂片站。",
+    "en": "Singles through BD #4 plus two extra cams or hexes around 3.8–7.6 cm (1.5–3 in, roughly BD #1–3). Use 90 cm (3 ft) slings on horns and deep placements; three bolts sit 3 m (10 ft) below the top."
+   }
+  },
+  "105717817": {
+   "gear": {
+    "zh": "小岩塞和小机械塞，Friend 1–4 号各两个，旧 BD 4、4.5、5 号各一个，3 号 Big Bro 可选。外张缝难点留旧 4.5 号。",
+    "en": "Small nuts and cams, double Friends #1–4, singles in old BD #4, #4.5, and #5, and an optional #3 Big Bro. Save the #4.5 for the flare."
+   }
+  },
+  "105717826": {
+   "sum": {
+    "zh": "四段几乎全是宽缝，第三段挤过烟囱后还有约 13 厘米（旧 BD 4.5 号）的难缝。",
+    "en": "Four wide pitches; a 13 cm (5 in) offwidth follows the squeeze on pitch 3."
+   },
+   "gear": {
+    "zh": "配置有分歧：评论建议小塞至 BD 0.4 号单套、0.5–1 号双套、2–3 号三套、Friend 4 号两个、BD 4–6 号各一个和岩塞；正文另用旧 4.5 号。",
+    "en": "Racks differ: one account suggests singles to BD #0.4, doubles #0.5–1, triples #2–3, two #4 Friends, single BD #4–6, and nuts; the original rack used old #4.5."
+   }
+  },
+  "105717859": {
+   "warn": {
+    "zh": "第五段部分螺栓缺少挂片、螺母和垫片，须自备并带 13 毫米扳手，或改用钢丝岩塞。",
+    "en": "Some bolts on pitch 5 lack hangers, nuts, and washers; bring spares with a 13 mm (1/2 in) wrench, or use wired nuts."
+   }
+  },
+  "105717952": {
+   "gear": {
+    "zh": "岩塞、长扁带和快挂；机械塞带紫至黄 Alien 各三个，Friend 1 和 1.5 号各三个、2 号四五个、2.5–3.5 号各两个，另带 BD 5 号一个。",
+    "en": "Nuts, long slings, and draws; bring triple purple through yellow Aliens, triple Friends #1 and #1.5, four or five #2s, double #2.5–3.5, and one BD #5."
+   }
+  },
+  "105717964": {
+   "gear": {
+    "zh": "中号岩塞和长扁带；微型至黄 Alien 各一个，Friend 1–3.5 号各两个，Friend 4 号及 BD 4、5 号各一个。",
+    "en": "Medium nuts and long slings; singles to yellow Alien, double Friends #1–3.5, and singles of Friend #4 and BD #4–5."
+   }
+  },
+  "105718000": {
+   "sum": {
+    "zh": "两段，第一段指缝渐宽到拳缝，过鼓包后更难的是上方外张宽缝，只塞得进膝盖和手臂。",
+    "en": "Two pitches where fingers widen to fists over a bulge. Save energy for the flaring offwidth above, just wide enough for knees and chicken wings."
+   }
+  },
+  "105718021": {
+   "warn": {
+    "zh": "挂第二枚挂片时可能触地。",
+    "en": "Ground fall possible clipping bolt two."
+   },
+   "pitches": [
+    {
+     "t": {
+      "zh": "11 枚挂片，上部左跨斜坡到双挂片站。",
+      "en": "Eleven bolts; step left onto a ramp to twin bolts."
+     }
+    },
+    {}
+   ]
+  },
+  "105718351": {
+   "gear": {
+    "zh": "六枚挂片（带对应快挂），机械塞从小号到手缝号。",
+    "en": "Six bolts (bring draws) and cams from small to hand sizes."
+   }
+  },
+  "105718360": {
+   "gear": {
+    "zh": "岩塞和 TCU 双套，机械塞到 BD 2 号（约 5 厘米）各三个，另带长扁带。",
+    "en": "Nuts, double TCUs, triple cams through 5 cm (2 in, BD #2), and long slings."
+   }
+  },
+  "105718549": {
+   "gear": {
+    "zh": "小 TCU 和约 1.3–5 厘米（约合 BD 0.2–2 号）的保护器材。顶上无固定站。",
+    "en": "Small TCU and gear from 1.3–5 cm (0.5–2 in, roughly BD #0.2–2). No summit anchor."
+   }
+  },
+  "105718606": {
+   "gear": {
+    "zh": "TCU 和岩塞各一套，BD 0.5 号两个、0.75–2 号各四个、3 号一个。评论建议再加小机械塞备份。",
+    "en": "TCUs and nuts, two BD #0.5s, four each #0.75–2, and one #3. Extra small cams suggested."
+   }
+  },
+  "105718708": {
+   "gear": {
+    "zh": "约 12 把快挂，机械塞 BD 0.2、0.5、0.75、1、2 号各一个。",
+    "en": "About 12 draws and single BD #0.2, #0.5, #0.75, #1, and #2."
+   }
+  },
+  "105819764": {
+   "gear": {
+    "zh": "中小号岩塞六个和长扁带。小塞带约 0.8 厘米两个、1.3 厘米两三个、1.9 厘米三个；机械塞 BD 0.5 号三四个，0.75 和 1 号各三个，2 和 3 号各两个。",
+    "en": "Six small-to-medium nuts and long slings. Bring small cams at 0.8 cm (0.3 in) ×2, 1.3 cm (0.5 in) ×2–3, and 1.9 cm (0.75 in) ×3, plus BD #0.5 ×3–4, #0.75 and #1 ×3 each, and #2 and #3 ×2 each."
+   }
+  },
+  "105937546": {
+   "sum": {
+    "zh": "四段，第二段沿左弯裂缝爬到悬空站，第三段从薄手缝爬到烟囱。",
+    "en": "Four pitches; a left-curving crack on pitch 2 ends at a hanging belay, followed by tight hands widening to a chimney."
+   }
+  },
+  "105968051": {
+   "gear": {
+    "zh": "约 2.5–5 厘米（约 BD 0.75–2 号）机械塞各三四个，评论建议再加 BD 5、6 号各两个。第一站两枚岩钉，可备份。",
+    "en": "Three or four each in the 2.5–5 cm (1–2 in, roughly BD #0.75–2) range; a climber suggests adding two each BD #5 and #6. Back up the two pins at the first belay."
+   }
+  },
+  "106552165": {
+   "gear": {
+    "zh": "BD 机械塞至 0.4 号单套、0.5–2 号双套、3 号三个，旧 3.5 和 4 号各两个，5 和 6 号各一个，另带岩塞和长快挂。只有第一站为全固定站。",
+    "en": "Singles to BD #0.4, doubles #0.5–2, triple #3, double old #3.5 and #4, singles #5 and #6, plus nuts and long draws. Only the first belay is fully fixed."
+   }
+  },
+  "106587101": {
+   "gear": {
+    "zh": "蓝 Alien 或紫 TCU 到 BD 3 号机械塞三套，起步带小岩塞。",
+    "en": "Triples from blue Alien or purple TCU to BD #3, plus small nuts for the start."
+   },
+   "pitches": [
+    {
+     "t": {
+      "zh": "小点起步，撑开塞手到左倾角顶小站。",
+      "en": "Start thin, stem and jam to a small stance above the left-leaning corner."
+     }
+    },
+    {}
+   ]
+  },
+  "106606440": {
+   "gear": {
+    "zh": "灰、紫 TCU 各三四个，指缝和窄手缝各双套，手缝三四个、宽手缝三个。大号带 BD 4 号两三个，旧 4 或 4.5 号一两个，5 号两个、6 号一个。",
+    "en": "Three or four each gray and purple TCUs, double fingers and thin hands, three or four hands, and triple wide hands. Add two or three BD #4s, one or two old #4 or #4.5s, two #5s, and one #6."
+   }
+  },
+  "106615346": {
+   "gear": {
+    "zh": "一套机械塞到 BD 4 号（约 10 厘米）和少量岩塞，第一站在碎盖岩下留 7.6–10 厘米（约 BD 3–4 号）机械塞。",
+    "en": "Cams to 10 cm (4 in, BD #4) and a few nuts. Save 7.6–10 cm (3–4 in, roughly BD #3–4) gear for the first anchor below the broken caprock."
+   }
+  },
+  "106674255": {
+   "loc": {
+    "zh": "过 Owl Rock 进 Elephant Butte 南沟，沿两鳍间碎石沟上矮岩鳍，到第二块草地靠右进碗状坡，尽头是难点短墙。首降后沿三级、四级石板偏右上，找上层岩带的缺口去顶台。",
+    "en": "Go past Owl Rock into Elephant Butte's south drainage, climb the rubble gully and low fin, then exit the next meadow right into a bowl ending at the crux wall. After the first rappel, scramble up right on third- and fourth-class slabs to a break below the summit plateau."
+   }
+  },
+  "107399568": {
+   "sum": {
+    "zh": "八段混合攀登，中途接 Road Kill 再右移，过屋檐有摔约 12 米撞站的危险，最后接 West Side Story。",
+    "en": "Eight mixed pitches joining Road Kill before moving right, where a 12 m (40 ft) fall over a roof onto the belay is possible. Finish on West Side Story."
+   }
+  },
+  "107528638": {
+   "sum": {
+    "zh": "三段上鞍部和山脊，最窄的身体缝只有约 5 米，第三段沙缝反而更难保护。",
+    "en": "Three pitches over a saddle and ridge, with a tight body crack only 5 m (15 ft) long. A sandy crack on pitch 3 is harder to protect."
+   }
+  },
+  "108438166": {
+   "pitches": [
+    {},
+    {},
+    {
+     "t": {
+      "zh": "直过屋檐，右侧变体未核实。",
+      "en": "Go straight over the roof; right variation unconfirmed."
+     }
+    }
+   ]
+  },
+  "108440699": {
+   "descent": {
+    "zh": "沿 Voodoo Child 绳降（降距据 Super Natural）：① 顶上向左找站，用单根 60 米绳经中间站分两次降到 Voodoo Ledge。② 以下用双绳先降约 61 米到第一段顶。③ 再双绳降约 53 米到底。",
+    "en": "Descend Voodoo Child (distances from Super Natural): ① Find the anchor left on top and make two rappels with one 60 m rope via the intermediate station to Voodoo Ledge. ② Using two ropes, rappel about 61 m (200 ft) to atop pitch 1. ③ Rappel about 53 m (175 ft) to the ground."
+   },
+   "warn": {
+    "zh": "下撤最长一降约 61 米已超 60 米绳长，务必核对双绳长度。跳过 Voodoo Ledge 上方中间站有卡绳记录。",
+    "en": "The longest rappel is about 61 m (200 ft), exceeding 60 m ropes; verify rope lengths beforehand. Skipping the intermediate anchor above Voodoo Ledge has snagged ropes."
+   }
+  },
+  "109035181": {
+   "gear": {
+    "zh": "小号到 BD 3 号机械塞各两三个，另带 8–10 把快挂。",
+    "en": "Doubles or triples from small to BD #3, plus 8–10 draws."
+   }
+  },
+  "109589510": {
+   "sum": {
+    "zh": "四段上 North Sister，先靠微型塞过屋檐，再挤近 25 厘米的宽缝。",
+    "en": "Four pitches up North Sister; tiny gear under a roof precedes a slot nearly 25 cm (10 in) wide."
+   }
+  },
+  "110529478": {
+   "sum": {
+    "zh": "十二段泥脊混合攀登，细缝打钉和宽缝交替，含第四段冰镐抛挂上升和第十段盖岩屋檐自由攀出。",
+    "en": "Twelve mixed pitches along a muddy ridge mixing thin nailing and offwidths, including an ice-axe toss/lasso on pitch 4 and a free exit through the caprock roof on pitch 10."
+   }
+  },
+  "112014126": {
+   "gear": {
+    "zh": "BD 0.1–6 号机械塞一套，微型塞和 2–5 号各加双份、4 号共三个，另带微型岩塞。",
+    "en": "BD #0.1–6 rack with doubles in micros and #2–5, triple #4, plus micro nuts."
+   },
+   "pitches": [
+    {},
+    {},
+    {},
+    {
+     "t": {
+      "zh": "可选直缝或接 Choir Boyz，均未核实。",
+      "en": "Direct crack or Choir Boyz finish suggested, both unconfirmed."
+     }
+    }
+   ]
+  },
+  "112339245": {
+   "gear": {
+    "zh": "BD 0.2–3 号各三个，4 号两个，5 号一个，多带长扁带。沿途均为挂片站。",
+    "en": "Triples BD #0.2–3, two #4s, one #5, and plenty of long slings. Bolted anchors."
+   }
+  },
+  "112548854": {
+   "sum": {
+    "zh": "长内角接撑壁和烟囱。标五段，按建站位置可分四至六段，以下写四段走法。",
+    "en": "Long corners, stemming, and chimneys. Listed as five pitches but split into four to six (four shown here)."
+   },
+   "descent": {
+    "zh": "沿 Voodoo Child 绳降：① 向西约 30 米找顶站，用单根 60 米绳经中间站分两次降到 Voodoo Ledge。② 以下用双绳先降约 61 米到第一段顶。③ 再双绳降约 53 米到底。",
+    "en": "Descend Voodoo Child: ① Walk west 30 m (100 ft) to the anchor and make two rappels with one 60 m rope via the intermediate station to Voodoo Ledge. ② Using two ropes, rappel about 61 m (200 ft) to atop pitch 1. ③ Rappel about 53 m (175 ft) to the ground."
+   },
+   "warn": {
+    "zh": "下撤最长一降约 61 米已超 60 米绳长，务必核对双绳长度。跳过 Voodoo Ledge 上方中间站有卡绳记录。",
+    "en": "The longest rappel is about 61 m (200 ft), exceeding 60 m ropes; verify rope lengths beforehand. Skipping the intermediate anchor above Voodoo Ledge has snagged ropes."
+   }
+  },
+  "112801204": {
+   "gear": {
+    "zh": "小号至橙色 TCU 各一两个，BD 0.5、0.75、1 号各四个，2 号五六个，3 号四五个，5 号可选，另带 12–15 把快挂。",
+    "en": "One or two each small through orange TCUs, four each BD #0.5, #0.75, and #1, five or six #2s, four or five #3s, an optional #5, and 12–15 draws."
+   }
+  },
+  "113802134": {
+   "gear": {
+    "zh": "BD 0.3–3 号各一个（第一段可加 5 号），16 把快挂；第一站为挂片站。",
+    "en": "Single BD #0.3–3 (optional #5 for pitch 1) and 16 draws. Bolted first belay."
+   }
+  },
+  "114118632": {
+   "sum": {
+    "zh": "四段自由攀混合器械攀，第二段烟囱正文写 5.10+，高于标级。最后翻上北峰没有固定保护，峰顶也没有站。",
+    "en": "Four mixed pitches with the second chimney described as 5.10+, harder than listed. No fixed protection on the final mantel and no anchor on the north summit."
+   }
+  },
+  "114938288": {
+   "sum": {
+    "zh": "从大把手起步，脚点大，难在最后翻顶。坐起还是站起未注明。",
+    "en": "Start on jugs with big feet; the crux is the topout. Sit or stand start unspecified."
+   }
+  },
+  "114938318": {
+   "sum": {
+    "zh": "沿内角缝起步，中段几步难动作进烟囱，可在此退下或继续翻顶。起步高低未注明。",
+    "en": "Climb the corner crack through a tricky sequence into a mid-height chimney, where you can downclimb or continue to the top. Start height unspecified."
+   }
+  },
+  "115004650": {
+   "sum": {
+    "zh": "西壁四段，第二段宽缝最难，第三段要换到左壁。",
+    "en": "Four pitches on the west wall with a pitch 2 offwidth crux and a switch to the left wall on pitch 3."
+   },
+   "loc": {
+    "zh": "西壁中央白色流痕旁朝右内角，顶下有大檐。",
+    "en": "Right-facing corner on the west wall by the central white streak beneath a large roof."
+   },
+   "gear": {
+    "zh": "BD 0.3–4 号两套，5 和 6 号各一个，3 号可多带两个。前两段为挂片站。",
+    "en": "Double BD #0.3–4, single #5 and #6, plus two optional extra #3s. First two stances bolted."
+   }
+  },
+  "116150592": {
+   "sum": {
+    "zh": "七段自由攀，首段屋檐最费力，第三段末和第四段的泥烟囱最考验胆量。",
+    "en": "Seven free pitches where the opening roof is the physical crux. The end of pitch 3 and muddy fourth pitch are the mental crux."
+   }
+  },
+  "120373053": {
+   "sum": {
+    "zh": "从右缝起步，缝宽从宽手到拳，向右翻顶，起步高低未列。",
+    "en": "Start in the right crack and jam wide hands to fists to finish right. Start height unspecified."
+   }
+  },
+  "120501386": {
+   "sum": {
+    "zh": "倒挂卡手、卡拳，双脚也过头，中途有大把手休息。起步和下石走法未注明。",
+    "en": "Invert on hands and fists with feet overhead, resting on a jug halfway. Start and descent unspecified."
+   }
+  },
+  "120517913": {
+   "sum": {
+    "zh": "在屋檐下卡手和宽手，难点是圆钝唇边。起步高低未列，沿原线退或往停车场方向找下攀处。",
+    "en": "Jam hands and wide hands under a roof to a rounded lip. Start height unspecified; reverse the moves or walk toward parking for a downclimb."
+   }
+  },
+  "120549799": {
+   "sum": {
+    "zh": "八段混合攀登，第二段绳阻极大须单人绳攀，从站放降约 9 米再向左摆进细缝；沿线不少螺栓没有挂片。",
+    "en": "Eight mixed pitches; pitch 2 is a mandatory rope solo due to drag, lowering 9 m (30 ft) and swinging left into a seam. Many bolts lack hangers."
+   }
+  },
+  "120550068": {
+   "sum": {
+    "zh": "东壁四段器械线，清单只计一段。极软岩上第二、三段几乎没有可靠保护，可能撞岩台甚至落地，已有触地事故。",
+    "en": "Four east-face aid pitches despite a single-pitch listing. Soft rock and marginal protection on pitches 2 and 3 carry ledge or ground-fall risk, with a ground fall already reported."
+   }
+  },
+  "124103539": {
+   "loc": {
+    "zh": "Fine Jade 绕到西壁斜柱下的洞，面对 Ministry 的朝右角缝。",
+    "en": "In the cave below the leaning pillar on the west wall around from Fine Jade, in the right-facing corner opposite Ministry."
+   }
+  },
+  "126371276": {
+   "sum": {
+    "zh": "双手并在右边起点，左手大幅够唇边，并手后上脚翻顶。沙地落区，起步高低未注明。",
+    "en": "Match the right hold, reach far left to the lip, match, and walk feet high to mantel. Sandy landing; start height unspecified."
+   }
+  },
+  "126371306": {
+   "sum": {
+    "zh": "双手并在大把手上，大幅够斜边，右手跟上，左脚踩原把手翻顶。沙地落区，坐起或站起未注明。",
+    "en": "Match the jug, reach far to a sloping rail, bring the right hand up, and step left onto the jug to belly over. Sandy landing; sit or stand unspecified."
+   }
+  },
+  "127351590": {
+   "gear": {
+    "zh": "1.9–12.7 厘米（约 BD 0.5–5 号）机械塞，手缝尺寸多带，另带 60 厘米扁带。两段都有固定站。",
+    "en": "Cams from 1.9–12.7 cm (0.75–5 in, roughly BD #0.5–5) with extra hand sizes and 60 cm (2 ft) slings. Fixed anchors on both pitches."
+   },
+   "pitches": [
+    {},
+    {
+     "t": {
+      "zh": "外张缝旁的凹槽可加约 11.4 厘米（约 BD 4–5 号）大塞。翻台后在斜坡前放手缝塞。",
+      "en": "Add an 11.4 cm (4.5 in, roughly BD #4–5) cam in the pod by the flare. After the mantel, place a hand cam before the ramp."
+     }
+    }
+   ]
+  },
+  "202235393": {
+   "gear": {
+    "zh": "16 枚挂片，双挂片站。",
+    "en": "16 bolts and a two-bolt anchor."
+   }
+  },
+  "202590586": {
+   "descent": {
+    "zh": "沿 Voodoo Child 绳降（降距据邻线）：① 顶上往北走约 5 分钟找朝南绳套站，用单根 60 米绳经中间站分两次降到 Voodoo Ledge。② 以下用双绳先降约 61 米到第一段顶。③ 再双绳降约 53 米到底。",
+    "en": "Descend Voodoo Child (distances from an adjacent route): ① Walk north about 5 min to south-facing slings and make two rappels with one 60 m rope via the intermediate station to Voodoo Ledge. ② Using two ropes, rappel about 61 m (200 ft) to atop pitch 1. ③ Rappel about 53 m (175 ft) to the ground."
+   },
+   "warn": {
+    "zh": "下撤最长一降约 61 米已超 60 米绳长，务必核对双绳长度。跳过 Voodoo Ledge 上方中间站有卡绳记录。",
+    "en": "The longest rappel is about 61 m (200 ft), exceeding 60 m ropes; verify rope lengths beforehand. Skipping the intermediate anchor above Voodoo Ledge has snagged ropes."
+   },
+   "pitches": [
+    {},
+    {
+     "t": {
+      "zh": "过宽槽卡手卡拳，收窄到指尖后够大把手。在碎石碗下建站，再移站。",
+      "en": "Jam hands and fists past a pod, then reach from tips to a jug. Belay below the rubble bowl and move the belay."
+     }
+    },
+    {}
+   ]
+  }
+ }
+}

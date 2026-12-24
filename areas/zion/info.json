@@ -1,0 +1,254 @@
+{
+ "home": {
+  "warn": {
+   "zh": "Kolob 的路冬季常因冰雪临时封闭，出发前查路况。砂岩没干透别爬，冬天雨雪后最多要等 4 天，Namaste Wall 背阴，可能还要更久。",
+   "en": "Kolob Canyons Road often closes for snow or ice. Check before you go. Stay off wet sandstone: up to 4 days to dry in winter, and longer on shady Namaste Wall."
+  }
+ },
+ "sections": [
+  {
+   "title": {
+    "zh": "封路、开放时间与门票",
+    "en": "Closures, hours, and fees"
+   },
+   "when": "before",
+   "items": [
+    {
+     "t": {
+      "zh": "8 公里（5 英里）的 Kolob 路全年通私家车，无需摆渡车或入园预约；但<b>冬季常因冰雪临时封闭</b>，除雪时禁行人上路步行。",
+      "en": "The 8 km (5 mi) Kolob Canyons Road allows personal vehicles year-round with no shuttle or reservation, but <b>often closes in winter for snow or ice</b>; no walking during snowplow work."
+     },
+     "src": [
+      "https://www.nps.gov/zion/planyourvisit/hours.htm",
+      "https://www.nps.gov/zion/planyourvisit/kolob-canyons.htm"
+     ],
+     "checked": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "t": {
+      "zh": "园区 24 小时开放，Kolob 游客中心每日 8:00–12:00 和 13:00–17:00 开放；<b>Kolob 荒野许可台无限期关闭</b>，过夜许可须去主峡谷办。",
+      "en": "The park is open 24/7; Kolob Visitor Center is open 8:00–12:00 and 13:00–17:00 daily. <b>Kolob Wilderness Desk is closed indefinitely</b>—get all overnight permits at Zion Canyon Visitor Center."
+     },
+     "src": [
+      "https://www.nps.gov/zion/planyourvisit/hours.htm",
+      "https://www.nps.gov/zion/planyourvisit/kolob-canyons.htm"
+     ],
+     "checked": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "t": {
+      "zh": "入园须在 Kolob 游客中心缴费或示卡：7 日票私家车 <b>35 美元</b>、摩托 30、步行/骑行 20 美元；2026 新规 16 岁以上非美居民无年卡另付 100 美元/人。",
+      "en": "Stop at Kolob Visitor Center to pay or show a pass: 7-day fee is <b>$35</b> vehicle, $30 motorcycle, $20 foot/bike. In 2026, non-US residents 16+ without an annual pass pay an extra $100/person."
+     },
+     "src": [
+      "https://www.nps.gov/zion/planyourvisit/fees.htm",
+      "https://www.nps.gov/zion/planyourvisit/kolob-canyons.htm"
+     ],
+     "checked": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "t": {
+      "zh": "日间攀岩与荒野徒步免许可，但<b>团队上限 12 人</b>（同一关联团体不可拆队同日进入同一峡谷或步道）。",
+      "en": "Day climbing and wilderness hikes need no permit, but <b>groups are capped at 12</b> (affiliated groups may not split to enter the same canyon on the same day)."
+     },
+     "src": [
+      "https://www.nps.gov/zion/planyourvisit/climbingpermits.htm",
+      "https://www.nps.gov/zion/planyourvisit/kolob-canyons-wilderness-hiking-trails.htm"
+     ],
+     "checked": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "t": {
+      "zh": "岩壁过夜须办<b>荒野攀岩许可</b>（20 美元/张不退 + 7 美元/人/晚）并带出固体粪便；严禁墙脚或停车场车内露营。",
+      "en": "Overnight wall bivies require a <b>wilderness climbing permit</b> ($20 non-refundable + $7/person/night) and packing out solid waste; camping at wall bases or in vehicles is illegal."
+     },
+     "src": [
+      "https://www.nps.gov/zion/planyourvisit/climbingpermits.htm",
+      "https://www.nps.gov/zion/learn/management/superintendents-compendium.htm"
+     ],
+     "checked": "2026-12-12",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "去 Namaste Wall 与补给",
+    "en": "Getting to Namaste Wall and supplies"
+   },
+   "when": "before",
+   "items": [
+    {
+     "t": {
+      "zh": "停在发卡弯处的 <b>South Fork Taylor Creek 停车点</b>（官方确认有旱厕，勿混 Middle Fork）；Mountain Project 指引沿峡谷走约 45 分钟到仰角墙。",
+      "en": "Park at the hairpin turn <b>South Fork Taylor Creek lot</b> (pit toilet confirmed by NPS; not Middle Fork). Per Mountain Project, hike up South Fork Canyon about 45 min to the overhanging wall."
+     },
+     "src": [
+      "https://www.mountainproject.com/area/110382881/namaste-wall",
+      "https://www.nps.gov/zion/planyourvisit/kolob-canyons-wilderness-hiking-trails.htm"
+     ],
+     "checked": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "t": {
+      "zh": "Namaste Wall 仰角很大，放人下来很吃绳长，最好带 <b>80 米绳</b>，再备一条绳。有说法是 70 米绳勉强够，Huecos Rancheros 要 80 米。可按标长算，70 米绳只在 1/2 Route 和 Dost Mitra 上有余量，Huecos Rancheros、Twin Paradox Direct 和 Namaste 连 80 米绳也不够。每条线下降前核对绳长，绳尾打结。",
+      "en": "Namaste Wall overhangs steeply, so lowering eats rope. Bring an <b>80 m rope</b> and a second rope. A 70 m rope is said to only just work and Huecos Rancheros to need 80 m. By the given lengths, a 70 m rope leaves a margin only on 1/2 Route and Dost Mitra, and even 80 m falls short on Huecos Rancheros, Twin Paradox Direct and Namaste. Check each route before lowering and knot the rope end."
+     },
+     "src": [
+      "https://www.mountainproject.com/area/110382881/namaste-wall"
+     ],
+     "checked": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "t": {
+      "zh": "Kolob 在 I-15 的 40 号出口，最近补给城镇为北 <b>27 公里（17 英里）</b>的 Cedar City，南约 64 公里（40 英里）为主峡谷（出口加油点未核实）。",
+      "en": "Kolob is at I-15 Exit 40; nearest full supply town is Cedar City <b>27 km (17 mi)</b> north, and Zion Canyon is about 64 km (40 mi) south (exit gas stations unverified)."
+     },
+     "src": [
+      "https://www.nps.gov/zion/planyourvisit/kolob-canyons.htm"
+     ],
+     "checked": "2026-12-12",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "猛禽封闭与季节气候",
+    "en": "Raptor closures and seasons"
+   },
+   "when": "before",
+   "items": [
+    {
+     "t": {
+      "zh": "每年 <b>3 月 1 日–8 月 1 日</b>封闭游隼筑巢墙（神鹫可延后）；2026 名单 12 处均在主峡谷和东入口、不含 Kolob，但落石等突发封闭仍须行前复查。",
+      "en": "Peregrine closures run <b>Mar 1–Aug 1</b> (condors may extend later). All 12 walls on the 2026 list are in Zion Canyon/East Entrance, excluding Kolob, but check NPS for sudden closures."
+     },
+     "src": [
+      "https://www.nps.gov/zion/planyourvisit/climbing-closures.htm",
+      "https://www.nps.gov/zion/planyourvisit/upload/2026-Guide-to-Seasonal-Raptor-Closures.pdf"
+     ],
+     "checked": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "t": {
+      "zh": "最佳攀岩季为 <b>3–5 月和 9–11 月初</b>；夏季主峡谷常超 38°C（100°F）且 7–9 月多雷暴山洪，冬季均温 -1°C 至 12°C（30–54°F）。",
+      "en": "Best climbing is <b>Mar–May and Sep–early Nov</b>. Summer highs in Zion Canyon often top 38°C (100°F) with Jul–Sep monsoons and flash floods; winter averages -1 to 12°C (30–54°F)."
+     },
+     "src": [
+      "https://www.nps.gov/zion/planyourvisit/upload/2021-Climate-Chart.pdf",
+      "https://www.nps.gov/zion/planyourvisit/climbing.htm"
+     ],
+     "checked": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "t": {
+      "zh": "Mountain Project 提示 Kolob 海拔高于主峡谷（约 1,219 米 / 4,000 英尺）、<b>气候更偏高寒</b>且冬季冰雪风险更高（官方未查到精确海拔）。",
+      "en": "Per Mountain Project, Kolob sits higher than Zion Canyon (about 1,219 m / 4,000 ft) with <b>more alpine weather</b> and higher winter snow/ice risk (exact official Kolob elevation unverified)."
+     },
+     "src": [
+      "https://www.nps.gov/zion/planyourvisit/kolob-canyons.htm",
+      "https://www.mountainproject.com/area/105717086/kolob-canyon"
+     ],
+     "checked": "2026-12-12",
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "湿砂岩与荒野保护",
+    "en": "Wet sandstone and wilderness rules"
+   },
+   "when": "onsite",
+   "items": [
+    {
+     "t": {
+      "zh": "严禁湿爬：雨雪后<b>冬季最多须等 4 天</b>、夏季最多等 2 天；检查墙脚土壤，只要潮湿到还能捏成团就不可攀爬。",
+      "en": "Never climb wet sandstone: wait up to <b>4 days in winter</b> and 2 days in summer after rain or snow. Check soil at the wall base—if it holds together when squeezed, do not climb."
+     },
+     "src": [
+      "https://www.nps.gov/zion/planyourvisit/goodclimbingpractices.htm"
+     ],
+     "checked": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "t": {
+      "zh": "Mountain Project 提示 Namaste Wall 终年多荫、<b>雨后干得比周边更慢</b>，且线路核心为易脆砂岩洞点，须留足更长晾干时间。",
+      "en": "Per Mountain Project, Namaste Wall stays very shady, <b>dries slower than nearby crags</b>, and relies on fragile sandstone huecos—allow extra drying time."
+     },
+     "src": [
+      "https://www.mountainproject.com/area/110382881/namaste-wall"
+     ],
+     "checked": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "t": {
+      "zh": "Kolob 属联邦荒野，<b>禁打新挂片建运动攀路线</b>、禁凿岩清植被、禁带宠物进荒野步道；固定路绳无人看管不超 24 小时。",
+      "en": "Kolob is Wilderness: <b>no bolting new sport climbs</b>, altering rock, gardening, or pets on wilderness trails; never leave fixed ropes unattended over 24 hours."
+     },
+     "src": [
+      "https://www.nps.gov/zion/learn/management/superintendents-compendium.htm",
+      "https://www.nps.gov/zion/planyourvisit/goodclimbingpractices.htm",
+      "https://www.nps.gov/zion/planyourvisit/kolob-canyons-wilderness-hiking-trails.htm"
+     ],
+     "checked": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "t": {
+      "zh": "走在标示步道、干河床或裸岩上以防踩碎生物土壤结皮；在裂缝发现栖息蝙蝠请发邮件至 <b>Zion_Bats@nps.gov</b> 报告。",
+      "en": "Stay on marked trails, washes, or bare rock to protect biological soil crust; report bats roosting in cracks to <b>Zion_Bats@nps.gov</b>."
+     },
+     "src": [
+      "https://www.nps.gov/zion/planyourvisit/goodclimbingpractices.htm"
+     ],
+     "checked": "2026-12-12",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "紧急电话",
+    "en": "Emergency contacts"
+   },
+   "when": "onsite",
+   "items": [
+    {
+     "t": {
+      "zh": "紧急情况立即拨打 <b>911</b>；锡安公园综合咨询 435-772-3256（全年录音，山地时间 10:00–17:00 有护林员接听）。",
+      "en": "Dial <b>911</b> for emergencies. Zion general info is 435-772-3256 (recorded 24/7; rangers answer 10:00–17:00 Mountain Time)."
+     },
+     "src": [
+      "https://www.nps.gov/zion/planyourvisit/conditions.htm",
+      "https://www.nps.gov/zion/planyourvisit/kolob-canyons.htm"
+     ],
+     "checked": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "t": {
+      "zh": "华盛顿县警长办公室非紧急电话 <b>(435) 656-6600</b>，搜索与救援专线 (435) 656-6533。",
+      "en": "Washington County Sheriff non-emergency line is <b>(435) 656-6600</b>; Search and Rescue is (435) 656-6533."
+     },
+     "src": [
+      "https://news.washeriff.net/contact-us/contact-information/"
+     ],
+     "checked": "2026-12-12",
+     "status": "verified"
+    }
+   ]
+  }
+ ]
+}

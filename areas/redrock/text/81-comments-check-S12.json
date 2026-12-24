@@ -1,0 +1,106 @@
+{
+  "crags": {
+    "luxor-wall": {
+      "way": {
+        "zh": "从 Pine Creek 停车场向西走，过了旧屋地基，在有路牌的岔口左转（南）去 Knoll Trail，别提早拐进通往溪沟的小路。过溪后沿长折返上坡。沿 Knoll Trail 进 Juniper Canyon，过右侧 Rose Tower 和 Jackrabbit Buttress 后顺沟上行。主沟左弯处向右上乱石坡，沿 Brownstone Wall 下方石板过 Armatron，登上宽白岩肩。向东北沿脚下很空的四级岩台横移到斜台，上方就是黑色三角壁。",
+        "en": "Walk west from Pine Creek parking. Past the old house foundations, turn left (south) at the signed junction for Knoll Trail. Don’t drop early onto the rough path into the wash. Cross the creek and follow the long switchback uphill. Follow Knoll Trail into Juniper Canyon past Rose Tower and Jackrabbit Buttress on the right. Where the drainage bends left, head right up talus and slabs below Brownstone Wall, past Armatron to a broad white shoulder. Follow exposed fourth-class ledges northeast to a sloping shelf below the black pyramid."
+      }
+    },
+    "jackrabbit-buttress": {
+      "way": {
+        "zh": "从 Pine Creek 停车场向西走，过了旧屋地基，在有路牌的岔口左转（南）去 Knoll Trail，别提早拐进通往溪沟的小路。过溪后沿长折返上坡。沿 Knoll Trail 到 Juniper Canyon 口，别向右进 Olive Oil 的沟，也别向左过沟去 Cloud Tower。直向谷口北侧、正对 Crimson Chrysalis 的大岩堡走。面向墙，左边是 Myster Z 一带，中间灌木沟右边是 Geronimo。",
+        "en": "Walk west from Pine Creek parking. Past the old house foundations, turn left (south) at the signed junction for Knoll Trail. Don’t drop early onto the rough path into the wash. Cross the creek and follow the long switchback uphill. Take Knoll Trail to Juniper Canyon, staying between the Olive Oil ravine on the right and the Cloud Tower crossing on the left. Aim for the north buttress opposite Crimson Chrysalis. Facing in, look for Myster Z to the left and Geronimo right of the brushy gully."
+      }
+    },
+    "jungle-wall": {
+      "way": {
+        "zh": "从 Pine Creek 停车场向西走，过了旧屋地基，在有路牌的岔口左转（南）去 Knoll Trail，别提早拐进通往溪沟的小路。过溪后沿长折返上坡。沿 Knoll Trail 过 Rose Tower 下方后向西进塔南侧窄沟，贴右墙翻石到 Olive Oil。过起点石凳进灌木凹槽，遇挡路巨石设法回到沟右侧。沿右壁上到沟的上三分之一，在悬挑巨石下横切向左，找深色整片岩壁。",
+        "en": "Walk west from Pine Creek parking. Past the old house foundations, turn left (south) at the signed junction for Knoll Trail. Don’t drop early onto the rough path into the wash. Cross the creek and follow the long switchback uphill. Follow Knoll Trail past Rose Tower, then head west into the ravine south of the tower. Scramble up the right side to Olive Oil and pass the stone bench into a brushy alcove. Regain the right side at a blocking boulder and follow it into the upper third of the gully. Cross left under an overhanging boulder to the dark wall."
+      }
+    },
+    "brownstone-wall": {
+      "way": {
+        "zh": "从 Pine Creek 停车场向西走，过了旧屋地基，在有路牌的岔口左转（南）去 Knoll Trail，别提早拐进通往溪沟的小路。过溪后沿长折返上坡。沿 Knoll Trail 过右边的 Rose Tower 和 Jackrabbit Buttress，再顺 Juniper Canyon 沟底上行。好几个人都说别太早下到沟里：先走沟右边坡上的小路，等 Jackrabbit Buttress 的岩壁就在右手边了再下，能少爬三分之一到一半的乱石。在主沟左拐去 Rainbow Wall 处抬头看，高约 152 米处就是棕色大壁。这里右转上乱石坡，再沿碗形坡的大片光板到墙脚。左边那串石堆更显眼，却通到 Gunsight 那条沟，只有去 Black Dagger 一带才跟它走。从 Oak Creek 停车场走，距离差不多，路平一些。",
+        "en": "Walk west from Pine Creek parking. Past the old house foundations, turn left (south) at the signed junction for Knoll Trail. Don’t drop early onto the rough path into the wash. Cross the creek and follow the long switchback uphill. Take Knoll Trail past Rose Tower and Jackrabbit Buttress on the right and follow the Juniper Canyon drainage uphill. Several climbers say not to drop into the wash too early. Take the path on the slope to its right until the wall of Jackrabbit Buttress is close on your right, which skips a third to a half of the boulders. Where the drainage bends left toward Rainbow Wall, look up for the brown face about 152 m (500 ft) above. Turn right up talus and follow the long slickrock bowl to the base. The more obvious cairns on the left go to the Gunsight gully, so follow them only for Black Dagger and its neighbors. Starting from Oak Creek parking is about as far and flatter."
+      }
+    }
+  },
+  "routes": {
+    "105732281": {
+      "warn": {
+        "zh": "绳降有好几降几乎用满整 70 米绳，剪短过、缩过水的不够，抽绳也常卡住。2023 年有人说头几段松石多，左边绳降的人也会踩掉石片。常排长队，很难超过别人，人多就换旁边的 Ginger Cracks。环线冬天通常 17:00 关门，估计赶不上，就得提前办好晚归许可。",
+        "en": "Several rappels use nearly all of a full 70 m rope, so one that has been cut or has shrunk won’t do, and ropes often jam when pulled. One climber in 2023 met a lot of loose rock on the first few pitches, and parties rappelling to the left can knock off flakes. Expect long queues with little room to pass. If it is busy, try Ginger Cracks nearby. The loop normally closes at 17:00 in winter; arrange a Late Exit Pass ahead of time if you may run late."
+      },
+      "descent": {
+        "zh": "从塔顶的第 9 站绳降 8 到 10 次，走攀爬线左边 5 到 8 米那条专门的降线，只有顶站和攀爬线共用。很多队伍只用一条 70 米绳下来过，但第 2、3、4、6 降几乎没有余量，2022 年有一队的 70 米绳就差一点，够不到头几个站。剪短过、缩过水的绳子不行，有人量出自己的只有 68 米，出发前先量；单条 60 米更不行。有 80 米绳或两条绳就带上，稳得多，只是两条绳对接的结更容易卡。每一降绳尾都打结，加抓结备份，下降器用扁带接长。下面的左右按面朝岩壁算。\n① 先检查顶站，2026 年 11 月有一颗挂片的螺栓松了，有人用手拧紧过。往左下方降，越过第 8 站再下 6 到 9 米，到一个大平台。平台从塔顶就看得见，下降站在平台上一道内角底下，快到跟前才看得见。爬第 8 段起步时先往左认好位置，拿不准就在第 8 站停一次。绳子差一点，就先落在平台左边高一点的地方，离站约 3 米。\n② 第 2、3 降直着往下，找一上一下、用一条链条连着的双挂片。这两降最紧，2024 年有人用整 70 米绳，只多出约 5 厘米。第 2 降的绳子正对平台边的一条裂缝，抽绳时容易卡。\n③ 第 4 降也快用满，降了 25 到 30 米就往右边找，下降站藏在一个白色凹处里，看着没有别的站新。错过它会落到左下方一个大平台，那里的胶栓是隔壁 Hook, Line, and Whimper 的。降到那里有 37 米，比 70 米绳的一半还长，得顺着绳子往右上爬回约 3 米。\n④ 第 5 降很短，15 到 25 米，差不多就在正下方，落在两个横着排、带环的挂片上。别去右边约 10 米那一组，那是攀爬线的保护站。\n⑤ 第 6 降直直往下约 35 米，正好是 70 米绳的一半，没有余量，又回到一上一下、用链条连着的双挂片。路上看到单独一个的钛胶栓，别用。\n⑥ 再往下还有两到四降，绳子剩 10 米左右就开始找站，2021 年有人降到绳子头上，旁边只有一颗挂片。底部有块白色三角形大平台，在那里停一次，再降到地最稳妥。想省掉这一降，就从平台左边越过去，那边地面高。落在起点这边可能差一截，有人倒攀了 1.5 米，有一队倒攀了约 9 米。\n绳子在站的上面、下面都可能卡住，去解很危险，2020 到 2024 年有四队人得爬开或横过去。至少六个人的办法是别往下抛绳，理好挂在身上，边降边放。底下没风，上面也会突然刮起来，把松着的绳子吹到老远挂住。绳尾的结也会卡，可不打结更危险。薄岩片一踩就断，旁边有人在爬，脚下轻一点。\n半路想撤，沿攀爬线的保护站逐站降。上半截有一降，70 米绳常差 0.6 到 1.5 米，三个人说是第 7 段，两个人说是从上往下第 2 降，可以借左边的下降站停一次。从第 1 站到地，70 米绳多半差 1 到 3 米，要倒攀，80 米绳按标的长度算也只多出不到 1 米。",
+        "en": "8–10 rappels from belay nine at the top of the tower, down a dedicated line 5–8 m (15–25 ft) left of the climb that shares only that top anchor. Many parties have come down on a single 70 m rope, but rappels two, three, four and six leave almost nothing to spare, and in 2022 one party’s 70 m was just too short for the first few stations. A rope that has been cut or has shrunk won’t do. One climber’s measured only 68 m, so measure yours before you go. A single 60 m is far too short. If you have an 80 m or two ropes, bring them. The extra length is much safer, though the knot joining two ropes snags more easily. Knot the ends on every rappel, use a friction backup and extend your device with a sling. Left and right are facing the rock.\n① Check the top anchor. In November 2026 one of its bolts was loose and had only been tightened by hand. Go down and left, 6–9 m (20–30 ft) past belay eight, to a big ledge, where the station is at the foot of a corner. You can see the ledge from the top, but not the station until you are close. Look left for it as you start pitch eight, or stop at belay eight if in doubt. If the rope comes up short, land first on the higher left end of the ledge, about 3 m (10 ft) from the station.\n② Rappels two and three go straight down to two bolts set one above the other and joined by a chain. They are the tightest. In 2024 a full 70 m left one party only about 5 cm (2 in). On rappel two the rope runs over a crack at the edge of the ledge and jams easily when pulled.\n③ Rappel four is nearly a full rope as well. After 25–30 m (82–98 ft) start looking to your right for a station in a white recess, less shiny than the others. If you miss it you land lower left on a large ledge, where the glue-ins belong to Hook, Line, and Whimper. That is 37 m (121 ft) down, more than half of a 70 m rope, and you have to climb the rope about 3 m (10 ft) back up right.\n④ Rappel five is short, 15–25 m (50–82 ft), and more or less straight down to two side-by-side bolts with rings. Don’t head for the bolts about 10 m (33 ft) to the right. They are a belay on the climb.\n⑤ Rappel six drops straight down 35 m (115 ft), exactly half a 70 m rope with nothing to spare, back to chained bolts one above the other. Don’t use the lone titanium glue-ins.\n⑥ Two to four more rappels remain. Start looking for each station with about 10 m (33 ft) of rope left. In 2021 one climber ran out of rope beside a single bolt. The sure way down is to stop on the big white triangular ledge near the bottom and rappel once more from there. To skip that one, pass the ledge on its left, where the ground is higher. Nearer the start you may come up short. One climber downclimbed 1.5 m (5 ft), and one party about 9 m (30 ft).\nRopes can snag above or below the station, and freeing one is dangerous. Between 2020 and 2024 four parties had to climb or traverse away to do it. At least six climbers advise against throwing the rope. Hang it in loops from your harness and feed it out as you go. Even when it is calm below, wind can pick up suddenly higher on the wall and carry a loose rope far to the side. End knots can jam too, but going without them is worse. Thin flakes break underfoot, so step lightly. There may be people climbing beside you.\nTo retreat, rappel the climb from belay to belay. On the upper half one drop is often too long for a 70 m. Three climbers said it was pitch seven, two said the second rappel from the top, and they came up 0.6–1.5 m (2–5 ft) short. You can break it at a rappel station to the left. From belay one to the ground a 70 m is usually 1–3 m (3–10 ft) short, so you downclimb. Even an 80 m has less than 1 m (3 ft) to spare by the listed length."
+      },
+      "pitches": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {
+          "t": {
+            "zh": "跟着五个挂片，往右上斜着爬。第 6、7 段标 5.6，三个人说不止。从这里往上，有人说挂片有隔约 7.5 米的，中间放不了别的保护。第 6 站吊着最难受。离它还有 6 到 9 米时，左边有块白色岩台，上面是下降站，没人往下降就可以停在那里。",
+            "en": "Angle right past five bolts. Three climbers thought pitches 6 and 7 harder than 5.6. From here up, one climber found gaps of about 7.5 m (25 ft) between some bolts, with nothing to place in between. Belay 6 is the most uncomfortable hanging one. About 6–9 m (20–30 ft) below it a white ledge on the left has a rappel station. Belay there if nobody is coming down."
+          }
+        },
+        {},
+        {},
+        {}
+      ],
+      "sun": {
+        "zh": "墙朝北，大半年都在阴影里，冬天更是一点太阳都没有，越往上风越大，等站很冷。2026 年 11 月预报 19°C，有人每段领攀都穿着羽绒服。7 到 9 月城里三十多度，好几个人都说墙上很舒服，人也少，只是走进来很热。5 到 7 月会晒到太阳，有人大半程都晒着，也有人说 11:30 以后就阴了。",
+        "en": "North-facing and in shade for most of the year, with no sun at all in winter. It gets windier as you go up, and belays are cold. In November 2026, with 19°C (67°F) forecast, one climber led every pitch in a puffy. From July to September, with the city above 30°C (86°F), several climbers found the wall comfortable and quiet, though the walk in is hot. From May to July it does get sun. One climber was in it for most of the route, while another said it was in shade from 11:30."
+      }
+    },
+    "106021911": {
+      "descent": {
+        "zh": "下来借右边 Crimson Chrysalis 的专用降线，带两条绳最稳。也有人只用一条 70 米绳：2021 年有一队从 Mushroom 平台这样降到了地，2024 年又有人说行。但那条线有好几降，整 70 米绳也只是刚刚够到，2022 年有一队还差了一点，剪短过、缩过水的绳子不行，绳尾一定打结。每一站是什么样、哪一降容易走过头，看那条线的下撤。\n从 Mushroom 平台下：那条降线的站就在平台另一侧（西边），站上去就看得见。接上的是第几站没人说过，往下一站一站认。\n从塔顶下：从很窄的鞍部爬一小段 5.2 的石板，上到 Cloud Tower 塔顶，从那条线的顶站开始降。顶站有一颗挂片 2026 年 11 月松了，先检查。\n最后一降要留意，2021 年那队还倒攀了约 9 米才到地。想稳妥，就在底部白色三角形大平台的站停一次。\n只爬第 1 段的话，有人打算用一条 70 米绳从树上降。这一段有 55 到 58 米，一次到不了地，得先想好中间在哪里停。两条 60 米绳接起来，按标的长度算也只多出 2 到 5 米。",
+        "en": "Get down on the dedicated Crimson Chrysalis rappel line, just to the right. Two ropes are the safest choice. A single 70 m has worked too: one party reached the ground from the Mushroom ledge that way in 2021, and another climber agreed in 2024. But on several drops of that line a full 70 m only just reaches, and one party in 2022 came up slightly short. A rope that has been cut or has shrunk won’t do, so check yours and knot the ends. What the stations look like, and which one is easy to overshoot, is in the descent notes for that route.\nFrom the Mushroom ledge: the stations are just over on the west side and easy to see. Nobody says which one you join, so identify each as you go.\nFrom the summit: climb a short 5.2 slab from the knife-edge saddle to the top of Cloud Tower and start at the top anchor of that route. One of its bolts was loose in November 2026, so check it first.\nWatch the last rappel. The 2021 party still had to downclimb about 9 m (30 ft). To be safe, stop at the station on the big white triangular ledge near the bottom.\nIf you only climb pitch 1, one climber planned to rappel from the tree on a single 70 m. The pitch is 55–58 m (180–190 ft), so that won’t reach in one go, and you need a stop worked out on the way. Even two 60 m ropes tied together leave only 2–5 m (7–16 ft) by the listed length."
+      }
+    },
+    "105732386": {
+      "descent": {
+        "zh": "从第 6 段的顶站绳降八次，2022 年起全是胶栓站。一条没剪短过的整 70 米绳能走完，到 2025 年有五个人这么说，单条 60 米绳不够。前六降每降 30 到 33 米，余量不多，最后两降几乎没有，拿不准就带两条绳。绳尾都打结。\n① 直降到光滑岩壁中间的站。\n② 直降到大平台边上的站。最右边那个旧挂片站别再去了。从第 5 段钻出来以后，套着扁带的那块卡石也能降到这里，约 32 米。\n③ 沿干净的岩壁直降，到一道内角里的小站位，两脚撑在两边站着。\n④ 直降，略偏右，到一块小石头旁边的平台。\n⑤ 沿石板直降，从树与树之间下去，站就在那棵歪扭老树的右上方。\n⑥ 顺着沟槽降到大平台上的白色大石头。收好绳子，往左走约 9 米，到下部内角的顶上，下一个站在一小片单独的岩面上。\n⑦ 直降到下一个站。\n⑧ 再降一次到地。第 1 段标长约 69 米，70 米绳降两次，加起来只多出约 1 米，剪短过的绳子可能到不了。最后这两降也最会卡绳，2011 和 2013 年都有人见到旁边的裂缝里卡着旧绳。带了两条绳也别并成一降，2013 年有人并了，花了 2 小时才弄下来。\n半路想撤，2025 年有人说从哪里都能用一条 70 米绳下来，只有第 2 站到第 1 站那一截，要倒攀约 9 米好走的台阶，或者从树上短降一次。\n也有人接着爬上面的延长段到塔顶，改走 Crimson Chrysalis 的专用降线。那边绳子更紧，先看它的下撤。延长段怎么爬这里没有写，去之前先查好。",
+        "en": "Eight rappels from the anchor on pitch six, all on glue-in stations since 2022. One full, uncut 70 m rope gets you down, as five climbers had said by 2025, but a single 60 m is too short. The first six drops are 30–33 m (98–108 ft) and leave a little to spare. The last two leave almost none, so bring two ropes if in doubt. Knot the ends.\n① Straight down to a station halfway down the blank face.\n② Straight down to a station at the edge of the big ledge. Skip the old bolts far right. The slung chockstone after the tunnel on pitch five also drops to this station, about 32 m (105 ft).\n③ Straight down clean rock to a small stance where you can stem.\n④ Straight down and slightly right to a ledge beside a small boulder.\n⑤ Down the slab between the trees; the station is up and right of the twisted old tree.\n⑥ Follow the slot down to a white block on the big ledge. Coil up and walk left about 9 m (30 ft) to the top of the lower corner, where the station is on a small separate piece of wall.\n⑦ Straight down to the next station.\n⑧ Once more to the ground. Pitch one is listed at 69 m (225 ft), and two drops on a 70 m rope add up to only about 1 m (3 ft) more than that, so a trimmed rope may not reach. Ropes also jam most on these last two. Climbers in 2011 and 2013 both saw old ropes stuck in the crack beside them. Even with two ropes, don’t combine them. One party did in 2013 and spent 2 hours getting the ropes down.\nTo retreat, one climber said in 2025 that a single 70 m gets you down from anywhere. The only awkward part is from belay two to belay one, about 9 m (30 ft) of easy ledges to downclimb or a short rappel off trees.\nSome parties carry on up the extension to the summit and take the dedicated Crimson Chrysalis rappel line instead. Rope is tighter still on that one, so read its descent notes first. The extension itself is not described here, so look it up before you go."
+      }
+    },
+    "105732494": {
+      "descent": {
+        "zh": "走路下来，不用绳降。这条路不回起点，东西全背着走，要放就放在进南沟的沟口或者下撤沟底，两处相隔 5 到 10 分钟。走路的鞋一定带上身。白天不难找，天黑就难了，2010 年有一队在塔顶转了约 1 小时。\n① 上到塔顶最高点，沿塔顶的棱往西走。\n② 倒攀下第一处台阶，到一个小缺口。别从这里往左下，继续沿棱往前。\n③ 倒攀下第二处更高的台阶。两处都有人觉得吓人，互相照看着下。第二处也有标好的路往左绕，但 2023 年有人说那边临着大落差，摔下去更严重。留在棱顶分两级下，底下是平的石头，2025 年也有人这么走。\n④ 往右进塔和 Magic Mountain 之间的北沟，路踩得很明显，也有石堆。2021 年有人见过另一串石堆往左引到一个挂片站，别跟。沟很陡，是 3 级地形，沿它往东下到底约 1 小时，就接上进来时走的路。",
+        "en": "Walk off, no rappels. The way down misses the start, so carry everything over, or leave packs at the mouth of the south ravine or the foot of the descent gully, 5–10 min apart. Bring your walking shoes up with you. It is easy to follow by day and hard in the dark. In 2010 one party spent about 1 hour searching on top.\n① Go to the highest point of the tower and follow the summit ridge west.\n② Downclimb a first step to a small notch. Don’t go down left here. Stay on the ridge.\n③ Downclimb a second, bigger step. People have found both steps scary, so spot each other. A marked path also goes around the second one to the left, but a climber in 2023 said it runs beside a big drop, where a fall would be far worse. On the crest the step comes in two tiers with flat rock right below, and another party went that way in 2025.\n④ Go right into the north gully between the tower and Magic Mountain, on a well-worn trail with cairns. In 2021 someone saw another set of cairns leading left to a bolted anchor. Don’t follow those. The gully is steep third class. Follow it east to the bottom, about 1 hour, and rejoin the approach."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "离地约 6 米有个鼓包，这一步最难，又很难放保护，有人标 5.6 R。2012 年有人说旁边放得进 0.4 和 0.75 号，2026 年有一队只在右边约 3 米处找到能放的地方，绳阻很大。好几个人往左绕过去，那边有一道大把手。往上是容易的石板，保护稀疏，靠右爬，到一个满地是沙、能站三个人的大凹洞，约 18 到 30 米。至少三队人错停在左上方的平台上。",
+            "en": "The hardest move is a bulge about 6 m (20 ft) up. It is hard to protect, 5.6 R by one account. In 2012 one climber saw good #0.4 and #0.75 slots beside it, but a party in 2026 found gear only about 3 m (10 ft) to the right, with a lot of rope drag. Several climbers step left around it to a big jug. Easy, sparsely protected slab follows. Keep right to a big alcove with a floor of sand and room for three, 18–30 m (60–100 ft) up. At least three parties stopped on the wrong ledge, up and left of it."
+          }
+        },
+        {},
+        {},
+        {
+          "t": {
+            "zh": "先往右横切约 3 米，再抓着大把手往右上爬，早点绕到塔的南侧，路上那道朝左的内角进不进都行。不难，但保护隔得远，有人标 5.5 R。别停在屋檐下的斜平台，真正的平台很大，在右边一根大岩柱顶上，看得见最后那道大内角。2010 年有一队爬到和柱顶一样高才横，成了很悬的 5.10，说低 6 到 9 米就该横过去。刚绕过棱有道横缝会吃绳，2020 年有人倒攀了整段才解开，放个保护多半能挡住。没往右转、一直往上的，有人说是 5.10 甚至更难，也有两队人说 5.8 左右，爬到了顶。",
+            "en": "Traverse right 3 m (10 ft), then angle up right on jugs and get round to the south side early. The left-facing corner on the way is optional. Easy but runout, 5.5 R by one account. Pass the sloping ledge under a roof. The real ledge is huge, on top of a big pillar to the right, with the big final corner in plain view. In 2010 one party went across level with the pillar top, on very sketchy 5.10, and said to cross 6–9 m (20–30 ft) lower. Just around the corner a horizontal crack eats rope. In 2020 one leader had to downclimb the whole pitch to free it, and a piece in the crack would probably keep the rope out. Of those who missed the right turn and went straight up, some call it 5.10 or harder, while two parties found it about 5.8 and reached the top."
+          }
+        },
+        {
+          "t": {
+            "zh": "平台中间的缝里能放手掌宽的塞子搭站。最左边上方有块约 20 公斤的石头，2018 年有人说快掉了，离它远点。往上爬几步，往右横过一片很难放保护的石板，进那道巨大的朝左内角。里面保护不算多，但比看上去容易。上半截收成窄烟囱，裂缝会夹绳，四个人背着包吃过苦头，先把包吊在安全带下面。出来后往右走到塔顶，别上正前方的圆石头，2004 年有人上去很难下来。整段有人算 55 米，也有人算 73 米，70 米绳多半到得了顶，但别指望有余量。60 米绳先把站往右上挪，或者爬约 46 米在内角里做站，再爬约 24 米。",
+            "en": "A crack in the middle of the ledge takes hand-size cams for the belay. In 2018 one climber reported a block of about 20 kg (45 lb) ready to fall above the far left end, so stay clear of it. Step up and cross the slab right, hard to protect, to the huge left-facing corner, thin on gear but easier than it looks. It narrows to a tight chimney where the crack can pinch the rope. Four climbers regretted wearing a pack in there, so hang it below your harness first. Exit right to the summit. Don’t climb the round boulder straight ahead, because in 2004 one climber had a hard time getting back down. Estimates of the length run from 55 m (180 ft) to 73 m (240 ft). A 70 m rope usually makes the top, but don’t count on any to spare. With a 60 m, move the belay up right first, or belay in the corner after about 46 m (150 ft) and climb another 24 m (80 ft)."
+          }
+        }
+      ]
+    },
+    "106022190": {
+      "descent": {
+        "zh": "收尾和 The Clod Tower 一样，沿沟上到 Cloud Tower 塔顶，从 Crimson Chrysalis 的顶站走它的专用降线，带两条绳最稳。那条降线也有人只用一条整 70 米绳下来过，但有好几降只是刚刚够到，2022 年有一队还差了一点，剪短过、缩过水的绳子不行，绳尾一定打结。顶站有一颗挂片 2026 年 11 月松了，先检查。每一降怎么走，看 Crimson Chrysalis 的下撤。The Clod Tower 有人从沟的右边上 Mushroom 平台，在那里就能接上降线，从这条线能不能过去没人说过。",
+        "en": "Finish as for The Clod Tower: up the gully to the Cloud Tower summit, then down the dedicated Crimson Chrysalis rappel line from its top anchor. Two ropes are the safest choice. People have also done that line on a single full 70 m, but several drops only just reach, and one party in 2022 came up slightly short. A rope that has been cut or has shrunk won’t do, so check yours and knot the ends. One bolt at the top anchor was loose in November 2026, so check it first. The steps are in the descent notes of Crimson Chrysalis. Climbers on The Clod Tower have also gone right of the gully to the Mushroom ledge and joined the rappels there. Nobody says whether you can reach it from this route."
+      }
+    }
+  }
+}

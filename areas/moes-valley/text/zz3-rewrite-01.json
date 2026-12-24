@@ -1,0 +1,1237 @@
+{
+  "crags": {
+    "pack-rat-boulder": {
+      "warn": {
+        "zh": "从石头顶上下来，要从背面靠右的 SAIL（V0）倒攀，爬之前先绕过去看清楚。",
+        "en": "To get down, downclimb SAIL (V0) on the right side of the back face. Go and look at it before you climb."
+      }
+    },
+    "sentinel-boulder": {
+      "warn": {
+        "zh": "翻顶处很高。下来要从北面倒攀，爬之前先去看好。",
+        "en": "High top-outs. The downclimb is on the north face, so check it before you climb."
+      }
+    },
+    "the-padded-room-area": {
+      "sun": {
+        "zh": "正午前后几小时会晒到，其余大部分时间都在阴影里。",
+        "en": "Mostly shaded except for a few hours around midday."
+      },
+      "warn": {
+        "zh": "岩质坚实，但点的边缘锋利，小心割手。",
+        "en": "The rock is solid but sharp, so watch your skin."
+      }
+    }
+  },
+  "routes": {
+    "120144752": {
+      "sum": {
+        "zh": "双手抓住两个好边，站着起步。线很短，岩质不错。",
+        "en": "Stand start on a pair of good edges. The problem is short and the rock is good."
+      },
+      "loc": {
+        "zh": "和 Worms Eat Dirt 在同一块石头上，往它左边绕过转角就是。",
+        "en": "Same boulder as Worms Eat Dirt. Go left around the corner."
+      },
+      "warn": {
+        "zh": "落地区很差，带了垫子也没法真正铺好。"
+      }
+    },
+    "120144706": {
+      "sum": {
+        "zh": "左手在低处反提，另一只手抓住捏点起步，沿 Worms Eat Dirt 左边的棱往上爬。",
+        "en": "Start with a low left-hand undercling and a pinch, then climb the arête to the left of Worms Eat Dirt."
+      },
+      "warn": {
+        "zh": "快到顶时要格外小心，有几个大把手是空心的，可能会掉下来，底下的落地区又不好。"
+      }
+    },
+    "123713991": {
+      "sum": {
+        "zh": "坐起，手抓一个岩洞形的洞点，脚点在右边，不好踩。先沿洞点往上，再换岩面上的小边。",
+        "en": "Sit start on a hueco-like pocket, with poor feet out right. Pockets lead to crimps on the face."
+      },
+      "loc": {
+        "zh": "在 The Fang 右边的山坡上，藏在几块石头后面。可以从 The Fang 右侧上坡，也可以走到 Duality 再往右上去，中途要翻几块石头。",
+        "en": "Hidden behind other blocks on the hillside right of The Fang. Go up just right of The Fang, or walk on to Duality and head right uphill. Expect to climb over a few boulders."
+      },
+      "warn": {
+        "zh": "标的是 PG13。快翻顶时千万别掉，下面有块大石头凸出来。带一两块垫子。",
+        "en": "Marked PG13. Do not fall near the top, because a large rock juts into the landing. Bring one or two pads."
+      }
+    },
+    "123713968": {
+      "sum": {
+        "zh": "双手搭在斜面岩台上坐起，先往右一把够到小边，再靠棱和左手边岩面上的点爬到顶。",
+        "en": "Sit start on a sloping shelf. Go right to a crimp, then use the arête and the face holds on your left to reach the top."
+      },
+      "loc": {
+        "zh": "和 Krispy Critters 在同一处，藏在 The Fang 右边山坡的石头后面，上去要翻几块石头。",
+        "en": "In the same spot as Krispy Critters, hidden behind other blocks on the hillside right of The Fang. Expect to climb over a few boulders."
+      },
+      "warn": {
+        "zh": "一块垫子少不了，有两块心里更踏实。",
+        "en": "One pad is a must. Two feel better."
+      }
+    },
+    "120144633": {
+      "sum": {
+        "zh": "坐起时抓着两个洞点，往上是一面高岩面，一路换各种边和捏点。",
+        "en": "Sit start on two pockets, then climb edges and pinches up the tall face."
+      },
+      "loc": {
+        "zh": "在 Fool's Gold 附近，有点隐蔽。面对 The Fang 的正面往右转，开始上坡后应该就能看见。",
+        "en": "Close to Fool's Gold and a little hidden. Face the front of The Fang, turn right and start uphill, and it should come into view."
+      },
+      "warn": {
+        "zh": "岩面高，沙很多，还有松石。不是每个点都有人试过，抓之前先看看牢不牢。",
+        "en": "Tall, sandy face with loose rock. Not every hold has been tested, so check before you pull."
+      }
+    },
+    "118284930": {
+      "sum": {
+        "zh": "坐起：左手抓带沙的侧拉，右手抓内扣的大把手，勾上右脚跟往右上爬，难在翻顶。很多人右手抓齐腰高的捏点、左手侧拉起步，会容易一点。",
+        "en": "Sit start with the left hand on a sandy sidepull, the right in an incut jug and the right heel on. Work up right to the crux topout. Many people start higher, with a waist-high pinch for the right hand and a sidepull for the left, which is a little easier."
+      },
+      "loc": {
+        "zh": "这块小石头上只有这一条线。往 The Fang 后面那些石头走，穿过一道石缝就到。",
+        "en": "The only problem on its boulder. Go through the slot on the way to the rocks behind The Fang."
+      },
+      "warn": {
+        "zh": "最好有两块垫子，只有一块大概也能应付。",
+        "en": "Two pads are better, though you can probably manage with one."
+      }
+    },
+    "112200839": {
+      "sum": {
+        "zh": "从石头左侧低处起步，往右一路横移，够到 No-Mind 上方的岩片大把手就翻顶。有人说，不翻顶，接着抓顶沿下方的锋利手点绕过转角，是扎实的 V4。",
+        "en": "Start low on the left side and traverse right to the flaky jugs above No-Mind, then top out. One climber says that continuing below the lip on sharp holds, around the corner, makes a solid V4."
+      },
+      "warn": {
+        "zh": "铺好垫子，再请同伴在旁边保护。收尾那几个大把手是片状的，使劲之前先试试牢不牢。",
+        "en": "Use a pad and have a partner spot you. The finishing jugs are flaky, so test them before you pull hard."
+      }
+    },
+    "121676101": {
+      "sum": {
+        "zh": "和 Rolex 同一处起步，抓底下那排好抓的洞点，直上够到一个很好的槽，再自己想办法爬到顶。",
+        "en": "Same start as Rolex, on the row of juggy pockets at the bottom. Go straight up to a great slot, then work out your own way to the top."
+      },
+      "loc": {
+        "zh": "在石头背面，和 Rolex 挨着。",
+        "en": "On the back of the boulder, alongside Rolex."
+      },
+      "warn": {
+        "zh": "背后就是一块石头，带一块垫子，再请一个人专门护住你的头。有人说，这条最难的就是别蹭到它，没有这块石头只有 V3。",
+        "en": "There is a rock right behind you. Bring a pad and a spotter to protect your head. One climber says not touching it is the hardest part, and that it would be V3 otherwise."
+      }
+    },
+    "110320540": {
+      "sum": {
+        "zh": "站着起步。下半截全是洞点，往上换成岩片和小边。",
+        "en": "Stand start. Pockets down low give way to flakes and crimps higher up."
+      },
+      "loc": {
+        "zh": "在 Duality 和 Pack Rat 两块石头中间的窄缝里。",
+        "en": "In the narrow gap between Duality and Pack Rat."
+      },
+      "warn": {
+        "zh": "岩面偏高，先想好从上半截掉下来会怎样，再决定要不要爬。"
+      }
+    },
+    "106806958": {
+      "sum": {
+        "zh": "坐起沿棱往上，过几个斜面点，抓到岩片后从右边出去。",
+        "en": "Sit start and follow the arête. Slopers lead to a flake, then exit right."
+      },
+      "loc": {
+        "zh": "在石头正面的左侧。",
+        "en": "On the left side of the front face."
+      },
+      "warn": {
+        "zh": "有个手点断过，现在比原来难一点。有人说，断了以后肯定不止 V5。",
+        "en": "A hold has broken and the problem is now a little harder. One climber is sure it is harder than V5."
+      }
+    },
+    "118591268": {
+      "sum": {
+        "zh": "玩法是把脚塞进缝里卡牢，再让整个人头朝下，只靠双脚倒挂着。"
+      }
+    },
+    "202916851": {
+      "sum": {
+        "zh": "从石头里面的小洞起步，爬出洞口后接 Wham（V4）到顶。手臂会很胀，没有明显的难点，难在哪一步要看你擅长什么。",
+        "en": "Start in a small cave inside the boulder, climb out and finish up Wham (V4). It is pumpy, with no obvious crux. Which part feels hardest depends on your style."
+      },
+      "loc": {
+        "zh": "在石头正面，和 Wham 同一侧。",
+        "en": "On the front of the boulder, on the same side as Wham."
+      },
+      "warn": {
+        "zh": "至少带 3 块垫子。",
+        "en": "Bring at least 3 pads."
+      }
+    },
+    "202600386": {
+      "sum": {
+        "zh": "在洞里坐起，一路往上都是好抓的点。",
+        "en": "Sit start in the cave. The holds are easy all the way up."
+      },
+      "loc": {
+        "zh": "在石头背面靠右的地方，也就是朝西那一侧。",
+        "en": "On the right side of the back face, on the west side of the boulder."
+      },
+      "descent": {
+        "zh": "爬 Pack Rat 上别的线，也是从这里倒攀下来。上去之前先绕到背面右侧，把它看清楚。"
+      }
+    },
+    "106325156": {
+      "sum": {
+        "zh": "站起是 V3，坐起是 V5，之后都沿侧拉点爬到顶。有人说，站起是左手侧拉、右手往外撑，坐起则抓那块明显的岩片。",
+        "en": "V3 from a stand, V5 from a sit, then sidepulls to the top. One climber says the stand start is a left sidepull with a right gaston, and the sit start uses the obvious flake."
+      },
+      "loc": {
+        "zh": "在石头西侧。",
+        "en": "On the west side of the boulder."
+      },
+      "warn": {
+        "zh": "从高处掉下来一定要落在垫子上，落偏了会摔得很惨。垫子铺大一点，旁边要有人保护。",
+        "en": "If you come off near the top, make sure you land on the pad, because missing it will hurt. Use pads and spotters."
+      }
+    },
+    "109947810": {
+      "sum": {
+        "zh": "坐起，前几步很别扭。够到凹窝里的大把手后，再沿岩面往上爬。"
+      }
+    },
+    "118700315": {
+      "sum": {
+        "zh": "和 Sentinel 一样坐起，往右横移，接进 Huntsman Graffiti 爬到顶。横移时省着点指力，后面还有一连串要伸手够的小边。"
+      },
+      "warn": {
+        "zh": "后半段就是 Huntsman Graffiti，翻顶处偏高，好在那里落地是平的。",
+        "en": "The second half is Huntsman Graffiti. The finish is high, but the landing there is flat."
+      }
+    },
+    "108008529": {
+      "sum": {
+        "zh": "站起，双手抠头顶上方的小边，往右上挪一点换到大些的边，再一连伸长手去够上面的小边。最后撑上去不难，只是位置高。"
+      },
+      "loc": {
+        "zh": "在石头南面，正对冲沟，沿岩面右侧那排明显的小边爬。起步处看得到“Jay Huntsman”的涂鸦。",
+        "en": "On the south face, toward the wash, up the obvious crimps on its right side. Look for the “Jay Huntsman” graffiti at the start."
+      },
+      "warn": {
+        "zh": "翻顶处偏高，不过落地区又平又好。带 2–3 块垫子。",
+        "en": "The finish is high, but the landing is good and flat. Bring 2–3 pads."
+      }
+    },
+    "118591099": {
+      "sum": {
+        "zh": "在 Huntsman Graffiti 下方坐起，双手交叉着换右边的小点，一路过渡到 Spray Lords，再从它那里爬上去。"
+      }
+    },
+    "109947814": {
+      "sum": {
+        "zh": "紧靠大凹窝左边站起，先爬进凹窝，再往上走。夹膝、勾脚跟、勾脚尖都用得上。上半段要伸得远，个子高会占便宜。",
+        "en": "Stand just left of the scoop. Work into it with hooks or a kneebar and set up for the reachy upper moves, where height helps."
+      }
+    },
+    "118591116": {
+      "sum": {
+        "zh": "坐得很低，手抠变色纹路旁的一个小边起步，再沿裂缝往上，一路都是很难抓住的点。听说站着起步是 V6，没有核实。",
+        "en": "Sit low with hands on a small edge beside the streak and link the difficult holds along the crack. The stand start is reportedly V6."
+      }
+    },
+    "116835674": {
+      "sum": {
+        "zh": "钻到洞的最里面，抓低处的大把手起步，再沿几个锋利的内扣小边爬出来。出了洞，翻顶反而轻松。"
+      },
+      "warn": {
+        "zh": "带两块垫子。有人说一个内扣的大边断了，现在难了多少说不准，但还爬得上去。",
+        "en": "Bring two pads. One climber reports that a large incut edge has broken off. The problem still goes, but how much harder it is now is unclear."
+      }
+    },
+    "118284994": {
+      "sum": {
+        "zh": "起步可以抓右边那个洞点，也可以抓 Paradise Lost 的洞点，起得低才算完整。往上是黑色岩漆的小边，最难的是一下子伸很远去够顶沿。",
+        "en": "Start low, either on the sculpted pocket out right or on the Paradise Lost pockets. Black varnished edges set up the long crux reach to the lip."
+      },
+      "loc": {
+        "zh": "紧挨着 Paradise Lost，在它右边。",
+        "en": "Just right of Paradise Lost."
+      },
+      "warn": {
+        "zh": "最好带 3 块垫子。",
+        "en": "Bring 3 pads if you can."
+      }
+    },
+    "118285081": {
+      "sum": {
+        "zh": "在 Unnecessary Judgement 坐起处附近起步，往右上爬，别往左上，中间要用到一块空心岩片。想难得多，就从 Paradise Lost 的起步点开始。",
+        "en": "Start near the Unnecessary Judgement sit start and climb up and right, not left, by way of a hollow flake. Starting on the Paradise Lost holds makes it much harder."
+      },
+      "warn": {
+        "zh": "那块空心岩片随时可能断。岩面脏，身体也容易蹭到别处。低处有块石头，带两块垫子，再加一块薄垫盖住它，不然掉下来会蹭掉皮。",
+        "en": "The hollow flake could break at any moment. The rock is dirty and it is easy to dab. Bring two pads, plus a thin one for the rock down low, or a fall will cost you skin."
+      }
+    },
+    "118285017": {
+      "sum": {
+        "zh": "抓着还不错的边坐起，往左上经过角状的凸点和大把手，再翻过顶沿。岩面有点脏。",
+        "en": "Sit start on decent edges. Climb up left on horns and jugs, then turn the lip. The rock is a little dirty."
+      },
+      "loc": {
+        "zh": "Unnecessary Judgement 右边约 2 米。上方有一道浅褐色岩带，线就在岩带右侧。",
+        "en": "About 2 m (6 ft) right of Unnecessary Judgement, at the right side of the tan band above."
+      },
+      "warn": {
+        "zh": "带两块垫子更稳妥，也有人一块就够。要铺多大一片，到现场看了再定。",
+        "en": "Two pads are nice, though one climber manages with one. Check on site how much ground you need to cover."
+      }
+    },
+    "118268485": {
+      "sum": {
+        "zh": "在岩面中间坐起，贴着低处往左横移，靠一个反提点和几个小边做几步细活，到左边抓住大把手翻顶。",
+        "en": "Sit start in the middle of the face and traverse low to the left on an undercling and thin crimps. A few technical moves lead to jugs and the topout."
+      },
+      "sun": {
+        "zh": "几乎整天都晒，晒着的时候别爬。",
+        "en": "In the sun almost all day. Avoid it while the sun is on it."
+      },
+      "warn": {
+        "zh": "带两块垫子。",
+        "en": "Bring two pads."
+      }
+    },
+    "120010778": {
+      "sum": {
+        "zh": "和 Shot Hole 一样坐起，双手并到大圆点上。接着不往右，改往左一跳，抓住斜着的横边，再沿顶沿往右上横移，到能撑的地方翻顶。"
+      },
+      "warn": {
+        "zh": "同一块石头上的 Shot Hole 翻顶处下方有落差。这条也在顶沿上收尾，先看清楚会掉到哪里。",
+        "en": "Shot Hole, on the same boulder, finishes above a drop. This one also ends on the lip, so check the landing first."
+      }
+    },
+    "107017522": {
+      "sum": {
+        "zh": "坐起后第一下最难，动作别扭，得在身体冲到最高点的那一刻抓准。之后双手并到大圆点上往右爬，剩下的都不超过 V4–5。",
+        "en": "The crux is an awkward deadpoint straight from the sit start. Match the round hold and head right. Nothing later is harder than V4–5."
+      },
+      "warn": {
+        "zh": "翻顶处下方有落差，从高处掉下来可能滚出垫子。多铺几块垫子，请有经验的同伴保护。",
+        "en": "There is a drop below the finish, and a fall from high up can miss the pads. Bring several pads and experienced spotters."
+      }
+    },
+    "118607279": {
+      "sum": {
+        "zh": "沿石头右侧的棱一直往上，到顶上抓住斜面点，把身体拉过顶沿。"
+      },
+      "warn": {
+        "zh": "铺好垫子，再找一个真正靠得住的人在旁边保护。",
+        "en": "Use pads and a really reliable spotter."
+      }
+    },
+    "118607274": {
+      "sum": {
+        "zh": "爬的也是石头右侧那道棱，和 Rednecking Arete 一样，但够到顶上的斜面点就算完，从那里直接跳下来，不翻顶。",
+        "en": "Same right-hand arête as Rednecking Arete, but it ends at the slopers near the top. Drop off there instead of topping out."
+      },
+      "warn": {
+        "zh": "收尾就是从高处跳下来，垫子要铺好，还要有靠得住的人在旁边保护。",
+        "en": "You finish by dropping from the top slopers, so set your pads well and have a really good spotter."
+      }
+    },
+    "120754834": {
+      "sum": {
+        "zh": "从石头左下角的低处起步，往右上爬一段仰角，脚点不好踩。然后转上岩面翻顶，也可以一直往右，接进 Beastly Right。",
+        "en": "Start at the low left corner and go up and right through steep moves with tricky footwork. Roll onto the face and top out, or keep going right into Beastly Right."
+      },
+      "loc": {
+        "zh": "在 Beast 那个洞的左边。",
+        "en": "To the left of the Beast cave."
+      },
+      "warn": {
+        "zh": "开头是仰角，铺好垫子，旁边要有人护着。",
+        "en": "The start is steep. Use a pad and a spotter."
+      }
+    },
+    "121780336": {
+      "sum": {
+        "zh": "下半截顺着裂缝抓岩漆上的点，爬得很轻松。真正的难点在最顶上，位置高，很考验胆量。"
+      },
+      "warn": {
+        "zh": "难点约在 5.5 米高处，好在落地区不错。",
+        "en": "The crux is about 5.5 m (18 ft) up, but the landing is good."
+      }
+    },
+    "123770933": {
+      "sum": {
+        "zh": "岩面中间靠下有个方方正正的大把手，从它起步，直直往上爬。",
+        "en": "Start on the blocky jug low in the middle of the face and go straight up."
+      },
+      "warn": {
+        "zh": "带两块垫子就够。",
+        "en": "Two pads are enough."
+      }
+    },
+    "125410242": {
+      "sum": {
+        "zh": "和 Waipio 用同一块大鼓包，双手并在上面坐起，然后往右上抓浅窝和小边，越往上越好抓。岩面有点沙，刷一刷就好。",
+        "en": "Sit start matched on the same big rounded feature as Waipio, then go up and right on shallow dishes and crimps. The holds improve as you climb. A little sandy, but a brush fixes that."
+      },
+      "warn": {
+        "zh": "带两块垫子。",
+        "en": "Bring two pads."
+      }
+    },
+    "108718606": {
+      "sum": {
+        "zh": "抓着不错的洞点坐起，沿棱往上爬，每一步都要想清楚再动。",
+        "en": "Sit start on good pockets and climb the arête. Think through every move."
+      },
+      "loc": {
+        "zh": "面对那间由石头围出来的“屋子”，线在屋子左边的棱上。",
+        "en": "On the arête to the left of the room."
+      },
+      "warn": {
+        "zh": "标的是 PG13。落地区能护住的很有限，别指望垫子兜得住你。",
+        "en": "Marked PG13. The fall zone is hard to protect, so do not count on your pads."
+      }
+    },
+    "118293987": {
+      "sum": {
+        "zh": "整条线就一个动作：双手并在墙中间齐胸高的大把手上，下定决心一跳，抓住顶沿的斜面点。"
+      },
+      "loc": {
+        "zh": "在 Pressed For Jess 和 Petri-dish 中间。",
+        "en": "Between Pressed For Jess and Petri-dish."
+      },
+      "warn": {
+        "zh": "标的是 PG13。落地区有个坑，先塞一块垫子把坑填上，再在上面铺几块，就能护得不错。旁边还要有人保护。",
+        "en": "Marked PG13. There is a pit in the landing. Stuff one pad into it and lay a few more on top, and it protects well. Have spotters too."
+      }
+    },
+    "108718583": {
+      "sum": {
+        "zh": "双手抓最低的斜面点坐起，沿一串岩洞横移到棱，两手夹着棱转上正面，再往左抓几个洞点，挑顶沿上最牢靠的点翻过去。",
+        "en": "Sit with hands on the lowest slopers and traverse the huecos to the arête. Squeeze around onto the face, head left through pockets and pull over on the most solid holds at the lip."
+      },
+      "warn": {
+        "zh": "翻顶时掉下来很危险，正后方就有一块大石头。有人说要 3–4 块垫子、两个人保护才放心。先弄清楚最后几步怎么做，确认垫子铺得到，再上。",
+        "en": "A fall from the topout is very dangerous, with a large block directly behind you. One climber wants 3–4 pads and two spotters. Work out the finish and check that your pads cover the landing first."
+      }
+    },
+    "120685193": {
+      "sum": {
+        "zh": "双手并在左边那个大反提点上，脚蹬着墙起步。先够到顶沿下的大把手，手往上绕出去，勾住脚跟，再换到更好的小边，撑上去翻顶。",
+        "en": "Match the left undercling in the cave with your feet pressed on the wall. Move to the jugs below the lip, then heel-hook to bump to a better edge for the mantle."
+      },
+      "loc": {
+        "zh": "在洞的右侧。靠里有一左一右两个大反提点，起步用左边的。",
+        "en": "On the right side of the cave. Of the two big underclings far back, start on the left one."
+      },
+      "warn": {
+        "zh": "洞边 2021 年 5 月时有很多碎玻璃，先检查垫子周围。离地很近，脚一甩开身体就容易蹭到地。带一两块垫子。",
+        "en": "Lots of broken glass was seen here in May 2021, so check around your pads. The line is low, and you can dab if your feet cut loose. Bring one or two pads."
+      }
+    },
+    "120685267": {
+      "sum": {
+        "zh": "从右边那个大反提点起步，它好抓得整只手都能兜住。脚蹬住墙，身体绷紧，够到顶沿下的大把手，再勾住脚尖，在大裂缝右边撑上去翻顶。",
+        "en": "Press your feet on the wall and keep tension from the big right undercling to the jug below the lip, then use toe hooks to mantle right of the crack."
+      },
+      "loc": {
+        "zh": "在洞的右侧，和 Right Side Left 挨着，起步用靠右的反提点。",
+        "en": "On the right side of the cave, next to Right Side Left. Start on the right-hand undercling."
+      },
+      "warn": {
+        "zh": "洞边有过碎玻璃，铺垫子前先看看地上。带一两块垫子。",
+        "en": "Broken glass has been seen near the cave, so check the ground before placing your pads. Bring one or two."
+      }
+    },
+    "112480352": {
+      "sum": {
+        "zh": "左手抓低处的侧拉，右手反提起步，沿小边和另一个反提点往右横移到一道好横边。最难的是从这里转向上爬的那几步。",
+        "en": "Start with a low left sidepull and a right undercling. Work right along crimps and a second undercling to a good rail. The crux comes as the line turns upward."
+      },
+      "loc": {
+        "zh": "在石头北面，深色岩面上有一排带白粉的点。往 Tee Pee 走时，最先看到的几条线里就有它。",
+        "en": "On the north side, up a varnished face with chalked holds. It is among the first problems you notice on the way to Tee Pee."
+      },
+      "warn": {
+        "zh": "往上爬时用的空心侧拉大把手已经断了，还能爬，但大概是 V7，比标的难。有人说它是雨后等了三四天才断的，砂岩没干透别爬。铺好垫子，旁边要有人保护。",
+        "en": "The hollow sidepull jug on the upper part has broken. The problem still goes, but at about V7, harder than its grade. One climber says it came off even after a wait of 3–4 days following rain, so stay off damp sandstone. Use pads and a spotter."
+      }
+    },
+    "118607437": {
+      "sum": {
+        "zh": "把 Ripploid 的横移接着爬下去，一长串小边很耗指力，最后从 Mantle Man 那里撑上去翻顶。"
+      },
+      "warn": {
+        "zh": "横移很长，至少带 3–4 块垫子。最后是 Mantle Man 那个又高又吓人的翻顶。",
+        "en": "It is a long traverse, so bring at least 3–4 pads. The finish is Mantle Man's high, scary mantle."
+      }
+    },
+    "107048595": {
+      "sum": {
+        "zh": "从明显的小边起步，换到反提点，再硬着头皮撑上一处吓人的台沿，然后翻顶。",
+        "en": "Start on the obvious crimp, move to an undercling, then commit to a scary mantle before the top."
+      },
+      "loc": {
+        "zh": "在石头西北角，线中间那处要撑的台沿很显眼。",
+        "en": "On the northwest corner of the boulder, with an obvious mantle halfway up."
+      },
+      "warn": {
+        "zh": "石头高约 6 米，最难的偏偏是撑上去那一下，掉下来不轻。带一块大垫子，再叫上同伴保护。",
+        "en": "Highball, about 6 m (20 ft), with a committing mantle. Bring a large pad and a spotter."
+      }
+    },
+    "118241679": {
+      "sum": {
+        "zh": "从 Mantle Man 下方最低的那组带粉的点起步，沿小边和圆滑的棱往上，够到 Mantle Man 的反提点，再照它的高处翻顶收尾。"
+      },
+      "warn": {
+        "zh": "带 2–3 块垫子。难度说法对不上：有人说难点的小边崩了一块，现在至少 V11；也有人说换了新爬法反而容易。小边现在什么样，到现场先看清。",
+        "en": "Bring 2–3 pads. Opinions on the grade differ. One climber says the crux edge has chipped and it is now at least V11, while another says newer beta made it easier. Look at the edge before you try it."
+      }
+    },
+    "125637606": {
+      "sum": {
+        "zh": "整条都是缓板。一上来先撑上一处台沿，再沿带沙的小边爬到一个巨大的洞状把手，翻顶也全是大把手。",
+        "en": "A slab that opens with a mantle. Sandy crimps lead to a huge jug hole, and the topout is all jugs."
+      },
+      "loc": {
+        "zh": "在 Crusader for Justice 右边。",
+        "en": "Right of Crusader for Justice."
+      },
+      "warn": {
+        "zh": "标的是 PG13，线高约 7.6 米，落地区可能不好，小边上还有沙。带两块垫子。",
+        "en": "Marked PG13 and about 7.6 m (25 ft) high, above a potentially poor landing. The crimps are sandy. Bring two pads."
+      }
+    },
+    "107013732": {
+      "sum": {
+        "zh": "从浅窝起步，先够右边的侧拉，再抓着斜面点往左走，这样才是 V5。往右上走容易些，只有 V4。落地区很平。",
+        "en": "Reach from the scoops to a right sidepull, then work left on slopers. Going up and right instead is the easier V4. The landing is flat."
+      },
+      "loc": {
+        "zh": "在石头西南角。也有人说它在对面的 Tee Pee 上，这边找不到就过去看看。",
+        "en": "On the southwest corner of the boulder. Some place it on Tee Pee, just across the way, so look there if you cannot find it."
+      }
+    },
+    "112524390": {
+      "sum": {
+        "zh": "从西南角的棱底下起步，手抓一道圆滑的横边，往上够到棱上的斜面点，翻过棱，再小心踩着缓板爬到顶。",
+        "en": "Start on a rounded rail beneath the southwest arête. Pull up to slopers on the arête, get over it, then climb the slab delicately to a high top."
+      },
+      "warn": {
+        "zh": "上半截缓板的动作要很细，顶约有 7.6 米高，先想好掉下来会怎样。",
+        "en": "The upper slab is delicate and the top is about 7.6 m (25 ft) up. Consider the consequences of a fall."
+      }
+    },
+    "108561805": {
+      "sum": {
+        "zh": "左手插洞、右手抠小边，一离地就难。先往右上够内扣小边，再折膝、勾脚往左，交叉够到斜边，这步最难。翻顶有大把手也别松劲，身体横着荡出去就前功尽弃。",
+        "en": "Hard straight off the ground with the left hand in a hole and the right on a crimp. Go up right to an incut, then use drop knees and hooks to cross left to a diagonal edge, the crux. Crimps on the face lead to a jug topout. Do not let the sideways swing carry you off."
+      },
+      "loc": {
+        "zh": "在 Underwhere 的对角。",
+        "en": "On the corner diagonally opposite Underwhere."
+      },
+      "warn": {
+        "zh": "交叉要够的那道斜边断过一块，难度可能变了，也有人觉得影响不大。有人说从左边提前出去会避开几个难点，那就容易得多，也不是原来的爬法。",
+        "en": "Part of the diagonal edge has broken and may have changed the crux cross, though one climber doubts it matters much. Another says an early exit to the left avoids the cruxes, but that is much easier and not the original line."
+      }
+    },
+    "118161876": {
+      "sum": {
+        "zh": "双手抓两块石头之间的大把手起步，沿悬空的顶沿一直往左横移，最后转上一道悬出来的棱。难点在翻顶，要讲技巧。"
+      },
+      "loc": {
+        "zh": "从 Hermione 往左绕过转角，几乎就在两块石头搭成的“帐篷”底下。",
+        "en": "Around the corner left of Hermione, almost underneath the “teepee” made by the two blocks."
+      },
+      "warn": {
+        "zh": "翻顶的难点正好在横移的末端，那底下很难铺好垫子。多带几块，上之前先确认铺得到。"
+      }
+    },
+    "118161845": {
+      "sum": {
+        "zh": "Teepee Traverse 的坐起版。坐在斜棱底下抠住薄边，发力上到那条线起步的大把手，再把它的长横移和难翻顶爬完。常有人给 V10。",
+        "en": "The sit start to Teepee Traverse. Sit below the slanting arête, power off thin edges to its starting jug, then finish its long traverse and technical mantle. Often given V10."
+      },
+      "loc": {
+        "zh": "和 Teepee Traverse 在同一处，从 Hermione 往左绕过转角就到。",
+        "en": "In the same place as Teepee Traverse, around the corner left of Hermione."
+      },
+      "warn": {
+        "zh": "落地区比较复杂，横移末端翻顶的那处尤其难铺垫子。多带几块，先确认铺得到，再上。"
+      }
+    },
+    "119990730": {
+      "sum": {
+        "zh": "按 Thermal Detonator 坐起，接着一个大跳抓住大把手，再往右走，从 Equestranauts 收尾。",
+        "en": "Sit start as for Thermal Detonator, dyno to a large jug, then go right and finish up Equestranauts."
+      },
+      "loc": {
+        "zh": "在石头背面。",
+        "en": "On the back of the boulder."
+      },
+      "warn": {
+        "zh": "带两块垫子。",
+        "en": "Bring two pads."
+      }
+    },
+    "118293415": {
+      "sum": {
+        "zh": "按 The Thing 起步，两手往外撑，左脚踩住，往左上发力。不碰顶沿上的大把手，只抠下面浅褐色岩面的小边，往左接 Teepee Traverse 翻顶。",
+        "en": "Start as for The Thing, on two gastons with a perched left foot, and fire up left. Ignore the big jugs over the lip and stay on the crimps in the tan rock below. Join Teepee Traverse and finish with its strenuous mantle."
+      },
+      "loc": {
+        "zh": "在 Hermione 左边。",
+        "en": "Left of Hermione."
+      },
+      "warn": {
+        "zh": "一路有三处难点，最后一处就是长横移之后的翻顶，那时力气已经耗得差不多了。底下不好铺，多带几块垫子。",
+        "en": "There are three separate cruxes, and the last is the mantle after the long traverse, when you are tired. The landing there is hard to cover, so bring several pads."
+      }
+    },
+    "107900274": {
+      "sum": {
+        "zh": "沿小边和斜面点往上爬，快到顶时要一大步够到一道很宽的边。",
+        "en": "Work up crimps and slopers, then make a long reach for the big finishing edge."
+      },
+      "loc": {
+        "zh": "在石头南面。",
+        "en": "On the south side of the boulder."
+      }
+    },
+    "121947414": {
+      "sum": {
+        "zh": "和 Swelter 一样坐起：右手抠仰角底下的好小边，左手抓够得到的地方。左脚跟勾着顶沿横移到两个浅窝，撑起来，左手够高处的小边翻顶。",
+        "en": "Same sit start as Swelter. The right hand takes a good crimp beneath the overhang and the left goes wherever you can reach. Use a left heel to traverse the lip to two dishes, then mantle to a high left-hand crimp."
+      },
+      "loc": {
+        "zh": "从停车场往南走进来时，正对着你的那一面。",
+        "en": "On the side facing you as you walk south from the parking area."
+      }
+    },
+    "118268532": {
+      "sum": {
+        "zh": "左手抠一个锋利的洞点，右手抓大反提点起步。往左快速抓住一道槽，慢了就会掉回地上，再往右上够一个很好的反提点。又陡又割手，比标的难一些。",
+        "en": "Start with the left hand in a sharp pocket and the right on a big undercling. Hit the slot out left fast or you are back on the ground, then go up right to a great undercling. Steep, sharp and a bit harder than its grade."
+      },
+      "loc": {
+        "zh": "在石头背面、靠下坡那侧的矮墙上。沿墙往右走到约三分之二处，找一段又陡又黑的岩面。",
+        "en": "On the low wall on the back of the boulder, downhill side. Look for a steep, dark section about two-thirds of the way along to the right."
+      },
+      "warn": {
+        "zh": "带两块垫子。",
+        "en": "Bring two pads."
+      }
+    },
+    "107013716": {
+      "sum": {
+        "zh": "双手抓两个洞点起步，往左爬过大仰角。动作吃力量，脚容易被甩开，身体要绷住。落地区很平，好铺垫子。",
+        "en": "Start in two pockets and power left across the overhang, keeping tension as the feet swing out. The landing is flat and easy to protect."
+      }
+    },
+    "106676121": {
+      "sum": {
+        "zh": "从石头中间的大把手起步，先往左上够小边，再用右手捏住屋檐上的小捏点，捏稳了才伸得过顶沿。落地区很平。",
+        "en": "From the central jug, pull up left on an edge. The key is holding the right pinch long enough to reach over the lip. The landing is flat."
+      }
+    },
+    "112260960": {
+      "sum": {
+        "zh": "低处抠小边起步，往上略偏右爬。一路手点很多，抓哪个难度都差不多，适合热身。",
+        "en": "Start low on crimps and climb up, slightly right. There are plenty of handholds and the grade stays the same whichever you pick. A good warm-up."
+      },
+      "loc": {
+        "zh": "在石头东北面，紧挨它和东面相交的那个转角，在转角右边。",
+        "en": "On the northeast face, just right of the corner where it meets the east face."
+      },
+      "warn": {
+        "zh": "顶不高，约 3 米，落地也平。可 Backhoe 就在身后，落地没站稳可能会撞上去，铺好垫子，旁边要有人保护。",
+        "en": "The top is only about 3 m (10 ft) up and the landing is flat, but Backhoe is right behind you and a stumble could send you into it. Use pads and a spotter."
+      }
+    },
+    "112260999": {
+      "sum": {
+        "zh": "从离地不高、朝右的那块明显岩片起步，沿岩片、小边和大把手往上，从头顶最高处翻顶，也可以往左从 U 形处出去。很容易，适合热身。",
+        "en": "Start on the obvious right-facing flake just off the ground. Flakes, crimps and jugs lead to the high point, or escape left into the “U”. An easy warm-up."
+      },
+      "loc": {
+        "zh": "在石头东北面的最右边。",
+        "en": "At the far right of the northeast face."
+      },
+      "warn": {
+        "zh": "落地区是平的，但有几块小石头容易崴脚，铺垫子前先看清。顶不高，约 3 米，旁边最好有人保护。",
+        "en": "The landing is flat, but a few small rocks could turn an ankle, so look before placing your pad. The top is only about 3 m (10 ft) up. Have a spotter."
+      }
+    },
+    "112261049": {
+      "sum": {
+        "zh": "在鼓包下面起步，左手抠小边，右手侧拉一块锋利的小岩片。往上抓住好抓的顶沿，再直直翻过鼓包，越往上越好抓，最难的多半就是起步。",
+        "en": "Start below the bulge with a small crimp for the left hand and a small sharp flake to sidepull with the right. Go for a good lip, then straight over the bulge on improving holds. The start is probably the crux."
+      },
+      "loc": {
+        "zh": "在石头最北端的尖角上。",
+        "en": "At the north point of the boulder."
+      },
+      "sun": {
+        "zh": "有人说早上是阴的。",
+        "en": "One climber notes morning shade."
+      },
+      "warn": {
+        "zh": "身后有块大石头，从高处掉下来多半会落在上面，要用垫子盖住，再请人扶稳你。右手起步的小岩片看着不结实，要是断了，人会突然往左摔。"
+      }
+    },
+    "123926663": {
+      "sum": {
+        "zh": "和 Trackhoe Traverse Extension 同一处起步，沿 Backhoe Right 往上。快到那几个大反提点时，从一个好边转向左，够 Backhoe Middle 的大槽，再一把甩向顶沿的岩片大把手。",
+        "en": "Start as for Trackhoe Traverse Extension and climb Backhoe Right to the good edge just before its huge underclings. Move left to the big slot on Backhoe Middle, then throw for the flake jug at the lip."
+      },
+      "loc": {
+        "zh": "在石头正面，这里的线大多在这一面。",
+        "en": "On the front of the boulder, where most of the problems are."
+      },
+      "warn": {
+        "zh": "带两块垫子。",
+        "en": "Bring two pads."
+      }
+    },
+    "114079897": {
+      "sum": {
+        "zh": "从 Backhoe Right 起步，一直往左横移，点和点隔得远，得一大步一大步地跨，脚法也讲究。最后从 Backhoe Left 上去。",
+        "en": "Begin on Backhoe Right and go left with big spans between holds and careful footwork, then finish up Backhoe Left."
+      },
+      "warn": {
+        "zh": "离地很近，也许根本用不上垫子。真要把横移的范围都铺上，得 2–3 块。",
+        "en": "It stays very low, so you may not need a pad at all. Covering the whole traverse takes 2–3 pads."
+      }
+    },
+    "127299307": {
+      "sum": {
+        "zh": "双手并在背面最右边的小横边上起步，往左绕过一个小转角，再沿一片好抓的点往上。全程得提着屁股别蹭地，个子矮的可能容易得多。",
+        "en": "Match the crimp rail at the far right of the back side, go left around a slight corner, then up a weakness on better holds. You fight to keep off the ground the whole way. Shorter climbers may find it much easier."
+      },
+      "warn": {
+        "zh": "几乎贴着地爬，铺几块很小的薄垫就行，有块地毯也可以。",
+        "en": "Very low. A few small thin pads, or even a piece of carpet, will do."
+      }
+    },
+    "123926648": {
+      "sum": {
+        "zh": "在很陡的屋檐底下坐起，抓小洞点和捏点，靠脚法往外爬，沿带白粉的边上到岩面。",
+        "en": "Sit start beneath the steep roof with small pockets and pinches, then use good footwork to reach the face on chalked edges."
+      },
+      "loc": {
+        "zh": "在石头背面。",
+        "en": "On the back of the boulder."
+      },
+      "warn": {
+        "zh": "身后有块石头，除了主垫，再带一块薄垫盖住它。"
+      }
+    },
+    "112354394": {
+      "sum": {
+        "zh": "从洞口右边的大反提点起步，往左移，把双脚送进那个窄洞，再收着肩膀钻过去翻顶。肩膀宽的可能过不去，有人脚进洞后就直接往上翻。",
+        "en": "Pull left from the big undercling on the right. Feed both feet through the narrow opening and turn your shoulders to squeeze through. Broad shoulders may not fit, and some climbers top out straight up once their feet are in."
+      },
+      "loc": {
+        "zh": "先找到石头上那个能钻过去的洞。",
+        "en": "Look for the hole through the boulder."
+      }
+    },
+    "112849772": {
+      "sum": {
+        "zh": "Jabberwock Arete 的简单版。从最右边低处的大把手坐起，往左横移时抓高一点的好边，绕开原来的难点，最后双脚先进洞，再钻出去。",
+        "en": "An easier version of Jabberwock Arete. Sit with hands on the far right jug and traverse left on the higher edges to bypass the low crux. Thread the hole feet first."
+      }
+    },
+    "200226080": {
+      "sum": {
+        "zh": "起步和 Fridge's Big Brother 一样，右手插洞点，左手抓低处的横边。别直着往上夹，改往右绕过棱，爬到直壁和缓板上去。",
+        "en": "Same start as Fridge's Big Brother, right hand in a pocket and left on the low rail. Instead of compressing straight up, turn the right arête onto the vertical face and slab."
+      },
+      "loc": {
+        "zh": "在石头北面，偏东北。",
+        "en": "On the north to northeast side of the boulder."
+      },
+      "warn": {
+        "zh": "一块垫子就够。",
+        "en": "One pad is enough."
+      }
+    },
+    "125465422": {
+      "sum": {
+        "zh": "从一道又长又大的把手起步，保持在头肩高度往右横移，钻到屋檐底下，再从屋檐中间偏右出来，紧挨 Donald Trump for President 的右边。",
+        "en": "Start on the massive jug rail and traverse right at head to shoulder height. Go under the roof and come out right of its middle, just right of Donald Trump for President."
+      },
+      "loc": {
+        "zh": "不在 Jabberwock 上，而在紧挨着它的那块石头，西面正中。",
+        "en": "Not on Jabberwock itself but on the boulder next to it, in the middle of the west side."
+      },
+      "warn": {
+        "zh": "横移的线，多带几块垫子。",
+        "en": "Bring several pads for the traverse."
+      }
+    },
+    "112246753": {
+      "sum": {
+        "zh": "前几步和 Jabberwock Arete 一样，在凹窝里抓反提点起步，往上够一个好小边。之后不往洞那边走，略偏左再沿岩面直上。有人说上岩面那下很吃力量。",
+        "en": "Begins like Jabberwock Arete, with an undercling in a pod and a move up to a good crimp. Instead of traversing to the hole, drift slightly left and climb straight up the face. One climber found getting onto the face powerful."
+      },
+      "loc": {
+        "zh": "在石头北面，凹窝就在岩面底下。",
+        "en": "On the north side, in the pod low on the face."
+      },
+      "warn": {
+        "zh": "铺好垫子，请同伴在旁边保护。",
+        "en": "Use pads and a spotter."
+      }
+    },
+    "111171148": {
+      "sum": {
+        "zh": "在大凹窝里坐起，沿小边往左横移，直到能把两条腿塞进那个大洞，再扭着身子钻过去。难就难在先把双脚送进洞里。"
+      },
+      "loc": {
+        "zh": "在石头北面。从 Tee Pee 往 Monkey Boy 走，还差约 60 米时，这块石头就在路右边。",
+        "en": "On the north side. Walking from Tee Pee to Monkey Boy, the boulder is on your right about 60 m (200 ft) before you get there."
+      }
+    },
+    "112246713": {
+      "sum": {
+        "zh": "双手并在低处的岩沿上起步，沿好抓的侧拉和小边直上，手脚都有很多选择，翻顶全是大把手。有人觉得它和 Jabberwock Direct 就是同一条。",
+        "en": "Match hands on a low ledge and go straight up on good sidepulls and crimps, with plenty of choice for hands and feet. The topout is easy on jugs. One climber thinks it is the same problem as Jabberwock Direct."
+      },
+      "loc": {
+        "zh": "在石头北面，Jabberwock Arete 起步的凹窝右边。",
+        "en": "On the north side, right of the pod where Jabberwock Arete starts."
+      },
+      "warn": {
+        "zh": "落地区很平，但落地后踉跄一下，可能会撞上旁边的小石头。铺好垫子，旁边要有人护着。",
+        "en": "The landing is flat, but a stumble could send you into a small block nearby. Use pads and a spotter."
+      }
+    },
+    "120173632": {
+      "sum": {
+        "zh": "和 Force of Nature 同一处低横边起步，沿它往左换几个好边，在屋檐尽头抓住又大又平的浅窝，再爬高岩面到顶。跳过屋檐、直接从岩面起步，大约是 V2。",
+        "en": "Shares the low starting ledge of Force of Nature, then goes left along it to shapely edges and a big flat dish where the roof ends. The tall face above leads to the top. Starting on the face, without the roof, is about V2."
+      },
+      "warn": {
+        "zh": "出了屋檐，上面还有一面高岩面，先想好从那里掉下来会怎样。"
+      }
+    },
+    "120173620": {
+      "sum": {
+        "zh": "从屋檐中间那道低横边起步，往右抓小边和斜面点爬出去，全程身体都得绷紧，最难的是最后一下。"
+      },
+      "sun": {
+        "zh": "一天里大部分时间都背阴。"
+      }
+    },
+    "200226345": {
+      "sum": {
+        "zh": "和 Tiger Moon 一样从斜横边起步，沿粗糙的斜小边往右上，到岩片的尖顶。把脚踩高撑起来，去够头顶很远处一道内扣很深的横边。",
+        "en": "Start on the slanting rail as for Tiger Moon. Gritty, sloping crimps lead up and right to the tip of the flake. Get a foot high and mantle to reach a deeply incut rail far overhead."
+      },
+      "loc": {
+        "zh": "在 Tiger Moon 那块石头上，过了 Defcon 5 和 Force of Nature 再走约 9 米。",
+        "en": "On the Tiger Moon boulder. Go past Force of Nature and Defcon 5 for about another 9 m (30 ft)."
+      },
+      "warn": {
+        "zh": "多带几块垫子。",
+        "en": "Bring a few pads."
+      }
+    },
+    "121895249": {
+      "sum": {
+        "zh": "在月牙形斜横边的右下方低处起步。可以直接撑着斜面点翻过去，也可以先大跨一步够右边的小边，再双手对夹。坐起也行，会难到 V8–9。",
+        "en": "Start low, right of the crescent-shaped sloper rail. Either rock over the sloper or span right to an edge for compression. A sit start is also possible, at V8–9."
+      },
+      "loc": {
+        "zh": "从 Jabberwock 过来的主路左边约 9 米，往坡上一点，石头上有棕色条纹。",
+        "en": "A brown-striped boulder about 9 m (30 ft) left of the main trail from Jabberwock, a little uphill."
+      }
+    },
+    "123792924": {
+      "sum": {
+        "zh": "坐起，左手反提，右手抠小边。Dreading the Mantel 起步的那些大把手规定不能用。有人说里面有两三下要很大力量。",
+        "en": "Sit start with the left hand on an undercling and the right on a small crimp. The starting jugs of Dreading the Mantel are off limits. One climber notes a couple of powerful moves."
+      },
+      "loc": {
+        "zh": "在 Monkey Boy 向阳的那一面，夹在 Broken symmetry 和 Dreading the Mantel 中间。",
+        "en": "On the sunny face of Monkey Boy, between Broken symmetry and Dreading the Mantel."
+      },
+      "warn": {
+        "zh": "带两块垫子。",
+        "en": "Bring two pads."
+      }
+    },
+    "114079930": {
+      "sum": {
+        "zh": "抓住岩面中间的大把手起步，把脚踩高，左手去够一个不好抓的侧拉。抓到就别犹豫，把重心压过去翻顶。"
+      },
+      "loc": {
+        "zh": "在 Monkey Boy 朝下坡的向阳面，正中间。",
+        "en": "In the middle of Monkey Boy's sunny downhill face."
+      },
+      "warn": {
+        "zh": "带两块垫子，旁边还要有人保护。"
+      }
+    },
+    "112522194": {
+      "sum": {
+        "zh": "从右边的反提点起步，沿一串侧拉和小边往上。翻顶有点麻烦，有人是整个肚皮趴在石头上蹭过去的。",
+        "en": "Start on the right undercling. Sidepulls and edges lead to an awkward mantle. One climber got over by flopping onto their stomach."
+      },
+      "loc": {
+        "zh": "在 Monkey Boy 南面靠右。从 Tee Pee 走过来，最先碰到的就是这块石头。",
+        "en": "On the right side of Monkey Boy's south face. Coming from Tee Pee, it is the first boulder you reach."
+      },
+      "warn": {
+        "zh": "铺好垫子，请同伴在旁边护着。",
+        "en": "Use pads and a spotter."
+      }
+    },
+    "114079939": {
+      "sum": {
+        "zh": "第一下就难，要一口气发力冲过去，之后就慢慢地、小心地爬到顶。",
+        "en": "The first move is hard and powerful. After that, climb slowly and carefully to the top."
+      },
+      "loc": {
+        "zh": "在 Monkey Boy 朝下坡的向阳面，靠右。",
+        "en": "On the right side of Monkey Boy's sunny downhill face."
+      },
+      "warn": {
+        "zh": "这里的手点都是空心的，抓着会响，感觉随时会掉下来。过了起步，动作就要放轻。带两块垫子。",
+        "en": "The holds are all creaky and hollow and feel as if they could rip off. Be gentle once you are past the start. Bring two pads."
+      }
+    },
+    "114079951": {
+      "sum": {
+        "zh": "手点都好抓，只是有两下要伸得很远。",
+        "en": "Good holds with a couple of long reaches."
+      },
+      "loc": {
+        "zh": "从 Monkey Boy 向阳面往右绕过转角，在石头的窄头那一端。",
+        "en": "Around the corner to the right of Monkey Boy's sunny face, on the narrow end of the boulder."
+      },
+      "warn": {
+        "zh": "带 2–3 块垫子。",
+        "en": "Bring 2–3 pads."
+      }
+    },
+    "114079958": {
+      "sum": {
+        "zh": "从左下方好抓的点低处起步，往右挪几个点，再一连伸长手往上够。快到顶时靠一个位置很高的反提点撑住，伸手抓到顶上的好点。"
+      },
+      "warn": {
+        "zh": "带 2–3 块垫子。",
+        "en": "Bring 2–3 pads."
+      }
+    },
+    "120171173": {
+      "sum": {
+        "zh": "照 Indolence 坐起，双手并在小岩洞里，先爬它的头几步够到大把手，再往左接 Pocket Pool，用高处那个反提点收尾。"
+      }
+    },
+    "108495225": {
+      "sum": {
+        "zh": "双手并在小岩洞里起步，往右上够到一个很深的大把手，再换小边一直爬到顶。"
+      },
+      "loc": {
+        "zh": "在 Monkey Boy 的东北面。",
+        "en": "On the northeast side of Monkey Boy."
+      },
+      "warn": {
+        "zh": "落地区非常好，可是有时会毫无预兆地掉下来，而且摔得挺狠。垫子要铺好。",
+        "en": "The landing is perfect, but sudden and nasty falls are possible. Set your pads carefully."
+      }
+    },
+    "114074300": {
+      "sum": {
+        "zh": "坐起，左手往外撑一个很低的断边，右手侧拉低处的斜面点。往右上拍一把，再靠左边岩面上的好小边发力，甩手抓住收尾的大把手。"
+      },
+      "loc": {
+        "zh": "在 Monkey Boy（V3）的背面。绕过下方转角，上个小坡，看岩面右边：有几个斜面点、一个小边，2.1–2.4 米高处有个大把手。",
+        "en": "On the opposite side of the boulder from Monkey Boy (V3). Go around the lower corner and up the little hill. The right side of the face has slopers, a crimp and a big jug 2.1–2.4 m (7–8 ft) up."
+      },
+      "warn": {
+        "zh": "一块垫子应该就够。",
+        "en": "One pad should be enough."
+      }
+    },
+    "116611600": {
+      "sum": {
+        "zh": "左手反提，右手侧拉一个小边，整个人挤着起步。一离地就是难点，要一大步够到好小边，之后沿斜面点爬到顶。",
+        "en": "Squeeze in to start, with the left hand on an undercling and the right on a sidepull crimp. The crux is the big first move to a good crimp. Slopers lead to the top."
+      },
+      "loc": {
+        "zh": "紧挨着 Yo Yo Boy，在它右边。",
+        "en": "Just right of Yo Yo Boy."
+      },
+      "warn": {
+        "zh": "起步时背后就贴着一块大石头，铺好垫子，请人好好护住你。",
+        "en": "A large rock sits right at your back. Use a pad and a good spotter."
+      }
+    },
+    "108139578": {
+      "sum": {
+        "zh": "在 45 度的仰角下双手反提坐起，一路抓反提点往上，最后一把甩到顶沿翻上去。有人说，甩之前可以夹膝，让手臂歇一下。",
+        "en": "Sit with hands on paired underclings beneath a 45-degree overhang. Keep pulling underhand, then throw to the lip. One climber rests on a kneebar just before the throw."
+      },
+      "loc": {
+        "zh": "从 Monkey Boy 往坡上走一点就到。",
+        "en": "Just uphill from Monkey Boy."
+      },
+      "warn": {
+        "zh": "铺好垫子，旁边要有人保护，最好不止一个。",
+        "en": "Use a pad and spotters."
+      }
+    },
+    "125882392": {
+      "sum": {
+        "zh": "双手并在 Man-Boy 起步点左下方的一个好把手上坐起，多爬几步接进 Man-Boy，再照它爬到顶。"
+      },
+      "loc": {
+        "zh": "在 Man-Boy 那块石头上，就在 Underboy 上方。",
+        "en": "On the Man-Boy boulder, just above Underboy."
+      }
+    },
+    "125943070": {
+      "sum": {
+        "zh": "这是手点断过之后的爬法。坐起，开头两三下特别费力，要一直撑到右手抓住一个好洞点。"
+      },
+      "loc": {
+        "zh": "在 Man-Boy 那块石头上，就在 Underboy 上方。",
+        "en": "On the Man-Boy boulder, just above Underboy."
+      }
+    },
+    "120269821": {
+      "sum": {
+        "zh": "站着抓头顶上方的点起步，第一下就是一大步，后面的翻顶很考验胆量。"
+      },
+      "loc": {
+        "zh": "在 Underboy 上方那块石头上，Greased Lightning 左边约 4.6 米。",
+        "en": "On the boulder just above Underboy, about 4.6 m (15 ft) left of Greased Lightning."
+      },
+      "warn": {
+        "zh": "石头高约 5.5 米，翻顶时心里会发虚，上之前先看清楚会落在哪里。",
+        "en": "The boulder is about 5.5 m (18 ft) high and the top-out is committing. Check the landing first."
+      }
+    },
+    "200748850": {
+      "sum": {
+        "zh": "在洞深处右侧抓一道平横边起步，屁股几乎贴着沙。沿小边和斜面点往身后的洞口爬，扭着身子一大步出洞，再沿鼓包上的好边翻顶。比这里大多数 V5 难。",
+        "en": "Begin at the back right of the cave on a flat rail, barely off the sand. Crimps and slopers lead toward the entrance behind you, where an awkward big move gains the direct exit. Finish on good edges over the bulge. Harder than most V5s here."
+      },
+      "loc": {
+        "zh": "在 Man Cave 最里面，挨着 Kung Pao。",
+        "en": "At the back of the Man Cave, next to Kung Pao."
+      },
+      "warn": {
+        "zh": "一直离地很近，掉下来也就半米多，带几块小垫子就行。脚别离开墙，不然容易蹭到地。",
+        "en": "Falls are never more than about half a meter, so a few small pads will do. Keep your feet on the wall or you will dab."
+      }
+    },
+    "118220051": {
+      "sum": {
+        "zh": "站着起步有两处：左边抓一个捏点站起来，翻顶要细脚法，V1；右边抠两个铁质小边站到顶沿，翻顶更难，V2。右边也能坐起，接左边约 V2，接右边约 V3–4。",
+        "en": "On the left, stand up off a pinch to a technical topout, V1. On the right, stand up off two iron crimps to a harder topout, V2. A sit start on the right can join either one, about V2 to the left and V3–4 to the right."
+      },
+      "loc": {
+        "zh": "在 Kung Pao 前回头找到 Man Cave，沿那块石头往右后方走，线在左手边。认准约 1.8 米高处带白粉的捏点。",
+        "en": "From Kung Pao, turn around to find the Man Cave. Follow that boulder back and right, and look left for a chalked pinch about 1.8 m (6 ft) up."
+      },
+      "warn": {
+        "zh": "左边翻顶处的边很容易碎，右边的铁质小边也要轻轻抓，岩面还有点沙。带两块垫子。",
+        "en": "The edges at the left topout are friable, and the iron crimps on the right need a gentle touch. The rock is a bit sandy. Bring two pads."
+      }
+    },
+    "118220034": {
+      "sum": {
+        "zh": "左边坐起又怪又别扭，难就难在这里。起来后直上够左边岩洞，再抓斜面点翻顶，是 V3，往右上收尾还要难一点。站起容易些，左边 V0–1，右边 V1–2。",
+        "en": "The awkward sit start on the left is the hard part. Go straight up to the left hueco, a sloper and the top for V3, or finish up right for slightly harder. Standing starts are easier, V0–1 on the left and V1–2 on the right."
+      },
+      "loc": {
+        "zh": "在 Man Cave 那块石头的背面，从右边绕过去，当心别踩坏植物。约 2 米高处有两个岩洞，中间夹着一根小石柱。",
+        "en": "On the back of the Man Cave boulder. Walk around its right side, going easy on the plants, to two huecos about 2 m (7 ft) up with a small pillar between them."
+      },
+      "warn": {
+        "zh": "有些岩点容易碎，动作要轻。落地区不平，带两块垫子。",
+        "en": "Some features are fragile, so climb gently. The landing is uneven. Bring two pads."
+      }
+    },
+    "110661374": {
+      "sum": {
+        "zh": "抓着斜面点翻过一个鼓包。翻的时候手要一直压住，别松劲。",
+        "en": "Slopers take you over a bulge. Keep steady pressure on them as you rock over."
+      },
+      "loc": {
+        "zh": "在 Kung Pao 东南侧，Kung Pao 的起步就在它右边。",
+        "en": "On the southeast side of Kung Pao, whose start is just to the right."
+      }
+    },
+    "112261096": {
+      "sum": {
+        "zh": "抠小边坐起，右脚可以踩在右边地上的大石头上。往上一把抓进很深的大把手，再抓着鼓包顶上鳍状的岩片直直翻上去。",
+        "en": "Sit start on crimps, with your right foot allowed on the large block beside you. Go up to a big bucket, then straight over the bulge on the fins above."
+      },
+      "loc": {
+        "zh": "和 Kung Pao 同一处起步，在石头南面。这块石头上有钟乳状的岩柱和凹窝，很好认。",
+        "en": "Shares its start with Kung Pao. Look for the south side of the distinctive boulder with tufas and scoops."
+      },
+      "warn": {
+        "zh": "落地区很平，石头约 3 米高。铺好垫子，旁边要有人保护。",
+        "en": "The landing is flat and the boulder is about 3 m (10 ft) high. Use pads and a spotter."
+      }
+    },
+    "111791484": {
+      "sum": {
+        "zh": "在 Sichuan Peppercorn 右边抠小边坐起，一把甩到上方的大把手，再往左横移，从 Sichuan Peppercorn 的鼓包翻顶。落地区是平的。",
+        "en": "Sit with hands on edges right of Sichuan Peppercorn. Fire to the jug above and traverse left to finish over its bulge. The landing is flat."
+      }
+    },
+    "118220069": {
+      "sum": {
+        "zh": "坐起，抱住微微前倾的盾形黑岩，双手夹着往上，够到与头差不多高的大把手，再往右换到带沙的边。翻顶在 Dead Rabbit 的左边，爬得很难受。",
+        "en": "Sit start hugging the slightly overhanging black shield and compress up to a jug at about head height. Cut right onto sandy edges for a miserable topout, left of where Dead Rabbit finishes."
+      },
+      "loc": {
+        "zh": "在 Dead Rabbit 左边，找一块又黑又硬的盾形岩面。",
+        "en": "Left of Dead Rabbit, on a black shield of very hard rock."
+      },
+      "warn": {
+        "zh": "翻顶时背后有块石头贴得很近，多半会蹭到。带 3 块垫子。黑岩上白粉印特别显眼，粉省着点用。",
+        "en": "A rock sits so close behind the topout that you will probably scrape it. Bring 3 pads. Go light on chalk, which stands out on the black rock."
+      }
+    },
+    "108540040": {
+      "sum": {
+        "zh": "双手并在黑色岩面底部的岩洞里起步，夹膝会省力。沿好抓但很小的边往右上，够到顶下面的大把手，再翻顶。"
+      },
+      "loc": {
+        "zh": "从 Monkey Boy 往西约 46 米，有两块石头紧挨着，黑色岩面的那块就是。",
+        "en": "About 46 m (50 yd) west of Monkey Boy, where two boulders sit side by side. It is the one with the black face."
+      },
+      "warn": {
+        "zh": "落地区有几处是石块，带两块垫子盖住。",
+        "en": "The landing is rocky in places. Bring two pads to cover it."
+      }
+    },
+    "116725843": {
+      "sum": {
+        "zh": "在一道有白粉的小横边上坐起，姿势很别扭。先够到一个大洞点，再往上略偏左爬，直接翻顶。有个子不高的人靠右脚踩高做成了。",
+        "en": "An awkward sit start on the chalked crimp rail leads to a large pocket. Continue up, slightly left, to the top. One shorter climber made it work with a high right foot."
+      },
+      "loc": {
+        "zh": "和 Dead Rabbit 在同一块石头上，往右一点。",
+        "en": "On the same boulder as Dead Rabbit, a little to its right."
+      },
+      "warn": {
+        "zh": "落地区不平，带几块薄垫来铺平。"
+      }
+    },
+    "116725862": {
+      "sum": {
+        "zh": "和 White Rabbit 从同一道有白粉的小横边坐起，标的难度低一级。",
+        "en": "Same sit start as White Rabbit, on the chalked crimp rail, but graded one step easier."
+      },
+      "loc": {
+        "zh": "和 Dead Rabbit 在同一块石头上，往右一点。",
+        "en": "On the same boulder as Dead Rabbit, a little to its right."
+      },
+      "warn": {
+        "zh": "落地区不平，薄垫多带几块。"
+      }
+    },
+    "114257053": {
+      "sum": {
+        "zh": "抓斜滑的反提点，夹着膝坐起。几步难动作直直爬出洞口，再一大把甩进好抓的岩洞，翻顶就容易了。规定不能用脚撑右边的墙。",
+        "en": "Sit with a kneebar and sloping underclings. Climb straight out of the cave, throw big for the hueco and finish easily. Stemming off the right wall is not allowed."
+      },
+      "loc": {
+        "zh": "在 Bazooka Tooth 那块石头上，过了 Monkey Boy 再走约 30 米。",
+        "en": "On the Bazooka Tooth boulder, about 30 m (100 ft) past Monkey Boy."
+      },
+      "warn": {
+        "zh": "带一两块垫子。",
+        "en": "Bring one or two pads."
+      }
+    },
+    "111423968": {
+      "sum": {
+        "zh": "从洞深处的反提点起步，手脚撑开，挪到一道好横边。转移重心时最容易蹭到地，过了就往右上，逆时针转身抓大把手翻顶。很吃核心和肩膀的力量。",
+        "en": "Start on an undercling deep inside. Stem and gaston to the rail and stay off the ground through the weight shift. Move up right, spin counterclockwise to the jug and top out. It takes core and shoulder strength."
+      },
+      "loc": {
+        "zh": "和 Bazooka Tooth Direct 在同一块石头上，过了 Monkey Boy 再走约 30 米。",
+        "en": "Same boulder as Bazooka Tooth Direct, about 30 m (100 ft) past Monkey Boy."
+      },
+      "warn": {
+        "zh": "带一两块垫子，把最薄的一块放在难点底下，那里身体很容易蹭到。",
+        "en": "Bring one or two pads. Put the thinnest one under the crux, where it is easy to dab."
+      }
+    },
+    "120395789": {
+      "sum": {
+        "zh": "从洞底左边 Grenadine 的大把手起步，爬几步就往右穿过屋檐，靠一个岩漆洞点、勾脚和很费力的双手对夹，接上 Bazooka Tooth Direct 的大跳。",
+        "en": "Start deep on the Grenadine jugs at the left. Traverse right through the roof off a varnished pocket, with precise feet and strenuous compression, then launch into the Bazooka Tooth Direct dyno."
+      },
+      "warn": {
+        "zh": "横穿屋檐的那段岩面沙很多。多带几块垫子。"
+      }
+    },
+    "107884306": {
+      "sum": {
+        "zh": "从最低的那道细横边起步，在微微前倾的岩面上抓斜面点往左上爬。脚跟要狠狠勾住，才拉得动身体。",
+        "en": "Pull on the lowest thin rail and drive through a heel hook to move up left across slopers on a slightly overhanging face."
+      },
+      "loc": {
+        "zh": "在俯瞰 Monkey Boy 一带的山坡上，有小路直通这块石头。",
+        "en": "On the hillside above the Monkey Boy area. A trail leads straight to it."
+      },
+      "warn": {
+        "zh": "带两块垫子，旁边要有人保护。"
+      }
+    },
+    "123349192": {
+      "sum": {
+        "zh": "顺着低矮屋檐下的一道指缝爬，缝宽大约合 0.3 到 0.4 号塞子，最后靠偏窄的手缝撑起来翻顶。离地很近。",
+        "en": "Follow the finger crack, about .3 to .4 cam size, across the low roof and mantle out on thin hand jams. It stays close to the ground."
+      },
+      "loc": {
+        "zh": "在 Monkey Boy 西边的一个小洞里，上面压着块发白的石头，那块石头另一面有道手缝。",
+        "en": "In a small cave west of Monkey Boy, under a whitish boulder with a hand crack on its other side."
+      }
+    },
+    "120172675": {
+      "sum": {
+        "zh": "站起，双手并在岩面正中一个带点棱边的斜面点上。往左上换两个斜滑的小边，再一大步拍到顶沿。翻顶时先沿顶沿往左挪，抓到好点再上去，最省力。"
+      }
+    },
+    "120172694": {
+      "sum": {
+        "zh": "在屋檐下坐起，左手抓一个好边，右手在低处反提。右手甩到右边的棱上，沿棱一下一下往上拍，直到能在棱右侧的岩面上站起来。"
+      },
+      "warn": {
+        "zh": "棱右侧的手点有些很锋利，有些是松的，还有很多没人试过，抓之前先看清。",
+        "en": "Watch for sharp or loose holds right of the arête. Many have not been tested."
+      }
+    },
+    "121771427": {
+      "sum": {
+        "zh": "从高岩面的右侧起步，抓着长了地衣的横边、棱和岩面上的点，一直爬到尖顶。",
+        "en": "Climb the tall face from its right side. A lichen-covered rail, the arête and face holds lead to the peak."
+      },
+      "warn": {
+        "zh": "标的是 PG13，岩面高约 7.6 米。有人说岩石有点酥，高处还有一下要伸得很远。铺好垫子，旁边要有人保护。",
+        "en": "Marked PG13 and about 7.6 m (25 ft) high. One climber found the rock slightly crumbly, and there is a long reach near the top. Use pads and a spotter."
+      }
+    }
+  }
+}

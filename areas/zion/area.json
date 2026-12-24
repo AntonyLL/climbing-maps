@@ -1,0 +1,77 @@
+{
+  "order": 2,
+  "name": "Zion",
+  "place": {"zh": "犹他 · Kolob Canyons", "en": "Utah · Kolob Canyons"},
+  "title": {"zh": "Zion 攀岩地图", "en": "Zion Climbing Map"},
+  "accent": "#8e2c48",
+  "built": "2026-12-24",
+  "map": {
+    "center": [-113.1943, 37.4545],
+    "zoom": 12,
+    "minZoom": 10,
+    "terrainMin": 1000,
+    "bounds": [37.42, -113.24, 37.49, -113.12]
+  },
+  "zones": [
+    {
+      "key": "south-fork-lot",
+      "name": {"zh": "South Fork Taylor Creek 停车点", "en": "South Fork Taylor Creek parking"},
+      "short": {"zh": "South Fork 停车点", "en": "South Fork parking"},
+      "note": {"zh": "距游客中心 {south-fork-lot} 公里 · 发卡弯", "en": "{south-fork-lot} km from the visitor center · hairpin"},
+      "lat": 37.4551072,
+      "lng": -113.1847115,
+      "src": [
+        "https://www.mountainproject.com/area/110382881/namaste-wall",
+        "https://www.nps.gov/zion/planyourvisit/kolob-canyons-wilderness-hiking-trails.htm",
+        "https://www.openstreetmap.org/way/1472145913"
+      ],
+      "checked": "2026-12-12"
+    }
+  ],
+  "drive": {
+    "title": {"zh": "从 Kolob Canyons 游客中心出发", "en": "From Kolob Canyons Visitor Center"},
+    "origin": [-113.2255109, 37.4537293],
+    "markers": [
+      {"at": [-113.2255109, 37.4537293], "label": {"zh": "Kolob Canyons 游客中心", "en": "Kolob Canyons Visitor Center"}, "anchor": "top"}
+    ],
+    "arrows": [{"legs": ["south-fork-lot"], "spacing": 800}],
+    "card": [
+      {
+        "style": "way",
+        "text": {
+          "zh": "从 I-15 第 40 号出口旁的 Kolob Canyons 游客中心出发，沿 Kolob Canyons Road 开 {south-fork-lot} 公里。过 Middle Fork 的 Taylor Creek 步道口，到发卡弯处的 South Fork 停车点，弯道内侧有旱厕。",
+          "en": "From Kolob Canyons Visitor Center by I-15 Exit 40, drive {south-fork-lot} km up Kolob Canyons Road. Pass the Taylor Creek trailhead for Middle Fork and park at the South Fork hairpin. The pit toilet is on the inside of the bend."
+        },
+        "src": [
+          "https://www.nps.gov/zion/planyourvisit/kolob-canyons.htm",
+          "https://www.mountainproject.com/area/110382881/namaste-wall",
+          "https://www.nps.gov/zion/planyourvisit/kolob-canyons-wilderness-hiking-trails.htm"
+        ],
+        "checked": "2026-12-12"
+      }
+    ]
+  },
+  "offline": {
+    "boxes": {
+      "canyon": [37.4485, -113.187, 37.458, -113.156],
+      "namaste": [37.4501, -113.165, 37.4529, -113.1618]
+    },
+    "plan": [
+      ["sat", "big", 10, 15],
+      ["sat", "canyon", 16, 18],
+      ["sat", "namaste", 19, 19],
+      ["topo", "big", 10, 14],
+      ["topo", "canyon", 15, 16],
+      ["dem", "big", 10, 14]
+    ]
+  },
+  "checks": {
+    "rope": 2,
+    "boulder": 0,
+    "zones": 1,
+    "minRoutes": 37,
+    "minProblems": 0,
+    "maxApproach": 2400,
+    "minDrivePoints": 218
+  }
+}

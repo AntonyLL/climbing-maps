@@ -1,0 +1,665 @@
+{
+  "crags": {
+    "wall-street": {
+      "warn": {
+        "zh": "有些线的顶站已经不见了，在下面看不到顶站的，要带一套塞子再上。Top 40 上方高处有一大摞很不稳的巨石，有人提醒头盔要一直戴着，停车也要挑地方。雨后等砂岩干透再爬，不然机械塞可能被拉出来。岩画约 15 米以内别爬，2008 年有人说这是规定，先核实。别只带 50 米绳，按标的长度算，二十多条线到不了地，还有十来条几乎没有余量。",
+        "en": "Anchors have gone missing from some climbs. If you cannot see one from the ground, carry a trad rack. A huge, unstable stack of blocks sits high above Top 40. One climber warns to keep a helmet on and park with care. Wait for the sandstone to dry completely after rain, or cams may pull out. Do not climb within about 15 m (50 ft) of rock art: in 2008 a climber said that was the rule, so check first. Do not rely on a 50 m rope. By the given lengths it will not reach the ground on more than twenty routes here, and about a dozen more leave almost no margin."
+      }
+    },
+    "point-of-moab": {
+      "way": {
+        "zh": "从 JayCee Park 停车场接 Portal Overlook Trail，沿步道往北上到 Potash Road 上方的崖缘。找又叫 Frog On A Lily Pad 的岩塔，东南面有一排挂片，通向一道裂缝。2016 年有人沿步道走过岩塔、翻上崖缘，再折回来从塔的背后接近，最后横过一段很空的岩面，到塔的右下侧起步。",
+        "en": "Take the Portal Overlook Trail north from JayCee Park parking toward the rim above Potash Road. Look for the tower also called Frog On A Lily Pad, with a bolt ladder leading into a crack on its southeast side. In 2016 one party followed the trail past the tower and over the rim, doubled back to come at it from behind, then made an airy traverse to start low on its right side."
+      }
+    },
+    "molcow": {
+      "warn": {
+        "zh": "每年 4 月 1 日到 6 月 15 日大角羊产羔，土地管理局请大家自愿别来 Long Canyon 攀岩，整条峡谷都算（2025 和 2026 年都发过通知）。",
+        "en": "From April 1 to June 15, while bighorn sheep are lambing, the BLM asks climbers to stay out of all of Long Canyon. It is voluntary, and the notice went out in both 2025 and 2026."
+      },
+      "src": [
+        "https://www.mountainproject.com/area/120431120/mouth-of-long-canyon-offwidth-boulders-molcow-area",
+        "https://www.mountainproject.com/area/105716796/long-canyon",
+        "https://www.blm.gov/announcement/blm-asks-climbers-avoid-long-canyon-routes-protect-bighorn-sheep"
+      ]
+    },
+    "shady-crag": {
+      "warn": {
+        "zh": "过铁路留意来车。雨后等砂岩干透再爬，不然机械塞可能脱出来。每年 4 月 1 日到 6 月 15 日大角羊产羔，土地管理局请大家自愿别来 Long Canyon 攀岩，整条峡谷都算（2025 和 2026 年都发过通知）。",
+        "en": "Watch for trains at the crossing. Wait until the sandstone dries completely after rain. Cams can pull out of wet sandstone. From April 1 to June 15, while bighorn sheep are lambing, the BLM asks climbers to stay out of all of Long Canyon. It is voluntary, and the notice went out in both 2025 and 2026."
+      },
+      "src": [
+        "https://www.mountainproject.com/area/109663414/shady-crag",
+        "https://www.mountainproject.com/area/105716796/long-canyon",
+        "https://www.blm.gov/programs/recreation/climbing",
+        "https://www.blm.gov/announcement/blm-asks-climbers-avoid-long-canyon-routes-protect-bighorn-sheep"
+      ]
+    },
+    "offwidth-city": {
+      "warn": {
+        "zh": "每年 4 月 1 日到 6 月 15 日大角羊产羔，土地管理局请大家自愿别来 Long Canyon 攀岩，整条峡谷都算（2025 和 2026 年都发过通知）。",
+        "en": "From April 1 to June 15, while bighorn sheep are lambing, the BLM asks climbers to stay out of all of Long Canyon. It is voluntary, and the notice went out in both 2025 and 2026."
+      },
+      "src": [
+        "https://www.mountainproject.com/area/106787961/offwidth-city",
+        "https://www.mountainproject.com/area/105716796/long-canyon",
+        "https://www.mountainproject.com/area/109663414/shady-crag",
+        "https://www.blm.gov/announcement/blm-asks-climbers-avoid-long-canyon-routes-protect-bighorn-sheep"
+      ]
+    },
+    "left-side": {
+      "warn": {
+        "zh": "有人是沿着坡脊走上去的，有没有现成的小路还不清楚。每年 4 月 1 日到 6 月 15 日大角羊产羔，土地管理局请大家自愿别来 Long Canyon 攀岩，整条峡谷都算（2025 和 2026 年都发过通知）。",
+        "en": "One party walked up along the ridge. Whether a trail exists is unknown. From April 1 to June 15, while bighorn sheep are lambing, the BLM asks climbers to stay out of all of Long Canyon. It is voluntary, and the notice went out in both 2025 and 2026."
+      },
+      "src": [
+        "https://www.mountainproject.com/area/123677501/left-side",
+        "https://www.mountainproject.com/area/105716796/long-canyon",
+        "https://www.blm.gov/announcement/blm-asks-climbers-avoid-long-canyon-routes-protect-bighorn-sheep"
+      ]
+    },
+    "deadmans-buttress": {
+      "warn": {
+        "zh": "停车位置没核实。雨后等砂岩干透再爬，不然机械塞可能脱出来。每年 4 月 1 日到 6 月 15 日大角羊产羔，土地管理局请大家自愿别来 Long Canyon 攀岩，整条峡谷都算（2025 和 2026 年都发过通知）。",
+        "en": "The parking spot has not been checked. Wait until the sandstone dries completely after rain. Cams can pull out of wet sandstone. From April 1 to June 15, while bighorn sheep are lambing, the BLM asks climbers to stay out of all of Long Canyon. It is voluntary, and the notice went out in both 2025 and 2026."
+      },
+      "src": [
+        "https://www.mountainproject.com/area/105716916/deadmans-buttress",
+        "https://www.mountainproject.com/area/105716796/long-canyon",
+        "https://www.blm.gov/programs/recreation/climbing",
+        "https://www.blm.gov/announcement/blm-asks-climbers-avoid-long-canyon-routes-protect-bighorn-sheep"
+      ]
+    },
+    "the-shipyard": {
+      "warn": {
+        "zh": "停车位置没核实。地图上最后 476 米只指个方向。每年 4 月 1 日到 6 月 15 日大角羊产羔，土地管理局请大家自愿别来 Long Canyon 攀岩，整条峡谷都算（2025 和 2026 年都发过通知）。",
+        "en": "The parking spot has not been checked. The last 476 m (1,562 ft) on the map only shows the direction. From April 1 to June 15, while bighorn sheep are lambing, the BLM asks climbers to stay out of all of Long Canyon. It is voluntary, and the notice went out in both 2025 and 2026."
+      },
+      "src": [
+        "https://www.mountainproject.com/area/105716928/the-shipyard",
+        "https://www.mountainproject.com/area/105716796/long-canyon",
+        "https://www.blm.gov/announcement/blm-asks-climbers-avoid-long-canyon-routes-protect-bighorn-sheep"
+      ]
+    },
+    "gin-tectonics": {
+      "warn": {
+        "zh": "停车位置没核实。地图上最后 348 米只指个方向。每年 4 月 1 日到 6 月 15 日大角羊产羔，土地管理局请大家自愿别来 Long Canyon 攀岩，整条峡谷都算（2025 和 2026 年都发过通知）。",
+        "en": "The parking spot has not been checked. The last 348 m (1,142 ft) on the map only shows the direction. From April 1 to June 15, while bighorn sheep are lambing, the BLM asks climbers to stay out of all of Long Canyon. It is voluntary, and the notice went out in both 2025 and 2026."
+      },
+      "src": [
+        "https://www.mountainproject.com/area/121758687/gin-tectonics",
+        "https://www.mountainproject.com/area/105716796/long-canyon",
+        "https://www.blm.gov/announcement/blm-asks-climbers-avoid-long-canyon-routes-protect-bighorn-sheep"
+      ]
+    },
+    "triple-buttress": {
+      "warn": {
+        "zh": "停车位置没核实。Buttress One 有碎石，戴好头盔。雨后等砂岩干透再爬，不然机械塞可能脱出来。每年 4 月 1 日到 6 月 15 日大角羊产羔，土地管理局请大家自愿别来 Long Canyon 攀岩，整条峡谷都算（2025 和 2026 年都发过通知）。",
+        "en": "The parking spot has not been checked. Wear a helmet for loose rock at Buttress One. After rain wait until the sandstone is completely dry, or cams may pull out. From April 1 to June 15, while bighorn sheep are lambing, the BLM asks climbers to stay out of all of Long Canyon. It is voluntary, and the notice went out in both 2025 and 2026."
+      },
+      "src": [
+        "https://www.mountainproject.com/area/110881715/triple-buttress-area",
+        "https://www.mountainproject.com/area/105716796/long-canyon",
+        "https://www.mountainproject.com/area/114367410/buttress-one",
+        "https://www.mountainproject.com/area/110881739/buttress-two-bond-buttress",
+        "https://www.mountainproject.com/area/120541050/carnivore-wall",
+        "https://www.blm.gov/programs/recreation/climbing",
+        "https://www.blm.gov/announcement/blm-asks-climbers-avoid-long-canyon-routes-protect-bighorn-sheep"
+      ],
+      "way": {
+        "zh": "从 Long Canyon 土路约 2.1 公里处左侧下车，沿石垒间的小径上南坡。到墙脚左转去 Buttress One，右转去中间的 Bond，再往右是第三面。去更左的 Carnivore 要改从土路约 1.4 公里处双涵洞起步，向左上方两块露岩之间的沟走，上墙脚再往右。涵洞右上方那片碎石坡很松。地图上最后 393 米只指个方向。",
+        "en": "Start on the left about 2.1 km (1.3 mi) up the dirt road and take the cairned path up the south slope. Bear left for Buttress One or right for Bond in the middle and the third wall beyond. For Carnivore farther left start instead at the twin culverts 1.4 km (0.9 mi) in. Take the drainage up left between two outcrops and follow the cliff right. The talus above and right of the culverts is very loose. The last 393 m (1,289 ft) on the map only shows the direction."
+      }
+    },
+    "gitche-gumee": {
+      "warn": {
+        "zh": "停车位置没核实，地图上最后 788 米只指个方向。沟里那四处岩阶是五级，第三处从前有一条挂在单枚挂片上的扶绳。回来时最上面那处要绳降，其余倒攀。从 Warrior 横切过来没人证实。找不到烟囱槽，可能得绳降到鞍部，绳长不清楚。每年 4 月 1 日到 6 月 15 日大角羊产羔，土地管理局请大家自愿别来 Long Canyon 攀岩，整条峡谷都算（2025 和 2026 年都发过通知）。",
+        "en": "The parking spot has not been checked, and the last 788 m (2,585 ft) on the map only shows the direction. The four steps in the gully are fifth class, and the third once had a handline on a single bolt. On the way back, rappel the top step and downclimb the rest. Nobody has confirmed a traverse from Warrior. If you miss the chimney slot, you may have to rappel into the notch, and nobody knows how much rope that takes. From April 1 to June 15, while bighorn sheep are lambing, the BLM asks climbers to stay out of all of Long Canyon. It is voluntary, and the notice went out in both 2025 and 2026."
+      },
+      "src": [
+        "https://www.mountainproject.com/area/204239061/gitche-gumee",
+        "https://www.mountainproject.com/area/105716796/long-canyon",
+        "https://www.mountainproject.com/area/110881715/triple-buttress-area",
+        "https://www.blm.gov/announcement/blm-asks-climbers-avoid-long-canyon-routes-protect-bighorn-sheep"
+      ]
+    },
+    "warrior-tower": {
+      "warn": {
+        "zh": "停车位置没核实，地图上最后 654 米只指个方向。每年 4 月 1 日到 6 月 15 日大角羊产羔，土地管理局请大家自愿别来 Long Canyon 攀岩，整条峡谷都算（2025 和 2026 年都发过通知）。",
+        "en": "The parking spot has not been checked, and the last 654 m (2,146 ft) on the map only shows the direction. From April 1 to June 15, while bighorn sheep are lambing, the BLM asks climbers to stay out of all of Long Canyon. It is voluntary, and the notice went out in both 2025 and 2026."
+      },
+      "src": [
+        "https://www.mountainproject.com/area/106604513/warrior-tower",
+        "https://www.mountainproject.com/area/105716796/long-canyon",
+        "https://www.mountainproject.com/area/121705630/first-switchback",
+        "https://www.blm.gov/announcement/blm-asks-climbers-avoid-long-canyon-routes-protect-bighorn-sheep"
+      ]
+    },
+    "forming-arch": {
+      "warn": {
+        "zh": "停车位置没核实，地图上最后 439 米只指个方向。每年 4 月 1 日到 6 月 15 日大角羊产羔，土地管理局请大家自愿别来 Long Canyon 攀岩，整条峡谷都算（2025 和 2026 年都发过通知）。",
+        "en": "The parking spot has not been checked, and the last 439 m (1,440 ft) on the map only shows the direction. From April 1 to June 15, while bighorn sheep are lambing, the BLM asks climbers to stay out of all of Long Canyon. It is voluntary, and the notice went out in both 2025 and 2026."
+      },
+      "src": [
+        "https://www.mountainproject.com/area/110499345/forming-arch",
+        "https://www.mountainproject.com/area/105716796/long-canyon",
+        "https://www.mountainproject.com/area/121705630/first-switchback",
+        "https://www.blm.gov/announcement/blm-asks-climbers-avoid-long-canyon-routes-protect-bighorn-sheep"
+      ]
+    },
+    "first-switchback": {
+      "warn": {
+        "zh": "停车位置没核实。每年 4 月 1 日到 6 月 15 日大角羊产羔，土地管理局请大家自愿别来 Long Canyon 攀岩，整条峡谷都算（2025 和 2026 年都发过通知）。",
+        "en": "The parking spot has not been checked. From April 1 to June 15, while bighorn sheep are lambing, the BLM asks climbers to stay out of all of Long Canyon. It is voluntary, and the notice went out in both 2025 and 2026."
+      },
+      "src": [
+        "https://www.mountainproject.com/area/121705630/first-switchback",
+        "https://www.mountainproject.com/area/105716796/long-canyon",
+        "https://www.blm.gov/announcement/blm-asks-climbers-avoid-long-canyon-routes-protect-bighorn-sheep"
+      ]
+    },
+    "reptilian-wall": {
+      "warn": {
+        "zh": "停车位置没核实。雨后等砂岩干透再爬，不然机械塞可能脱出来。每年 4 月 1 日到 6 月 15 日大角羊产羔，土地管理局请大家自愿别来 Long Canyon 攀岩，整条峡谷都算（2025 和 2026 年都发过通知）。",
+        "en": "The parking spot has not been checked. After rain wait until the sandstone is completely dry, or cams may pull out. From April 1 to June 15, while bighorn sheep are lambing, the BLM asks climbers to stay out of all of Long Canyon. It is voluntary, and the notice went out in both 2025 and 2026."
+      },
+      "src": [
+        "https://www.mountainproject.com/area/105717256/reptilian-wall",
+        "https://www.mountainproject.com/area/105716796/long-canyon",
+        "https://www.mountainproject.com/route/107911649/seventh-serpent",
+        "https://www.blm.gov/programs/recreation/climbing",
+        "https://www.blm.gov/announcement/blm-asks-climbers-avoid-long-canyon-routes-protect-bighorn-sheep"
+      ],
+      "way": {
+        "zh": "从 Maverick 前连续弯道中靠近两条沟的第一个弯下车，进右沟。有两个弯道容易认错，旁边并排有两条沟的才是。去 Seventh Serpent 沿沟右侧穿过岩带，上到平坦岩台后往左走，到线下才上坡。去右壁则提前向右出沟，上平坦岩台去 Triceratops，多数线路集中在这边。左右两面墙之间还要走一段。",
+        "en": "At the first bend near two gullies before Maverick start up the right gully. Two bends look alike, so look for the pair of gullies to pick the right one. For Seventh Serpent keep to the right side of the wash through cliff bands, then head left on the flat upper shelf until below the climb. For the busier stretch of cracks around Triceratops exit right earlier onto a flat bench and follow it to the right wall. Allow extra walking between the two walls."
+      }
+    },
+    "maverick-buttress": {
+      "warn": {
+        "zh": "停车位置没核实。有几条线要两条绳才下得来。雨后等砂岩干透再爬，不然机械塞可能脱出来。每年 4 月 1 日到 6 月 15 日大角羊产羔，土地管理局请大家自愿别来 Long Canyon 攀岩，整条峡谷都算（2025 和 2026 年都发过通知）。",
+        "en": "The parking spot has not been checked. Some routes need two ropes for the descent. After rain wait until the sandstone is completely dry, or cams may pull out. From April 1 to June 15, while bighorn sheep are lambing, the BLM asks climbers to stay out of all of Long Canyon. It is voluntary, and the notice went out in both 2025 and 2026."
+      },
+      "src": [
+        "https://www.mountainproject.com/area/105716985/maverick-buttress",
+        "https://www.mountainproject.com/area/105716796/long-canyon",
+        "https://www.blm.gov/programs/recreation/climbing",
+        "https://www.blm.gov/announcement/blm-asks-climbers-avoid-long-canyon-routes-protect-bighorn-sheep"
+      ],
+      "way": {
+        "zh": "沿 Long Canyon 土路约 5.6 公里，过第四个急弯下车，从告示牌起步。土路不好走，建议开高底盘的车，没雪时也有人开两驱车上来过。沿修好的小径上到 Texas Two Step 和 Hot Toddy 的凹壁。岩壁东北面有三条显眼的裂缝。",
+        "en": "About 5.6 km (3.5 mi) up Long Canyon Road start at the kiosk beyond the fourth switchback. High clearance is recommended on this rough stretch, though 2WD cars have made it without snow. Follow the built trail to the alcove of Texas Two Step and Hot Toddy. Three distinct cracks mark the northeast face."
+      }
+    },
+    "the-galactica-wall": {
+      "warn": {
+        "zh": "停车位置没核实。步行时间是从倒塌的石柱那里算起的。每年 4 月 1 日到 6 月 15 日大角羊产羔，土地管理局请大家自愿别来 Long Canyon 攀岩，整条峡谷都算（2025 和 2026 年都发过通知）。",
+        "en": "The parking spot has not been checked. The walking time is counted from the fallen pillar. From April 1 to June 15, while bighorn sheep are lambing, the BLM asks climbers to stay out of all of Long Canyon. It is voluntary, and the notice went out in both 2025 and 2026."
+      },
+      "src": [
+        "https://www.mountainproject.com/area/121796347/the-galactica-wall",
+        "https://www.mountainproject.com/area/105716796/long-canyon",
+        "https://www.blm.gov/announcement/blm-asks-climbers-avoid-long-canyon-routes-protect-bighorn-sheep"
+      ]
+    },
+    "longs-canyon-tower": {
+      "warn": {
+        "zh": "停车位置没核实。原来的坐标落在沟口，现在的图钉也只是估的。每年 4 月 1 日到 6 月 15 日大角羊产羔，土地管理局请大家自愿别来 Long Canyon 攀岩，整条峡谷都算（2025 和 2026 年都发过通知）。",
+        "en": "The parking spot has not been checked. The old coordinates point to the canyon mouth. The revised pin is approximate. From April 1 to June 15, while bighorn sheep are lambing, the BLM asks climbers to stay out of all of Long Canyon. It is voluntary, and the notice went out in both 2025 and 2026."
+      },
+      "src": [
+        "https://www.mountainproject.com/area/106169718/longs-canyon-tower",
+        "https://www.mountainproject.com/area/105716796/long-canyon",
+        "https://www.blm.gov/announcement/blm-asks-climbers-avoid-long-canyon-routes-protect-bighorn-sheep"
+      ],
+      "way": {
+        "zh": "从 Maverick 下车沿路再往谷内约 800 米，向南侧找塔。回望下游时塔形更好辨认，塔脚小径未核实。2009 年有人说，下塔也可以沿东面那条 Tower of Doom（5.10a A0）绳降。",
+        "en": "From Maverick follow the road upcanyon about 800 m (0.5 mi) and look south. Look back downcanyon for a clearer silhouette. The final path has not been checked. In 2009 a climber said you can also come down by rappelling a line on the east side, The Tower of Doom (5.10a A0)."
+      }
+    },
+    "pucker-pass": {
+      "warn": {
+        "zh": "停车位置没核实，步行时间按 Maverick 的图钉估的。各条线起点很散。每年 4 月 1 日到 6 月 15 日大角羊产羔，土地管理局请大家自愿别来 Long Canyon 攀岩，整条峡谷都算（2025 和 2026 年都发过通知）。",
+        "en": "The parking spot has not been checked, and the walking time is an estimate from the Maverick pin. Starts are spread out. From April 1 to June 15, while bighorn sheep are lambing, the BLM asks climbers to stay out of all of Long Canyon. It is voluntary, and the notice went out in both 2025 and 2026."
+      },
+      "src": [
+        "https://www.mountainproject.com/area/121796352/pucker-pass",
+        "https://www.mountainproject.com/area/105716796/long-canyon",
+        "https://www.mountainproject.com/route/121796427/sidewinder",
+        "https://www.mountainproject.com/route/121878435/alluvial-systems",
+        "https://www.mountainproject.com/route/126211398/cornea-laceration",
+        "https://www.mountainproject.com/route/123677824/red-flags",
+        "https://www.blm.gov/announcement/blm-asks-climbers-avoid-long-canyon-routes-protect-bighorn-sheep"
+      ]
+    },
+    "anasazi-buttress": {
+      "warn": {
+        "zh": "里程说法不一。入口未核实，不要照地图直线走，也别把 Foam Flake 的停车带当作所有线路的入口。",
+        "en": "Mileages disagree and the access has not been checked, so avoid the straight map line. Do not treat the Foam Flake pullout as the access for all routes."
+      }
+    }
+  },
+  "routes": {
+    "105894776": {
+      "sum": {
+        "zh": "挂完最后一个挂片，紧接着的那一步最难。挂片隔得有点远，头一回领攀 5.9 的人要先掂量一下。",
+        "en": "The crux comes just after clipping the last bolt. Spaced protection makes this a serious choice for a first 5.9 lead."
+      }
+    },
+    "201841645": {
+      "sum": {
+        "zh": "动作讲技术，先后顺序也不能乱，和一路卡手的直裂缝完全是两回事。领攀要边爬边放塞子，比顶绳难得多，标的难度是按领攀算的。从 Gunsmoke 放下来时可以顺手架顶绳。",
+        "en": "Technical, sequence-dependent climbing, nothing like a straight splitter. Placing gear makes leading much harder than top-roping, and the grade is for the lead. You can set up a top rope while lowering off Gunsmoke."
+      }
+    },
+    "106970898": {
+      "warn": {
+        "zh": "这一段标的约 67 米，领攀至少要用 70 米绳，60 米绳到不了顶站。",
+        "en": "Listed at 67 m (220 ft) for a single pitch, so lead on at least a 70 m rope. A 60 m rope will not reach the anchor."
+      },
+      "descent": {
+        "zh": "怎么下来没人说过，先核实。标的约 67 米，要一次降到地，两条 60 米绳接起来也不够，两条 70 米绳接起来才够，也只多出约 3 米。\n2023 年有人说中间还有一个站，离地约 40 米，能不能在那里分两次降没人说过。从那个站到地，一条 70 米绳对折不够，80 米绳也没有余量，还是要带两条绳。\n上下两个站都在裂缝左边比较远的地方。顶站离崖顶还有约 18 米，没法从上面走过去。",
+        "en": "Nobody says how to get down, so check first. At a listed 67 m (220 ft), one rappel to the ground is too long even for two 60 m ropes. Two 70 m ropes leave about 3 m (10 ft) to spare.\nIn 2023 a climber said there is a middle anchor 40 m (131 ft) up. Nobody says whether you can split the rappel there. From it to the ground a doubled 70 m rope is too short and an 80 m has nothing to spare, so you still want two ropes.\nBoth anchors are well left of the crack. The top one is about 18 m (60 ft) below the rim, and you cannot walk to it from above."
+      }
+    },
+    "110130825": {
+      "gear": {
+        "zh": "8 个挂片，顶站是两个挂片，带链条。",
+        "en": "8 bolts to a two-bolt chain anchor."
+      }
+    },
+    "112797882": {
+      "gear": {
+        "zh": "5 个挂片。",
+        "en": "5 bolts."
+      }
+    },
+    "105938664": {
+      "gear": {
+        "zh": "有人只带了一套机械塞，觉得不够，还想再多几个，具体要多大没有说。第 2 段有两枚挂片。",
+        "en": "One party took a single set of cams and wished for more, without giving sizes. Two bolts on pitch 2."
+      }
+    },
+    "106466053": {
+      "sum": {
+        "zh": "线很长，一路跟着挂片走。先爬一道朝左的内角，再换到一道朝右的内角，最后到链条站。",
+        "en": "Follow bolts up a left-facing corner and then a right-facing one to chains."
+      }
+    },
+    "105945424": {
+      "warn": {
+        "zh": "标的是 PG13。最后一个挂片上面一点，有人又放了一个 0.5 号，再往上就没地方放了。2018 年有人说那截手点又软又松，断了可能往内角里掉约 12 米。有人脚跨过了绳子，掉下来翻了个身，撞昏过去，别让绳子绕到腿后面。",
+        "en": "Rated PG13. One climber added a #0.5 just above the last bolt. Beyond that there is nowhere to place gear. In 2018 a climber found the holds up there soft and loosening, and a break could mean a 12 m (40 ft) fall back into the corner. Someone who had stepped over the rope flipped in a fall and was knocked unconscious, so keep it from running behind your leg."
+      }
+    },
+    "106104201": {
+      "warn": {
+        "zh": "你爬的是一块和主墙分开的巨大岩片，越往上越明显。上半段不难，但保护不好放，2014 和 2020 年都有人说千万别在那里掉，弄不好会摔到地。放机械塞时尽量让它往左右两边撑，别朝公路那边往外撑，免得把岩片顶开。",
+        "en": "You are on a huge flake detached from the wall, and it shows more as you climb. The upper half is not hard, but gear there is tricky. Climbers in 2014 and 2020 both warned against falling there, as you could hit the ground. Place cams to push left and right, not out toward the road, or they could lever the flake off."
+      }
+    },
+    "105939455": {
+      "gear": {
+        "zh": "机械塞一套到 BD 3 号，加小号三凸轮机械塞和一套岩塞。屋檐前的水平缝很好放，有两个人用的是 0.5 到 1 号，也有人靠 0 号和 00 号的三凸轮护住难点。屋檐下的塞子用快挂延长，架顶绳要先在那里放一个，定住绳子的方向。",
+        "en": "Cams through BD #3, small TCUs and nuts. The horizontal just before the roof takes solid gear, and two climbers used #0.5 to #1 there. Another protected both cruxes with #0 and #00 TCUs. Extend placements under the roof with draws. For a top-rope, leave a directional under the roof."
+      }
+    },
+    "106353365": {
+      "gear": {
+        "zh": "6 个挂片，另外带一个 BD 0.75 号放在起步，一个 2 号放在裂缝里能塞手的口子。有两个人只用这两个就够了，也有人带 3 号和 4 号。",
+        "en": "6 bolts, plus a BD #0.75 for the start and a #2 for the hand-size pod in the crack. Two climbers got by on just those, while others bring a #3 and #4."
+      }
+    },
+    "105717502": {
+      "gear": {
+        "zh": "4 个挂片，顶站也是挂片，其中一枚 2017 年打转。有人说 50 米绳就够用。",
+        "en": "4 bolts and a bolted anchor, one bolt of which was spinning in 2017. One climber found a 50 m rope long enough."
+      }
+    },
+    "105717463": {
+      "descent": {
+        "zh": "顶站在对面那面墙上，从那里沿原线绳降下来。2024 年 3 月链条上挂了新的主锁，架顶绳用自己的快挂，别磨固定的那几把。",
+        "en": "Rappel the route from the anchor on the facing wall. New carabiners were on the chains in March 2024. Top-rope through your own draws to spare them."
+      }
+    },
+    "106146660": {
+      "sum": {
+        "zh": "一离地就是很费力的反拉，顺着岩片爬进裂缝。到了缝顶的挂片，直接往左横过去，爬到链条站，别往上碰那块松岩片（见提醒）。2025 年有人说这样能完全避开它，只是平衡难一点。",
+        "en": "Lieback hard off the ground and follow a flake into a crack. At the bolt atop the crack, traverse straight left to the chains and stay off the loose flake above (see the warning). In 2025 a climber said this avoids it completely, though the balance is harder."
+      },
+      "warn": {
+        "zh": "缝顶挂片上方那块磨满绳沟的大岩片是松的，约 1.5 米见方，下面就是公路。2017 年以来好几个人说它会动，塞子会把它往外撑，有人直上时石头断在手里，砸中了头。别拉它，也别在它后面放保护。没把握就从那个挂片绳降下来。",
+        "en": "The big rope-grooved flake above the bolt at the top of the crack is loose, about 1.5 m (5 ft) square, with the road right below. Since 2017 several climbers have felt it move, and cams behind it push it outward. Someone who kept straight up had rock break in their hand and was hit in the head. Do not pull on it or place gear behind it. If in doubt, rappel from that bolt."
+      },
+      "descent": {
+        "zh": "顶上是链条站，和左边的 Shoot Up or Shut Up 共用。2025 年有人说顶站那里有一大块岩台是松的，和缝顶那块岩片是不是同一块没人说过，都别踩。这条没标长度，那条标的约 24 米，可两条起点不一样，只能当个参考。绳子带长一点，绳尾打结。怎么下来没有写明，先核实。",
+        "en": "Chains at the finish, shared with Shoot Up or Shut Up. In 2025 a climber reported a large loose shelf at that anchor. Nobody says whether it is the same block as the flake, so stay off both. This route has no listed length. That one is listed at 24 m (80 ft) but starts in a different spot, so treat it as a rough guide. Bring a longer rope and knot the end. No one says how to get down. Check first."
+      }
+    },
+    "106927403": {
+      "warn": {
+        "zh": "标的是 R。裂缝到头以后，岩面上一长段没有保护，全靠缝尾那几个塞子。小的都塞在一片约 2.5 厘米厚的岩片后面，掉下来可能连岩片一起扯掉，有人建议多放几个。",
+        "en": "Rated R. The face above the cracks is a long runout, held only by the gear where the crack ends. The small pieces sit behind a flake about 2.5 cm (1 in) thick, and a fall could rip it off, so one climber would stack several."
+      }
+    },
+    "107557785": {
+      "sum": {
+        "zh": "跟着一道细缝往上，一会儿爬到它左边，一会儿爬到右边。过了第 2 个挂片有一处难点，往上就顺多了。细缝只有几小截张开，能放塞子。",
+        "en": "Weave across the seam through a crux above bolt 2, after which it eases. Only short openings in the seam take gear."
+      },
+      "gear": {
+        "zh": "4 把快挂和岩塞，再带小号到手缝大小的机械塞。2023 年有人只用了两个 BD 0.75 号，细缝第一处张开的地方和最后一处各放一个，最后那个和最后一枚挂片之间还能补一个岩塞。",
+        "en": "4 draws, nuts and small to hand-size cams. In 2023 one climber used only two BD #0.75s, in the first and last openings of the seam, with an optional nut between that second cam and the final bolt."
+      }
+    },
+    "105828966": {
+      "warn": {
+        "zh": "最难的几步在顶站下面，在那里掉下来，可能磕到第 4 枚岩钉附近的几级岩台。",
+        "en": "The hardest moves come just below the anchor, and a fall there could drop you onto the ledges around pin 4."
+      }
+    },
+    "105964117": {
+      "sum": {
+        "zh": "沿朝左的内角往上，左边墙上有一枚 2026 年 12 月新换的胶栓。再往上是一道要反拉的宽缝，翻过屋檐，爬到顶站。",
+        "en": "Climb the left-facing corner to a glue-in on the left wall, new in December 2026. Lieback the wide crack above it, pull the roof and finish at the anchor."
+      },
+      "descent": {
+        "zh": "顶站在屋檐上面，2026 年 12 月换成了下降钩，可以直接放下来。标的约 20 米，60 米绳对折够长。",
+        "en": "The anchor above the roof was fitted with Mussy hooks in December 2026, so you can lower off. At about 20 m (65 ft), half of a 60 m rope is long enough."
+      }
+    },
+    "118083512": {
+      "warn": {
+        "zh": "顶站那里有一大块岩台是松的，2025 年 4 月有人提醒，它掉下来会砸死人，也可能割断绳子，踩哪里要挑好。",
+        "en": "A large shelf at the anchor is loose. In April 2025 a climber warned that it could kill someone or cut a rope, so choose carefully where you stand."
+      }
+    },
+    "105717559": {
+      "warn": {
+        "zh": "2017 年 4 月有人快到链条站时掉下来，喇叭口里的两个塞子都拉脱了，一直摔到地。最后那截细缝最难，进去之前先把下面的保护放扎实。",
+        "en": "In April 2017 a climber fell from near the chains, two pieces in the flare pulled out and they hit the ground. The last thin section is the hardest, so get solid gear in below it."
+      }
+    },
+    "105717511": {
+      "warn": {
+        "zh": "中段保护不好放，2004 年有人见过两个人从约 9 米高掉下来，塞子一个接一个拉脱，摔到了地上。屋檐底下松动的大石头 2025 年 11 月断过一块，2026 年 1 月和 12 月都有人说已经清干净了，只是难了一点。",
+        "en": "The middle is tricky to protect. In 2004 a climber described two people falling from over 9 m (30 ft) up, zippering their gear and hitting the ground. The loose blocks under the roof, one of which snapped in November 2025, were reported gone in January and again in December 2026. It is a little harder without them."
+      },
+      "descent": {
+        "zh": "从顶站绳降。2009 年有人劝大家别直接从顶站放人，绳子已经把岩石磨出了很深的沟。标的约 21 米，60 米绳对折够长。左边的 Direct 也用这个顶站。",
+        "en": "Rappel from the anchor. In 2009 a climber urged people not to lower off it, because ropes have cut deep grooves in the rock. At about 21 m (70 ft), half of a 60 m rope is long enough. The Direct on the left uses the same anchor."
+      }
+    },
+    "106132103": {
+      "pitches": [
+        {
+          "t": {
+            "zh": "先是一道松动的手缝，动作别扭。往上缝里沙很多，能放保护的地方就放，爬到两枚挂片的站。",
+            "en": "An awkward move up a loose hand crack, then sandier cracks with gear where you can get it, to the two-bolt belay."
+          }
+        }
+      ],
+      "gear": {
+        "zh": "常规一套，指缝大小的机械塞要多带，有人建议从指缝到 3 号各带三个，2020 年有人只多带了一个 0.3 号和一个 2 号。岩面上 2020 年有三枚挂片，备三把快挂。要停在第 1 站的话，留一个机械塞，据说那里有一枚挂片少了挂耳。",
+        "en": "Standard rack with extra finger cams. One party suggests triples from fingers to #3, while in 2020 another added only a second #0.3 and #2. The face had 3 bolts by 2020, so carry 3 draws for it. If you stop at the first belay, keep a cam to back up a reported missing hanger."
+      }
+    },
+    "109573087": {
+      "sun": {
+        "zh": "有人说上午背阴。",
+        "en": "One climber says it is shaded in the morning."
+      }
+    },
+    "108214204": {
+      "sum": {
+        "zh": "整条都是烟囱，两脚撑在两边一路往上，中间没什么轻松的地方，起步和爬出塔顶那几步更难。难度从 5.10- 到 5.10b/c 都有人说。塔顶很宽敞。",
+        "en": "Sustained chimney work with tricky entry and exit moves. Opinions on the grade run from 5.10- to 5.10b/c. The summit is roomy."
+      },
+      "descent": {
+        "zh": "从塔顶的挂片站往塔的正面绳降，先把绳子甩到正面那一侧。别往烟囱里降，也别往那边放人，那边的沟槽会卡绳，2017 年以来好几个人说过。2025 年 12 月有人说，正面现在也很会卡绳，建议自己用扁带把降点接长。\n好几个人说一条 70 米绳能降到地，其中一个说刚刚够。可是标的约 37 米，70 米绳对折只有 35 米，按标的长度算不够。看清两头都到地再降，绳尾一定打结。",
+        "en": "Rappel from the summit bolts down the front of the tower, flicking the ropes to that side first. Do not rappel or lower into the chimney: its grooves jam ropes, as several climbers have said since 2017. In December 2025 a climber said the front now eats ropes too, and suggested extending the anchor with webbing of your own.\nSeveral climbers say a single 70 m rope gets you down, one of them only just. At a listed 37 m (120 ft), though, a doubled 70 m rope covers only 35 m (115 ft). Make sure both ends reach, and knot them."
+      },
+      "warn": {
+        "zh": "快到塔顶少了一枚挂片。2025 年 11 月有人说是从上往下第 3 枚，2026 年 5 月有人说是第 13 枚，还没补上，那里约有 4.6 米没有保护。烟囱外面的石头松。别在这里架顶绳，绳子会卡。",
+        "en": "A bolt is missing near the top. In November 2025 a climber said it was the third from the top. In May 2026 another called it bolt 13 and said it had not been replaced yet, leaving a runout of about 4.6 m (15 ft). Loose rock outside the chimney. Do not set up a top rope here, as the rope jams."
+      }
+    },
+    "105717475": {
+      "descent": {
+        "zh": "2023 年 5 月有人说顶站换了新挂片，看着很牢。上面要是还挂着扁带，先看看好不好。线长约 21 米，60 米绳对折有 30 米，长度足够。",
+        "en": "In May 2023 a climber found fresh anchor bolts that looked solid. If slings are still on them, check those first. At about 21 m (70 ft), a doubled 60 m rope, 30 m (98 ft), is long enough."
+      },
+      "sun": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "105718135": {
+      "gear": {
+        "zh": "机械塞带两套，3 到 4 号的再多带。起步放一个 BD 1 号或 2 号，往上几乎全是 3 到 4 号宽。光第 1 段就有人放了五六个 3 号、两个 4 号，也有人建议各带六个。旧款 3.5 号最合适。",
+        "en": "Double rack with plenty of extra #3–#4. A BD #1 or #2 protects the start, and above that it is nearly all #3 to #4 size. On pitch 1 alone one climber placed five or six #3s and two #4s, and another suggests six of each. Old #3.5s fit best."
+      }
+    },
+    "110473441": {
+      "gear": {
+        "zh": "旧款 4 号和新款 5 号为主，4.5 号也放得进，只是很紧，上半段要 6 号和更大的。2020 年有人建议 4 号带几个，5 号和 6 号各两个，顶上放一个 0.5 号，扁带多带，7 号可带可不带。",
+        "en": "Mostly old #4 and modern #5 cams, with #4.5 a tight fit, then #6 and larger up high. In 2020 one climber advised a few #4s, two #5s, two #6s, a #0.5 for the top and plenty of slings, with a #7 optional."
+      }
+    },
+    "109663424": {
+      "gear": {
+        "zh": "机械塞 0.2 到 4 号，1、2 号多带，还要快挂和很多条肩长扁带。第 1 段缺了挂片的地方，2024 年 10 月有人爬完说旁边都放得牢，带的最小的是 0.3 号和黑色 Totem，各两个。两段连着爬，有人建议 0.5、2 号各 2 个，0.75、1 号各 3 个，肩长扁带至少 6 条，双倍长的 3 条。",
+        "en": "#0.2–#4, with extra #1 and #2, plus draws and plenty of shoulder slings. In October 2024 a climber who did the whole route found solid gear beside each missing bolt on pitch 1. The smallest pieces on that rack were two #0.3 and two black Totems. Linking in one pitch: doubles #0.5 and #2, triples #0.75 and #1, at least 6 shoulder slings and 3 double-length slings."
+      },
+      "warn": {
+        "zh": "第 1 段过了老线的站，4 枚挂片到 2024 年只剩最下面那枚，没带小塞子就停在老线的站。绳降别认错站：老线的站在下面，上面小平台上那两枚挂片是第 1 站。抽绳前先躲好，从变线下来的人说绳子常把斜柱上的石头带下来。",
+        "en": "Above the old route’s anchor, only the lowest of pitch 1’s four bolts was left in 2024. Without small cams, stop at that anchor. Do not mix up the stations when rapping: the old anchor is the lower one, and the two bolts on the small ledge above are the P1 belay. Take cover before pulling your ropes. Climbers coming off the variation next door say they often knock rocks off the leaning pillar."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "先爬老线，大多是偏窄的手缝，爬到一半能撑到旁边的斜柱上歇一下。过了老线的站技术上最难，那里的 2 枚挂片只剩下面一枚，再往上自己放小塞子。接着撑着爬一道浅槽，指缝慢慢变宽，那里的 2 枚挂片也没了，塞子用肩长扁带延长，翻上有两枚挂片的小平台。",
+            "en": "Start up the old route’s small hands, with a stemming rest against the pillar halfway. The crux comes just past the old belay, where only the lower of 2 bolts remains, so protect the next moves with small cams. Then stem a shallow box on widening fingers. The 2 bolts there are gone too, so place gear, extend it with shoulder slings and finish on a small two-bolt ledge."
+          }
+        }
+      ]
+    },
+    "110473416": {
+      "gear": {
+        "zh": "前 9 米大多是偏紧的 2 号，再往上主要是 3 号，留一个 2 号给上半段。中间平台上方换缝的地方放 0.75 和 1 号。快到顶站越来越宽，带一个 4 号，想稳一点再加一个 5 号。2 号和 3 号各要几个没人说过，多备几个。",
+        "en": "The first 9 m (30 ft) is mostly tight #2s and the upper crack mainly #3s, with one #2 saved for it. A #0.75 and a #1 protect the switch between cracks just above the ledge. It widens near the anchor, so bring a #4, plus a #5 for comfort. Nobody says how many #2s and #3s, so bring extra."
+      }
+    },
+    "105718519": {
+      "gear": {
+        "zh": "底下很窄，小号 TCU 带到 0.75 号，往上到约 6.4 厘米（约 2 号）各 2 个，3 号约 4 个，旧款 3.5 号至少 6 个，这样约每 3 米放一个。没有 3.5 号的话，2017 和 2024 年都有人改用 3 号，再加一两个 4 号，4 号留给最上面。",
+        "en": "Small TCUs up to #0.75 for the thin crack low down, doubles above that to 6.4 cm (2.5 in, roughly #2), about four #3 and at least six old size 3.5, which spaces cams about 3 m (10 ft) apart. Without 3.5s, climbers in 2017 and 2024 used #3s instead, plus one or two #4s, keeping a #4 for the very top."
+      },
+      "warn": {
+        "zh": "直缝正下方有一大块裂开的石头，2008 年有人说轻轻一推就动，2011 和 2024 年的人说还在，但很容易避开。约 9 米高的保护站旁有个小洞，里面藏过松石。顶站 2011 年有人记得是两枚新挂片加一枚老的，先检查。",
+        "en": "A big fractured block sits just below the splitter. In 2008 it shifted under light pressure, while climbers in 2011 and 2024 say the loose rock is still there but easy to avoid. Loose rocks were also seen in a pod by the belay about 9 m (30 ft) up. In 2011 one climber recalled a top anchor of two modern bolts and an ancient one. Inspect it before you use it."
+      }
+    },
+    "106612025": {
+      "gear": {
+        "zh": "机械塞从指尖尺寸到 2 号各 2 到 3 个，3 号 1 到 3 个。底下宽的地方可以放 6 号，2018 年有人说 3 到 4 号加长扁带更好用。只爬到中间站的话，比 0.5 号小的都不用带。",
+        "en": "Two or three each from tips to #2 and one to three #3. A #6 fits the wide start, but in 2018 one climber preferred #3 to #4 on long runners. Skip cams below #0.5 if stopping at the first anchor."
+      },
+      "descent": {
+        "zh": "约 27 米高有一个链条站，上面还有一个站。2017 年有人说，一条 70 米绳能从上面的站一直放到地。可是标长约 35 米，70 米绳对折正好 35 米，没有余量，绳尾一定打结。",
+        "en": "Chain anchor at 27 m (90 ft) and another higher. In 2017 a climber said a 70 m rope will lower you from the upper one to the ground. But the route is listed at 35 m (115 ft), exactly half of a 70 m rope, 35 m, so there is no margin. Always knot the end."
+      }
+    },
+    "106594188": {
+      "gear": {
+        "zh": "从指尖到宽手尺寸各 3 个，再大的到 6 号各 1 个。第 1 段手缝很长，2 号要多带。6 号别省，第 3 段离站那几步用得上。后两段连着爬的话，有人建议带约 8 条扁带减小绳阻。",
+        "en": "Triples tips to wide hands, singles above to #6 and extra #2 on P1. Keep the #6 for the moves off the belay on pitch 3. One climber takes about 8 slings to cut drag when linking P2 and P3."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "朝右的内角，从指缝开始越往上越宽，其中约 18 到 24 米都是手缝。",
+            "en": "Right-facing corner. Fingers widen into 18–24 m (60–80 ft) of hands."
+          }
+        },
+        {
+          "t": {
+            "zh": "从站往右横切到一处固定保护（2021 年换过新的），接着是全线最难的岩面动作。然后沿一道长长的朝右内角往上，什么宽度都有，很耗体力，到窄烟囱底下的两枚挂片站。",
+            "en": "Traverse right to a fixed piece, renewed in 2021, and the face crux. Then follow a taxing corner to the two-bolt belay below the chimney."
+          }
+        }
+      ]
+    },
+    "114367385": {
+      "descent": {
+        "zh": "带两条 60 米绳，2025 年 4 月有人说这样下得来。一条 70 米绳不行，一条 80 米绳也到不了地，2025 年有人放下来差了约 4.6 米。\n只有一条绳的话，有人提过在顶上保护跟攀，再分两次绳降。中间停的是裂缝左边约 3 米处一组挂片，只有厚挂耳，没有链环，多高没说清，也没人说试过，别指望。",
+        "en": "Bring two 60 m ropes, which one climber said in April 2025 will get you down. A single 70 m will not do, and a single 80 m does not reach either: one climber’s ended about 4.6 m (15 ft) off the ground in 2025.\nWith only one rope, one climber suggested belaying the second from the top and rappelling twice. The stop would be a set of bolts about 3 m (10 ft) left of the crack, thick hangers without links. Their height is not given and nobody says they have tried it, so do not count on it."
+      },
+      "warn": {
+        "zh": "约三分之二高处，缝里凸出一片岩片，很不牢，那一带保护不好放，有人觉得难点也在那里。顶站的挂片 2025 年两个人都说牢，可 11 月底上面只挂着一把不带丝扣的主锁和两个信不过的空心环，带两个大快接环去换。这一带也有松石。",
+        "en": "About two-thirds up, a weak-feeling flake sticks out and splits the crack. Gear there is tricky, and one climber found the crux in the same spot. Two climbers in 2025 found the top bolts sound. By late November, though, they held only a non-locking carabiner and two dubious hollow rings, so bring two big quick links to replace them. Watch for loose rock on this part of the wall."
+      }
+    },
+    "106604527": {
+      "gear": {
+        "zh": "机械塞从最小的 Alien 或 TCU 到 2 号各两个，0.5 和 0.75 号再加两个，1 号再加三四个，3、4 号各一个。还要岩塞、4 到 6 把快挂、约 6 条长扁带。第 2 站没有挂片，留着 1 号搭站。第 2 段离开裂缝去挂挂片那几步，要留一个 0.5 号。有人说新款 4 号在第 1 段太松，换成新款 5 号更好。",
+        "en": "Doubles from smallest Aliens or TCUs through #2, plus two extra each #0.5 and #0.75, 3–4 extra #1, singles #3 and #4, nuts, 4–6 draws and about 6 long runners. The second belay has no bolts, so save #1 cams for it. On P2 keep a #0.5 for the last moves before the bolts. One climber found a modern #4 too loose on P1 and suggests a modern #5 instead."
+      }
+    },
+    "107911649": {
+      "descent": {
+        "zh": "只爬第 1 段，带一条 70 米绳。标的约 30.5 米，60 米绳对折只有 30 米，不够。\n连着爬第 2 段，带两条 60 米绳。两段加起来约 49 到 52 米，一条 80 米绳对折只有 40 米，不够。2016 年有人说 80 米绳刚刚够，可 2018 年用 80 米绳的人差了约 6 米，保护的人往上爬了一截，才把人放到地。\n第 2 段顶上有绳降挂片。绳尾打结。",
+        "en": "For P1 alone bring one 70 m rope. It is listed at 30.5 m (100 ft), so half of a 60 m rope, 30 m, will not reach.\nTo link P2 as well bring two 60 m ropes. Together the pitches add up to 49–52 m (160–170 ft), and half of a single 80 m rope is only 40 m, which will not reach. In 2016 one climber said an 80 m only just covers it, but in 2018 another came up about 6 m (20 ft) short, and the belayer had to climb that far to get them down.\nThe extension has rappel hangers at the top. Knot the ends."
+      },
+      "warn": {
+        "zh": "快到顶那截 1 号宽的缝，右边石头发空，2025 年有人提醒塞子要放深，不然掉下来可能带下一整片。第 1 站跟前有些岩石又软又松，绕过去不难。站上原来只有扁带，换没换没人说，用之前先检查。",
+        "en": "Near the top, the #1-size crack has hollow rock along its right side. In 2025 a climber warned that falling on a shallow cam could bring down a slab, so place gear deep. Some rock near the first anchor is soft and loose, but easy to avoid. That anchor had only webbing and may not have been replaced, so inspect it before use."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "后来加的一段，约 18 到 21 米。从窄手缝爬到指缝，中间要过两处小屋檐。书上给 5.12-，爬过的人说起码 5.12+。难点前的石头发空，有人掉下来时缝左边的石块动了，保护放双份。",
+            "en": "A later addition, about 18–21 m (60–70 ft) of thin hands to fingers through two small roofs. The guidebook says 5.12-, but those who have climbed it say 5.12+ at least. The rock before the crux is hollow, and blocks left of the crack shifted in one fall, so double up on gear."
+          }
+        }
+      ]
+    },
+    "105718003": {
+      "sum": {
+        "zh": "起步是两条平行的指缝，做几步抱石动作才能进手缝，有人把这里评到 5.11a。手缝越往上越窄，到一道横缝往右上走，再从手缝爬到宽手缝，一直到顶。",
+        "en": "Boulder from parallel finger cracks into hands, a start one climber puts at 5.11a. The crack pinches at a horizontal, then heads up right to hands and wide hands."
+      },
+      "gear": {
+        "zh": "过了那两截松石柱再开始放塞子，见提醒。往上放 0.5 和 0.75 号，1 到 3 号各两个，觉得 3 号不好卡的人再多带一个。",
+        "en": "Hold off on gear until you are past the two loose columns, as explained in the warning. Then #0.5 and #0.75, doubles #1–#3 and an optional third #3."
+      },
+      "warn": {
+        "zh": "起步往上摞着两截松石柱，有人说离地约 2.4 米，有人说约 4.6 米。2014 到 2019 年好几个人说它们会动，2021 年有人没觉得松。过了它们再放塞子，头几米没有保护。只卡右边那条缝，别拉左边，崩了会把你带到地。",
+        "en": "Two stacked loose columns sit low on the route. One climber puts them about 2.4 m (8 ft) up, another about 4.6 m (15 ft). Between 2014 and 2019 several climbers felt them shift. One in 2021 noticed nothing loose. Place no gear until you are past them, which leaves the first few meters unprotected. Jam only the crack on the right and never pull on the left side: if the stack goes, you go to the ground."
+      }
+    },
+    "106593471": {
+      "gear": {
+        "zh": "机械塞到 3 号各两个，0.75 号和 2 号 Friend 多带几个，有人光 0.75 号就带了七个。也有人说比 1 号大的都没用上。",
+        "en": "Doubles to #3, extra BD #0.75 and size 2 Friends. One climber took seven #0.75s. Another placed nothing bigger than a #1."
+      }
+    },
+    "105717607": {
+      "warn": {
+        "zh": "60 米绳不够，至少带一条 70 米绳。有一种说法是全长约 46 米，真有那么长，70 米绳也到不了地。放人时盯住绳尾，拿不准就带两条绳。",
+        "en": "A 60 m rope is too short. Bring at least a single 70 m. One account gives the length as 46 m (150 ft), and if that is right even a 70 m will not reach. Watch the end of the rope while lowering, and bring two if in doubt."
+      }
+    },
+    "105718273": {
+      "descent": {
+        "zh": "顶站 2025 年 10 月整修过，原来就有绳降用的挂耳。标的约 21 米，60 米绳对折够长。顶站上面还有一段约 9 米的延长线，叫 Just the Tip!",
+        "en": "The anchor was overhauled in October 2025 and already had a rappel hanger. At about 21 m (70 ft), half of a 60 m rope is long enough. Above the anchor the crack continues for about 9 m (30 ft) as Just the Tip!"
+      }
+    },
+    "125629878": {
+      "warn": {
+        "zh": "图钉不在峡谷口，别照着它找。标的是 5.6 PG13，有人觉得前两段够 5.8 R：起步难走又没保护，有些塞子放了也不放心，2026 年还有人说别让新手领攀。也有人说能放到很好的保护。",
+        "en": "The pin is not at the canyon mouth. Listed 5.6 PG13, but one climber rates the first two pitches 5.8 R: the start is tricky and run out, and some placements look suspect. In 2026 another said not to let a beginner lead it, though a third found great gear there."
+      }
+    },
+    "105717913": {
+      "warn": {
+        "zh": "每一段都有酥脆的石头，2017 年有人说第 3 段刚出洞口那截很烂，到处是鸟粪。第 1 段岩面滑，保护不好放。有人走右边那块带沙的岩片，放完一个蓝色 TCU 以后，往上就没有保护了。第 2、3 段可能比标的难。",
+        "en": "Crumbly rock on every pitch. In 2017 a party found very poor rock and bird droppings just out of the opening on pitch 3. Pitch 1 is slick with tricky gear; one climber on the sandy flake had nothing above a blue TCU. Pitches 2 and 3 may feel hard for the grade."
+      },
+      "descent": {
+        "zh": "① 从塔顶的挂片站（2022 年新装的）用一条绳，沿 Sorcerer's Apprentice Left 那一侧降到平台，就在第 2 站那个洞口的背后。这一降多长没有写明，绳尾打结。另一条绳可以先留在洞口，不用背上塔顶。\n② 从平台上的固定站用两条绳降到地。这个站 2022 年加了一枚新挂片，剩下的旧挂点当时就很可疑，先检查。斜板下面有一道塞满石块的裂缝特别会卡绳，别往下抛绳，两条都理好挂在身上，边降边放。\n③ 到地后站到左边去抽绳，别让绳子掉进第 1 段的裂缝。\n第 2 步有人用两条 60 米绳，有人用 70 米的，50 米的够不够说不准。也有人说只带一条 60 米绳就应付得来，没说怎么下，先核实。\n第 2 步也可以换成走路，从平台沿斜坡走下去。路很长，有几处陡的倒攀，还要往下跳两次，每次约 1.5 到 1.8 米。",
+        "en": "① From the bolted summit anchor, new in 2022, rappel on one rope down the Sorcerer’s Apprentice Left side to the ledge just behind the opening at the second belay. No length is given, so knot the ends. You can leave your second rope at the opening instead of hauling it to the top.\n② Rappel to the ground on two ropes from the fixed station on the ledge. It got a new bolt in 2022, but the older pieces left on it looked very doubtful then, so inspect it. A crack full of chockstones below the slab eats ropes. Do not throw them: carry both coiled on your harness and feed them out as you go.\n③ On the ground, stand off to the left to pull, and keep the rope out of the pitch 1 crack.\nFor step 2 some used two 60 m ropes and others 70 m ropes. Nobody knows if 50 m ropes reach. One account says a single 60 m rope will do but not how, so check first.\nInstead of step 2 you can walk down the ramp from the ledge. It is very long, with steep downclimbing and two jumps down of about 1.5–1.8 m (5–6 ft)."
+      },
+      "pitches": [
+        {},
+        {},
+        {
+          "t": {
+            "zh": "从洞口出去，越过保护站上方，进一道内角。面朝岩壁，有人说往右出去，2017 年有一队是往左，那截石头很烂，先看清内角在哪边再走。内角开头是薄手缝，往上裂缝慢慢消失，两边岩壁上其实有不少点，两脚撑开一路上到塔顶的固定站。小号保护和小岩塞留到这里用。",
+            "en": "Leave the opening above the belay for a corner that starts with thin hands. Accounts differ on which way to go: one exits climber’s right, while a 2017 party went climber’s left over very poor rock, so spot the corner before you commit. As the crack fades, stem on features on both walls to the fixed anchors on top. Save small cams and nuts for here."
+          }
+        }
+      ]
+    },
+    "106787798": {
+      "gear": {
+        "zh": "从指缝大小一直带到蓝色 Big Bro 宽缝撑杆，第 1 段要用很多 5 号机械塞。2022 年有人的配法是 0.5、0.75 号各一个，3 号两个，4 号三个，5、6 号各两个，蓝色 Big Bro 可带可不带。",
+        "en": "Finger-size cams through blue Big Bros, with multiple BD #5s for pitch 1. One rack from 2022: singles in #0.5 and #0.75, two #3, three #4, two each #5 and #6, blue Big Bro optional."
+      }
+    },
+    "105717706": {
+      "warn": {
+        "zh": "刚离地那截石头质量差，头 4.6 米沙很多，约 3.7 米高那块卡石底下也全是沙。一条 60 米绳够不够到地，说法对不上，先看下撤。",
+        "en": "Rock near the ground is poor and the first 4.6 m (15 ft) is very sandy, including under the chockstone about 3.7 m (12 ft) up. Accounts differ on whether one 60 m rope reaches the ground; see the descent."
+      }
+    },
+    "105888954": {
+      "warn": {
+        "zh": "想沿线绳降，上去时就得从第 1 段顶上拉一条固定绳，不然下来够不回岩壁，看下撤。爬完起步的斜板是两步岩钩，第一枚好挂片之前只有一枚老膨胀钉护着，它撑不住就直接落地。2007 年起就有人不用锤子爬完，别再往旧钉孔里敲。",
+        "en": "To rappel the route you must fix a rope from the top of pitch 1 on the way up, or you cannot get back to the rock. See the descent. Two hook moves come right above the opening slab. Until the first good bolt your only protection is an old star drive, and if it fails you hit the ground. It has gone without a hammer since 2007, so do not nail the old pin scars."
+      },
+      "gear": {
+        "zh": "不用带锤子。小号偏心岩塞最要紧，至少两套。机械塞（到 BD 1 号）、偏心机械塞、Tricam 各一套，岩钩几个，铆钉挂耳 6 到 12 个，扁带和缓冲扁带多带。好几个人还带一个 4 号角钉，只用手塞。站是悬空的，带吊帐或坐板。沿线绳降一共要三条绳，两条用来降，一条 70 米的做固定绳。",
+        "en": "No hammer. Small offset nuts matter most, at least two sets. Add one set each of cams (to BD #1), offset cams and Tricams, a few hooks, 6–12 rivet hangers, and plenty of slings and screamers. Several climbers also carry a #4 angle, placed by hand only. The belays hang, so bring a portaledge or a belay seat. Rappelling the route takes three ropes, two to rappel on and a 70 m for the fixed line."
+      },
+      "descent": {
+        "zh": "好几队是沿原线绳降的。墙往外仰，上去的时候一定要拉一条固定绳，从第 1 段顶上的站（不是它中间那个站）一直拉到最高的站，不然降下来够不回岩壁。一条 70 米绳够拉这一截。\n① 从崖顶先短降约 6 到 8 米，翻过崖边，到最高的站。\n② 两条绳接起来，顺着固定绳降约 65 米，回到第 1 段顶上的站。\n③ 再用两条绳降约 65 米到地。\n65 米是 2020 年一个人说的，照这个数 60 米绳不够，可 2007 年那队用的就是两条 60 米绳。带两条 70 米的，绳尾打结。\n各站 2007 年整修过，2020 年有人说都很牢。从崖顶走下去的路没人说得清，1993 年有一队是自己留下锚点，绳降进西边的峡谷。",
+        "en": "Several parties have rappelled the route. The wall overhangs, so on the way up you must fix a rope from the station atop pitch 1 (not the one partway up it) to the highest station, or you will not be able to get back to the rock. One 70 m rope covers that stretch.\n① From the rim, make a short rappel of about 6–8 m (20–25 ft) over the edge to the highest station.\n② On two ropes tied together, follow the fixed rope down about 65 m (213 ft) to the station atop pitch 1.\n③ Rappel about 65 m (213 ft) more on two ropes to the ground.\nThe 65 m figure comes from one climber in 2020 and is too long for 60 m ropes, yet two 60 m ropes are what the 2007 party used. Bring two 70 m ropes and knot the ends.\nThe stations were overhauled in 2007, and in 2020 a climber called them all solid. Nobody gives a clear way to walk down from the rim. In 1993 one party rappelled into the canyon to the west, leaving its own anchors."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "两小段连起来爬，中间还有一个站。先是约 5.5 的缓斜板，两步岩钩以后跟着挂片和铆钉走，约 C1+。再往上最吃紧，C3，靠岩钩、Tricam 和小号偏心岩塞，过几枚岩钉到站。有人劝别停在中间那个站，不然上半截掉下来会砸到保护的人。",
+            "en": "Two short pitches best linked, though there is a station between them. An easy slab at about 5.5 and two hook moves lead to a line of bolts and rivets, about C1+. Then comes the serious part, C3, on hooks, Tricams and small offset nuts past a few pins to the belay. One climber advises against stopping at the middle station, where a fall from above would land on the belayer."
+          }
+        },
+        {
+          "t": {
+            "zh": "打算沿线绳降的话，固定绳从这一段起步的站拉起，见下撤。细缝往外仰，C3，不过石质比下面好。先放一两个小号偏心岩塞够到一枚挂片，再靠一连串小岩塞往上，偶尔放 Tricam 和机械塞，最后跟着挂片和铆钉到站。",
+            "en": "If you plan to rappel the route, start the fixed rope at the belay below this pitch; see the descent. An overhanging seam at C3, on better rock than below. One or two small offset nuts reach a bolt, then it is one little nut after another with the odd Tricam or cam, ending on bolts and rivets to the belay."
+          }
+        }
+      ]
+    },
+    "106777929": {
+      "warn": {
+        "zh": "在副峰上够不着对面那枚胶栓，就别硬跨，掉下来会撞两边岩壁，还可能摔到地。个子矮的带一根短预挂杆或硬快挂。副峰上的扁带时有时无，2022 年 7 月一条都没有，想从那里撤就自己带扁带和快接环。副峰和挂片对面的石头有点酥。",
+        "en": "If you cannot reach that glue-in from the lower summit, do not commit. A fall there would bounce you off both walls and might reach the ground. Shorter climbers should bring a short stick clip or a stiff draw. Slings on the lower summit come and go, and there were none in July 2022, so carry webbing and a quick link if you may need to bail. The rock on the lower summit and opposite the bolts is a bit crumbly."
+      }
+    },
+    "108907261": {
+      "descent": {
+        "zh": "和 Skinwalker 共用顶站。这条线有人说是 35 米，标的约 37 米。一条 70 米绳对折只有 35 米，按标的长度算不够，先核实，或者干脆带两条绳。顶站是一个开口下降环加一枚挂片，2018 年有人说固定在上面的锁磨旧了，用之前先检查。",
+        "en": "Shares the Skinwalker anchor. One climber gives the length as 35 m (115 ft), but it is listed at 37 m (120 ft). One 70 m rope doubled covers only 35 m (115 ft), short of the listed figure, so check first or simply bring two ropes. The anchor is a cold shut and one bolt. In 2018 the locker left on it looked worn, so inspect it first."
+      }
+    },
+    "110450229": {
+      "warn": {
+        "zh": "先要爬 Mini Skirts And Halter Tops 的第 1 段，那里原来的 4 枚挂片 2024 年只剩 1 枚，带上小塞子，先看那条线的提醒。抽绳前先找地方躲好，绳子经常把斜柱上的石头带下来。",
+        "en": "You first climb pitch 1 of Mini Skirts And Halter Tops, where only 1 of 4 bolts was left in 2024, so bring small cams and read the warning on that route. Take cover before pulling your ropes. They often knock rocks off the leaning pillar."
+      }
+    }
+  }
+}

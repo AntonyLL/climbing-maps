@@ -1,0 +1,365 @@
+{
+  "home": {
+    "warn": {
+      "zh": "湿砂岩不能爬。各片区相隔很远，出发前查好准入规定。",
+      "en": "Never climb wet sandstone. Areas are far apart. Check access before driving."
+    }
+  },
+  "sections": [
+    {
+      "title": {
+        "zh": "各片区入口与管理方",
+        "en": "Access and land managers"
+      },
+      "when": "before",
+      "items": [
+        {
+          "t": {
+            "zh": "<b>Wall Street（279 号公路）</b>由美国土地管理局（BLM）管理，白天进入免费。Mountain Project 提醒，这里人多，保护者要站在路肩上。往北 0.5 公里（0.3 英里）的 Jaycee 营地有厕所。去南侧的厕所，从岩区南端的 Indian Writing 标牌算起，再往南走 1.3 公里（0.8 英里）。",
+            "en": "<b>Wall Street (SR 279)</b> is on BLM land with no day-use fee. Mountain Project notes that belayers stand on the busy shoulder. Restrooms are 0.5 km (0.3 mi) north at Jaycee campground. For the southern restrooms, go 1.3 km (0.8 mi) south from the Indian Writing sign at the south end of the climbing area."
+          },
+          "src": [
+            "https://www.mountainproject.com/area/105716961/wall-street",
+            "https://www.blm.gov/sites/default/files/docs/2025-03/FINAL_508%20Complaint_BLM%20Moab%20Visitor%20Guide%207.16.24.pdf"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "<b>Kane Creek</b> 由 BLM 管理，白天进入免费。据 Mountain Project 介绍，去 Ice Cream Parlor 要开 5.8 公里（3.6 英里）土路，沿途全地形车多，扬尘大。过了 Ledges 营地就需要高底盘四驱车。",
+            "en": "<b>Kane Creek</b> is on BLM land with no day-use fee. Mountain Project describes 5.8 km (3.6 mi) of dusty dirt road with heavy ATV traffic on the way to Ice Cream Parlor. Beyond Ledges Campground, use a high-clearance 4WD."
+          },
+          "src": [
+            "https://www.blm.gov/visit/kane-creek-recreation-area",
+            "https://www.mountainproject.com/area/105716967/ice-cream-parlor"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "128 号公路沿线的 <b>Big Bend 抱石区</b>和 Fisher Towers 都由 BLM 管理。去 Fisher Towers，从 191 与 128 号公路交叉口沿 128 号公路往东开 35 公里（22 英里），再转入砂石路开 3.5 公里（2.2 英里）。附近 Sand Flats 的私家车 7 日票为 10 美元。",
+            "en": "The BLM manages <b>Big Bend Bouldering</b> and Fisher Towers along SR 128. To reach Fisher Towers, drive east on SR 128 for 35 km (22 mi) from US 191, then follow the gravel road for 3.5 km (2.2 mi). Nearby Sand Flats charges $10 per vehicle for 7 days."
+          },
+          "src": [
+            "https://www.blm.gov/visit/big-bend-recreation-site",
+            "https://www.blm.gov/visit/fisher-towers-national-recreation-trail",
+            "https://www.blm.gov/visit/sand-flats-recreation-area"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "<b>Castleton Tower</b> 塔下的土地归非营利机构 Utah Open Lands 所有。露营免费，须在线登记。营位和车位先到先得，登记不保证有空位。禁止在地面生火，违者最高罚款 1,000 美元。不得在停车场露营，也不能带拖挂房车。",
+            "en": "The nonprofit Utah Open Lands owns the land below <b>Castleton Tower</b>. Camping is free with online registration. Campsites and parking are first come, first served and are not guaranteed. Ground fires carry a fine of up to $1,000. No camping in the parking lot or camping trailers."
+          },
+          "src": [
+            "https://www.utahopenlands.org/castleton-registration"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "<b>Arches 国家公园 2026 年无需预约入园时段</b>。开放时间内随时可入园，遇到拥堵时可能临时分流。私家车 7 日票为 30 美元，只收银行卡。联邦年卡对美国居民收费 80 美元，对非居民收费 250 美元。",
+            "en": "<b>Arches requires no timed-entry reservation in 2026</b>. Enter during opening hours. Traffic may be diverted during congestion. A 7-day vehicle pass costs $30. Payment is by card only. The America the Beautiful annual pass costs $80 for US residents and $250 for nonresidents."
+          },
+          "src": [
+            "https://www.nps.gov/arch/planyourvisit/index.htm",
+            "https://www.nps.gov/arch/planyourvisit/fees.htm"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "在 <b>Canyonlands</b> 攀岩无需许可，但开车进入 White Rim 或 Needles 的偏远路段须办理许可。Zeus/Moses 步道口禁止露营。Indian Creek 位于 Moab 以南约 64 公里（40 英里），由 BLM Monticello 办公室管理。",
+            "en": "Climbing in <b>Canyonlands</b> requires no permit. Driving the White Rim or Needles backcountry roads requires one. No camping at the Zeus/Moses trailhead. Indian Creek is 64 km (40 mi) south of Moab and is managed by the BLM Monticello Field Office."
+          },
+          "src": [
+            "https://www.nps.gov/cany/planyourvisit/climbing.htm",
+            "https://www.blm.gov/announcement/blm-announces-2026-raptor-avoidance-areas-indian-creek"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "营地与用火规定",
+        "en": "Camping and fire rules"
+      },
+      "when": "before",
+      "items": [
+        {
+          "t": {
+            "zh": "BLM Moab 管理的 26 处营地大多先到先得，通常<b>每晚 20 美元</b>，Horsethief 每晚 25 美元。所有营地都没有饮用水和水电接口。同一地点最多连住 14 天，之后须搬到至少 48 公里（30 英里）外。",
+            "en": "Most of the 26 BLM Moab campgrounds are first come, first served. The usual fee is <b>$20 per night</b> ($25 at Horsethief). None have drinking water or hookups. After 14 days at one location, move at least 48 km (30 mi) away."
+          },
+          "src": [
+            "https://www.blm.gov/sites/default/files/docs/2025-03/FINAL_508%20Complaint_BLM%20Moab%20Visitor%20Guide%207.16.24.pdf"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "Fisher Towers 只有 5 个营位，<b>仅限帐篷</b>，先到先得，每晚 20 美元。房车和拖车不得进入。营地有旱厕，没有饮用水。刷卡缴费须去 Hittle Bottom。",
+            "en": "Fisher Towers has 5 first-come, first-served <b>tent-only</b> sites at $20 per night. No RVs or trailers. There are pit toilets but no drinking water. To pay by card, go to Hittle Bottom."
+          },
+          "src": [
+            "https://www.blm.gov/visit/fisher-towers-national-recreation-trail",
+            "https://www.blm.gov/sites/default/files/docs/2025-03/FINAL_508%20Complaint_BLM%20Moab%20Visitor%20Guide%207.16.24.pdf"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "在 BLM 营地不得捡柴、砍柴或新建火圈。请在镇上买好木柴。离开前用水把篝火浇透，搅拌至完全冷却。出发前到 <b>utahfireinfo.gov</b> 查看禁火令。",
+            "en": "Buy firewood in town. Do not collect or cut wood or build new fire rings at BLM campgrounds. Douse fires with water and stir until cold. Check <b>utahfireinfo.gov</b> for fire restrictions before leaving."
+          },
+          "src": [
+            "https://www.blm.gov/sites/default/files/docs/2025-03/FINAL_508%20Complaint_BLM%20Moab%20Visitor%20Guide%207.16.24.pdf"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "猛禽封闭与季节气候",
+        "en": "Raptor closures and seasons"
+      },
+      "when": "before",
+      "items": [
+        {
+          "t": {
+            "zh": "<b>3–8 月</b>，多处岩壁会为保护猛禽而封闭。Arches 官网逐一列出岩壁和封闭时间，部分从 12 月持续到次年 9 月。Indian Creek 采取自愿避让措施，详情见 BLM 公告，或拨打 435-587-1500 咨询。未查到 BLM Moab 辖区的封闭总表。",
+            "en": "Many raptor closures fall in <b>March–August</b>. Check the Arches website for individual cliffs. Some closures run from December through September. For voluntary avoidance at Indian Creek, check BLM announcements or call 435-587-1500. No consolidated list was found for BLM Moab."
+          },
+          "src": [
+            "https://www.nps.gov/arch/planyourvisit/rockclimbing.htm",
+            "https://www.blm.gov/announcement/blm-removes-five-walls-active-raptor-avoidance-areas-indian-creek",
+            "https://www.blm.gov/office/moab-field-office"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "<b>3–5 月和 9–11 月</b>天气最适合攀岩，游客也最多。夏季气温常超过 38°C（100°F）。美国国家公园管理局建议气温超过 32°C（90°F）时避免剧烈活动，每人每天至少喝 4 升（1 加仑）水。",
+            "en": "<b>March–May and September–November</b> have the best weather and the biggest crowds. Summer temperatures often exceed 38°C (100°F). The National Park Service recommends avoiding strenuous activity above 32°C (90°F) and drinking at least 4 L (1 gal) of water per person daily."
+          },
+          "src": [
+            "https://www.nps.gov/arch/planyourvisit/conditions.htm",
+            "https://www.nps.gov/arch/planyourvisit/index.htm"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "冬季寒冷，<b>偶有降雪，路面也可能结冰</b>。Fisher Towers 步道长 3.5 公里（2.2 英里），沿途几乎没有遮荫，夏季午后酷热。",
+            "en": "Winters are cold with <b>occasional snow and icy roads</b>. The 3.5 km (2.2 mi) Fisher Towers trail has very little shade and gets extremely hot on summer afternoons."
+          },
+          "src": [
+            "https://www.nps.gov/arch/planyourvisit/index.htm",
+            "https://www.blm.gov/visit/fisher-towers-national-recreation-trail"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "这一版没有收录的地方",
+        "en": "Places not covered in this edition"
+      },
+      "when": "before",
+      "items": [
+        {
+          "t": {
+            "zh": "以下片区暂未收录，括号里是普查统计的大致线路数。Dolores River Canyon Bouldering（69 条）、Tusher Canyon（46 条）、Moab Rim Area（38 条）、Salt Valley（34 条）、Lost World Butte Area（32 条）、Onion Creek（30 条）、Labyrinth Canyon（25 条）、Little Valley（25 条）、191 North（15 条）、Sand Flats（13 条）、Tenmile Wash（12 条）、Crackhouse（8 条）、Miscellaneous Scattered Boulders（8 条）、Spring Canyon（7 条）、Big Mesa Area（5 条）、Bartlett Wash（3 条）。",
+            "en": "Areas outside this edition, with approximate route counts from the survey, include Dolores River Canyon Bouldering (69), Tusher Canyon (46), Moab Rim Area (38), Salt Valley (34), Lost World Butte Area (32), Onion Creek (30), Labyrinth Canyon (25), Little Valley (25), 191 North (15), Sand Flats (13), Tenmile Wash (12), Crackhouse (8), Miscellaneous Scattered Boulders (8), Spring Canyon (7), Big Mesa Area (5), Bartlett Wash (3)."
+          },
+          "src": []
+        },
+        {
+          "t": {
+            "zh": "<b>Potash Road（279 号公路）</b> 未收录的停车点包括 Portal Trail、Gold Bar Canyon、Little Canyon、Day Canyon Rim、Offwidths、Pyramid Butte、Shafer Trail / Goosegog。",
+            "en": "Parking areas omitted from the <b>Potash Road (Hwy 279)</b> section include Portal Trail, Gold Bar Canyon, Little Canyon, Day Canyon Rim, Offwidths, Pyramid Butte, Shafer Trail / Goosegog."
+          },
+          "src": []
+        },
+        {
+          "t": {
+            "zh": "<b>River Road（128 号公路）</b> 未收录的停车点包括 Grandstaff Canyon、River Road / Mile 4、River Road / Mile 5、Titanic Boulder、Drinks Canyon、Bear、The Cove、Sandy Beach、River Road / Mile 13、Hittle Bottom、Powerline、Indian Chief、Dewey Bridge。",
+            "en": "Parking areas omitted from the <b>River Road (Hwy 128)</b> section include Grandstaff Canyon, River Road / Mile 4, River Road / Mile 5, Titanic Boulder, Drinks Canyon, Bear, The Cove, Sandy Beach, River Road / Mile 13, Hittle Bottom, Powerline, Indian Chief, Dewey Bridge."
+          },
+          "src": []
+        },
+        {
+          "t": {
+            "zh": "<b>Kane Springs 峡谷</b> 未收录的停车点包括 Moonflower Canyon、Kane Creek / Fickle Finger、Kane Creek / Switchbacks、Kane Creek / Mesa、Ledge A、Ledges / Group Site、Homer and Marge、Hurrah Pass、Jackson Hole Loop、Kane Creek Canyon Trail、Short Circuit Tower、Behind the Rocks。",
+            "en": "Parking areas omitted from the <b>Kane Springs Canyon</b> section include Moonflower Canyon, Kane Creek / Fickle Finger, Kane Creek / Switchbacks, Kane Creek / Mesa, Ledge A, Ledges / Group Site, Homer and Marge, Hurrah Pass, Jackson Hole Loop, Kane Creek Canyon Trail, Short Circuit Tower, Behind the Rocks."
+          },
+          "src": []
+        },
+        {
+          "t": {
+            "zh": "<b>Fisher Towers 塔群</b> 未收录的停车点包括 River Tower。",
+            "en": "Parking areas omitted from the <b>Fisher Towers</b> section include River Tower."
+          },
+          "src": []
+        },
+        {
+          "t": {
+            "zh": "<b>Arches 国家公园</b> 未收录的停车点包括 Courthouse Wash / US 191、Arches Entrance、Arches Visitor Center、Sheep Rock、Courthouse Wash Bridge、Main Park Road / The Weenie、Balanced Rock、Eye of the Whale、The Windows、Wolfe Ranch、Cache Valley Road、Devils Garden / South、Devils Garden、Marching Men、Sunshine Wall。",
+            "en": "Parking areas omitted from the <b>Arches National Park</b> section include Courthouse Wash / US 191, Arches Entrance, Arches Visitor Center, Sheep Rock, Courthouse Wash Bridge, Main Park Road / The Weenie, Balanced Rock, Eye of the Whale, The Windows, Wolfe Ranch, Cache Valley Road, Devils Garden / South, Devils Garden, Marching Men, Sunshine Wall."
+          },
+          "src": []
+        },
+        {
+          "t": {
+            "zh": "<b>313 号公路</b> 未收录的停车点包括 Gemini Bridges Road、Four Arches Canyon、Little Canyon / Rizz、Hell Roaring Rim、Spring Canyon Road。",
+            "en": "Parking areas omitted from the <b>State Highway 313</b> section include Gemini Bridges Road, Four Arches Canyon, Little Canyon / Rizz, Hell Roaring Rim, Spring Canyon Road."
+          },
+          "src": []
+        },
+        {
+          "t": {
+            "zh": "Indian Creek 位于 Moab 以南约 40 英里，属另一个县（San Juan County），不在这张图里。",
+            "en": "Indian Creek is about 40 miles south of Moab in a different county, San Juan County, and is outside this map."
+          },
+          "src": []
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "湿砂岩与攀岩规定",
+        "en": "Wet sandstone and climbing rules"
+      },
+      "when": "onsite",
+      "items": [
+        {
+          "t": {
+            "zh": "BLM 提醒，<b>砂岩潮湿时不要攀爬</b>。湿砂岩更容易受侵蚀，绳子会磨出深沟，保护点也会变弱，机械塞可能脱出。未查到按岩层分别规定雨后等待时间的官方标准。",
+            "en": "The BLM says <b>do not climb wet sandstone</b>. It erodes faster and ropes can cut deep grooves. Anchors weaken and cams can fail. No official drying times by rock layer were found."
+          },
+          "src": [
+            "https://www.blm.gov/programs/recreation/climbing"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "Arches <b>禁止攀爬开口超过 3 英尺（约 0.9 米）的天然拱门</b>，Balanced Rock 全年禁爬。每组最多 5 人，建议免费登记。禁止使用白色镁粉和电钻，不得走扁带。新装挂片须事先获得许可。",
+            "en": "Arches prohibits climbing <b>natural arches with openings over 3 ft (about 0.9 m)</b>. Balanced Rock is closed year-round. Groups are limited to 5 people. Free registration is encouraged. No white chalk, power drills or slacklining. New bolts require a permit."
+          },
+          "src": [
+            "https://www.nps.gov/arch/planyourvisit/rockclimbing.htm",
+            "https://www.nps.gov/arch/learn/management/compendium.htm"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "Canyonlands 也<b>禁止使用白色镁粉</b>，不得使用电钻、提供商业向导服务或走扁带。新装固定锚点须办理许可。为保护野生动物，部分线路会季节性封闭。",
+            "en": "Canyonlands also prohibits <b>white chalk</b>, power drills, commercial guiding and slacklining. New fixed anchors require a permit. Seasonal wildlife closures affect some climbs."
+          },
+          "src": [
+            "https://www.nps.gov/cany/planyourvisit/climbing.htm"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "在 BLM 已开发的营地，请全程给宠物系牵绳，并清理粪便。<b>Arches 禁止宠物进入任何土路步道或岩场</b>，宠物只能在停车场、营地和铺装路面活动。",
+            "en": "Keep pets leashed and pick up their waste in developed BLM campgrounds. <b>Arches prohibits pets on dirt trails and at climbing areas.</b> Keep them in parking lots, campgrounds or on pavement."
+          },
+          "src": [
+            "https://www.blm.gov/sites/default/files/docs/2025-03/FINAL_508%20Complaint_BLM%20Moab%20Visitor%20Guide%207.16.24.pdf",
+            "https://www.nps.gov/arch/planyourvisit/rockclimbing.htm"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "排泄物带出",
+        "en": "Human waste pack-out"
+      },
+      "when": "onsite",
+      "items": [
+        {
+          "t": {
+            "zh": "在 Grand County 的公共土地上，如果没有厕所，<b>必须使用便携式厕所或 WAG bag 排泄物袋，并把粪便带走</b>。",
+            "en": "On public land in Grand County where no toilet is available, <b>use a portable toilet or WAG bag and pack out human waste</b>."
+          },
+          "src": [
+            "https://www.blm.gov/sites/default/files/docs/2025-03/FINAL_508%20Complaint_BLM%20Moab%20Visitor%20Guide%207.16.24.pdf"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "<b>不得把装有粪便的袋子扔进 BLM 普通垃圾箱。</b>请在营业时间送至 Moab Transfer Station（2295 S. Hwy 191）或其他指定投放点。",
+            "en": "<b>Do not put human waste bags in BLM dumpsters.</b> Take them to Moab Transfer Station (2295 S. Hwy 191) during business hours or to a designated disposal site."
+          },
+          "src": [
+            "https://www.blm.gov/sites/default/files/docs/2025-03/FINAL_508%20Complaint_BLM%20Moab%20Visitor%20Guide%207.16.24.pdf"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "手机信号与紧急求助",
+        "en": "Cell service and emergencies"
+      },
+      "when": "onsite",
+      "items": [
+        {
+          "t": {
+            "zh": "Arches 和 Canyonlands 提醒，<b>园内手机信号覆盖极为有限</b>，救援可能要几小时才能到达。攀岩者须具备自救能力。未查到 BLM 对 Moab 岩场信号覆盖情况的官方说明。",
+            "en": "The National Park Service warns that <b>cell coverage is very limited</b> in Arches and Canyonlands. Rescue may take hours. Be prepared for self-rescue. No official coverage statement was found for BLM climbing areas around Moab."
+          },
+          "src": [
+            "https://www.nps.gov/arch/planyourvisit/rockclimbing.htm",
+            "https://www.nps.gov/cany/planyourvisit/climbing.htm"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "紧急求救或需要搜救时，请拨打 <b>911</b>。Grand County 警长办公室的 24 小时电话是 435-259-8115，BLM Moab 办公室的电话是 435-259-2100。最近的医院是 Moab Regional Hospital。",
+            "en": "For emergencies or search and rescue, call <b>911</b>. The Grand County Sheriff’s Office can be reached 24 hours a day at 435-259-8115. The BLM Moab Field Office number is 435-259-2100. The nearest hospital is Moab Regional Hospital."
+          },
+          "src": [
+            "https://www.grandcountyutah.net/240/Sheriff",
+            "https://www.blm.gov/office/moab-field-office",
+            "https://www.nps.gov/arch/planyourvisit/rockclimbing.htm"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

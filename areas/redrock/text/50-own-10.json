@@ -1,0 +1,1843 @@
+{
+  "crags": {
+    "highland": {
+      "way": {
+        "zh": "先按 Sweet Pain、Meetup Wall 走，再沿 Meetup 上方的沟往北走上 Middle Pass（能看到 Calico Basin 和拉斯维加斯大道）。西边那条沟底有松树的陡窄沟（South Gully）不要上。继续往上走，岩壁保持在左手边，到下一条沟底附近有松树的陡窄沟（Southeast Gully）再进。认沟看两处：沟底左下约 9 米的岩面上有一条孤零零的挂片线，进沟先要翻一块约 2.5 米高的陡石，旁边垒了石头垫脚。沿这条 4 级沟手脚并用爬上去，出沟离岩壁右端约 18 米。",
+        "en": "Follow the Sweet Pain and Meetup Wall approach, then continue north up the gully above Meetup to Middle Pass (views of Calico Basin and the Las Vegas Strip). Leave South Gully alone. That is the steep, narrow one to the west with a pine at its foot. Carry on uphill, cliff on your left, until you reach another steep, narrow gully with a pine near its foot, Southeast Gully. Two things confirm it: a lone bolted route on the face about 9 m (30 ft) down and left of the gully's base, and a steep 2.5 m (8 ft) boulder at the start of the scramble with rocks stacked to help you up. The gully is a 4th class scramble and ends about 18 m (60 ft) from the right end of the crag."
+      },
+      "warn": {
+        "zh": "进场最后一段是 4 级的沟，要手脚并用爬上去，开头还得翻一块约 2.5 米高的陡石。",
+        "en": "The approach ends with a 4th class scramble up a gully, starting with a steep 2.5 m (8 ft) boulder."
+      }
+    }
+  },
+  "sectors": {},
+  "routes": {
+    "126666919": {
+      "sum": {
+        "zh": "过了一块反提岩片就开始抠小边，中间有一段光面看着根本没法过，要靠一道左斜的细缝挪进又小又浅的竖直内角。抓点小、动作又难猜，爬着很耗前臂。",
+        "en": "Past an undercling flake the crimping begins, up to a blank stretch that looks impossible. A seam slanting left gets you into a small, shallow vertical corner. Tiny holds and a puzzling sequence make it pumpy."
+      },
+      "loc": {
+        "zh": "岩壁最左边一条，从约 3 米深的沟底起步。",
+        "en": "The leftmost line, starting from the floor of a ravine about 3 m (10 ft) deep."
+      },
+      "gear": {
+        "zh": "10 个挂片，顶站是快挂式下降钩。",
+        "en": "10 bolts to quick-clips."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/126666919/bhrath"
+      ],
+      "status": "unverified"
+    },
+    "126666949": {
+      "sum": {
+        "zh": "岩壁正中那道很陡的朝右内角，顺着缝一直爬到顶站。爬过的人还不多，缝里有点脏，下半截尤其明显。",
+        "en": "A steep crack in the obvious right-facing corner at mid-wall. It has not seen enough traffic to clean up yet, so expect dirt, mostly low down."
+      },
+      "loc": {
+        "zh": "从岩壁下方沟里的松树旁起步。",
+        "en": "Begin beside the pine in the ravine under the wall."
+      },
+      "gear": {
+        "zh": "带 0.5–3 的保护，没写明是机械塞号数还是宽度。和右边的 Wing And A Prayer 共用顶站。",
+        "en": "Gear from 0.5 to 3, with no word on whether that means cam numbers or widths. Shares an anchor with Wing And A Prayer to the right."
+      },
+      "warn": {
+        "zh": "离地约 6 米处有松动的石头，可能是整块的，经过时小心。",
+        "en": "There is loose rock about 6 m (20 ft) up, possibly a whole block. Take care passing it."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/126666949/came-for-the-craic"
+      ],
+      "status": "unverified"
+    },
+    "126666968": {
+      "sum": {
+        "zh": "先顺内角和烟囱爬约 5 米，再跟着挂片转上岩面，顺着一连串岩片爬到顶。爬着刺激，也有点吓人。",
+        "en": "Climb the corner and chimney for about 5 m (15 ft), then let the bolts lead you out onto the face and up a run of flakes. Exciting, with a scary edge to it."
+      },
+      "loc": {
+        "zh": "在朝右大内角的右侧，和 Came For The Craic 一样从沟里的松树旁起步。",
+        "en": "Just right of the big right-facing corner. Like Came For The Craic, it starts by the pine in the ravine."
+      },
+      "gear": {
+        "zh": "9 个挂片，顶站是快挂式下降钩。",
+        "en": "9 bolts to quick-clips."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/126666968/wing-and-a-prayer"
+      ],
+      "status": "unverified"
+    },
+    "126666986": {
+      "sum": {
+        "zh": "开头容易，越往上越陡越难，上半段一直费力，只有一处能好好歇，到最顶上才松下来。右斜内角转直后可以借它往上，再进一道朝右的浅内角到站。",
+        "en": "It opens easily, then keeps getting steeper and harder through a pumpy upper half with a single decent rest, and eases only at the very top. Use the right-leaning corner where it turns vertical, then move into a shallow right-facing one."
+      },
+      "loc": {
+        "zh": "岩壁中间偏右，一大丛灌木后面，挨着一道弯弯的朝右内角起步。",
+        "en": "Right of center, behind a large bush, beside a curving right-facing corner."
+      },
+      "gear": {
+        "zh": "11 个挂片，顶站是快挂式下降钩。下半段也能当传统线爬，走那道弯内角，自放指缝尺寸的保护，再接上面的挂片。",
+        "en": "11 bolts to quick-clips. There is also a trad variation that protects the curving lower corner with finger-size gear and joins the bolts above."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/126666986/full-tartan"
+      ],
+      "status": "unverified"
+    },
+    "126667005": {
+      "sum": {
+        "zh": "低处两级小岩架过后就得抠小边，翻过鼓包上石板，岩面又慢慢仰起来，围成一个大凹窝。最后要在陡处拉一大步才能出凹窝到站。",
+        "en": "After two small ledges the face turns crimpy. Pull a bulge onto a slab that steepens into a big scoop, then make one last big move on steep rock to get out of it and reach the anchor."
+      },
+      "loc": {
+        "zh": "紧靠 Queen Mary's Corner 左侧，和 Jacobites 同一个起步。",
+        "en": "Immediately left of Queen Mary's Corner, on the same start as Jacobites."
+      },
+      "gear": {
+        "zh": "10 个挂片，顶站是快挂式下降钩。",
+        "en": "10 bolts to quick-clips."
+      },
+      "warn": {
+        "zh": "前 4 个挂片和 Jacobites 共用，过了第 4 个要稍往左走，往右就上了那条线。",
+        "en": "The first four bolts are shared with Jacobites. After the fourth, bear slightly left. Right takes you onto that route."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/126667005/culloden"
+      ],
+      "status": "unverified"
+    },
+    "126667030": {
+      "sum": {
+        "zh": "过了第 4 挂往右上，先爬一段较缓的岩面，再从大凹窝的右半边上去，最后并入右边的 Dinna Fash。整条线夹在左右两条中间，挨得很紧。",
+        "en": "Above the fourth bolt head up and right over lower-angled rock, climb the right half of the big scoop and merge with Dinna Fash. The line is squeezed in tight between its neighbors."
+      },
+      "loc": {
+        "zh": "在 Queen Mary's Corner 左边，和 Culloden 同一个起步。",
+        "en": "Left of Queen Mary's Corner. Shares its start with Culloden."
+      },
+      "gear": {
+        "zh": "10 个挂片，顶站是快挂式下降钩。先爬更容易的 Dinna Fash 到站，就能给这条架顶绳。",
+        "en": "10 bolts to quick-clips. Climb the easier Dinna Fash to the shared anchor and you can top-rope this one."
+      },
+      "warn": {
+        "zh": "前 4 个挂片和 Culloden 共用，最末一挂和顶站跟 Dinna Fash 共用。",
+        "en": "Shares the first four bolts with Culloden, and the last bolt and anchor with Dinna Fash."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/126667030/jacobites"
+      ],
+      "status": "unverified"
+    },
+    "126667151": {
+      "sum": {
+        "zh": "沿巨石和主墙夹出的朝左内角往上爬，难度约 5.8。到了内角顶，往左接 Jacobites，或者往右跨上平台接 Dinna Fash，两条通到同一个站。",
+        "en": "The left-facing corner between the big boulder and the main wall goes at about 5.8. From its top, either continue left up Jacobites or step right onto the ledge and finish on Dinna Fash. Both reach the same anchor."
+      },
+      "loc": {
+        "zh": "岩壁最右端，找那块车库大小的巨石。",
+        "en": "At the far right end of the crag, look for the garage-sized boulder."
+      },
+      "gear": {
+        "zh": "一般是顶绳，要先爬 Dinna Fash 或 Jacobites 到站架绳。也能先锋，内角里放手缝尺寸的机械塞，往上接挂片。",
+        "en": "Usually a top-rope, which means climbing Dinna Fash or Jacobites first to reach the anchor. To lead it, place hand-size cams in the corner, then clip the bolts above."
+      },
+      "warn": {
+        "zh": "5.8 只是内角这一段，上面接的 Jacobites 是 5.11b，Dinna Fash 是 5.10a。",
+        "en": "Only the corner is 5.8. Both finishes are harder: Jacobites is 5.11b and Dinna Fash 5.10a."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/126667151/queen-marys-corner"
+      ],
+      "status": "unverified"
+    },
+    "126667043": {
+      "sum": {
+        "zh": "从巨石顶的大平台出发，只有 12 米，近顶时左边的 Jacobites 会并进来。",
+        "en": "A short 12 m (40 ft) pitch off the big ledge on top of the boulder. Jacobites joins from the left near the anchor."
+      },
+      "loc": {
+        "zh": "从车库大小的巨石右侧手脚并用爬上石顶。平台上有两条线，这是左边那条，也是整面墙右数第二条。",
+        "en": "Scramble up the right side of the garage-sized boulder. Of the two lines off its top, this is the left one, second from the right on the whole wall."
+      },
+      "gear": {
+        "zh": "6 个挂片，顶站是快挂式下降钩。最末一挂和顶站跟 Jacobites 共用。",
+        "en": "6 bolts to quick-clips. The last bolt and the anchor are shared with Jacobites."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/126667043/dinna-fash"
+      ],
+      "status": "unverified"
+    },
+    "126667103": {
+      "sum": {
+        "zh": "跟左边的 Dinna Fash 一样从巨石顶的平台出发，同样 12 米，难度标得略高一点。",
+        "en": "Starts on the same boulder-top ledge as Dinna Fash to its left. It is just as short at 12 m (40 ft) and graded slightly harder."
+      },
+      "loc": {
+        "zh": "整面墙最右边一条。从巨石右侧手脚并用爬上石顶，选平台上靠右的线。",
+        "en": "The last route on the right. Scramble up the right side of the garage-sized boulder and take the right-hand line off its top."
+      },
+      "gear": {
+        "zh": "6 个挂片，顶站是快挂式下降钩。",
+        "en": "6 bolts to quick-clips."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/126667103/dinna-ken"
+      ],
+      "status": "unverified"
+    },
+    "120222717": {
+      "sum": {
+        "zh": "抓反提兼侧拉的点起步，脚点不错，往上一拍就到顶沿。第一下比旁边的 Cocaine Biceps 容易，翻顶却难得多。",
+        "en": "Good footholds back up the undercling-sidepull start, and one slap takes you to the lip. That move is easier than the first one on neighboring Cocaine Biceps, but the mantle is much harder."
+      },
+      "loc": {
+        "zh": "Sorange 背面，Cocaine Biceps 左边约 3 米，两条常被认错。这条走较平的岩面和裂缝，那条在凹进去的内角里。",
+        "en": "Right behind Sorange, about 3 m (10 ft) left of Cocaine Biceps and often mistaken for it. This one takes flatter rock with a crack, while Cocaine Biceps sits in a scooped corner."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120222717/cocaine-triceps"
+      ]
+    },
+    "116562024": {
+      "sum": {
+        "zh": "在凹进去的内角里蹲起，抓反提兼侧拉的点，往左上爬过一小段仰角。",
+        "en": "Crouch in a scooped corner on an undercling-sidepull, then climb a short overhang up and to the left."
+      },
+      "loc": {
+        "zh": "Cocaine Triceps 右边约 3 米，认准凹进去的内角，两条常被认错。",
+        "en": "About 3 m (10 ft) right of Cocaine Triceps, which people often confuse with it. Look for the scooped corner."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116562024/cocaine-biceps"
+      ]
+    },
+    "125764377": {
+      "sum": {
+        "zh": "抓内扣的反提点起步，先够到一个偏斜的大把手，再从鼓包下面往左挪到细缝小边，然后翻顶。线很矮，抓点都好。",
+        "en": "Incut underclings lead to a sloping jug, then the line ducks left beneath the bulge to a crimpy seam and the top. It is a lowball, and the holds are good."
+      },
+      "loc": {
+        "zh": "在 Sorange 这块石头上，Welcome to Detroit 左边。",
+        "en": "On the Sorange boulder, left of Welcome to Detroit."
+      },
+      "gear": {
+        "zh": "两块垫子就能护住。",
+        "en": "Two pads are enough to cover it."
+      },
+      "warn": {
+        "zh": "难度说法不一，也有说 V1+ 的，臂展短会更难。",
+        "en": "Grades vary. V1+ has also been suggested, and a short reach makes it harder."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/125764377/the-underworld"
+      ],
+      "status": "unverified"
+    },
+    "119981322": {
+      "sum": {
+        "zh": "低位起步，手往外撑一个带沙的斜面点，右脚跟勾住。往上的点好一些，但还是有沙，最后往右转上岩面。",
+        "en": "Start low with a right heel hook, pressing out on a sandy gaston sloper. The next holds are better but still sandy, and the line finishes right on the face."
+      },
+      "loc": {
+        "zh": "紧挨 Welcome to Detroit 左边。",
+        "en": "Directly left of Welcome to Detroit."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/119981322/booger-sugar"
+      ]
+    },
+    "116190245": {
+      "sum": {
+        "zh": "从大把手起步，往右绕过拐角抓几道槽，把脚跟提到手边勾住，再往左甩一大把，最后撑上去翻顶。",
+        "en": "From the starting jug, pull right to slots around the corner and match a heel beside your hand. One big throw left sets up the mantle."
+      },
+      "loc": {
+        "zh": "石头左边的拐角，挨着 Sorange。",
+        "en": "On the left corner of the boulder, near Sorange."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116190245/welcome-to-detroit"
+      ]
+    },
+    "120119479": {
+      "sum": {
+        "zh": "站着起步，沿左棱往上，主要靠平衡。也可以从旁边那道朝左的小内角起步，爬到同一个结尾，难度一样。",
+        "en": "Stand start up the left arête, where balance matters most. A variation begins in the small left-facing corner and reaches the same finish at the same grade."
+      },
+      "loc": {
+        "zh": "Welcome to Detroit 右边。",
+        "en": "Right of Welcome to Detroit."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120119479/left-arete"
+      ]
+    },
+    "114000113": {
+      "sum": {
+        "zh": "抓两个又凹又能捏的点起步，先把脚找对，再沿小边和横边往上。最后可以踩高去够顶沿的大把手，也可以直接跳过去抓。",
+        "en": "Start on two scooped holds you can pinch. Sort out your feet, work through edges and rails, then either step high or jump for the jug at the lip."
+      },
+      "loc": {
+        "zh": "东南面那道镁粉很重的线，很显眼。",
+        "en": "The obvious chalked-up line on the southeast face."
+      },
+      "gear": {
+        "zh": "一块垫子就行，落地很稳妥。",
+        "en": "One pad is enough, and the falls are clean."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/114000113/sorange"
+      ],
+      "status": "unverified"
+    },
+    "114126089": {
+      "sum": {
+        "zh": "从 Sorange 的两个起步点出发，沿那道明显的横边往右走，脚点很少，到翻顶也不能松劲。",
+        "en": "Take Sorange's two starting holds, then follow the obvious rail right with few footholds. The topout keeps you working."
+      },
+      "loc": {
+        "zh": "起步同 Sorange。",
+        "en": "Same start as Sorange."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/114126089/sorange-traverse"
+      ]
+    },
+    "120119519": {
+      "sum": {
+        "zh": "站着起步，顺着右棱爬到顶。",
+        "en": "Stand start, then follow the right-hand arête to the top."
+      },
+      "loc": {
+        "zh": "Sorange 这块石头的右棱。",
+        "en": "The boulder's right arête."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120119519/arete"
+      ]
+    },
+    "122130476": {
+      "sum": {
+        "zh": "起步要稳住平衡，借着浅浅的小凹坑往上，再高一点边就好抓了。",
+        "en": "A balancey start on thin divots leads to better edges higher up."
+      },
+      "loc": {
+        "zh": "不在 Sorange 这块石头上。到它正西边的冲沟里找另一块石头，线在那块石头东面的左侧。",
+        "en": "Not on the Sorange Boulder itself. Look for another boulder in the wash immediately west of it. The problem climbs the left side of that boulder's east face."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/122130476/pocks"
+      ]
+    },
+    "123736564": {
+      "sum": {
+        "zh": "站到内角最里面，双手并在一道还不错的小横边上起步。整个人左右张开去够一个还行的外撑点，再往左上爬，翻顶难度中等。",
+        "en": "Stand all the way inside the corner with both hands on a decent crimp rail. Spread into a wide iron cross to reach a decent gaston, then climb up and left to a moderately hard topout."
+      },
+      "loc": {
+        "zh": "石头背面靠左的内角里。",
+        "en": "In the corner on the left of the boulder's back side."
+      },
+      "gear": {
+        "zh": "两块垫子。",
+        "en": "Two pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/123736564/cave-left"
+      ],
+      "status": "unverified"
+    },
+    "121702822": {
+      "sum": {
+        "zh": "从齐头高的小边起步，接连两下很凶的动作，够到一个好抓的岩角，过后就轻松多了。",
+        "en": "Start on crimps at head height and fight through two savage moves to a good horn. The climbing is much easier from there on."
+      },
+      "loc": {
+        "zh": "Wald Face 左边，那排小边上有镁粉。",
+        "en": "Left of Wald Face. Look for chalk on the row of crimps."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/121702822/left-of-wald-face"
+      ]
+    },
+    "108731193": {
+      "sum": {
+        "zh": "站着起步，岩面偏石板，先抠几个小边，越往上抓点越好。",
+        "en": "Stand start on a slabby face with small crimps. The holds improve steadily as you climb."
+      },
+      "loc": {
+        "zh": "石头背面，夹在左边的 V5 岩面和右边一片很缓的石板之间。指南书把这块石头叫 Beth Wald。",
+        "en": "On the back of the boulder, between the V5 face to its left and a very low-angle slab to its right. The guidebook calls this the Beth Wald boulder."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/108731193/wald-face"
+      ]
+    },
+    "106650925": {
+      "sum": {
+        "zh": "一路勾着脚跟，沿岩片往中间爬，到最高处翻顶。",
+        "en": "Heel-hook your way along the flake to the high point in the middle, then top out."
+      },
+      "loc": {
+        "zh": "从最左端起步。",
+        "en": "Start at the far left."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106650925/poker-chips"
+      ]
+    },
+    "106650933": {
+      "sum": {
+        "zh": "接着 Poker Chips 往右走，到中间也不翻顶，把整道横边走完，在另一头迈下地，全长约 8 米。",
+        "en": "The longer version of Poker Chips. Skip the topout and stay on the rail all the way across, about 8 m (25 ft), until you can step off at the other end."
+      },
+      "loc": {
+        "zh": "从石头左侧起步。",
+        "en": "Start from the left side of the boulder."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106650933/full-traverse"
+      ]
+    },
+    "113679909": {
+      "sum": {
+        "zh": "这块石头上最吃小边的一条。左手小边、右手侧拉小边起步，和 Potato Chips 一样，但马上往左换到小边，之后不再用那条线的点。小边锋利，好在越往上越好抓。",
+        "en": "The crimpiest problem here. It shares the Potato Chips start, a left crimp and a right sidepull crimp, then goes left at once to a small crimp and leaves that line's holds alone. The edges are sharp but get more positive toward the lip."
+      },
+      "loc": {
+        "zh": "紧挨 Potato Chips 左边。想更难可以蹲起直上，右手抓一个很差的小边，左手反提或抠小边，标 V9。",
+        "en": "Immediately left of Potato Chips. A harder V9 version starts in a crouch on a poor right crimp and a left undercling or crimp, then goes straight up."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/113679909/center"
+      ]
+    },
+    "116680131": {
+      "sum": {
+        "zh": "右手一个小边，左手小边或反提，起步后正对岩面直上。右边 Potato Chips 用的点都不算。",
+        "en": "Start with a small right-hand crimp and a crimp or undercling for the left, then go directly up the face. Holds used on Potato Chips to the right are off limits."
+      },
+      "loc": {
+        "zh": "起步在 Potato Chips 左边约半米。",
+        "en": "Starts about half a meter (a couple of feet) left of Potato Chips."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116680131/center-direct"
+      ]
+    },
+    "114236573": {
+      "sum": {
+        "zh": "双手对拉两个侧拉点起步，比 Potato Chips 多出一两下抠小边的动作。身形小、能缩得紧的人占便宜。",
+        "en": "Pull on a pair of opposing sidepulls, then add one or two crimpy moves before joining Potato Chips. Compact climbers have the edge."
+      },
+      "loc": {
+        "zh": "岩面右侧，找最低的两个好抓的侧拉点。左手那个在 Potato Chips 起步小边左边约 1 米，右手就在那对小边下面一点。",
+        "en": "On the right side of the face, find the two lowest good sidepulls. The left one sits about 1 m (a few feet) to the left of where Potato Chips starts, and the right one is just under those crimps."
+      },
+      "gear": {
+        "zh": "一到两块垫子。",
+        "en": "One or two pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/114236573/potato-chips-low"
+      ],
+      "status": "unverified"
+    },
+    "106650919": {
+      "sum": {
+        "zh": "仰角上抠小边直上，没什么刁钻动作，点都好抓，翻顶稳当，落地区也好。",
+        "en": "Steep and crimpy but never technical. The holds are good, the topout is safe and so is the landing."
+      },
+      "loc": {
+        "zh": "岩面中间偏右，直直往上。",
+        "en": "Right of center, going straight up."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106650919/potato-chips"
+      ]
+    },
+    "108439752": {
+      "sum": {
+        "zh": "沿着好抓但偏圆的横边往左走，最后和 Poker Chips 在同一处翻顶，拿来热身正合适。",
+        "en": "A warm-up traverse left along good but slopey rails, sharing the Poker Chips topout."
+      },
+      "loc": {
+        "zh": "从石头右侧起步。",
+        "en": "Begins on the boulder's right side."
+      },
+      "gear": {
+        "zh": "两块垫子。",
+        "en": "Two pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/108439752/right-lip-traverse"
+      ],
+      "status": "unverified"
+    },
+    "118057327": {
+      "sum": {
+        "zh": "坐得特别低，双手并在最矮的横边上，脚尖或脚跟要远远伸出去勾住，人才离得了地。抓到岩片上的大把手后，翻顶就容易了。",
+        "en": "A very low sit start matched on the bottom rail, with a toe or heel stretched far out to get you off the ground. Once you have the flake jugs, the topout is easy."
+      },
+      "loc": {
+        "zh": "Potato Chips 右边最低的横边。可以直接翻顶，也可以接 Right Lip Traverse，难度不变。",
+        "en": "On the lowest rails right of Potato Chips. Finish directly or along Right Lip Traverse. The grade is the same either way."
+      },
+      "gear": {
+        "zh": "一到四块垫子。",
+        "en": "One to four pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118057327/stale-chips"
+      ],
+      "status": "unverified"
+    },
+    "122055516": {
+      "sum": {
+        "zh": "Square Arête 的坐起版，抓裂缝和右手的侧拉点起步，基本就看那一下难动作。",
+        "en": "Square Arête from a sit, starting on the crack and right-hand sidepull. It really comes down to one hard move."
+      },
+      "loc": {
+        "zh": "和 Square Arête 同一条线，起步低到几乎贴地。",
+        "en": "Same line as Square Arête, from the lowest start possible."
+      },
+      "gear": {
+        "zh": "一块垫子，也许还用得上一块薄垫。",
+        "en": "One pad, and maybe a slider."
+      },
+      "warn": {
+        "zh": "难度说法不一，这里标 V8-，也有标 V9 的。",
+        "en": "Opinions on the grade differ. It is listed at V8- here, but V9 has also been given."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/122055516/square-arete-low"
+      ],
+      "status": "unverified"
+    },
+    "121883189": {
+      "sum": {
+        "zh": "很矮的一条，靠双手往里夹着两条棱往上爬。",
+        "en": "A lowball climbed by squeezing the two arêtes."
+      },
+      "loc": {
+        "zh": "起步时左手抓左棱，右手反提右棱的底部。",
+        "en": "Start with the left hand on the left arête and the right hand underclinging the bottom of the right arête."
+      },
+      "warn": {
+        "zh": "坐起版难得多，难度有 V9 和 V8- 两种说法。",
+        "en": "The sit start is much harder, given V9 by some and V8- by others."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/121883189/square-arete"
+      ]
+    },
+    "121377194": {
+      "sum": {
+        "zh": "坐起抠小边，直接上 Square Arête 右边那面岩面。",
+        "en": "Sit start on crimps, then climb the face immediately right of Square Arête."
+      },
+      "loc": {
+        "zh": "在 $600 Boulder 的下坡方向，从 Butterfly Kiss 往左一转过拐角就是。",
+        "en": "Downhill from the $600 Boulder, around the corner to the left of Butterfly Kiss."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/121377194/pink-voltage"
+      ]
+    },
+    "113852043": {
+      "sum": {
+        "zh": "右手侧拉，左手用整个手掌裹住岩石起步，然后顺着棱往上。",
+        "en": "Right hand on a sidepull, left hand wrapped around the rock, then follow the arête up."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/113852043/hound-dog-arete"
+      ]
+    },
+    "111338570": {
+      "sum": {
+        "zh": "在屋檐下抓反提点起步，往左伸到檐口外面的小边。接着往左上拉一大步，这一下最难，过了就翻顶。线很矮。",
+        "en": "Start beneath the roof on an undercling and reach left to a crimp past the lip. The next big move, up and left, is the crux. Top out from there. Lowball."
+      },
+      "loc": {
+        "zh": "在 $600 Boulder 的下坡方向。",
+        "en": "Downhill from the $600 Boulder."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/111338570/butterfly-kiss"
+      ]
+    },
+    "120213946": {
+      "sum": {
+        "zh": "在屋檐下的裂缝底端坐起。也可以先把脚塞进去起步，倒挂着一点点往外蹭，再翻过檐口。",
+        "en": "Sit start at the base of the crack under the roof. For more fun, go in feet first, hang like a bat and shimmy out before pulling over the lip."
+      },
+      "loc": {
+        "zh": "在 $600 Boulder 的下坡方向。",
+        "en": "Downhill from the $600 Boulder."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120213946/crack-right"
+      ]
+    },
+    "120256456": {
+      "sum": {
+        "zh": "坐起，左手小边，右手抓一个只容手指的好点。勾上左脚跟，把左手换到浅浅的捏点，再想办法够到顶上的大把手。",
+        "en": "Sit with your left hand on a crimp and your right in a finger jug. Set a left heel, move the left hand to a shallow pinch and work out the way to the jugs on top."
+      },
+      "loc": {
+        "zh": "Hound Dog Arete 右边。",
+        "en": "Right of Hound Dog Arete."
+      },
+      "gear": {
+        "zh": "一到两块垫子。",
+        "en": "One or two pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120256456/family-feud"
+      ],
+      "status": "unverified"
+    },
+    "123953521": {
+      "sum": {
+        "zh": "歇着的时候可以上去玩的石板，嫌简单就试试不用手。",
+        "en": "A slab to play on between attempts. If that feels too easy, leave your hands out of it."
+      },
+      "loc": {
+        "zh": "Earth Angel 左边，一眼就能看到的那片约 45 度的石板。",
+        "en": "Left of Earth Angel, on the obvious slab at roughly 45 degrees."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/123953521/twinkle-toes"
+      ]
+    },
+    "106705820": {
+      "sum": {
+        "zh": "抓大把手坐起，够到顶沿后撑上去。这块石头上还有更难的撑起动作，可以先拿它练手。",
+        "en": "Sit start on the jug, reach the lip and mantle. Good practice for the harder press moves elsewhere on the boulder."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106705820/earth-angel"
+      ]
+    },
+    "124080785": {
+      "sum": {
+        "zh": "沿顶沿往右上走到石头最高点，再翻顶。难不难跟身高有关。",
+        "en": "Follow the lip up and rightward to the highest point of the boulder, then top out. The difficulty depends on your height."
+      },
+      "loc": {
+        "zh": "起步同 Earth Angel。",
+        "en": "Same start as Earth Angel."
+      },
+      "gear": {
+        "zh": "带几块垫子。",
+        "en": "Bring a few pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/124080785/stoney-point-traverse"
+      ],
+      "status": "unverified"
+    },
+    "106705830": {
+      "sum": {
+        "zh": "从 Angel Dyno 的起步点差不多直直往上，右手去抠一个不大但很好抓的小边。脚踩对了，再长长一伸够到顶沿，撑上去翻顶。",
+        "en": "Head almost straight up to a right-hand crimp that is small but positive. With your feet in the right place, make the long reach to the lip and mantle."
+      },
+      "loc": {
+        "zh": "起步同 Angel Dyno。",
+        "en": "Same start as Angel Dyno."
+      },
+      "gear": {
+        "zh": "带垫子，旁边有人保护会更安心。",
+        "en": "A pad, plus a spotter for peace of mind."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106705830/the-huck"
+      ],
+      "status": "unverified"
+    },
+    "106378785": {
+      "sum": {
+        "zh": "抓的边越来越小，最后得一跳去抓一个朝左的点，抓稳了翻顶就很轻松。能不能跳到跟身高有关。",
+        "en": "The edges keep shrinking until you throw for a left-facing hold. Stick that and the topout is casual. Height makes a difference."
+      },
+      "loc": {
+        "zh": "石头正中间，那面微仰的显眼岩面。",
+        "en": "Dead center on the boulder's obvious, gently overhanging face."
+      },
+      "gear": {
+        "zh": "带上垫子，再叫几个朋友在旁边保护。",
+        "en": "Bring pads and friends to spot."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106378785/angel-dyno"
+      ],
+      "status": "unverified"
+    },
+    "120554237": {
+      "sum": {
+        "zh": "双手并在低处一道朝左的好横边上坐起，先够右边的好侧拉，换好脚，再一大步上到 Angel Dyno 的起步把手，接着爬完。大动作多，还要勾脚跟。",
+        "en": "Sit start matched on a good left-facing rail and move to a good right sidepull. Reset your feet, make a big move to the Angel Dyno starting jugs and finish that problem. Expect big moves and heel hooks."
+      },
+      "loc": {
+        "zh": "起步横边在 Angel Dyno 和 The Huck 起步点的左下方。",
+        "en": "The starting rail is down and left of the first hold on Angel Dyno and The Huck."
+      },
+      "gear": {
+        "zh": "多带垫子，找几个靠得住的人在旁边保护。",
+        "en": "Plenty of pads and good spotters."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120554237/angel-dyno-sit"
+      ],
+      "status": "unverified"
+    },
+    "113907839": {
+      "sum": {
+        "zh": "从低横边坐起，沿干净的仰棱往左上，左手抠小边，右手压一个很烂的斜面点。身体要绷紧，发力够到左手那道横边，难点就过了，后面都是好点。",
+        "en": "From a sit on the low rail, work up and left along a clean overhanging arête with a small left crimp and an awful right sloper. Stay tight for the powerful crux to the left-hand rail. The finishing holds are excellent."
+      },
+      "loc": {
+        "zh": "石头右侧的棱，在 Angel Dyno 右边。",
+        "en": "The arête on the right side of the boulder, right of Angel Dyno."
+      },
+      "gear": {
+        "zh": "两块垫子。",
+        "en": "Two pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/113907839/progressive-guy"
+      ],
+      "status": "unverified"
+    },
+    "200870118": {
+      "sum": {
+        "zh": "双手并在小边上起步，越过仰角有个好把手，撑上去翻顶也容易。没有明显难点，费心思的只有起步的脚点，适合给 The Prowler 热身。",
+        "en": "Match on a small crimp, pull over the steep part on a good jug and finish with an easy mantle. There is no real crux beyond finding feet for the start. A light warm-up for The Prowler."
+      },
+      "loc": {
+        "zh": "The Prowler 左边约半米。",
+        "en": "About half a meter (2 ft) left of The Prowler."
+      },
+      "gear": {
+        "zh": "带垫子，旁边有人保护。",
+        "en": "Pads and a spotter."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/200870118/the-spence"
+      ],
+      "status": "unverified"
+    },
+    "116107567": {
+      "sum": {
+        "zh": "蹲起，左手抓棱，右手抠岩面中间一个对向的小边，多数人靠脚尖勾住右棱才稳得住。线短，但从起步到上面的大把手那几下很使劲，之后翻顶容易。",
+        "en": "Crouch with the left hand on the arête and the right on an opposing crimp in mid-face. Most people toe-hook the right arête to get established. It is short and intense up to the jugs, and the topout is easy."
+      },
+      "loc": {
+        "zh": "就是那道船头一样的尖棱。",
+        "en": "The obvious ship's-prow feature."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116107567/the-prowler"
+      ]
+    },
+    "123478404": {
+      "sum": {
+        "zh": "玩法是不许用手。左脚踩低处的平边，右脚蹬上内角右壁，撑开腿，轻轻踩着摩擦往上，到内角右上方再大步跨进大凹窝。",
+        "en": "The rule is no hands. Set your left foot on a low flat edge, kick the right onto the right wall of the corner, then stem and smear to its upper right before one big step into the large scoop."
+      },
+      "loc": {
+        "zh": "The Prowler 右边（东）约 3 米，外形像浪头的那块石头。",
+        "en": "On the wave-shaped boulder about 3 m (10 ft) right (east) of The Prowler."
+      },
+      "warn": {
+        "zh": "在顶上可能会滑，带一两块垫子，旁边要有人保护。",
+        "en": "You could slip near the top, so use one or two pads and a spotter."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/123478404/halfpipe-surfer"
+      ]
+    },
+    "107030493": {
+      "sum": {
+        "zh": "这块石头上一条轻松的热身线。",
+        "en": "A relaxed warm-up on this boulder."
+      },
+      "loc": {
+        "zh": "石头东侧。",
+        "en": "East side of the boulder."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107030493/across-the-choss"
+      ]
+    },
+    "106056281": {
+      "sum": {
+        "zh": "岩面微仰，起步的点很小，左手抠指洞，右手抓低一些的小边。真正难的就一两下，过了就稳了。",
+        "en": "The face overhangs slightly and the starting holds are small: a pocket for the left hand and a lower crimp for the right. Get through a move or two and you have it."
+      },
+      "loc": {
+        "zh": "东南面那条显眼的线，认准一个明显的指洞。",
+        "en": "The obvious line on the southeast face. Look for the distinctive pocket."
+      },
+      "gear": {
+        "zh": "一到两块垫子。",
+        "en": "One or two pads."
+      },
+      "descent": {
+        "zh": "从石头的另一侧下来。",
+        "en": "Come down the opposite side of the boulder."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106056281/the-pearl"
+      ],
+      "status": "unverified"
+    },
+    "107444907": {
+      "sum": {
+        "zh": "The Pearl 的坐起版，左右手都从更低的点开始，多爬两下再接上站起的起点。据说低处岩石慢慢磨蚀，脚点比以前多了。",
+        "en": "The Pearl from a sit, with lower holds for both hands and a couple of extra moves into the stand start. Erosion has reportedly created more footholds near the ground over the years."
+      },
+      "loc": {
+        "zh": "起步就在 The Pearl 正下方。",
+        "en": "Directly below the start of The Pearl."
+      },
+      "gear": {
+        "zh": "一到两块垫子。",
+        "en": "One or two pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107444907/pearl-necklace"
+      ],
+      "status": "unverified"
+    },
+    "106652005": {
+      "sum": {
+        "zh": "站在斜坡上起步，抓点好像全都朝着别扭的方向，得顺着它们一路翻上去。",
+        "en": "Stand on the ramp to start, then work with holds that all seem to point the wrong way up to the topout."
+      },
+      "loc": {
+        "zh": "紧挨 The Pearl 右边。",
+        "en": "Just right of The Pearl."
+      },
+      "warn": {
+        "zh": "难度说法不一，有本指南书标 V4。",
+        "en": "Grades vary. One guidebook calls it V4."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106652005/the-clam-bumper"
+      ]
+    },
+    "116980157": {
+      "sum": {
+        "zh": "先往左伸到一道全是大把手的裂缝，再往右接上几个好把手，翻顶很容易。",
+        "en": "Go left to a juggy crack, then move back right on good jugs to a simple topout."
+      },
+      "loc": {
+        "zh": "起步同 The Clam Bumper。",
+        "en": "Same start as The Clam Bumper."
+      },
+      "gear": {
+        "zh": "带垫子，旁边有人保护。",
+        "en": "A pad and a spotter."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116980157/clam-bumper-right"
+      ],
+      "status": "unverified"
+    },
+    "126854254": {
+      "sum": {
+        "zh": "从左到右横穿整个东面，中间有一大步很吃肩膀，过去就到 Jenna's Jewelry 的起步点，再一跳到顶。",
+        "en": "A left-to-right traverse of the full east face. A big shoulder move takes you to the start of Jenna's Jewelry, and a dyno finishes it."
+      },
+      "loc": {
+        "zh": "从东面左侧的大把手起步。",
+        "en": "Start on the jugs at the left end of the east face."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/126854254/vajazzled"
+      ]
+    },
+    "202867946": {
+      "sum": {
+        "zh": "抓着大把手沿东北角往上爬。",
+        "en": "Follow jugs up the northeast corner."
+      },
+      "loc": {
+        "zh": "就在人多的东面和把手更多的北面交界的转角上。",
+        "en": "On the corner where the popular east face meets the juggier north face."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/202867946/northeast-corner"
+      ]
+    },
+    "107030486": {
+      "sum": {
+        "zh": "从头到尾都没有明显的难点。",
+        "en": "No real crux from bottom to top."
+      },
+      "loc": {
+        "zh": "这块石头的北侧。",
+        "en": "North side of the boulder."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107030486/six-pack"
+      ]
+    },
+    "110224533": {
+      "sum": {
+        "zh": "从岩面正中往上，点很好抓，但边缘非常锋利。",
+        "en": "Straight up the center on holds that are positive but very sharp."
+      },
+      "loc": {
+        "zh": "东北面正中间。",
+        "en": "The middle of the northeast face."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/110224533/northeast-face-center"
+      ]
+    },
+    "110224675": {
+      "sum": {
+        "zh": "抓着岩片上的大把手爬，或者一路反拉到顶。想塞缝也行，难度一样，只是更疼。",
+        "en": "Use the jugs on the flake or lieback it all the way. Jamming goes at the same grade if you don't mind the pain."
+      },
+      "loc": {
+        "zh": "石头正中那块显眼的岩片，上面都是镁粉。",
+        "en": "The obvious chalked flake in the middle of the boulder."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/110224675/the-spreader"
+      ]
+    },
+    "106652010": {
+      "sum": {
+        "zh": "双手抓住一道好岩台，一跳到顶沿，不想跳也能静态够上去。还有个限点玩法，改跳起步点左边那个皇冠形的大岩角。",
+        "en": "Start with your hands on a good ledge and dyno to the lip, or do it statically. As an eliminate, jump for the juggy crown-shaped horn left of the starting holds."
+      },
+      "loc": {
+        "zh": "从 The Pearl 和 The Clam Bumper 往右，转过拐角就是。",
+        "en": "From The Pearl and The Clam Bumper, go right and around the corner."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106652010/jennas-jewelry"
+      ]
+    },
+    "113882435": {
+      "sum": {
+        "zh": "沿斜台往左横移，离开斜台后身子压低，只用檐口下面的点继续往左，够到左边一道好槽，再从鼓包左侧翻顶。",
+        "en": "Traverse the shelf left. Where you leave it, stay low and keep moving left, using only holds below the lip, until you gain a good slot. Finish around the left side of the bulge."
+      },
+      "loc": {
+        "zh": "在那道大斜台上，和 The Wave 同一个起步。",
+        "en": "On the big shelf, starting where The Wave does."
+      },
+      "warn": {
+        "zh": "The Wave 离开斜台转上去的地方，下方有块石头，这条也从那附近经过，先看好落地区。",
+        "en": "The Wave has a boulder below the point where it leaves the shelf. This line passes the same area, so check the landing."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/113882435/the-wave-left"
+      ]
+    },
+    "113802237": {
+      "sum": {
+        "zh": "双手和一只脚跟搭上斜台最右端起步，往左横移，抠住小边后甩向转折处的大把手，再沿棱翻上去。上面多是斜面点，藏着几个好把手，脚点难找，可以勾脚跟。",
+        "en": "Start at the far right of the slopey shelf with both hands and a heel on. Traverse left, hit a crimp, throw for a jug at the turn and climb the arête on slopers and a few hidden jugs. Footholds are hard to spot, but you can heel-hook."
+      },
+      "loc": {
+        "zh": "这块石头上的主线。",
+        "en": "The boulder's main line."
+      },
+      "warn": {
+        "zh": "转上棱翻顶的那一处，下方有块石头，掉下来容易撞到背。除了垫子，旁边还要有人保护。",
+        "en": "A boulder below the transition into the topout can catch your back if you fall. Use a spotter as well as a pad."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/113802237/the-wave"
+      ]
+    },
+    "125563681": {
+      "sum": {
+        "zh": "抓 The Wave 下方的侧拉起步，先上到它的起步点，再把整条爬完。",
+        "en": "Begin on the sidepull below The Wave, move into that problem's starting holds, then climb the rest of it."
+      },
+      "gear": {
+        "zh": "垫子要多带几块。",
+        "en": "Bring a good number of pads."
+      },
+      "warn": {
+        "zh": "后半段就是 The Wave，转上棱翻顶的那一处，下方有块石头，掉下来容易撞到背。",
+        "en": "The rest is The Wave, with a boulder below the transition into the topout that can catch your back."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/125563681/the-wave-low"
+      ],
+      "status": "unverified"
+    },
+    "120512326": {
+      "sum": {
+        "zh": "双手和右脚跟搭上斜台右端起步，一边往左走一边往斜台高处挪，到尽头就直上翻顶。",
+        "en": "Put both hands and your right heel on the right end of the shelf. Work left and gradually up it to the end, then go straight up to the top."
+      },
+      "loc": {
+        "zh": "起步同 The Wave。",
+        "en": "Same start as The Wave."
+      },
+      "gear": {
+        "zh": "两块垫子，旁边至少要有一个人保护。",
+        "en": "A couple of pads and at least one spotter."
+      },
+      "warn": {
+        "zh": "线下方有块石头，摔上去可能重伤。",
+        "en": "There is a boulder beneath this line. Landing on it could injure you badly."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120512326/right-exit"
+      ],
+      "status": "unverified"
+    },
+    "115962906": {
+      "sum": {
+        "zh": "从 The Wave 的起步点直接往上，可以撑上去，也可以一大步够上去。",
+        "en": "Go straight up from The Wave's starting holds with a mantle or one big move."
+      },
+      "loc": {
+        "zh": "就在 The Wave 的起步处。",
+        "en": "At the start of The Wave."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/115962906/wave-direct"
+      ]
+    },
+    "123621594": {
+      "sum": {
+        "zh": "抓侧拉大把手坐起，直接往顶沿去，再按 Wave Direct 收尾。",
+        "en": "Sit start on the sidepull jug, aim for the lip and finish up Wave Direct."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/123621594/wave-direct-sit"
+      ]
+    },
+    "200417113": {
+      "sum": {
+        "zh": "在右边低处坐起，把脚跟甩上去，顺着 The Wave 上方的外沿往左横移，到内角处跟 Right Exit 一样翻顶。",
+        "en": "Sit start low on the right, throw a heel up and traverse left along the upper lip above The Wave. Top out at the corner as for Right Exit."
+      },
+      "loc": {
+        "zh": "The Wave 起步点右边，紧挨仙人掌，低处有明显的岩皮小疙瘩。",
+        "en": "Right of The Wave's start, low beside the cactus, on obvious patina nubs."
+      },
+      "warn": {
+        "zh": "起步紧挨仙人掌。收尾和 Right Exit 相同，那条线下方有块石头，摔上去可能重伤。",
+        "en": "The start is right next to a cactus. The finish is shared with Right Exit, where a boulder underneath could injure you badly."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/200417113/the-wave-high"
+      ]
+    },
+    "200363210": {
+      "sum": {
+        "zh": "踩一个不错的小脚点起步，两道斜台都不能碰。好点隔得有点远，中间有不少小凸起可以过渡。",
+        "en": "Start on a decent foot jib and climb without either shelf. The good holds are a little far apart, but there are plenty of nubs to use in between."
+      },
+      "loc": {
+        "zh": "从 The Wave 往右一拐就到，在大仙人掌的右边。",
+        "en": "Just around to the right from The Wave, on the right side of the big cactus."
+      },
+      "warn": {
+        "zh": "别往左爬太多，不然会掉到仙人掌上。垫子也不要压着它。",
+        "en": "Straying too far left puts the cactus in your fall line. Keep your pad off it too."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/200363210/tortilla-mountain"
+      ]
+    },
+    "114126042": {
+      "sum": {
+        "zh": "抓最左边那道明显的反提槽起步，顺着岩面上天然好走的那道往右上爬。",
+        "en": "Pull on from the leftmost obvious undercling slot and follow the natural weakness up and right."
+      },
+      "loc": {
+        "zh": "Monkey Crack 左边的棱上。",
+        "en": "On the arête just left of Monkey Crack."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/114126042/left-left"
+      ]
+    },
+    "114126051": {
+      "sum": {
+        "zh": "站着抠小边起步，脚踩高了再拉起来，沿那道明显好走的线往上。",
+        "en": "Stand start on crimps, set your feet high, pull on and follow the natural weakness up."
+      },
+      "loc": {
+        "zh": "Left Left 右边约 1 米，正好在那道好走的线下方。",
+        "en": "About 1 m (3 ft) right of Left Left, directly under the line it climbs."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/114126051/left"
+      ]
+    },
+    "107849034": {
+      "sum": {
+        "zh": "一道明显的裂缝，岩面上也有点可以抓。",
+        "en": "An obvious crack with extra holds on the face."
+      },
+      "loc": {
+        "zh": "石头东南侧，紧挨着小路。",
+        "en": "Southeast side of the boulder, right beside the trail."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107849034/monkey-crack"
+      ]
+    },
+    "123510628": {
+      "sum": {
+        "zh": "大体顺着一道道横边往右横移，最后按 Curious George 的走法翻顶。",
+        "en": "Traverse right, mostly along the rails, and finish as Curious George does."
+      },
+      "loc": {
+        "zh": "起步同 Monkey Crack。",
+        "en": "Same start as Monkey Crack."
+      },
+      "gear": {
+        "zh": "人往右走，垫子也要跟着往右挪。",
+        "en": "Keep moving the pads right as you traverse."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/123510628/the-rising-sun"
+      ],
+      "status": "unverified"
+    },
+    "108731202": {
+      "sum": {
+        "zh": "坐起抠小边，上面多半有镁粉。岩面上有几下小边要使劲拉，过后点变好，再翻顶。",
+        "en": "Sit start on crimps that are probably chalked. A few powerful pulls on small edges bring you to better holds and the top."
+      },
+      "loc": {
+        "zh": "在 Monkey Crack 和 Center Face 之间。",
+        "en": "Between Monkey Crack and Center Face."
+      },
+      "gear": {
+        "zh": "带垫子，旁边有人保护。",
+        "en": "A pad and a spotter."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/108731202/right-of-crack"
+      ],
+      "status": "unverified"
+    },
+    "114126068": {
+      "sum": {
+        "zh": "抠钝棱上内扣的好小边坐起，脚在大岩洞里有好几处可踩。拉起来后几下小边很费力，翻顶就轻松了。",
+        "en": "Sit start on good incuts right on the blunt arête, with a choice of footholds in the big hueco. A few powerful crimp moves lead to a casual topout."
+      },
+      "loc": {
+        "zh": "Monkey Crack 右边那道钝棱。",
+        "en": "The blunt arête right of Monkey Crack."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/114126068/blunt-arete"
+      ]
+    },
+    "108731189": {
+      "sum": {
+        "zh": "抓朝左的岩片坐起，然后直直往上，中间有几下要发力。",
+        "en": "Sit start on a left-facing flake and climb straight up, with a few powerful moves along the way."
+      },
+      "loc": {
+        "zh": "在 Monkey Crack 右边、Seam 左边。",
+        "en": "Right of Monkey Crack and left of Seam."
+      },
+      "gear": {
+        "zh": "带垫子，旁边有人保护。",
+        "en": "A pad and a spotter."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/108731189/center-face"
+      ],
+      "status": "unverified"
+    },
+    "121742287": {
+      "sum": {
+        "zh": "左右手各抠细缝一边的小边起步，再过一个小边，上面就是好抓的岩皮，直接翻顶。",
+        "en": "Crimp on either side of the seam to start, pull up to one more crimp, then finish on good patina."
+      },
+      "loc": {
+        "zh": "Center Face 右边、Curious George 左边那道挺明显的细缝。",
+        "en": "The fairly obvious seam between Center Face and Curious George."
+      },
+      "gear": {
+        "zh": "一到两块垫子。够不到右手起步点的话，可能要把垫子叠起来。",
+        "en": "One or two pads. You might need to stack them to reach the right-hand start."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/121742287/seam"
+      ],
+      "status": "unverified"
+    },
+    "114000041": {
+      "sum": {
+        "zh": "坐起，双手并在一个小边侧拉上，再一大步够到大平点。",
+        "en": "Sit start matched on a crimpy sidepull, then go big to a large flat hold."
+      },
+      "loc": {
+        "zh": "石头背面的拐角，Hyperglide 左边隔几条线。",
+        "en": "On the boulder's back corner, a few problems left of Hyperglide."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/114000041/curious-george"
+      ]
+    },
+    "113880181": {
+      "sum": {
+        "zh": "坐起，连着几下抠小边够到岩面上的断缝，再从上面翻顶。",
+        "en": "From a sit, crimp up to the break and top out above it."
+      },
+      "loc": {
+        "zh": "东北面左侧。",
+        "en": "Left side of the northeast face."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/113880181/northeast-face-left"
+      ]
+    },
+    "116621137": {
+      "sum": {
+        "zh": "一条连线横移：往右绕着石头走，最后降下来接上 Monkey Bar Direct 的起步，再把那条整条爬完。",
+        "en": "A link-up that traverses right around the boulder, drops down to where Monkey Bar Direct begins, then climbs all of that problem."
+      },
+      "loc": {
+        "zh": "从 Northeast Face Left 起步，换成从 Monkey Bars 起步会稍容易。结尾也能换：走 Hyperglide 整条约 V6，走 Monkey Bar Right 叫 12 Monkeys，V8。",
+        "en": "Starts on Northeast Face Left. Starting on Monkey Bars is a touch easier. You can also finish up Hyperglide, which makes the link-up maybe V6, or up Monkey Bar Right, a version called 12 Monkeys (V8)."
+      },
+      "gear": {
+        "zh": "Monkey Bar Direct 那段要铺垫子，前面的横移不铺大概也行。",
+        "en": "Pad the Monkey Bar Direct section. You can probably do without on the traverse."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116621137/peter-north-pump"
+      ],
+      "status": "unverified"
+    },
+    "113880208": {
+      "sum": {
+        "zh": "抠着指洞坐起，再爬上方的岩面。",
+        "en": "Sit start on pockets, then take the face above."
+      },
+      "gear": {
+        "zh": "一到两块垫子。",
+        "en": "One or two pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/113880208/pockets"
+      ],
+      "status": "unverified"
+    },
+    "107074342": {
+      "sum": {
+        "zh": "起步多低自己定，先上到大反提点。在屋檐下稳住后，右手侧拉一个捏点，左手从几个小边里挑一个，再使劲拉，左手去够很远的小边。",
+        "en": "Get up to the big undercling from as low a start as you like. Under the roof, take the pinch-sidepull with your right hand and pick one of several left crimps, then crank to another left-hand crimp that feels a long way off."
+      },
+      "loc": {
+        "zh": "起步同 Monkey Bars，但不往右横移，直接朝左上爬出洞。",
+        "en": "Start as for Monkey Bars, but exit the cave up and left instead of traversing right."
+      },
+      "gear": {
+        "zh": "两到四块垫子。",
+        "en": "Two to four pads."
+      },
+      "warn": {
+        "zh": "翻顶不难，但位置高。",
+        "en": "The topout is easy but high."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107074342/hyperglide"
+      ],
+      "status": "unverified"
+    },
+    "106657521": {
+      "sum": {
+        "zh": "抓着洞里的大把手往右横移，到拐角开始往上，再从反提点大幅甩向棱上内扣的大把手，后面都是大点。不想甩，也能借浅指洞交叉过去，就是有点吓人。",
+        "en": "Swing right on the cave's big jugs, then start up at the corner. The big throw goes from an undercling to an incut jug on the arête, or you can make a scary cross off a shallow pocket. Big holds lead to the top."
+      },
+      "loc": {
+        "zh": "从洞左侧最左边的大把手坐起。",
+        "en": "Sit start on the leftmost jug, at the left side of the cave."
+      },
+      "gear": {
+        "zh": "两到三块垫子。",
+        "en": "Two or three pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106657521/monkey-bars"
+      ],
+      "status": "unverified"
+    },
+    "202093496": {
+      "sum": {
+        "zh": "抓大把手直上，借一个还行的反提点伸出长长一步，够到上面的小边，再往上点就越来越好。",
+        "en": "Head straight up on jugs, then use a decent undercling to make a long move to crimps. The holds get better from there to the top."
+      },
+      "loc": {
+        "zh": "石头船头状尖棱的正下方，在满是大把手的仰角右侧。再往前就进 Monkey Bar Traverse 了。",
+        "en": "Under the boulder's prow, on the right side of the juggy overhang, just short of where Monkey Bar Traverse takes over."
+      },
+      "gear": {
+        "zh": "三块垫子。",
+        "en": "Three pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/202093496/prow-direct"
+      ],
+      "status": "unverified"
+    },
+    "105937677": {
+      "sum": {
+        "zh": "横移时比 Monkey Bars 压得低一些，够到 Monkey Bar Direct 的小边，再按那条收尾。",
+        "en": "A link-up that stays a bit lower than Monkey Bars to reach the crimps on Monkey Bar Direct, then finishes up that problem."
+      },
+      "loc": {
+        "zh": "起步同 Monkey Bars。",
+        "en": "Same start as Monkey Bars."
+      },
+      "gear": {
+        "zh": "收尾那段建议铺垫子。",
+        "en": "Pad the finish."
+      },
+      "descent": {
+        "zh": "从石头西北侧往下爬，踩到旁边较小的石头上。",
+        "en": "Climb down the northwest side, stepping onto the smaller boulders."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105937677/monkey-bar-traverse"
+      ],
+      "status": "unverified"
+    },
+    "117939655": {
+      "sum": {
+        "zh": "从 Monkey Bar Direct 起步后往左交叉一大步，落到 Monkey Bars 的最后一段。难就难在这一下，也是条限点线。",
+        "en": "Out of the Monkey Bar Direct start, make a huge cross to the left and finish on the very last part of Monkey Bars. An eliminate that boils down to one move."
+      },
+      "loc": {
+        "zh": "起步同 Monkey Bar Direct。",
+        "en": "Same start as Monkey Bar Direct."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/117939655/the-redirect"
+      ]
+    },
+    "107378329": {
+      "sum": {
+        "zh": "从屋檐底的巨大把手起步，出到并排的两个指洞，再连着几个好抓的小边冲上去，翻顶容易。后半段常要死点，个子矮的缺好脚点，难点会更难。",
+        "en": "From the huge jug at the base of the roof, go out to the twin pockets, then power up positive crimps to an easy topout. Deadpointing helps in the second half. The crux can be much harder for short climbers, who lack good footholds."
+      },
+      "loc": {
+        "zh": "石头靠上坡的一侧，岩面很陡但石质扎实。往左或往右翻顶也行，难度差不多。",
+        "en": "On the uphill side of the boulder, where the rock is steep and solid. Finishing left or right is about the same grade."
+      },
+      "gear": {
+        "zh": "两到三块垫子。",
+        "en": "Two or three pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107378329/monkey-bar-direct"
+      ],
+      "status": "unverified"
+    },
+    "123281460": {
+      "sum": {
+        "zh": "过了 Monkey Bar Right 的难点不往上翻，而是往左倒着爬 Monkey Bar Traverse，最后从 Hyperglide 出去，全长约 14 米。大把手那段不必压低，途中也许能卡个膝。",
+        "en": "Climb the crux of Monkey Bar Right, but instead of topping out go left in reverse along Monkey Bar Traverse and finish up Hyperglide, about 14 m (45 ft) in all. You can stay on the jugs rather than going low, and there may be a kneebar."
+      },
+      "loc": {
+        "zh": "石头右侧，和 Monkey Bar Right 一样在满是大把手的岩台上坐起。",
+        "en": "Right side of the boulder. Sit start on the juggy shelf, as for Monkey Bar Right."
+      },
+      "gear": {
+        "zh": "垫子要带不少，也许还得有人帮着挪。",
+        "en": "Quite a few pads, and perhaps people to move them."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/123281460/monkeys-uncle"
+      ],
+      "status": "unverified"
+    },
+    "112381021": {
+      "sum": {
+        "zh": "从低横边坐起，先够到第一个指洞，再一大步伸到左边很远的双指洞，然后按 Monkey Bar Direct 收尾。",
+        "en": "Sit start on the low rail, gain the first pocket, then make a big move far left to the twin pockets and finish as for Monkey Bar Direct."
+      },
+      "loc": {
+        "zh": "石头西北侧，起步同 Monkey Bar Right。",
+        "en": "Northwest side of the boulder, same start as Monkey Bar Right."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/112381021/monkey-bar-direct-right"
+      ]
+    },
+    "106683440": {
+      "sum": {
+        "zh": "坐起后几下都要发力，够到一个大侧拉把手，再抓着小点往左上爬。",
+        "en": "Sit start. A few powerful moves gain a big sidepull jug, and from there small holds lead up and left."
+      },
+      "loc": {
+        "zh": "石头西北侧，走过来时几乎第一个看到的就是它。也叫 Classic Monkey。",
+        "en": "On the northwest side, practically the first problem you see as you arrive. Also called Classic Monkey."
+      },
+      "gear": {
+        "zh": "两到三块垫子。",
+        "en": "Two or three pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106683440/monkey-bar-right"
+      ],
+      "status": "unverified"
+    },
+    "121826536": {
+      "sum": {
+        "zh": "坐起爬 Monkey Bar Right 到大把手横边，不往左走，改用大幅死点或一跳去抓远处的好把手。把手好抓，但得抓准，之后直接翻顶。",
+        "en": "Sit start and climb Monkey Bar Right to the jug rail. Rather than traversing left, launch a big deadpoint or dyno for a good jug that demands some accuracy, then top out."
+      },
+      "loc": {
+        "zh": "起步同 Monkey Bar Right。",
+        "en": "Same start as Monkey Bar Right."
+      },
+      "warn": {
+        "zh": "难度有争议，最早提的是 V10，也有人觉得 V9 更准。",
+        "en": "The grade is debated. It was first proposed at V10, while V9 may be nearer the mark."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/121826536/monkey-far"
+      ]
+    },
+    "126614999": {
+      "sum": {
+        "zh": "开头和 Monkey Far 一样，但不用跳，改往右一大步抓好边，再锁住手臂够到 Monkey Far 那个把手旁的槽，抓着大把手翻顶。身体很容易蹭到别处。",
+        "en": "Opens like Monkey Far but trades the dyno for a big move to a good edge on the right. From there lock off to the slot beside Monkey Far's jug and finish on big holds. It is easy to dab."
+      },
+      "loc": {
+        "zh": "起步同 Monkey Bar Right。",
+        "en": "Same start as Monkey Bar Right."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/126614999/monkey-near"
+      ]
+    },
+    "107513950": {
+      "sum": {
+        "zh": "坐起往左上横移，勾几次脚跟，够到好斜面点后把双脚塞进头顶裂缝，倒挂着再走几步。等手能在缝里勉强卡住，就翻正身子，稳住脚，翻上斜靠的石板。",
+        "en": "Traverse up and left from a sit, with a few heel hooks, to a good sloper. Stuff both feet in the crack and keep going upside down to an okay hand jam, then swing upright. Try to keep your feet on for the last move onto the leaning slab."
+      },
+      "loc": {
+        "zh": "石头西侧，斜靠的石板搭出一个天然凹棚，从棚子的西南边起步。",
+        "en": "In the natural shelter under the leaning slab on the boulder's west side. Start at the shelter's southwest side."
+      },
+      "warn": {
+        "zh": "走法不同，难度从 V1 到 V4 都有。",
+        "en": "Difficulty runs from V1 to V4 depending on how you climb it."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107513950/darwin-award"
+      ]
+    },
+    "107838637": {
+      "sum": {
+        "zh": "往上爬到通道顶，再从一个洞里扭着身子钻出去。钻不钻得过，看体型。",
+        "en": "Climb to the top of the tunnel and wriggle out through the hole there. Whether you fit depends on your build."
+      },
+      "loc": {
+        "zh": "一块扁石斜靠在大石上，中间成了通道。在通道正中、Darwin Award 倒挂的那段旁边站着起步，也可以用 Darwin Award 的起步。",
+        "en": "A flat boulder leaning on the main one forms a tunnel. Stand start in the middle of it, by Darwin Award's inverted section, or use Darwin Award's own start."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107838637/glory-hole"
+      ]
+    },
+    "108551582": {
+      "sum": {
+        "zh": "小独石上的矮线，约 2 米高。",
+        "en": "A lowball about 2 m (8 ft) high on its own small boulder."
+      },
+      "loc": {
+        "zh": "Monkey Bar 这块石头西面的后方（也就是西边），有块单独的小石头。",
+        "en": "Look west of Monkey Bar's west face for a small boulder standing by itself."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/108551582/umpa-lumpa"
+      ]
+    },
+    "113167615": {
+      "sum": {
+        "zh": "沿一道斜着的小横边往左上，到石板开头只剩几个很差的小边，撑过去够到一个大岩洞把手，后面翻顶就容易了。",
+        "en": "Follow a slanting crimp rail up and left to some bad crimps where the slab begins, then aim for a superb hueco jug. The topout after it is easy."
+      },
+      "loc": {
+        "zh": "从洞外的巨大岩角起步往左爬。想多爬几步可从 The Low Road 开始，想省几步就从小横边右下的平台开始。碰到 Monkey Wrench 的点就过头了。",
+        "en": "Start on the huge horn outside the cave and head left. Starting on The Low Road adds a few moves, while the obvious shelf below and right of the crimp rail skips a few. If you reach holds on Monkey Wrench, you have gone too far."
+      },
+      "gear": {
+        "zh": "两块垫子。从洞里横移过来的话，最好再多几块。",
+        "en": "Two pads, more if you traverse in from the cave."
+      },
+      "warn": {
+        "zh": "难点后方有块石头，摔的时候小心。翻顶位置高。",
+        "en": "Watch the boulder behind the crux. The topout is high."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/113167615/turtle-on-a-half-shell"
+      ],
+      "status": "unverified"
+    },
+    "123547796": {
+      "sum": {
+        "zh": "从好抓的岩台坐起，先像 Turtle On A Half Shell 那样往左够内扣小边，再转向右边一个好抓的小边。可以绕回左边的大岩洞收尾，也可以往右接 Jugs。",
+        "en": "Sit start on a good shelf and go left to incut crimps as on Turtle On A Half Shell, then switch right to a positive crimp. Finish back left in that problem's hueco or carry on right into Jugs."
+      },
+      "loc": {
+        "zh": "石头东南侧，挤在 Turtle On A Half Shell 和 Jugs 中间。",
+        "en": "Southeast side of the boulder, squeezed between Turtle On A Half Shell and Jugs."
+      },
+      "gear": {
+        "zh": "两块垫子。",
+        "en": "Two pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/123547796/left-varnish"
+      ],
+      "status": "unverified"
+    },
+    "107158784": {
+      "sum": {
+        "zh": "好点到处都是，随便挑着往上爬就行。",
+        "en": "Good holds everywhere. Pick any of them and climb the face."
+      },
+      "loc": {
+        "zh": "石头东侧大洞的左边，离洞里那几条线约 3 米。",
+        "en": "East side, left of the big cave and about 3 m (10 ft) from the problems in it."
+      },
+      "gear": {
+        "zh": "至少两块垫子。",
+        "en": "At least two pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107158784/jugs"
+      ],
+      "status": "unverified"
+    },
+    "123535031": {
+      "sum": {
+        "zh": "绕着整块石头往左横移，位置偏低，全长约 18 米。V4 以上的难点不止一处，很耗前臂，最后停在 Spring Break 上方的高横边。",
+        "en": "A fairly low traverse leftward around the whole boulder, about 18 m (60 ft) long, ending on high rails just above Spring Break. With more than one crux of V4 or harder, it gets pumpy."
+      },
+      "loc": {
+        "zh": "洞的左侧，从 The Low Road 的大把手坐起，一路经过 Turtle On A Half Shell、Monkey Wrench 和 Cherry Garcia 的下段。",
+        "en": "Left side of the cave. Sit start on The Low Road's jug, then pass low through Turtle On A Half Shell, followed by Monkey Wrench and Cherry Garcia."
+      },
+      "gear": {
+        "zh": "两处难点各铺一块垫子大概就够，或者找朋友帮着挪。",
+        "en": "One pad under each of the two cruxes is probably enough, or have a friend move them."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/123535031/tortoise-and-the-hare"
+      ],
+      "status": "unverified"
+    },
+    "111776184": {
+      "sum": {
+        "zh": "很矮的一条，抓着好点从洞里爬出来。翻顶问题不大，但对 V2 来说也不算轻松。",
+        "en": "A lowball that climbs out of the cave on good holds. The topout is fine, though not a giveaway at V2."
+      },
+      "loc": {
+        "zh": "洞的左侧，在 The High Road 下方。从那个沾满镁粉的显眼大把手坐起。",
+        "en": "Left side of the cave, below The High Road. Sit start on the prominent chalked jug."
+      },
+      "gear": {
+        "zh": "一到两块垫子。",
+        "en": "One or two pads."
+      },
+      "descent": {
+        "zh": "从洞的右侧爬下来。",
+        "en": "Climb down to the right of the cave."
+      },
+      "warn": {
+        "zh": "下石头那段爬着有点别扭。",
+        "en": "The downclimb can feel a little awkward."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/111776184/the-low-road"
+      ],
+      "status": "unverified"
+    },
+    "107948839": {
+      "sum": {
+        "zh": "抓一个横着的大反提点坐起，沿洞左侧一连串小边往外爬，最后有大把手翻顶。",
+        "en": "Sit start on a big sideways undercling, follow a string of crimps out the left side of the cave and top out on jugs."
+      },
+      "loc": {
+        "zh": "从洞的最里面起步。",
+        "en": "Starts at the very back of the cave."
+      },
+      "gear": {
+        "zh": "洞里最好铺几块垫子。",
+        "en": "A few pads inside the cave are worthwhile."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107948839/the-high-road"
+      ],
+      "status": "unverified"
+    },
+    "107948857": {
+      "sum": {
+        "zh": "到明显的小横边后不跟 The High Road 往左，改往右横穿整个洞，够到 Spring Board 起步的大棱角点，再从洞右侧翻顶。",
+        "en": "At the obvious crimp rail on The High Road, break right across the cave to the big angular hold that starts Spring Board, and top out on the cave's right side rather than the left."
+      },
+      "loc": {
+        "zh": "起步同 The High Road。",
+        "en": "Same start as The High Road."
+      },
+      "gear": {
+        "zh": "洞里要铺垫子，Spring Board 收尾那段也要铺。",
+        "en": "Pad both the cave and the Spring Board finish."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107948857/spring-loaded"
+      ],
+      "status": "unverified"
+    },
+    "107158794": {
+      "sum": {
+        "zh": "抓大把手坐起，往右出洞，够到一个很大的斜面点，再沿斜面点和大把手往左上翻顶。",
+        "en": "Sit start on a large jug and move right out of the cave on decent holds to a big sloper. Slopers and jugs then lead up and left to the top."
+      },
+      "loc": {
+        "zh": "洞的右侧。",
+        "en": "Right side of the cave."
+      },
+      "gear": {
+        "zh": "多带几块垫子，把整片落地区都铺上。",
+        "en": "Enough pads to cover the entire landing."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107158794/spring-board"
+      ],
+      "status": "unverified"
+    },
+    "107453231": {
+      "sum": {
+        "zh": "坐起，右手抓好点，左手有个好侧拉，使劲拉起来直上，够到几个勉强能用的小边再翻顶。",
+        "en": "Sit start on a good hold for the right hand and a positive sidepull for the left. Pull hard, go straight up to marginal crimps and top out."
+      },
+      "loc": {
+        "zh": "石头北侧。",
+        "en": "North side of the boulder."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107453231/spring-break"
+      ]
+    },
+    "200291652": {
+      "sum": {
+        "zh": "双手并在一个明显的捏点上起步，借小边或反提往上略偏左，到岩面转折处抓好抓的斜面点，再从鼓包上方翻顶。点都不错，动作却别扭。",
+        "en": "Start with both hands on the obvious pinch. Use crimps or underclings to go up and a little left to positive slopers at the change in angle, then top out above the bulge. Nice holds, awkward movement."
+      },
+      "loc": {
+        "zh": "石头北角，认准那个沾满镁粉的捏点。",
+        "en": "North corner of the boulder. Look for the heavily chalked pinch."
+      },
+      "gear": {
+        "zh": "两块垫子。",
+        "en": "Two pads."
+      },
+      "warn": {
+        "zh": "身后有块石头，当心摔上去。",
+        "en": "Mind the boulder behind you."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/200291652/basketball-diaries"
+      ],
+      "status": "unverified"
+    },
+    "107453235": {
+      "sum": {
+        "zh": "双手抓一道好槽坐起，经过几个斜面点直上，够到鼓包上方的好横边，再下决心一撑翻过去。难度很大一部分就在这个结尾。",
+        "en": "Sit start with both hands in a good slot and move straight up on slopers to a good rail over the bulge. Commit to the mantle, which is where much of the difficulty lies."
+      },
+      "loc": {
+        "zh": "Monkey Wrench 左边，沿细缝有一串大点。翻顶要正对深色岩面上去，虽然往左往右都能绕开。",
+        "en": "Left of Monkey Wrench, along a seam of big holds. The proper topout goes straight through the dark rock, though you can escape left or right."
+      },
+      "gear": {
+        "zh": "两块垫子。",
+        "en": "Two pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107453235/cherry-garcia"
+      ],
+      "status": "unverified"
+    },
+    "118074172": {
+      "sum": {
+        "zh": "从好抓的岩台往左一大步够到好侧拉，再顺着最省力的走法从 Cherry Garcia 翻顶。第一下和 Monkey Wrench Left 一样，后面走得更自然。",
+        "en": "From the good starting shelf, make a big move left to a positive sidepull, then take the easiest way up Cherry Garcia. It opens like Monkey Wrench Left but finishes more naturally."
+      },
+      "loc": {
+        "zh": "从 Monkey Wrench 起步，到 Cherry Garcia 结束。",
+        "en": "Starts on Monkey Wrench, finishes on Cherry Garcia."
+      },
+      "gear": {
+        "zh": "两到三块垫子。",
+        "en": "Two or three pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118074172/smack-shabwack"
+      ],
+      "status": "unverified"
+    },
+    "123688749": {
+      "sum": {
+        "zh": "往左上一大步够到好侧拉，再一点点挪过沿口的小点，最后从一道偏斜的细缝翻顶，也不容易。手脚顺序很讲究。",
+        "en": "Go big up and left to a good sidepull, then pick your way through small holds at the lip to a hard topout in a sloping seam. The sequence takes working out."
+      },
+      "loc": {
+        "zh": "石头西侧正中，和 Monkey Wrench 从同一道横边起步。",
+        "en": "Center of the west side, on the same starting rail as Monkey Wrench."
+      },
+      "gear": {
+        "zh": "三到四块垫子。",
+        "en": "Three or four pads."
+      },
+      "warn": {
+        "zh": "落地区像台阶一样高低不平。抓点断过，指南书标 V6，现在更接近 V8。",
+        "en": "Take care on the stepped landing. Holds have broken since the guidebook gave it V6, and V8 is now more accurate."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/123688749/monkey-wrench-left"
+      ],
+      "status": "unverified"
+    },
+    "113749650": {
+      "sum": {
+        "zh": "Monkey Wrench 的超低起步版：从 The High Road 的反提点起步，但往相反方向走，最后爬完 Monkey Wrench。小心身体别蹭到别处。",
+        "en": "The ultra-low start to Monkey Wrench. Begin on The High Road's undercling, go the opposite way and finish on Monkey Wrench. Be careful not to dab."
+      },
+      "gear": {
+        "zh": "用一张薄泡沫睡垫。",
+        "en": "A thin foam sleeping pad."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/113749650/monkey-trench"
+      ],
+      "status": "unverified"
+    },
+    "107948862": {
+      "sum": {
+        "zh": "从好抓的横边往右上爬，真正难的只有两下，都靠小点发力，其余不算难。",
+        "en": "Climb up and right from a good rail. Only two moves are genuinely hard, both off small holds."
+      },
+      "loc": {
+        "zh": "Cherry Garcia 右边。",
+        "en": "Right of Cherry Garcia."
+      },
+      "gear": {
+        "zh": "两块垫子比较踏实。",
+        "en": "Two pads to feel comfortable."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107948862/monkey-wrench"
+      ],
+      "status": "unverified"
+    },
+    "106657534": {
+      "sum": {
+        "zh": "正面左边那条线，难度是这块石头上最低的。",
+        "en": "The left line on the front face, with the lowest grade on the boulder."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106657534/sundial"
+      ]
+    },
+    "111776191": {
+      "sum": {
+        "zh": "右手抓好反提点起步，往左上大幅伸手够小边，重新摆好脚，再顺着那道好走的线到顶。",
+        "en": "Start with your right hand on a good undercling and reach far up left to a crimp. Readjust your feet, then follow the weakness to the top."
+      },
+      "loc": {
+        "zh": "石头中间偏右，在 High Noon 左边。",
+        "en": "Middle-right of the boulder, left of High Noon."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/111776191/showdown"
+      ]
+    },
+    "111545775": {
+      "sum": {
+        "zh": "从 High Noon 的坐起点往左横穿岩面，够到能抠能捏的点，再从石头左侧沿 Sundial 直上。",
+        "en": "From the High Noon sit start, cut left across the face to a crimp-pinch and finish straight up Sundial on the left side."
+      },
+      "loc": {
+        "zh": "起步同 High Noon。",
+        "en": "Same start as High Noon."
+      },
+      "warn": {
+        "zh": "左侧身后有石头，往后摔可能磕到头。除了垫子，旁边最好有人保护。",
+        "en": "A backward fall from the left side could put your head on the rock behind. Have a pad and ideally a spotter."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/111545775/equinox"
+      ]
+    },
+    "106657537": {
+      "sum": {
+        "zh": "坐起，爬正面右边那条线。",
+        "en": "Sit start up the right-hand line on the face."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106657537/high-noon"
+      ]
+    },
+    "127302403": {
+      "sum": {
+        "zh": "不往上翻，而是从石头底下爬过去，靠勾脚尖和双手对夹往左挪，到通道另一头才翻顶。",
+        "en": "Rather than going up, climb along the underside of the boulder. Toe hooks and compression take you left to a topout at the far end of the tunnel."
+      },
+      "loc": {
+        "zh": "坐起，起步同 Cirque Du Soleil。",
+        "en": "Same sit start as Cirque Du Soleil."
+      },
+      "gear": {
+        "zh": "三块垫子。",
+        "en": "Three pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/127302403/7-fingers"
+      ],
+      "status": "unverified"
+    },
+    "116499097": {
+      "sum": {
+        "zh": "坐起后一边撑起身子一边转 180 度，落进一个又小又斜的凹坑，再伸手够到顶沿翻上去。",
+        "en": "From a sit, mantle and turn 180 degrees at the same time to land in a small sloping pod. Then reach for the lip and top out."
+      },
+      "loc": {
+        "zh": "从那道明显的斜坡上坐起。",
+        "en": "Sit down at the obvious ramp."
+      },
+      "gear": {
+        "zh": "一到两块垫子。",
+        "en": "One or two pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116499097/cirque-du-soleil"
+      ],
+      "status": "unverified"
+    }
+  }
+}

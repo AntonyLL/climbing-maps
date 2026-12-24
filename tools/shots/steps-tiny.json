@@ -1,0 +1,5 @@
+[
+  { "name": "01-trad", "eval": "__rr.setView('lot');document.querySelector('.summary').click();for(let i=0;i<2;i++)document.querySelector('#cap-t button:last-child').click();document.querySelector('#apply').click();__rr.selectCrag('wall');document.querySelector('#cFind').click();document.querySelector('[data-action=\"show:all\"]').click();document.querySelector('#r457>summary').click()", "wait": 600 },
+  { "name": "02-rating", "eval": "document.querySelector('#r457>summary').click();document.querySelector('#r458').scrollIntoView()", "wait": 300 },
+  { "name": "03-groups", "eval": "document.querySelector('#panelBack').click();__rr.setView('rocks');document.querySelector('#handle').click();document.querySelector('#handle').click()", "wait": 600 }
+]

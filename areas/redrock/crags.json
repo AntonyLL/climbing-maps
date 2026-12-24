@@ -1,0 +1,1562 @@
+[
+ {
+  "key": "classic-rock-wall",
+  "zh": "Classic Rock Wall",
+  "walk": "约 5 分钟",
+  "sun": "走廊内右墙（SW 区）朝东北，几乎全天阴；左墙（NE 区）朝南，大半天晒。四面有墙挡风。",
+  "way": "下停车场台阶后一直靠右，朝 Viagra Towers 走；过了它再往东约 90 米就是走廊入口。面向走廊：左手是 Left (NE)，右手是 Right (SW)。",
+  "zone": "p1",
+  "mp": "122003508",
+  "kind": "rope",
+  "famous": true
+ },
+ {
+  "key": "upper-rift",
+  "zh": "Upper Rift",
+  "walk": "约 10 分钟",
+  "sun": "上午阴，大约 10–11 点以后晒。",
+  "way": "在 Rift 走廊尽头翻过卡住的大石堆（要手脚并用）；不想翻的话从走廊右侧外面绕，贴着 Bowling Ball Wall 下面走上去。左边容易、中间中等、右边最难。再往前 1 分钟略低处就是 Classic Rock Upper。",
+  "zone": "p1",
+  "mp": "126660358",
+  "kind": "rope"
+ },
+ {
+  "key": "cactus-massacre",
+  "zh": "Cactus Massacre",
+  "walk": "约 10 分钟",
+  "sun": "上午中段以后一直晒。灰色陡墙。",
+  "way": "从停车场直着下坡走到 Circus Cliff 脚下，从这面墙的右端沿石板和大石往上；横过一条沟、再上一小段石板坡，岩壁就在左手边，紧挨一条大冲沟的左侧。",
+  "zone": "p1",
+  "mp": "114114376",
+  "kind": "rope",
+  "famous": true
+ },
+ {
+  "key": "civilization-crag",
+  "zh": "Civilization Crag",
+  "walk": "10–15 分钟",
+  "sun": "标志是一个朝西北的黑色大内角，上午阴、下午晒。从停车场就能看到。",
+  "way": "主路第一次分岔走右下，从 Circus Wall 右边的缺口上去；之后保持高度向东横切，方向大致和公路平行，中途过一两条冲沟，直到看见一面朝西北的黑色岩壁，它在 Black Hole 那块大陡板的下方。",
+  "zone": "p1",
+  "mp": "106686385",
+  "kind": "rope",
+  "famous": true
+ },
+ {
+  "key": "watchtower",
+  "zh": "Watchtower",
+  "walk": "约 22 分钟",
+  "sun": "Alcove 和 Lone Pine Wall 朝西，下午晒；The Chasm 烟囱里几乎全天阴。建议戴头盔。",
+  "way": "先按 Civilization Crag 走到岩壁，钻进主墙左边的窄槽（槽里有 Mongol Hoarde 5.10a），到顶穿过一个乱石垭口；过垭口后横过一条沟，向左上方斜着走约 5 分钟到 Watchtower 脚下（Sand Whispers 那条钝棱的起点，周围有很多桶形仙人掌）。Alcove 和 Lone Pine Wall 在 Watchtower 最右线再往右约 15 米。",
+  "zone": "p1",
+  "mp": "202497801",
+  "kind": "rope"
+ },
+ {
+  "key": "dantes-wall",
+  "zh": "Dante's Wall",
+  "walk": "约 20 分钟",
+  "sun": "高墙，位置隐蔽，从停车场看不到。",
+  "way": "先按 Civilization Crag 走，从窄槽线路下方继续往上，跟着石堆标记向东上坡穿过一个缺口；一直向东到 The Chasm，到那面墙后顺着岩体往下绕过去，直到一条又短又陡的窄槽，爬上去就到。这是第一停车点最靠东的岩壁。",
+  "zone": "p1",
+  "mp": "109868589",
+  "kind": "rope"
+ },
+ {
+  "key": "black-corridor",
+  "zh": "Black Corridor",
+  "walk": "5–10 分钟（约 500 米，爬升 15 米）",
+  "sun": "除正午阳光直射进走廊外基本全天阴，挡风，全年可爬。人非常多。",
+  "way": "沿停车场的步道下到下面的冲沟，顺冲沟走，翻过一片光滑石板（经过几个水坑）到第二条沙质冲沟；横过它，再翻过另一道石板棱，进入一条窄冲沟，顺着走到走廊下层入口。下层走到头翻过一堆大石就是上层；上层再往上是 Heat Wave Wall。",
+  "zone": "p2",
+  "mp": "105732030",
+  "kind": "rope",
+  "famous": true
+ },
+ {
+  "key": "stone-wall",
+  "zh": "Stone Wall",
+  "walk": "15–20 分钟",
+  "sun": "朝东，上午有太阳。比 Black Corridor 清静。",
+  "way": "前半段和去 Black Corridor 一样。到了那片平坦的沙地后向左转（朝通往 Sweet Pain 的沟），走 15–30 米、还在沙地里时找第二个向左的岔口；这条小路看上去走 30 米就要被灌木堵死，其实很快上到岩石，进一条窄沟。窄沟会向右拐 90 度，上去就是 Stone Wall 的左端，线路都在左手边。在沙地直走不拐的话是去 Black Corridor。",
+  "zone": "p2",
+  "mp": "105820170",
+  "kind": "rope"
+ },
+ {
+  "key": "great-red-book",
+  "zh": "Great Red Book",
+  "walk": "20–25 分钟",
+  "sun": "朝西的大石板，中午以后暴晒。从停车场能看到，在 Hunter S. Thompson Dome 的右上方。",
+  "way": "先走到 Black Corridor，穿过走廊后向右急转，上一条贴着 Hunter S. Thompson Dome 下方的斜坡；过了 Dome 和 Poser Crag 后向左上乱石坡，到岩壁脚下。注意：招牌线 Great Red Book 本身是 2 段的 5.8 传统攀，不是运动攀。",
+  "zone": "p2",
+  "mp": "105732120",
+  "kind": "rope",
+  "famous": true
+ },
+ {
+  "key": "rift",
+  "zh": "The Rift",
+  "walk": "约 5 分钟",
+  "sun": "上午阴、下午晒；走廊底部只有中午前后晒半小时到一小时。50 米绳加 10 把快挂够用。",
+  "way": "沿主土路直着下去，稍偏右下到 Circus Wall 下面的冲沟；在沟里向右、贴右侧走到快尽头，从灌木丛缺口钻到沟的左侧（Flying Whale 下方），贴左墙走约 6 米就是 Rift 走廊入口。Upper Rift 单独列出。",
+  "zone": "p1",
+  "mp": "126660155",
+  "kind": "rope"
+ },
+ {
+  "key": "circus-cliff",
+  "zh": "Circus Cliff",
+  "walk": "约 3 分钟",
+  "sun": "上午中段到傍晚一直晒，位置低，挡一部分风。",
+  "way": "从停车场用最直接的路线往右下走到下面冲沟的最低点，沟里那面带巨大天然拱的墙就是。全程下坡，几分钟。",
+  "zone": "p1",
+  "mp": "105811835",
+  "kind": "rope"
+ },
+ {
+  "key": "dog-wall",
+  "zh": "Dog Wall",
+  "walk": "约 5 分钟",
+  "sun": "朝东南，上午中段以后暴晒，适合冷天。离停车场近，游客多。",
+  "way": "沿步道下到那片观景石，向右（东）下到冲沟；顺沟往上游（西）走到一条南北向的支沟，右转进支沟约 20 米，右手第一条能出去的小沟上去就是。",
+  "zone": "p1",
+  "mp": "105732039",
+  "kind": "rope",
+  "famous": true
+ },
+ {
+  "key": "tuna-and-chips-wall",
+  "zh": "Tuna and Chips Wall",
+  "sun": "线路较长，混有传统和顶绳线。",
+  "way": "按 Dog Wall 的走法进支沟，但不拐出去，继续沿支沟往上走到底就是。",
+  "zone": "p1",
+  "mp": "105732042",
+  "kind": "rope"
+ },
+ {
+  "key": "fixx-cliff",
+  "zh": "Fixx Cliff",
+  "sun": "朝西南，上午晚些以后晒。以传统攀为主，运动攀只有几条。",
+  "way": "按 Dog Wall 的走法，但一直走到那条小沟的顶上；沟口开成一片平台，右手边就是 Fixx Cliff。",
+  "zone": "p1",
+  "mp": "105912620",
+  "kind": "rope"
+ },
+ {
+  "key": "oasis",
+  "zh": "The Oasis",
+  "sun": "左墙和上层到傍晚前都晒，右墙中午前阴；下午一早两边都晒。比较挡北风。",
+  "way": "按 Tuna and Chips Wall 走，沿经过 Dog Wall 和 Fixx Cliff 的那条乱石沟上去；快到墙下时，右上方的走廊就是。左右两侧都能爬上去（左边五级、右边四级攀爬），下来时倒攀或用左墙的双挂片锚点下降。",
+  "zone": "p1",
+  "mp": "105915026",
+  "kind": "rope"
+ },
+ {
+  "key": "tiger-stripe-wall",
+  "zh": "Tiger Stripe Wall",
+  "walk": "3–5 分钟",
+  "sun": "冬天大半天晒。浅色带斜条纹的岩壁，四条线基本都是 5.10。",
+  "way": "从第一停车点往左下看，那面浅色、条纹层层错开的岩壁就是，是离停车场最近的大岩壁；顺一条小路朝它往左下走。",
+  "zone": "p1",
+  "mp": "105732048",
+  "kind": "rope"
+ },
+ {
+  "key": "slab",
+  "zh": "The Slab",
+  "sun": "大石板，5.5–5.10，多数偏容易，适合入门领攀。",
+  "way": "下坡到岔口（有路标）走左边；到一条小冲沟时小路急转左，你要往右上坡，右手边是虎纹墙（Tiger Stripe Wall）。坡顶接上一条清楚的山脊小路，右边是一条大冲沟，The Slab 就在附近。也可以先到 Tuna and Chips Wall，脚下往左走到一道大水痕，那是 The Slab 的最右端。",
+  "zone": "p1",
+  "mp": "107910082",
+  "kind": "rope"
+ },
+ {
+  "key": "panty-wall",
+  "zh": "Panty Wall",
+  "sun": "大部分朝西南，上午中段以后晒。很受欢迎，中等难度线多。",
+  "way": "沿步道下到观景石，左转（西）跟着小路下坡穿过冲沟、再上坡。The Hamlet、The J Wall、Amusement Park 都在路上，The Office 和 Great Red Roof 再往前几分钟。",
+  "zone": "p1",
+  "mp": "105732045",
+  "kind": "rope",
+  "famous": true
+ },
+ {
+  "key": "amusement-park",
+  "zh": "Amusement Park",
+  "walk": "约 15 分钟",
+  "sun": "朝北，下午 1 点左右以后阴，冬天冷、天热时舒服。入门运动攀，几条线共用带钩的锚点。",
+  "way": "按 Panty Wall 走，在长坡顶左转之前往右下看，有一条短的白色石坡下到 Panty Wall 下面的沟里，直通 Amusement Park（就在 Panty Wall 正下方、和它面对面）。",
+  "zone": "p1",
+  "mp": "108563769",
+  "kind": "rope"
+ },
+ {
+  "key": "hamlet",
+  "zh": "The Hamlet",
+  "walk": "15–20 分钟",
+  "sun": "5.5–5.10 的中等线集中，岩石经过多年攀爬已经比较干净，适合新手和进阶。",
+  "way": "下坡到一半在岔口左转，继续下到冲沟最低点；再往右上坡，穿过几条交错的小路，右手是虎纹墙。坡顶接上山脊小路，右边是一条大冲沟；从山脊上能看到右边这面墙，左侧有明显内凹的拱，下面黑色的是 The J Wall。最直接是穿过前面长着灌木的冲沟（会经过攀岩协会放的便袋箱），再上去就到墙脚。",
+  "zone": "p1",
+  "mp": "106118838",
+  "kind": "rope"
+ },
+ {
+  "key": "j-wall",
+  "zh": "The J Wall",
+  "walk": "15–20 分钟",
+  "sun": "朝西南，上午中段以后晒，挡风，适合冷天。可以和 The Hamlet、Panty Wall 连着爬。",
+  "way": "按 The Hamlet 走，这面墙就是 The Hamlet 正下方那片黑色岩面。右侧几条顶绳线要走到 The Hamlet 墙脚，在它右边的斜坡上找锚点。",
+  "zone": "p1",
+  "mp": "107959330",
+  "kind": "rope"
+ },
+ {
+  "key": "office",
+  "zh": "The Office",
+  "sun": "大部分朝西南，上午中段以后晒。",
+  "way": "按 Panty Wall 走，到墙的左侧后继续经过 Panty Mime 那块石板的左边，目标是一块大石后面藏着的小岩壁。",
+  "zone": "p1",
+  "mp": "203869990",
+  "kind": "rope"
+ },
+ {
+  "key": "great-red-roof-area",
+  "zh": "Great Red Roof",
+  "sun": "一道水平大屋檐，中间有一条细裂缝。",
+  "way": "在 Panty Wall 和 Panty Prow 的左上方。从 Panty 那道棱的任意一侧爬一条红色岩石里的沟缝上去，从左侧（面向岩壁）上去可能更容易。",
+  "zone": "p1",
+  "mp": "105973726",
+  "kind": "rope"
+ },
+ {
+  "key": "ultraman-wall",
+  "zh": "Ultraman Wall",
+  "sun": "晒的大石板，以 5.7–5.9 为主，保护距离远，要会踩石板；有的线要带少量装备和两根绳。",
+  "way": "按 Panty Wall 走，跟小路出停车场往西，上坡再下到沟里，然后在大石之间找路往上坡走，目标是那面有“笑脸”横台的岩壁。",
+  "zone": "p1",
+  "mp": "105732123",
+  "kind": "rope"
+ },
+ {
+  "key": "wall-of-death",
+  "zh": "Wall of Death",
+  "walk": "约 15 分钟",
+  "sun": "线路 12–15 米，挂片密，岩石不错（名字是玩笑）。",
+  "way": "按 Ultraman Wall 走，这面墙就在 Ultraman 的正下方。",
+  "zone": "p1",
+  "mp": "112278226",
+  "kind": "rope"
+ },
+ {
+  "key": "newcastle-crag",
+  "zh": "Newcastle Crag",
+  "walk": "约 15 分钟",
+  "sun": "朝东北，上午中段以后阴。底部岩石较碎，上部干净；顶绳线多。",
+  "way": "差不多在两个停车点正中间。按 The Hamlet 走，在往右上爬向 The Hamlet 之前，留在低处靠左的冲沟里，钻进那条窄沟；墙就在 Ultraman Wall 正下方、Tsunami Wall 右边的沟底。",
+  "zone": "p1",
+  "mp": "105926113",
+  "kind": "rope"
+ },
+ {
+  "key": "iron-man-wall",
+  "zh": "Iron Man Wall",
+  "walk": "约 20 分钟",
+  "sun": "正朝南，大部分季节全天晒。灰色岩石、右边有一道朝右的内角，和 Ultraman 大石板差不多高、在它左边几十米。",
+  "way": "按 Newcastle Crag 走，到它前面的冲沟后往正北（上坡）看，有一面布满大洞的破碎岩壁就是，再往上爬约 5 分钟到墙脚。",
+  "zone": "p1",
+  "mp": "106222686",
+  "kind": "rope"
+ },
+ {
+  "key": "trundle-wall",
+  "zh": "Trundle Wall",
+  "sun": "朝西南，上午中段以后晒。爬的人少，岩石还没爬干净，有易碎处，挂片可能老旧，按探险性质对待。",
+  "way": "按 Newcastle Crag 走，然后往北沿石坡和小沟爬上去，从右侧下到墙脚。也可以从第二停车点走：经过 Tsunami Wall 左边继续往上爬，从左侧到墙脚。",
+  "zone": "p1",
+  "mp": "106585731",
+  "kind": "rope"
+ },
+ {
+  "key": "janes-wall",
+  "zh": "Jane's Wall",
+  "sun": "上午中段以后晒，招风。陡线多，5.10–5.12+。",
+  "way": "按 Trundle Wall 或 Iron Man Wall 走，从两面墙之间的缺口继续往上就到。",
+  "zone": "p1",
+  "mp": "106585754",
+  "kind": "rope"
+ },
+ {
+  "key": "tsunami-wall",
+  "zh": "Tsunami Wall",
+  "walk": "10–15 分钟（约 800 米）",
+  "sun": "上午晚些到太阳落山一直晒。短而抠的线，在一块外倾的黑色岩面上。",
+  "way": "从两个停车点过去差不多远，第一停车点车位多，一般停这边。沿主步道（Calico Hills Trail）往左下、朝西北走，上大坡后一直走最高的那条岔路；看到墙、走到和墙最右端平行时，从右边一块石板下去，穿过冲沟、上石板到墙的左端。",
+  "zone": "p1",
+  "mp": "105808853",
+  "kind": "rope"
+ },
+ {
+  "key": "meat-puppets-wall",
+  "zh": "Meat Puppets Wall",
+  "walk": "15–20 分钟",
+  "sun": "朝南偏西南，上午中段以后暴晒。下半黑、上半浅的双色岩壁。Dog Wall 人太多时的好去处。",
+  "way": "按 Cactus Massacre 走，到它墙脚后往左（西北）沿最好走的路线往上到墙脚。",
+  "zone": "p1",
+  "mp": "107028793",
+  "kind": "rope"
+ },
+ {
+  "key": "cactus-corridor",
+  "zh": "Cactus Corridor",
+  "sun": "走廊里阴凉。",
+  "way": "从 Cactus Massacre 最左边那条线再往左走六七米，就是一条又深又大的走廊入口；线路都在左墙上，从入口开始。",
+  "zone": "p1",
+  "mp": "121990506",
+  "kind": "rope"
+ },
+ {
+  "key": "chuck-wall",
+  "zh": "Chuck Wall",
+  "sun": "黑色岩面朝向停车场；顶上右侧蹲着一块显眼的大石，从停车场就能看到。运动、混合、传统都有。",
+  "way": "先到 Cactus Massacre，往左经过 Cactus Corridor 和 Meat Puppets Wall；在去 Meat Puppets 的攀爬处继续往左（西北）再上约 15 米，就到墙的右端。",
+  "zone": "p1",
+  "mp": "122638131",
+  "kind": "rope"
+ },
+ {
+  "key": "sundial-wall",
+  "zh": "The Sundial（岩壁）",
+  "sun": "上午阴，中午以后晒。短而陡的黑墙，目前两条线。",
+  "way": "从 Cactus Massacre 右端沿冲沟往上约 15 米，右手边那面漂亮的陡黑墙就是。",
+  "zone": "p1",
+  "mp": "114119359",
+  "kind": "rope"
+ },
+ {
+  "key": "childs-play-wall",
+  "zh": "Child's Play Wall",
+  "sun": "朝东南，大半天晒，傍晚前后转阴。5.5–5.8，岩面点多。",
+  "way": "从 Cactus Massacre 右端沿宽冲沟往上，经过右侧的 The Sundial 黑墙，再往上二三十米左手边就是。",
+  "zone": "p1",
+  "mp": "114114205",
+  "kind": "rope"
+ },
+ {
+  "key": "universal-city",
+  "zh": "Universal City",
+  "walk": "约 15 分钟",
+  "sun": "朝西，上午阴、下午晒，有点招风。5.10+ 到 5.12，偏抠、偏耐力。人很少，还有些沙和碎石。",
+  "way": "按 Cactus Massacre 走，从墙右侧的冲沟往上，先经过右手的 The Sundial，再经过左手的 Child's Play Wall，再往上爬几分钟，右手边就是。",
+  "zone": "p1",
+  "mp": "107527149",
+  "kind": "rope"
+ },
+ {
+  "key": "climb-bomb",
+  "zh": "Climb Bomb",
+  "sun": "朝西南，清晨阴、下午全晒。两条传统、两条重新打了挂片的运动线，人少。",
+  "way": "按 Cactus Massacre 走，到墙脚后沿它右边的冲沟往上一点，横过石板走到那块竖着的大石块。",
+  "zone": "p1",
+  "mp": "123971894",
+  "kind": "rope"
+ },
+ {
+  "key": "velvet-elvis",
+  "zh": "Velvet Elvis",
+  "sun": "右边几条朝南，大半天晒；左边几条在朝西的沟里，上午阴、下午晒。",
+  "way": "按 Climb Bomb 走，这面墙在再往前一点、更高的那条沟里，黑色岩面很好。",
+  "zone": "p1",
+  "mp": "111442242",
+  "kind": "rope"
+ },
+ {
+  "key": "black-hole",
+  "zh": "The Black Hole",
+  "sun": "阴凉，墙脚热天也凉快。适合在 Velvet Elvis、Cactus Massacre 附近热身。",
+  "way": "在 Civilization Crag 的左上方。从停车场直着下，右转顺台阶似的小路经过 Circus Wall（大拱）下到冲沟；走左边的窄走廊，穿过一条只容肩宽的缝，出来后是简单的攀爬；不久向左上穿过一点灌木，上到一条向东的宽台和小路，顺着走很快就到。从墙的左侧上去再下到“洞”里。",
+  "zone": "p1",
+  "mp": "105926150",
+  "kind": "rope"
+ },
+ {
+  "key": "amigos-wall",
+  "zh": "Amigos Wall",
+  "walk": "约 10 分钟",
+  "sun": "几条挂片线，难点多在最后三分之一转石板处；岩石还有些沙和碎，悠着点。",
+  "way": "沿第一停车点主路下去，第一个岔口右转，下那段松散碎石的之字路；下到低处后往右顺主冲沟下行，中间要往下跳几次，墙在右手边，和 CarlyQuinn Crag 隔沟相对、高度差不多。",
+  "zone": "p1",
+  "mp": "202610395",
+  "kind": "rope"
+ },
+ {
+  "key": "carlyquinn-crag",
+  "zh": "CarlyQuinn Crag",
+  "walk": "约 10 分钟",
+  "sun": "专为新手领攀设计，挂片大多很密。",
+  "way": "按 Classic Rock Wall 走，但经过它后继续沿主冲沟往东南走；再走两三分钟，右边出现更多岩体，左边有两块方方正正的黑色大石，岩壁就在它们左上方约 50–90 米的坡上。",
+  "zone": "p1",
+  "mp": "120563589",
+  "kind": "rope"
+ },
+ {
+  "key": "tortuga-tower",
+  "zh": "Tortuga Tower",
+  "sun": "朝西南（朝公路），冬天大半天晒。四条线，岩石比看上去好。",
+  "way": "按 Classic Rock Wall 走，穿过它的走廊后往正前方上面看，那道好看的岩棱就是；从走廊尽头爬上石堆到岩棱下，从 Classic Rock Wall 过去只要几分钟。",
+  "zone": "p1",
+  "mp": "114127495",
+  "kind": "rope"
+ },
+ {
+  "key": "jessicas-wall",
+  "zh": "Jessica's Wall",
+  "walk": "15–20 分钟",
+  "sun": "朝东南偏东，上午晒。线短，岩面是漂亮的黑色。",
+  "way": "先到 Civilization Crag，从墙的南侧绕过去，朝一块平顶的大岩体走；迈一步踩上一块石头过到这块岩体（脚下是一条约 9 米的窄烟囱），从它下面明显的缝钻过去，出来后上方几分钟处是一条巨大的烟囱（The Chasm）；再翻过一条沟，下面就是 Jessica's Wall。",
+  "zone": "p1",
+  "mp": "109868499",
+  "kind": "rope"
+ },
+ {
+  "key": "ghost-wall",
+  "zh": "Ghost Wall",
+  "sun": "第一停车点唯一一面白色砂岩墙，岩石不如周围结实。",
+  "way": "按 Jessica's Wall 走，但最后不往下，直接横过去就到；在 Jessica's Wall 上方偏东、Dante's Wall 正下方。",
+  "zone": "p1",
+  "mp": "109884740",
+  "kind": "rope"
+ },
+ {
+  "key": "meisters-edge",
+  "zh": "Meister's Edge",
+  "walk": "5 分钟以内",
+  "sun": "朝东北，上午中段以后阴；招牌线 Meister's Edge 在棱左侧，下午中段前晒。",
+  "way": "沿第二停车点主步道下去，第一个岔口右转，紧接着左转上一条攀岩者小路下到冲沟；沿冲沟上方的石板和土路走到那道明显的岩棱。",
+  "zone": "p2",
+  "mp": "105820512",
+  "kind": "rope"
+ },
+ {
+  "key": "hackers-crag",
+  "zh": "Hackers Crag",
+  "walk": "5–10 分钟",
+  "sun": "阴凉走廊，几乎任何时候都能找到阴面或阳面；左墙缓而易，右墙陡而难。",
+  "way": "下到冲沟后像去 Black Corridor 一样往左（北）走，几乎马上就能在冲沟右侧（东）看到这条走廊，正对 Meister's Edge。爬上离冲沟约 6 米的一个缺口和小走廊，尽头穿过一些灌木就到走廊入口；右边的人行道一样的横台通往上层线路。",
+  "zone": "p2",
+  "mp": "201379651",
+  "kind": "rope"
+ },
+ {
+  "key": "magic-bus",
+  "zh": "Magic Bus",
+  "sun": "停车场对面的一块巨石。",
+  "way": "沿步道走到岔口右转，再走下一个左岔下到冲沟；往上游走约 45 米，转进右手第二条支沟，顺着走到顶，再沿石板往上；石板顶上右手边就是 Magic Bus。",
+  "zone": "p2",
+  "mp": "105732027",
+  "kind": "rope",
+  "famous": true
+ },
+ {
+  "key": "arena",
+  "zh": "The Arena",
+  "sun": "朝东北，上午中段以后阴，通常招风。在 Magic Bus 背面的外倾面。",
+  "way": "按 Magic Bus 走，经过它往右绕过拐角，再沿冲沟上到墙脚。从 California 12a 也能看到、走过去。",
+  "zone": "p2",
+  "mp": "108422633",
+  "kind": "rope"
+ },
+ {
+  "key": "rescue-wall",
+  "zh": "Rescue Wall",
+  "sun": "朝东，下午全阴。三条 5.11+ 到 5.12- 的线，人少。",
+  "way": "从停车场下到 Grand Circle 步道，往东朝第一停车点方向走几百米（刚过高处的 Magic Bus），左边有一条乱石沟；下去穿过冲沟再往上，沟越来越窄，直接把你带到墙脚。",
+  "zone": "p2",
+  "mp": "111212646",
+  "kind": "rope"
+ },
+ {
+  "key": "california-12a",
+  "zh": "California 12a",
+  "sun": "Tsunami Wall 旁边的陡洞，岩面布满大洞。",
+  "way": "按 Tsunami Wall 的走法，在冲沟里往西走，岩洞会出现在右手边。",
+  "zone": "p2",
+  "mp": "105991689",
+  "kind": "rope"
+ },
+ {
+  "key": "uss-crag",
+  "zh": "USS Crag",
+  "walk": "15–20 分钟",
+  "sun": "大部分季节全天晒。6 条 5.7–5.10d，都是快挂下降锚点，50 米绳够用，通常人少。",
+  "way": "按 California 12a 走，经过它继续往前，在一块好看的大石处往上坡走。",
+  "zone": "p2",
+  "mp": "106475229",
+  "kind": "rope"
+ },
+ {
+  "key": "guardian-angel-west",
+  "zh": "Guardian Angel West",
+  "sun": "连通第二停车点和 Calico Basin 的山口西侧的几处岩壁。",
+  "way": "按 Black Corridor 走，就在进走廊之前向右（东）拐进那条明显的冲沟，有好走的小路。",
+  "zone": "p2",
+  "mp": "200922308",
+  "kind": "rope"
+ },
+ {
+  "key": "sweet-pain-wall",
+  "zh": "Sweet Pain Wall",
+  "walk": "约 15 分钟",
+  "sun": "下午阴，全年都舒服（夏天尤其）；不如 Black Corridor 挡风雨。外倾 5.11 为主，近年加了几条较容易的。",
+  "way": "按 Black Corridor 走，过了那片光滑石板和水坑后往左（离开 Black Corridor 方向）；往左遇到的第一条沟，沟的左侧就是 Sweet Pain Wall。",
+  "zone": "p2",
+  "mp": "105732033",
+  "kind": "rope"
+ },
+ {
+  "key": "hunter-s-thompson-dome",
+  "zh": "Hunter S. Thompson Dome",
+  "walk": "约 15 分钟",
+  "sun": "右半边半腰有一道约 15 米宽的大屋檐，从停车场就能认出来。较高的“探险”墙，运动和传统都有，新线都是全挂片。",
+  "way": "前段同 Sweet Pain：下到冲沟往左（北）约 30 米，往右上穿过水坑到一片长满灌木的沙地；从 Sweet Pain 的沟和墙脚往上爬，到墙脚顶上时右边（东）隔着大沟就能看到它。横过那条沟（往右下就是 Black Corridor 上层出口），到墙中间、大屋檐左边的墙脚。",
+  "zone": "p2",
+  "mp": "105732051",
+  "kind": "rope"
+ },
+ {
+  "key": "pet-rock",
+  "zh": "Pet Rock",
+  "sun": "下午阴。短墙，四条运动线，陡、点多，岩石偏碎。",
+  "way": "按 Hunter S. Thompson Dome 走，这面墙就在它正对面。",
+  "zone": "p2",
+  "mp": "106249711",
+  "kind": "rope"
+ },
+ {
+  "key": "meetup-wall",
+  "zh": "Meetup Wall",
+  "sun": "线路都在朝西南的墙上，下午晒。全部有挂片和下降锚点。",
+  "way": "经过 Sweet Pain，继续沿 Hunter S. Thompson Dome 左边的沟往上；刚过 Dome，右手边有一棵大松树，岩壁就在那里。顶上有一组铁链可以下降架顶绳。",
+  "zone": "p2",
+  "mp": "107151123",
+  "kind": "rope"
+ },
+ {
+  "key": "gallery",
+  "zh": "The Gallery",
+  "sun": "朝南，冷天暖和。5.8 到 5.13，名线 The Gift（5.12d）在这里。",
+  "way": "沿第二停车点步道走到岔口，走左边那条，上坡翻过小山到冲沟里一棵松树处，这里就在 Gallery 正下方；穿过冲沟顺石板上去就到。",
+  "zone": "p2",
+  "mp": "105731999",
+  "kind": "rope",
+  "famous": true
+ },
+ {
+  "key": "wall-of-confusion",
+  "zh": "Wall of Confusion",
+  "sun": "晒、暖和。紧挨 Gallery，常接待那边的溢出人流，人多。",
+  "way": "和 The Gallery 同一走法，到 Gallery 开始有线路的地方往左走。",
+  "zone": "p2",
+  "mp": "105808903",
+  "kind": "rope"
+ },
+ {
+  "key": "battle-wall",
+  "zh": "Battle Wall",
+  "sun": "阳光多。缓坡为主，偶有陡鼓包，40 米绳加 8 把快挂够用。",
+  "way": "在 Gallery 下面的沟里。从第二停车点下步道，在之字拐处走左边（Grand Circle Loop）翻过小山；在冲沟前两棵大枯树的第一棵处下到冲沟并穿过，往岩壁方向爬，找墙脚附近的一个缺口（去 Gallery 是在缺口前沿左侧横台走）。穿过缺口进沟，沿明显小路往西北约 30 米到第一批线路，其余也都在右手边。",
+  "zone": "p2",
+  "mp": "126001017",
+  "kind": "rope"
+ },
+ {
+  "key": "observatory",
+  "zh": "The Observatory",
+  "sun": "可以看作 Gallery 往右（南）的延伸；右边宽缓的圆棱顶上有一个“独眼”大洞，从停车场能看到。单段和多段运动线都有。",
+  "way": "按 Gallery 或 Stone Wall 走。上部主墙从右端 Bewitched 那条线附近上：绕过 Stone Wall 左边爬上一个大平台，再爬过 Bewitched 到一条斜台。底部走廊从左侧进：按 Gallery 走，穿过爬坡顶上的缺口下到沟里，往右进走廊。",
+  "zone": "p2",
+  "mp": "105732174",
+  "kind": "rope"
+ },
+ {
+  "key": "calico-south-view-area",
+  "zh": "Calico South View",
+  "sun": "在 Observatory、Gallery 和 Wall of Confusion 上方，单段和多段运动线，墙脚大石多，认线要花点时间。",
+  "way": "经过 Wall of Confusion 后往右上爬到 Stratocaster 那层台地的右端，有一块房子那么大的巨石，紧挨巨石后面的墙就是很多线路的起点。也可以爬完通到 Observatory 顶的线后，沿顶部往西北走，再朝那块巨石爬下去。",
+  "zone": "p2",
+  "mp": "202929004",
+  "kind": "rope"
+ },
+ {
+  "key": "highland",
+  "zh": "Highland",
+  "sun": "朝西南偏西，上午阴、下午晒，适合凉天。浅棕和黑色竖条纹的墙，中间有一道朝右的大内角。进山远。",
+  "way": "按 Sweet Pain、Meetup Wall 走，继续沿 Meetup 上方的沟往北上到 Middle Pass（能看到 Calico Basin 和拉斯维加斯大道）。西边那条底部有松树的陡窄沟不要上；继续保持岩壁在左手边往上，到下一条底部有松树的陡窄沟（沟底左下约 9 米的墙上有一条孤零零的挂片线，起步是一段约 2.5 米的陡石，旁边垒着石块），从这条沟上去。",
+  "zone": "p2",
+  "mp": "126666898",
+  "kind": "rope"
+ },
+ {
+  "key": "sorange",
+  "kind": "boulder",
+  "zh": "Sorange",
+  "walk": "约 8 分钟",
+  "sun": "朝东南，上午有太阳。",
+  "way": "最直接：从停车场西端（或中段）那条朝西北的小路走进 West Cluster。也可以走主路，在停车场和 The Cube 之间找一条向左（西）的岔路一直走。看到一面干净岩面上有一道很明显的镁粉痕迹、朝东南，就是 Sorange。",
+  "zone": "pk",
+  "mp": "114000100"
+ },
+ {
+  "key": "hound-dog",
+  "kind": "boulder",
+  "zh": "Hound Dog Arete",
+  "walk": "约 9 分钟",
+  "sun": "",
+  "way": "先到 Main Area：从停车场东端走主路到 The Cube 前的路口右转（东），沿修好的步道走几分钟，左手有带路牌的岔路进石头堆。Hound Dog Arete 在 $600 Boulder 的下坡方向，是三块挨着的小石头。",
+  "zone": "pk",
+  "mp": "111338565"
+ },
+ {
+  "key": "potato-chip",
+  "kind": "boulder",
+  "zh": "Potato Chip",
+  "walk": "约 8 分钟",
+  "sun": "北面全天阴；背面晒到傍晚。",
+  "way": "在 Main Area 中段、紧靠主路的一侧（石头堆的南缘）。石头不小，北面是半月形的悬面，沿口有一排薯片一样的薄片。",
+  "zone": "pk",
+  "mp": "105959400",
+  "famous": true
+ },
+ {
+  "key": "angel-dyno",
+  "kind": "boulder",
+  "anchor": "top",
+  "zh": "Angel Dyno",
+  "walk": "约 10 分钟",
+  "sun": "线都在南面，一直晒到傍晚太阳落到山后。",
+  "way": "在 Main Area 靠东的一头，是这片石头里最后几块之一，比 Bubble Butt Boulder 稍靠前。顶上是一块光滑的斜板，很好认。",
+  "zone": "pk",
+  "mp": "106378780"
+ },
+ {
+  "key": "prowler",
+  "kind": "boulder",
+  "zh": "Prowler",
+  "walk": "约 10 分钟",
+  "sun": "大半天都晒。",
+  "way": "紧挨 Angel Dyno，在它左上方（西北）坡上一点。石头不大，一条船头一样的尖棱很显眼。",
+  "zone": "pk",
+  "mp": "116107548"
+ },
+ {
+  "key": "pearl",
+  "kind": "boulder",
+  "anchor": "top",
+  "zh": "The Pearl",
+  "walk": "约 10 分钟",
+  "sun": "线主要在东北面（几乎不晒）和东南面（晒到下午三点左右）。",
+  "way": "从停车场东北角的主路出发，先向北走一小段到 The Cube 前的东西向主路，右转（东），经过热身石头群继续走。The Pearl 就在路边左手，招牌线在光滑的东南面。",
+  "zone": "pk",
+  "mp": "106056258",
+  "famous": true
+ },
+ {
+  "key": "wave",
+  "kind": "boulder",
+  "zh": "The Wave",
+  "walk": "约 11 分钟",
+  "sun": "下午晒。",
+  "way": "沿主路过了 The Pearl 再走一点，向左拐就是。石头不高。",
+  "zone": "pk",
+  "mp": "113802231"
+ },
+ {
+  "key": "monkey-bar",
+  "kind": "boulder",
+  "anchor": "right",
+  "zh": "Monkey Bar",
+  "walk": "约 20 分钟（约 1.3 公里，爬升 30 米）",
+  "sun": "",
+  "way": "从停车场东端沿主路向北朝 The Cube 走，快到时向右（东）转上 Kraft Mountain Loop Trail，一路经过左手边好几片石头，再走约 15 分钟。快到时小路分成两股，从石头两侧绕过。这是 Kraft 最有名的一块，天气好时基本都有人。",
+  "zone": "pk",
+  "mp": "105937674",
+  "famous": true
+ },
+ {
+  "key": "turtle-shell",
+  "kind": "boulder",
+  "anchor": "left",
+  "zh": "Turtle Shell",
+  "walk": "约 6 分钟",
+  "sun": "整片 Red Spring 下午太阳转到山后就都阴了。",
+  "way": "从停车场向左（西南）沿修好的步道走几分钟，上一小段坡，石头群在步道右手（西）的山坡上。Turtle Shell 是这一片靠东南端最大的那块，四面都有线，东面有几条洞顶线。",
+  "zone": "pr",
+  "mp": "107158774",
+  "famous": true
+ },
+ {
+  "key": "sundial",
+  "kind": "boulder",
+  "anchor": "right",
+  "zh": "The Sundial",
+  "walk": "约 6 分钟",
+  "sun": "整片 Red Spring 下午太阳转到山后就都阴了。",
+  "way": "和 Turtle Shell 同一片，在它西边十几米。上坡找一块像日晷的石头，正面是约 4 米高、带黑色岩漆的悬面。",
+  "zone": "pr",
+  "mp": "106657531"
+ },
+ {
+  "key": "cirque-du-soleil",
+  "kind": "boulder",
+  "zh": "Cirque Du Soleil",
+  "walk": "约 10 分钟",
+  "sun": "整片 Red Spring 下午太阳转到山后就都阴了。",
+  "way": "从停车场走木栈道右侧（北边）那条踩得很实的小路，朝 Cannibal Crag 方向向北。看到 Tsunami Boulder（一条悬出来的棱很显眼）后离开小路，上石板约 15 米到它跟前，再顺着山坡直上约 90 米。Cirque Du Soleil 是一块独立的石头。",
+  "zone": "pr",
+  "mp": "125717942"
+ },
+ {
+  "key": "the-crd",
+  "mp": "114086006",
+  "zone": "pr",
+  "kind": "rope",
+  "zh": "The C.R.D.",
+  "group": "Red Spring",
+  "famous": false
+ },
+ {
+  "key": "coco-crag",
+  "mp": "105942199",
+  "zone": "pr",
+  "kind": "rope",
+  "zh": "Coco Crag",
+  "group": "Red Spring",
+  "famous": false
+ },
+ {
+  "key": "jabba-the-hutt-rock",
+  "mp": "105944075",
+  "zone": "pr",
+  "kind": "rope",
+  "zh": "Jabba the Hutt Rock",
+  "group": "Red Spring",
+  "famous": false
+ },
+ {
+  "key": "moderate-mecca-lower",
+  "mp": "118764538",
+  "zone": "pr",
+  "kind": "rope",
+  "zh": "Moderate Mecca Lower",
+  "group": "Red Spring",
+  "famous": false
+ },
+ {
+  "key": "moderate-mecca-upper",
+  "mp": "118764550",
+  "zone": "pr",
+  "kind": "rope",
+  "zh": "Moderate Mecca Upper",
+  "group": "Red Spring",
+  "famous": true
+ },
+ {
+  "key": "red-springs-rock",
+  "mp": "105732114",
+  "zone": "pr",
+  "kind": "rope",
+  "zh": "Red Springs Rock",
+  "group": "Red Spring",
+  "famous": false
+ },
+ {
+  "key": "riding-hood-wall",
+  "mp": "105732012",
+  "zone": "pr",
+  "kind": "rope",
+  "zh": "Riding Hood Wall",
+  "group": "Red Spring",
+  "famous": true
+ },
+ {
+  "key": "black-wall-happy-acres",
+  "mp": "105732207",
+  "zone": "pr",
+  "kind": "rope",
+  "zh": "Black Wall (aka Happy Acres)",
+  "group": "Guardian Angel East",
+  "famous": false
+ },
+ {
+  "key": "cut-your-teeth-crag",
+  "mp": "105864749",
+  "zone": "pr",
+  "kind": "rope",
+  "zh": "Cut Your Teeth Crag",
+  "group": "Guardian Angel East",
+  "famous": false
+ },
+ {
+  "key": "gnat-man-crag",
+  "mp": "105732138",
+  "zone": "pr",
+  "kind": "rope",
+  "zh": "Gnat Man Crag",
+  "group": "Guardian Angel East",
+  "famous": false
+ },
+ {
+  "key": "the-fringe",
+  "mp": "107611933",
+  "zone": "pk",
+  "kind": "rope",
+  "zh": "The Fringe",
+  "group": "Ash Spring",
+  "famous": false
+ },
+ {
+  "key": "the-kragle",
+  "mp": "117060507",
+  "zone": "pk",
+  "kind": "rope",
+  "zh": "The Kragle",
+  "group": "Ash Spring",
+  "famous": false
+ },
+ {
+  "key": "ash-midway",
+  "mp": "124773481",
+  "zone": "pk",
+  "kind": "rope",
+  "zh": "Ash Canyon · Midway Crag",
+  "group": "Ash Spring",
+  "famous": false
+ },
+ {
+  "key": "ash-northeast",
+  "mp": "121925233",
+  "zone": "pk",
+  "kind": "rope",
+  "zh": "Ash Canyon · Northeast Side",
+  "group": "Ash Spring",
+  "famous": false
+ },
+ {
+  "key": "tank-peak-east-face",
+  "mp": "124790105",
+  "zone": "pk",
+  "kind": "rope",
+  "zh": "Tank Peak · East Face",
+  "group": "Ash Spring",
+  "famous": false
+ },
+ {
+  "key": "visa-expired",
+  "mp": "123124781",
+  "zone": "pk",
+  "kind": "rope",
+  "zh": "Visa Expired",
+  "group": "Ash Spring",
+  "famous": false
+ },
+ {
+  "key": "conundrum-crag",
+  "mp": "105991270",
+  "zone": "pk",
+  "kind": "rope",
+  "zh": "Conundrum Crag",
+  "group": "Kraft Mountain Area",
+  "famous": false
+ },
+ {
+  "key": "family-crag",
+  "mp": "105991175",
+  "zone": "pk",
+  "kind": "rope",
+  "zh": "Family Crag",
+  "group": "Kraft Mountain Area",
+  "famous": false
+ },
+ {
+  "key": "gateway-crag",
+  "mp": "107471846",
+  "zone": "pk",
+  "kind": "rope",
+  "zh": "Gateway Crag",
+  "group": "Kraft Mountain Area",
+  "famous": false
+ },
+ {
+  "key": "kraft-crags",
+  "mp": "107384636",
+  "zone": "pk",
+  "kind": "rope",
+  "zh": "Kraft Crags",
+  "group": "Kraft Mountain Area",
+  "famous": true
+ },
+ {
+  "key": "sunny-and-steep",
+  "mp": "105732132",
+  "zone": "pk",
+  "kind": "rope",
+  "zh": "Sunny and Steep",
+  "group": "Kraft Mountain Area",
+  "famous": true
+ },
+ {
+  "key": "the-swirly-cliff",
+  "mp": "123421592",
+  "zone": "pk",
+  "kind": "rope",
+  "zh": "The Swirly Cliff",
+  "group": "Kraft Mountain Area",
+  "famous": false
+ },
+ {
+  "key": "three-peaks-cliff",
+  "mp": "107046478",
+  "zone": "pk",
+  "kind": "rope",
+  "zh": "Three Peaks Cliff",
+  "group": "Kraft Mountain Area",
+  "famous": false
+ },
+ {
+  "key": "winter-heat-wall",
+  "mp": "105732129",
+  "zone": "pk",
+  "kind": "rope",
+  "zh": "Winter Heat Wall",
+  "group": "Kraft Mountain Area",
+  "famous": false
+ },
+ {
+  "key": "yin-and-yang-cliff",
+  "mp": "105732105",
+  "zone": "pk",
+  "kind": "rope",
+  "zh": "Yin and Yang Cliff",
+  "group": "Kraft Mountain Area",
+  "famous": false
+ },
+ {
+  "key": "bw-wall",
+  "mp": "118346228",
+  "zone": "quarry",
+  "kind": "rope",
+  "zh": "B&W Wall",
+  "group": "Calico Hills Trail",
+  "famous": false
+ },
+ {
+  "key": "the-pier",
+  "mp": "105811843",
+  "zone": "quarry",
+  "kind": "rope",
+  "zh": "The Pier",
+  "group": "Calico Hills Trail",
+  "famous": false
+ },
+ {
+  "key": "running-man-wall",
+  "mp": "105732069",
+  "zone": "quarry",
+  "kind": "rope",
+  "zh": "Running Man Wall",
+  "group": "Calico Hills Trail",
+  "famous": false
+ },
+ {
+  "key": "stratocaster-area",
+  "mp": "105813478",
+  "zone": "quarry",
+  "kind": "rope",
+  "zh": "Stratocaster Area",
+  "group": "Calico Hills Trail",
+  "famous": true
+ },
+ {
+  "key": "front-corridor-right",
+  "mp": "121984256",
+  "zone": "quarry",
+  "kind": "rope",
+  "zh": "Front Corridor Right",
+  "group": "Parking Lot Area",
+  "famous": false
+ },
+ {
+  "key": "chrysler-crack-buttress",
+  "mp": "123844416",
+  "zone": "quarry",
+  "kind": "rope",
+  "zh": "Chrysler Crack Buttress",
+  "group": "Parking Lot Area",
+  "famous": false
+ },
+ {
+  "key": "broast-and-toast-wall",
+  "mp": "107378193",
+  "zone": "quarry",
+  "kind": "rope",
+  "zh": "Broast and Toast Wall",
+  "group": "Wake Up Wall Area",
+  "famous": false
+ },
+ {
+  "key": "angel-food-wall",
+  "mp": "105732102",
+  "zone": "white",
+  "kind": "rope",
+  "zh": "Angel Food Wall",
+  "group": "White Rock Spring",
+  "famous": true,
+  "offOk": true
+ },
+ {
+  "key": "seraphim-wall",
+  "mp": "122848284",
+  "zone": "white",
+  "kind": "rope",
+  "zh": "Seraphim Wall",
+  "group": "White Rock Spring",
+  "famous": false,
+  "offOk": true
+ },
+ {
+  "key": "the-ledger-crags",
+  "mp": "105732221",
+  "zone": "lost",
+  "kind": "rope",
+  "zh": "The Ledger Crags",
+  "group": "White Rock Spring",
+  "famous": false,
+  "offOk": true
+ },
+ {
+  "key": "the-case-face",
+  "mp": "105732144",
+  "zone": "lost",
+  "kind": "rope",
+  "zh": "The Case Face",
+  "group": "Willow Spring",
+  "famous": false
+ },
+ {
+  "key": "childrens-crag",
+  "mp": "105732180",
+  "zone": "willow",
+  "kind": "rope",
+  "zh": "Children's Crag",
+  "group": "Willow Spring",
+  "famous": false
+ },
+ {
+  "key": "graduate-cliff",
+  "mp": "105732171",
+  "zone": "willow",
+  "kind": "rope",
+  "zh": "Graduate Cliff",
+  "group": "Willow Spring",
+  "famous": false
+ },
+ {
+  "key": "hidden-falls-wall",
+  "mp": "105732117",
+  "zone": "lost",
+  "kind": "rope",
+  "zh": "Hidden Falls Wall",
+  "group": "Willow Spring",
+  "famous": false
+ },
+ {
+  "key": "higher-learning-wall-goodman-peak",
+  "mp": "123090816",
+  "zone": "lost",
+  "kind": "rope",
+  "zh": "Goodman Peak · Higher Learning Wall",
+  "group": "Willow Spring",
+  "famous": false,
+  "offOk": true
+ },
+ {
+  "key": "lost-creek-canyon",
+  "mp": "105732165",
+  "zone": "lost",
+  "kind": "rope",
+  "zh": "Lost Creek Canyon",
+  "group": "Willow Spring",
+  "famous": false
+ },
+ {
+  "key": "willow-midway",
+  "mp": "119777466",
+  "zone": "willow",
+  "kind": "rope",
+  "zh": "Willow Spring · Midway Crag",
+  "group": "Willow Spring",
+  "famous": false,
+  "at": [
+   36.15181,
+   -115.50602
+  ],
+  "offOk": true
+ },
+ {
+  "key": "mossy-ledges-area",
+  "mp": "106244633",
+  "zone": "willow",
+  "kind": "rope",
+  "zh": "Mossy Ledges Area",
+  "group": "Willow Spring",
+  "famous": false
+ },
+ {
+  "key": "ragged-edges-area",
+  "mp": "105732002",
+  "zone": "willow",
+  "kind": "rope",
+  "zh": "Ragged Edges Area",
+  "group": "Willow Spring",
+  "famous": true
+ },
+ {
+  "key": "upper-case",
+  "mp": "127257364",
+  "zone": "willow",
+  "kind": "rope",
+  "zh": "Upper Case",
+  "group": "Willow Spring",
+  "famous": false
+ },
+ {
+  "key": "willow-springs-south",
+  "mp": "105732156",
+  "zone": "lost",
+  "kind": "rope",
+  "zh": "Willow Springs South",
+  "group": "Willow Spring",
+  "famous": true
+ },
+ {
+  "key": "necromancer-wall",
+  "mp": "105732111",
+  "zone": "icebox",
+  "kind": "rope",
+  "zh": "Necromancer Wall",
+  "group": "Icebox Canyon",
+  "famous": false
+ },
+ {
+  "key": "sunnyside-crags",
+  "mp": "105732147",
+  "zone": "icebox",
+  "kind": "rope",
+  "zh": "Sunnyside Crags",
+  "group": "Icebox Canyon",
+  "famous": true
+ },
+ {
+  "key": "tiki-cliff",
+  "mp": "113478020",
+  "zone": "icebox",
+  "kind": "rope",
+  "zh": "Tiki Cliff",
+  "group": "Icebox Canyon",
+  "famous": false
+ },
+ {
+  "key": "dark-shadows-wall",
+  "mp": "115004598",
+  "zone": "pine",
+  "kind": "rope",
+  "zh": "Mescalito · Dark Shadows Wall",
+  "group": "Pine Creek Canyon",
+  "famous": true
+ },
+ {
+  "key": "mescalito-east-face",
+  "mp": "115004550",
+  "zone": "pine",
+  "kind": "rope",
+  "zh": "Mescalito · East Face",
+  "group": "Pine Creek Canyon",
+  "famous": false
+ },
+ {
+  "key": "southeast-buttress",
+  "mp": "115004583",
+  "zone": "pine",
+  "kind": "rope",
+  "zh": "Mescalito · Southeast Buttress",
+  "group": "Pine Creek Canyon",
+  "famous": false
+ },
+ {
+  "key": "brass-wall",
+  "mp": "105732063",
+  "zone": "pine",
+  "kind": "rope",
+  "zh": "Brass Wall",
+  "group": "Pine Creek Canyon",
+  "famous": true
+ },
+ {
+  "key": "beer-and-ice-gully",
+  "mp": "105815499",
+  "zone": "pine",
+  "kind": "rope",
+  "zh": "Beer and Ice Gully",
+  "group": "Pine Creek Canyon",
+  "famous": false
+ },
+ {
+  "key": "the-abutment",
+  "mp": "123794943",
+  "zone": "pine",
+  "kind": "rope",
+  "zh": "The Abutment",
+  "group": "Pine Creek Canyon",
+  "famous": false,
+  "offOk": true
+ },
+ {
+  "key": "flight-path-area",
+  "mp": "105732090",
+  "zone": "pine",
+  "kind": "rope",
+  "zh": "Flight Path Area",
+  "group": "Pine Creek Canyon",
+  "famous": false,
+  "offOk": true
+ },
+ {
+  "key": "gemstone-gully",
+  "mp": "106733374",
+  "zone": "pine",
+  "kind": "rope",
+  "zh": "Gemstone Gully",
+  "group": "Pine Creek Canyon",
+  "famous": false,
+  "offOk": true
+ },
+ {
+  "key": "little-manhattan",
+  "mp": "123440857",
+  "zone": "pine",
+  "kind": "rope",
+  "zh": "Little Manhattan",
+  "group": "Pine Creek Canyon",
+  "famous": false,
+  "offOk": true
+ },
+ {
+  "key": "magic-mountain-north",
+  "mp": "115004406",
+  "zone": "pine",
+  "kind": "rope",
+  "zh": "Magic Mountain · North Face",
+  "group": "Pine Creek Canyon",
+  "famous": false
+ },
+ {
+  "key": "stick-gully",
+  "mp": "105926033",
+  "zone": "pine",
+  "kind": "rope",
+  "zh": "Stick Gully",
+  "group": "Pine Creek Canyon",
+  "famous": false
+ },
+ {
+  "key": "ginger-buttress",
+  "mp": "105732018",
+  "zone": "pine",
+  "kind": "rope",
+  "zh": "Ginger Buttress",
+  "group": "Juniper Canyon",
+  "famous": false
+ },
+ {
+  "key": "cloud-tower",
+  "mp": "105732005",
+  "zone": "pine",
+  "kind": "rope",
+  "zh": "Cloud Tower",
+  "group": "Juniper Canyon",
+  "famous": false
+ },
+ {
+  "key": "brownstone-wall",
+  "mp": "105732057",
+  "zone": "pine",
+  "kind": "rope",
+  "zh": "Brownstone Wall",
+  "group": "Juniper Canyon",
+  "famous": false
+ },
+ {
+  "key": "luxor-wall",
+  "mp": "105832525",
+  "zone": "pine",
+  "kind": "rope",
+  "zh": "Luxor Wall",
+  "group": "Juniper Canyon",
+  "famous": false
+ },
+ {
+  "key": "jackrabbit-buttress",
+  "mp": "105732054",
+  "zone": "pine",
+  "kind": "rope",
+  "zh": "Jackrabbit Buttress",
+  "group": "Juniper Canyon",
+  "famous": false
+ },
+ {
+  "key": "jungle-wall",
+  "mp": "106052594",
+  "zone": "pine",
+  "kind": "rope",
+  "zh": "Jungle Wall",
+  "group": "Juniper Canyon",
+  "famous": false
+ },
+ {
+  "key": "rose-tower",
+  "mp": "105732108",
+  "zone": "pine",
+  "kind": "rope",
+  "zh": "Rose Tower",
+  "group": "Juniper Canyon",
+  "famous": true
+ },
+ {
+  "key": "league-of-notions-area",
+  "mp": "105789482",
+  "zone": "oak",
+  "kind": "rope",
+  "zh": "League of Notions Area",
+  "group": "Oak Creek Canyon",
+  "famous": false,
+  "offOk": true
+ },
+ {
+  "key": "oakey-buttress",
+  "mp": "106682087",
+  "zone": "middle",
+  "kind": "rope",
+  "zh": "Oakey Buttress",
+  "group": "Oak Creek Canyon",
+  "famous": false
+ },
+ {
+  "key": "the-triad",
+  "mp": "105789478",
+  "zone": "middle",
+  "kind": "rope",
+  "zh": "The Triad",
+  "group": "Oak Creek Canyon",
+  "famous": true
+ },
+ {
+  "key": "eagle-wall",
+  "mp": "105732036",
+  "zone": "oak",
+  "kind": "rope",
+  "zh": "Eagle Wall",
+  "group": "Oak Creek Canyon",
+  "famous": false,
+  "offOk": true
+ },
+ {
+  "key": "solar-slab-lower-tier",
+  "mp": "105914866",
+  "zone": "oak",
+  "kind": "rope",
+  "zh": "Solar Slab · Lower Tier",
+  "group": "Oak Creek Canyon",
+  "famous": true
+ },
+ {
+  "key": "solar-slab-upper-tier",
+  "mp": "105732007",
+  "zone": "oak",
+  "kind": "rope",
+  "zh": "Solar Slab · Upper Tier",
+  "group": "Oak Creek Canyon",
+  "famous": false
+ },
+ {
+  "key": "the-friar-and-byrd-pinnacle",
+  "mp": "105914871",
+  "zone": "oak",
+  "kind": "rope",
+  "zh": "The Friar and Byrd Pinnacle",
+  "group": "Oak Creek Canyon",
+  "famous": false
+ },
+ {
+  "key": "rainbow-mountain-east-face",
+  "mp": "113240132",
+  "zone": "oak",
+  "kind": "rope",
+  "zh": "Rainbow Mountain · East Face",
+  "group": "Oak Creek Canyon",
+  "famous": false,
+  "offOk": true
+ },
+ {
+  "key": "lotta-balls-wall",
+  "mp": "105732015",
+  "zone": "first",
+  "kind": "rope",
+  "zh": "Lotta Balls Wall",
+  "group": "First Creek Canyon",
+  "famous": true
+ },
+ {
+  "key": "romper-room",
+  "mp": "105732204",
+  "zone": "first",
+  "kind": "rope",
+  "zh": "Romper Room",
+  "group": "First Creek Canyon",
+  "famous": false
+ },
+ {
+  "key": "first-creek-slabs",
+  "mp": "106039311",
+  "zone": "first",
+  "kind": "rope",
+  "zh": "First Creek Slabs",
+  "group": "First Creek Canyon",
+  "famous": false
+ },
+ {
+  "key": "slippery-buttress",
+  "mp": "111754483",
+  "zone": "first",
+  "kind": "rope",
+  "zh": "Slippery Buttress",
+  "group": "First Creek Canyon",
+  "famous": false
+ },
+ {
+  "key": "bearclaw-spire",
+  "mp": "116505177",
+  "zone": "first",
+  "kind": "rope",
+  "zh": "Bearclaw Spire",
+  "group": "First Creek Canyon",
+  "famous": false
+ },
+ {
+  "key": "the-amber-oasis",
+  "mp": "118288737",
+  "zone": "first",
+  "kind": "rope",
+  "zh": "The Amber Oasis",
+  "group": "First Creek Canyon",
+  "famous": false
+ },
+ {
+  "key": "the-schoolyard",
+  "mp": "106355158",
+  "zone": "first",
+  "kind": "rope",
+  "zh": "The Schoolyard",
+  "group": "First Creek Canyon",
+  "famous": false
+ },
+ {
+  "key": "slot-club-wall",
+  "mp": "106405832",
+  "zone": "first",
+  "kind": "rope",
+  "zh": "Slot Club Wall",
+  "group": "First Creek Canyon",
+  "famous": false
+ },
+ {
+  "key": "strawberry-hill-buttress",
+  "mp": "106551338",
+  "zone": "first",
+  "kind": "rope",
+  "zh": "Strawberry Hill Buttress",
+  "group": "First Creek Canyon",
+  "famous": false
+ },
+ {
+  "key": "the-rad-cliff",
+  "mp": "105732087",
+  "zone": "velvet",
+  "kind": "rope",
+  "zh": "Whiskey Peak · The Rad Cliff",
+  "group": "Black Velvet Canyon",
+  "famous": false
+ },
+ {
+  "key": "whiskey-north-face",
+  "mp": "116681308",
+  "zone": "velvet",
+  "kind": "rope",
+  "zh": "Whiskey Peak · North Face",
+  "group": "Black Velvet Canyon",
+  "famous": false
+ },
+ {
+  "key": "black-velvet-wall",
+  "mp": "105732162",
+  "zone": "velvet",
+  "kind": "rope",
+  "zh": "Black Velvet Wall",
+  "group": "Black Velvet Canyon",
+  "famous": true
+ },
+ {
+  "key": "burlap-buttress",
+  "mp": "105732141",
+  "zone": "velvet",
+  "kind": "rope",
+  "zh": "Burlap Buttress",
+  "group": "Black Velvet Canyon",
+  "famous": false
+ },
+ {
+  "key": "the-monument",
+  "mp": "105732084",
+  "zone": "velvet",
+  "kind": "rope",
+  "zh": "The Monument",
+  "group": "Black Velvet Canyon",
+  "famous": false
+ },
+ {
+  "key": "breezy-wall",
+  "mp": "125510126",
+  "zone": "windy",
+  "kind": "rope",
+  "zh": "Breezy Wall",
+  "group": "Windy Peak",
+  "famous": false
+ },
+ {
+  "key": "windy-east",
+  "mp": "105732201",
+  "zone": "windy",
+  "kind": "rope",
+  "zh": "Windy Peak · East Face",
+  "group": "Windy Peak",
+  "famous": false
+ },
+ {
+  "key": "windy-south",
+  "mp": "105732096",
+  "zone": "windy",
+  "kind": "rope",
+  "zh": "Windy Peak · South Face",
+  "group": "Windy Peak",
+  "famous": true
+ }
+]

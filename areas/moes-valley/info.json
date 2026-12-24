@@ -1,0 +1,240 @@
+{
+  "home": {
+    "warn": {
+      "zh": "老停车场已关闭。去主区从 Rock Park Drive 转入 Chandler Drive。",
+      "en": "Old lot closed. For the main area, take Rock Park Drive to Chandler Drive."
+    }
+  },
+  "sections": [
+    {
+      "title": {
+        "zh": "怎么去与停车（2026 年）",
+        "en": "Getting there and parking (2026)"
+      },
+      "when": "before",
+      "items": [
+        {
+          "t": {
+            "zh": "据当地攀岩协会 SUCA 的 2026 年地图，<b>老停车场已因施工关闭</b>。从市区出发可能会经过 Curly Hollow Drive 的一段，不要沿这条路开到底进老停车场。去主区请从 Rock Park Drive 转入 Chandler Drive，开到柏油路尽头。",
+            "en": "The local climbing alliance SUCA’s 2026 map shows the <b>old lot is closed for construction</b>. You may use part of Curly Hollow Drive from downtown. Do not follow it to the end to reach the old lot. For the main area, take Rock Park Drive, turn onto Chandler Drive and continue to the end of the pavement."
+          },
+          "src": [
+            "https://www.moesvalley.com/moesparking.html"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "南侧临时停车场在市政府用地的围栏内（<b>37.069955, -113.622615</b>），请按现场标牌停车。停好车后，从陆龟围栏上的 8 个跨栏门中选一个步行进入岩场。最近的门在 37.070088, -113.622883。",
+            "en": "Follow the signs to park inside the fenced city lot on the south side (<b>37.069955, -113.622615</b>). Walk in through one of 8 step-over gates in the tortoise fence. The nearest gate is at 37.070088, -113.622883."
+          },
+          "src": [
+            "https://www.moesvalley.com/",
+            "https://www.moesvalley.com/moesparking.html"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "去 Mario Land 或 Zen Trail，请从北侧的 Green Valley 沿 Power Station Road 开到 <b>Zen 停车场（37.083485, -113.627455）</b>。两处停车场之间有约 0.8 公里（0.5 英里）的路因陆龟围栏封闭，车辆无法穿行。",
+            "en": "For Mario Land or Zen Trail, approach from the north via Green Valley and follow Power Station Road to <b>Zen Parking (37.083485, -113.627455)</b>. About 0.8 km (0.5 mi) of road is closed at the tortoise fence. You cannot drive between the two lots."
+          },
+          "src": [
+            "https://www.moesvalley.com/moesparking.html"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "Mountain Project 的旧路线说明建议在土路上使用高底盘车。SUCA 提醒，西北侧的 <b>Green Valley Gap</b> 附近正在施工，道路和停车点常有变化，前往该区请查看专用地图。",
+            "en": "Mountain Project’s older directions recommend a high-clearance vehicle for dirt roads. SUCA reports that construction near <b>Green Valley Gap</b> to the northwest often changes roads and parking. Check the separate access map if heading there."
+          },
+          "src": [
+            "https://www.mountainproject.com/area/106028834/moes-valley",
+            "https://www.moesvalley.com/moesparking.html",
+            "https://www.moesvalley.com/greenvalley.html"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "SUCA 提醒，<b>不要把车停在已关闭的老停车场或行车道上，也不要挡住跨栏门</b>。请为居民和应急车辆留出通道。Zone 6 目前开放，今后能否长期开放仍未确定。",
+            "en": "SUCA asks visitors to <b>keep cars out of the closed lot, off the road and clear of all gates</b>. Leave room for residents and emergency vehicles. Zone 6 is open, but long-term access remains uncertain."
+          },
+          "src": [
+            "https://www.moesvalley.com/moesparking.html",
+            "https://www.moesvalley.com/faq.html",
+            "https://www.moesvalley.com/news.html"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "露营与季节",
+        "en": "Camping and seasons"
+      },
+      "when": "before",
+      "items": [
+        {
+          "t": {
+            "zh": "据 Mountain Project，Moe's Valley 和 Mario Land <b>禁止露营或在车内过夜</b>。保护区经常有人巡逻，违规露营可能被罚款。附近的正规营地有 Red Cliffs Recreation Area（435-688-3200）和 Snow Canyon 州立公园。",
+            "en": "Mountain Project lists <b>no camping or sleeping in vehicles</b> at Moe’s Valley or Mario Land. Reserve officers patrol regularly and may issue citations. Nearby campgrounds include Red Cliffs Recreation Area (435-688-3200) and Snow Canyon State Park."
+          },
+          "src": [
+            "https://www.mountainproject.com/area/106028834/moes-valley",
+            "https://www.redcliffsdesertreserve.com/plan-your-visit/rules/"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "据攀岩社区汇总的气候资料，圣乔治冬季晴朗温和，适合抱石。12 月至次年 2 月，白天最高气温通常为 <b>12–16°C（53–60°F）</b>，夜间最低气温为 -2 至 2°C（28–35°F）。",
+            "en": "Climbing community reports describe mild, sunny winters in St. George, ideal for bouldering. From December to February, typical highs are <b>12–16°C (53–60°F)</b> and lows are -2 to 2°C (28–35°F)."
+          },
+          "src": [
+            "https://www.mountainproject.com/area/106028834/moes-valley"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "据攀岩社区汇总的气候资料，6–8 月的平均最高气温为 <b>36–39°C（96–102°F）</b>，7 月最热，约为 39°C（102°F）。夏天白天太热，不适合攀爬。",
+            "en": "Climbing community reports put average highs from June to August at <b>36–39°C (96–102°F)</b>, peaking around 39°C (102°F) in July. Summer days are too hot for climbing."
+          },
+          "src": [
+            "https://www.mountainproject.com/area/106028834/moes-valley"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "湿砂岩规定",
+        "en": "Wet sandstone rules"
+      },
+      "when": "onsite",
+      "items": [
+        {
+          "t": {
+            "zh": "Mountain Project 提醒，当地砂岩遇水后，手点很容易断裂。<b>下雨或下雪后至少等 24–48 小时</b>，天气寒冷、阴天或线路背阴时还要等更久。11 月有过雨后等了三四天、大把手还是断掉的，冬天背阴的石头宁可多等几天。",
+            "en": "Mountain Project warns that holds break easily on wet sandstone. <b>Wait at least 24–48 hours after any rain or snow</b>. Allow more time in cold or cloudy weather or on shaded climbs. A big jug once broke here in November after a 3–4 day wait, so give shady boulders several more days in winter."
+          },
+          "src": [
+            "https://www.mountainproject.com/area/106028834/moes-valley"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "Mountain Project 建议，<b>只要地面还有一点潮湿</b>，就不要爬当地的砂岩。可以改去附近爬玄武岩、灰岩或花岗岩，也可以去室内岩馆。",
+            "en": "Mountain Project advises staying off local sandstone <b>if the ground is at all damp</b>. Try nearby basalt, limestone or granite, or climb indoors."
+          },
+          "src": [
+            "https://www.mountainproject.com/area/106028834/moes-valley"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "保护动物、文物与现场规矩",
+        "en": "Wildlife, artifacts, and onsite rules"
+      },
+      "when": "onsite",
+      "items": [
+        {
+          "t": {
+            "zh": "莫哈韦沙漠陆龟受联邦法律保护，<b>严禁骚扰、触碰或捡拾</b>。保护区建议至少保持 2.4 米（8 英尺）的距离。只有陆龟在车行道上面临生命危险时，才可顺着它原来的行进方向将它平稳地移到路边。",
+            "en": "Federal law protects Mojave desert tortoises. <b>Do not harass, touch or pick them up.</b> The reserve recommends staying at least 2.4 m (8 ft) away. Only if a tortoise is in immediate danger on a road may you gently move it to the roadside in its direction of travel."
+          },
+          "src": [
+            "https://www.redcliffsdesertreserve.com/plan-your-visit/community-science/mojave-desert-tortoise-community-science-initiative/"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "保护区内<b>禁止采集植物、野生动物、岩石和文物</b>。据 SUCA 介绍，Zone 6 有 4 种受保护物种，也有毒蜥。请避开地表的生物土壤结皮，一旦踩坏，可能需要上百年才能恢复。",
+            "en": "The reserve <b>prohibits collecting plants, wildlife, rocks or artifacts</b>. SUCA reports 4 protected species in Zone 6, as well as Gila monsters. Avoid stepping on biological soil crust, which can take a century to recover."
+          },
+          "src": [
+            "https://www.redcliffsdesertreserve.com/plan-your-visit/rules/",
+            "https://www.moesvalley.com/ecology.html"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "<b>请全程给宠物系好牵引绳</b>，违规可能被罚款。别让宠物惊扰陆龟，也要留意响尾蛇。在保护区低地带，禁止捡柴，只能在正规营地的固定火圈内生火。请带走所有垃圾和人、宠物的排泄物。",
+            "en": "<b>Keep pets leashed at all times.</b> Officers may issue citations. Keep pets away from tortoises and watch for rattlesnakes. In the Lowland Zone, do not gather wood. Use only established fire rings in official campgrounds. Pack out all trash, including human and pet waste."
+          },
+          "src": [
+            "https://www.redcliffsdesertreserve.com/plan-your-visit/rules/",
+            "https://www.mountainproject.com/area/106028834/moes-valley"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "紧急电话与医院",
+        "en": "Emergencies and hospitals"
+      },
+      "when": "onsite",
+      "items": [
+        {
+          "t": {
+            "zh": "如有生命危险，请拨打 <b>911</b>。华盛顿县警长办公室电话为 (435) 656-6600，搜救办公室为 (435) 656-6533。圣乔治警方非紧急电话为 (435) 627-4300，保护区办公室电话为 (435) 301-7430。",
+            "en": "For life-threatening emergencies, call <b>911</b>. Reach the Washington County Sheriff at (435) 656-6600 and Search and Rescue at (435) 656-6533. For non-emergencies, call St. George Police at (435) 627-4300. The reserve office is at (435) 301-7430."
+          },
+          "src": [
+            "https://news.washeriff.net/contact-us/contact-information/",
+            "https://www.redcliffsdesertreserve.com/plan-your-visit/community-science/mojave-desert-tortoise-community-science-initiative/"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "<b>St. George Regional Hospital</b> 全天 24 小时接诊创伤患者，地址为 1380 East Medical Center Drive, St. George, UT，电话为 435-251-1000。",
+            "en": "<b>St. George Regional Hospital</b> provides 24-hour trauma care at 1380 East Medical Center Drive, St. George, UT. Call 435-251-1000."
+          },
+          "src": [
+            "https://www.intermountainhealth.org/locations/st-george-regional-hospital"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "需要紧急就医但没有生命危险时，可前往 <b>River Road Clinic - InstaCare</b>，地址为 577 South River Road，电话为 435-688-6300。",
+            "en": "For urgent care when there is no immediate danger to life, visit <b>River Road Clinic - InstaCare</b> at 577 South River Road or call 435-688-6300."
+          },
+          "src": [
+            "https://www.intermountainhealth.org/locations/st-george-regional-hospital"
+          ],
+          "checked": "2026-12-12",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
