@@ -1,0 +1,732 @@
+{
+  "crags": {
+    "cut-your-teeth-crag": {
+      "warn": {
+        "zh": "岩石偏脆，2006 年到 2025 年一直有人说抓点会断、石头会往下掉，给人保护时别站在正下方。保护平台外侧临空，别让孩子独自走到边缘。想架顶绳的话，可以从左边的沟爬到顶站，但说法不一：2014 年有人觉得不难，2013 和 2025 年的两个人都劝别走，拿不准就先领一条上去。Calico Basin 不过收费站，无需预约。Red Spring 野餐区与环线同一时间开放，11 月至次年 2 月为 6:00–17:00。",
+        "en": "The rock is brittle. Climbers from 2006 to 2025 mention holds breaking and stones coming down, so do not stand directly below when you belay. The belay ledge has a steep drop, so keep children well back from the edge. To set up a top-rope you can scramble up the gully on the left, but opinions differ. One climber in 2014 had no trouble, while two others in 2013 and 2025 advised against it. If in doubt, lead a route first. Calico Basin bypasses the fee station and needs no reservation. Red Spring picnic area keeps Scenic Drive hours, 6:00–17:00 from November through February."
+      }
+    }
+  },
+  "routes": {
+    "105942204": {
+      "sum": {
+        "zh": "整条都在一道很明显的烟囱里，约 24 米，只能爬顶绳。",
+        "en": "One obvious chimney all the way, about 24 m (80 ft), on top-rope only."
+      },
+      "loc": {
+        "zh": "岩壁最左端那道烟囱。它右边约 1 米，就是 Cocopuss 的挂片线。",
+        "en": "The chimney at the far left end of the wall. The Cocopuss bolts are about 1 m (3 ft) to its right."
+      },
+      "gear": {
+        "zh": "这条线没有保护。先把 Cocopuss（5.10-）领上去，再用它的顶站架顶绳。",
+        "en": "The route has no protection. Lead Cocopuss (5.10-) first, then hang the rope from its anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105942204/hidden-meaning",
+        "https://www.mountainproject.com/route/105942208/cocopuss"
+      ],
+      "status": "unverified"
+    },
+    "105942220": {
+      "sum": {
+        "zh": "下面三分之一是偏陡的石板，点非常小，最难的几步在第 2、3 个挂片旁边，再往上会好爬不少。有的地方要够得远。",
+        "en": "The bottom third is steep slab on tiny holds, hardest beside bolts 2 and 3. Above that it eases off a lot. Expect a few reachy moves."
+      },
+      "loc": {
+        "zh": "Cocopuss 右边约 1.5 米，两条中间还夹着 Snagglepuss。起步的点很小，第 2 个挂片旁边有个显眼的洞。",
+        "en": "About 1.5 m (5 ft) right of Cocopuss, with Snagglepuss squeezed in between. The start is thin, and a single hole stands out beside bolt 2."
+      },
+      "gear": {
+        "zh": "7 个挂片。顶站 2014 年换成了不锈钢的，带下降钩。想先爬顶绳试试，可以用右边 Coco Puffs 的顶站架绳。",
+        "en": "7 bolts. The anchor is stainless with lowering hooks, installed in 2014. To try it on top-rope first, use the Coco Puffs anchor to the right."
+      },
+      "warn": {
+        "zh": "没挂上第 2 个挂片就掉下来，会直接落地。2017 年以来，好几个人觉得起步比左边同样标 5.11a 的 Snagglepuss 难不少，怀疑低处断过抓点。",
+        "en": "Fall before clipping bolt 2 and you hit the ground. Since 2017 several climbers have found the start clearly harder than Snagglepuss next door, also 5.11a, and suspect that holds have broken low down."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105942220/stupid-cat",
+        "https://www.mountainproject.com/route/108781019/snagglepuss",
+        "https://www.mountainproject.com/route/106798768/coco-puffs"
+      ],
+      "status": "unverified"
+    },
+    "106798768": {
+      "sum": {
+        "zh": "先抓着一排好洞点往左横，脚下只能靠摩擦，再沿裂缝爬到一个凹洞，最后是一片点很小的陡壁。大部分是 5.8，起步和陡壁上有几步 5.9。",
+        "en": "Move left along good pockets with only friction for your feet, follow a crack to an alcove, then finish up a thin headwall. Mostly 5.8, with a few 5.9 moves at the start and on the headwall."
+      },
+      "loc": {
+        "zh": "在 Stupid Cat 和 Coco Petals 之间。岩面上有一排横着的洞点，起步就在它下面，从右边的大石头往左横。",
+        "en": "Between Stupid Cat and Coco Petals. Find the horizontal row of pockets and start below it, moving left off the boulder on the right."
+      },
+      "gear": {
+        "zh": "0.3 到 1 号机械塞一套，加几条扁带，想多放点可以带几个中号岩塞。上部陡壁有 2 个挂片，配 2 把快挂。顶站是 2 个挂片。",
+        "en": "One set of cams from #0.3 to #1 and several slings, plus a few medium nuts if you like more gear. The headwall has 2 bolts, so bring 2 draws. The anchor is two bolts."
+      },
+      "descent": {
+        "zh": "从顶站绳降，一条 60 米绳到得了地，不过按标的长度算，只多出约 2.6 米。",
+        "en": "Rappel from the anchor. One 60 m rope reaches the ground, though on paper it leaves only about 2.6 m (9 ft)."
+      },
+      "warn": {
+        "zh": "离地那几步脚不好踩，保护也不算好，塞子没放稳就可能落地。有一处横着的塞位很好用，第 3 个洞点里还放得下红色 Tricam。中间好爬的几截保护隔得远。刚开始领 5.9 的人先别选它。",
+        "en": "The first moves have poor feet and so-so gear, and a bad piece could mean a ground fall. There is one good horizontal placement, and a red Tricam fits the third pocket. The easier sections in between are runout. Not the place to break into 5.9."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106798768/coco-puffs",
+        "https://www.mountainproject.com/route/202094137/coco-petals"
+      ],
+      "status": "unverified"
+    },
+    "202094137": {
+      "sum": {
+        "zh": "第 1 段先爬石柱正面的石板，约 5.7，过了柱顶的平台换成竖直的深色岩面，抓着斜排的岩片上去。第 2 段是白色石板，有一步 5.10a。",
+        "en": "Pitch 1 starts as 5.7 slab on the front of a pillar, then takes a vertical dark face with angling flakes above the ledge on top. Pitch 2 is white slab with one 5.10a move."
+      },
+      "loc": {
+        "zh": "岩壁中间那根大石柱。从柱子正面起步，右边一点是朝右的大岩片，那是 Fontanar de Rojo 和 Ruta de Roja 的起步。",
+        "en": "Look for the big pillar at the center of the wall. Start on its front, a little left of the large right-facing flake that Fontanar de Rojo and Ruta de Roja use."
+      },
+      "gear": {
+        "zh": "不用带塞子，第 1 段有 11 个挂片，第 2 段有 9 个挂片。第 1 站带下降钩。",
+        "en": "Leave the rack behind. There are 11 bolts on pitch 1 and 9 bolts on pitch 2. Belay 1 has lowering hooks."
+      },
+      "pitches": [
+        {
+          "g": "5.9",
+          "ft": 85,
+          "t": {
+            "zh": "沿挂片爬石柱正面，多半是石板，砂岩有点掉粒。柱顶有平台，再往上的深色岩面又直又结实，抓着斜排的岩片爬到站。平台左上方那道角缝是 Fontanar de Rojo 的线。",
+            "en": "Follow the bolts up the front of the pillar, mostly slab on slightly grainy sandstone. Above the ledge on top, solid vertical varnish with angling flakes leads to the belay. The corner crack up and left of that ledge belongs to Fontanar de Rojo."
+          }
+        },
+        {
+          "g": "5.10a",
+          "ft": 60,
+          "t": {
+            "zh": "接着爬白色石板，多半是 5.8，只有一步到 5.10a，那里保护很好。第 2 站在快到岩顶的平台上。",
+            "en": "Carry on up white slab, mostly 5.8, with a single well-protected 5.10a move. The belay ledge is close to the top of the cliff."
+          }
+        }
+      ],
+      "descent": {
+        "zh": "只爬第 1 段，可以从第 1 站的下降钩放绳下来，这一段标的约 26 米。爬到第 2 站以后怎么下来没人说过，先核实。",
+        "en": "If you stop after pitch 1, lower from the hooks at belay 1. That pitch is about 26 m (85 ft). Nobody has said how to get down from belay 2, so check before you go."
+      },
+      "warn": {
+        "zh": "整条标 5.9+，但第 2 段有一步标的是 5.10a。2026 年有人觉得那一段只有 5.9。",
+        "en": "The route is graded 5.9+, but pitch 2 has a move given 5.10a. One climber in 2026 thought that pitch was only 5.9."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/202094137/coco-petals"
+      ],
+      "status": "unverified"
+    },
+    "105942224": {
+      "sum": {
+        "zh": "先沿大石柱右侧的岩片爬到柱顶，再进一道深色内角塞手，塞得很牢，比看上去容易。最后顺着往左斜的宽缝到顶。有人说真正难的只有约 3 米。",
+        "en": "Climb the flake on the right side of the big pillar, then jam a dark corner that is more secure than it looks. A wide flare slanting left leads to the top. One climber says only about 3 m (10 ft) is truly hard."
+      },
+      "loc": {
+        "zh": "Stupid Cat 右边约 4.5 米的那根大石柱，从柱子右侧朝右的大岩片起步。Ruta de Roja 也从这里上。",
+        "en": "The big pillar about 4.5 m (15 ft) right of Stupid Cat. Start at the large right-facing flake on its right side, shared with Ruta de Roja."
+      },
+      "gear": {
+        "zh": "一套传统器材，起步和快到顶的地方要塞细缝，带上小号。2014 年有人只爬到烟囱，放了 0.4、0.75 号和两个约 2.5 厘米的机械塞。顶上没有保护站，要自己搭，旁边有大块松石。",
+        "en": "Standard trad rack, with small pieces for thin cracks at the start and near the top. A climber who stopped at the chimney in 2014 placed only a #0.4, a #0.75 and two 2.5 cm (1 in) cams. There is no anchor on top, so build one, and watch the large loose rocks beside it."
+      },
+      "descent": {
+        "zh": "顶上没有保护站，走下来。\n登顶后就在 Classic Corner 的正上方，照它的路走：先倒攀一小段四级地形，再从西南边的大沟下去。2022 年有人说走下来很轻松。Classic Corner 的墙脚在一道四级斜坡上面，回 Coco Crag 还要从那里下来。\n有人说往左往右都下得来，但往右要小心。2024 年有一队在右边找沟，每条都有危险的断坎，最后从一个较新的双挂片站绳降，落在起步处上坡约 46 米的地方。\n不想到顶，可以从离地约 24 到 30 米的烟囱往右横到旁边运动线的顶站下来，2022 年有人这样做，那个站要多长的绳没有写明。烟囱里的旧扁带别用，已经老化，绳子还会陷进缝里卡住。",
+        "en": "There is no anchor on top, so you walk off.\nYou top out directly above Classic Corner. Follow its descent: downclimb a short fourth-class step, then take the large ravine on the southwest side. A climber in 2022 found the walk very easy. The base of Classic Corner sits above a fourth-class ramp, which you still have to come down to get back to Coco Crag.\nSome say either side goes, but be wary of the right. A party that looked for a gully there in 2024 found a risky drop in each one. They ended up rappelling from a newer two-bolt anchor and landed about 46 m (150 ft) uphill of the start.\nTo come down early, traverse right from the chimney, about 24 to 30 m (80 to 100 ft) up, to the anchor of a neighboring sport route, as one party did in 2022. Nobody says how much rope that needs. Do not use the old slings in the chimney. They are worn, and the rope drops into a crack and sticks."
+      },
+      "warn": {
+        "zh": "内角上面有一丛灌木挡路。2016 年有人从右边的岩面绕过去，再往左横回出口的裂缝，说这一截才最难，塞子也不好放。进了烟囱再爬出来，绳子会很涩。",
+        "en": "A bush blocks the way above the corner. In 2016 a party climbed the face to its right, traversed back left into the exit crack and found this the crux, with fiddly gear. Rope drag is bad if you go into the chimney and climb back out."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105942224/fontanar-de-rojo",
+        "https://www.mountainproject.com/route/105732608/classic-corner"
+      ],
+      "status": "unverified"
+    },
+    "105942236": {
+      "sum": {
+        "zh": "从大石柱上抓着大点往右横到一条细缝，沿它爬进烟囱，钻出来再爬岩面到顶。整条难度差不多，没有特别难的一步。",
+        "en": "Traverse right off the pillar on big holds to a thin crack, follow it into a chimney, then climb the face to the top. The difficulty is even, with no real crux."
+      },
+      "loc": {
+        "zh": "和 Fontanar de Rojo 同一个起步。离地约 1.5 米还是约 4.5 米处往右横，说法不一，2016 年有人爬得更高些，沿一道斜缝过去。",
+        "en": "Same start as Fontanar de Rojo. Opinions differ on where to traverse right: about 1.5 m (5 ft) up, about 4.5 m (15 ft) up, or higher still along a diagonal seam, as one party did in 2016."
+      },
+      "gear": {
+        "zh": "传统器材一套，小号和中号的岩塞、机械塞多带几个，2021 年有人最大只带到约 5 厘米。顶上没有保护站，要自己搭，那次用的是一棵小树。",
+        "en": "Trad rack with extra small and medium nuts and cams. One party in 2021 took nothing bigger than about 5 cm (2 in). There is no anchor on top, so build your own. That party used a small tree."
+      },
+      "descent": {
+        "zh": "顶上没有保护站，走下来的路和 Fontanar de Rojo 一样：照 Classic Corner 的下撤，先倒攀一小段四级地形，再从西南边的大沟下去，2021 年有人就是这么走的。别去右边找沟，2024 年有一队在那边碰到的都是危险的断坎。详细看 Fontanar de Rojo 的下撤。\n不想到顶，可以停在右边 Moon Where the Wind Blows 的顶站，从约 20 米高处放绳下来，2023 年有人这样做。别指望上面原来的下降扁带，2014 年就有人说没了。",
+        "en": "There is no anchor on top. Walk off the same way as Fontanar de Rojo, using the Classic Corner descent: downclimb a short fourth-class step, then take the large ravine on the southwest side. A party did this in 2021. Do not look for a gully on the right, where a party in 2024 met nothing but risky drops. See the Fontanar de Rojo descent for details.\nTo skip the top, stop at the Moon Where the Wind Blows anchor on the right and lower about 20 m (65 ft), as one climber did in 2023. Do not count on the old rappel slings up there. In 2014 a climber found them gone."
+      },
+      "warn": {
+        "zh": "低处那条缝长着苔藓，放塞子要挑结实的地方。岩面也脆，2021 年有人因此没敢多放保护，爬到高处手上要轻。起步那截有两个人说保护少，好在很容易。到顶后上下互相听不见。",
+        "en": "The low crack is mossy, so check each placement. The rock is brittle too, and a party in 2021 placed little gear because of it. Pull gently up high. Two climbers say the bottom lacks protection, though the climbing there is easy. From the top you cannot hear your belayer."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105942236/ruta-de-roja",
+        "https://www.mountainproject.com/route/105942224/fontanar-de-rojo",
+        "https://www.mountainproject.com/route/105732608/classic-corner",
+        "https://www.mountainproject.com/route/108128281/moon-where-the-wind-blows"
+      ],
+      "status": "unverified"
+    },
+    "108128281": {
+      "sum": {
+        "zh": "前 4 个挂片要爬往外仰的深色岩面，有 5.9，最难的是过第 2 个挂片。之后换成轻松的石板，挂顶站前还有一步要靠平衡。",
+        "en": "The first 4 bolts are 5.9 on overhanging dark rock, hardest just past bolt 2. Easier slab follows, with one more balancy move before the anchor."
+      },
+      "loc": {
+        "zh": "紧挨着 Adventure Guppies 左边。颜色很深的岩面上有个小凹面，上方带一点仰角，挂片是黑色的。",
+        "en": "Right next to Adventure Guppies, on its left. Look for black hangers above a short scoop with a small overhang in very dark rock."
+      },
+      "gear": {
+        "zh": "8 个挂片，顶站是下降钩。第 3 个挂片以前会让快挂的锁扣别在岩棱上，后来往上挪了约 2.5 厘米，改成胶栓，不再有这个问题。",
+        "en": "8 bolts to lowering hooks. Bolt 3 used to load the carabiner over an edge. It has since been moved up about 2.5 cm (1 in) and replaced with a glue-in, which fixed that."
+      },
+      "warn": {
+        "zh": "2017 年有人说第 1 个挂片离岩石边缘太近，担心那里会崩。2013 年有人说高处也有挂片会让锁扣别在棱上，2014 年又有人嫌螺栓便宜。这些后来改没改过，没人说。",
+        "en": "In 2017 a climber warned that bolt 1 sits too close to an edge and the rock could break out. In 2013 climbers said a bolt or two higher up also loads the carabiner over an edge, and in 2014 one called the hardware cheap. Nobody says whether any of this was fixed."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/108128281/moon-where-the-wind-blows"
+      ],
+      "status": "unverified"
+    },
+    "106776797": {
+      "sum": {
+        "zh": "起步就是一片难爬的石板，过了头 4 个挂片就轻松下来，到一个很大的平台。平台以上换成白色岩面，要翻过两处鼓起的地方。",
+        "en": "A hard slab start relents after the first 4 bolts and leads to a very large ledge. Above it the rock turns white and you pull over two bulges."
+      },
+      "loc": {
+        "zh": "Moon Where the Wind Blows 右边，离左边的 Cocopuss 约 9 米。从一道棱起步，深褐色岩面上有黑色挂片。",
+        "en": "Right of Moon Where the Wind Blows and about 9 m (30 ft) right of Cocopuss. Start at an arête with a black hanger on dark brown rock."
+      },
+      "gear": {
+        "zh": "约 15 个挂片，两个站都有链条，中间那个还有下降钩。2014 年有人说有些挂片位置不好，锁扣会压在岩棱上。两段连着爬，中段要接几条长扁带，免得绳子涩。",
+        "en": "About 15 bolts. Both anchors have chains, and the midway one also has lowering hooks. In 2014 a climber said some bolts are badly placed and load the carabiner over an edge. If you link the pitches, extend several draws in the middle to cut rope drag."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "石板起步，点又薄又小，过第 2、3 个挂片时最紧张，好几个人觉得有 5.9。往上就轻松了，大约 5.6 到 5.7，爬到大平台上的站。",
+            "en": "Thin slab off the ground, most serious around bolts 2 and 3, and several climbers call it 5.9. Then it relaxes to about 5.6 or 5.7 up to the belay on the big ledge."
+          }
+        },
+        {
+          "t": {
+            "zh": "离开平台的几步，好几个人也觉得有 5.9。翻第一处鼓起时，有人走挂片左边觉得是 5.9，走右边的觉得只有 5.8。挂片很密，容易挂错顺序。第 2 站半悬空，不太好站。",
+            "en": "Several climbers also find the moves off the ledge 5.9. At the first bulge, going left of the bolt felt like 5.9 and going right more like 5.8. The bolts are so close that it is easy to Z-clip. Belay 2 is semi-hanging and less comfortable."
+          }
+        }
+      ],
+      "descent": {
+        "zh": "用 60 米绳分两次绳降：\n① 从第 2 站降到中间大平台上的第 1 站。\n② 从第 1 站降到地。只爬第 1 段的人也从这里下。\n平台上还有不少松石，抽绳要当心。2022 年有人的绳子堆在平台上，一抽就带下一阵拳头大的石头。\n想一次降到地，要约 38 米，按这个长度 70 米绳对折不够。有人说 70 米绳刚刚到地，也有人说得往右倒攀一截，绳尾一定打结。2021 年有人用 80 米绳降到了地，按标的长度只多出约 2 米。",
+        "en": "Make two rappels with a 60 m rope:\n① From belay 2 down to belay 1 on the big midway ledge.\n② From belay 1 to the ground. Come down here too if you climb only pitch 1.\nThe ledge still holds plenty of loose rock, so pull the rope with care. In 2022 one party's rope piled up there and dragged down a shower of fist-size stones.\nA single rappel from the top is about 38 m (125 ft), more than a doubled 70 m rope covers on paper. Some say a 70 m rope just reaches, another says you must downclimb to the right, so knot the ends. An 80 m rope worked in 2021, with only about 2 m (6 ft) to spare on paper."
+      },
+      "warn": {
+        "zh": "爬头 4 个挂片时失手可能落地，个子矮的更吃力。两段连着爬时，刚离开平台那几个挂片也别掉下来，会砸在平台上。刚开始领 5.8 的人，别拿它当头几条线。",
+        "en": "A slip on the slab up to bolt 4 could mean a ground fall, and it is harder if you are short. When linking the pitches, do not fall at the first few bolts above the ledge or you will land on it. Not a good early lead at 5.8."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106776797/adventure-guppies",
+        "https://www.mountainproject.com/route/108128281/moon-where-the-wind-blows"
+      ],
+      "status": "unverified"
+    },
+    "106775901": {
+      "sum": {
+        "zh": "先爬一段容易的烟囱，再从屋檐底下绕到右边，挤进一道宽缝。出屋檐以后约 6 米点很少，岩石碎，塞子难放，是全线最难的地方。",
+        "en": "An easy chimney leads up under a roof, then you pull around to the right into an offwidth. The first 6 m (20 ft) above the roof are the crux, with few holds, crumbly rock and poor gear."
+      },
+      "loc": {
+        "zh": "岩体左侧高处那道深色的大内角。从 Physical Graffiti 起步处往左绕过转角，再手脚并用往上约 30 米。",
+        "en": "Look high on the left part of the wall for a large dark corner. From the start of Physical Graffiti go left around the corner, then scramble up about 30 m (100 ft)."
+      },
+      "gear": {
+        "zh": "常规一套传统器材，沿线没有挂片。宽缝那段很难放好保护。第 1 站可以用一块套着扁带的卡石，扁带是哪年的没人说过。",
+        "en": "Standard rack. There are no bolts on this route. Good gear is hard to get in the offwidth. Belay 1 can be a chockstone with a sling around it, age unknown."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "先爬不到 30 米的容易烟囱，到一块套着扁带的卡石，屋檐就在它上面约 6 米。2011 年有人多爬约 3 米，在岩台上自己搭站，事后觉得还是用卡石好。",
+            "en": "Less than 30 m (100 ft) of easy chimney leads to a slung chockstone about 6 m (20 ft) below the roof. A climber in 2011 went about 3 m (10 ft) higher to build a belay on a ledge and later preferred the chockstone."
+          }
+        },
+        {
+          "ft": 100,
+          "t": {
+            "zh": "从屋檐右边的裂缝出去，绕过朝右的内角，进宽缝。左边看着容易，千万别去，那边一直到顶都放不了保护。碰到挂片也是走错了，那是左边的 Houses of the Holy。",
+            "en": "Take the crack that exits the roof on the right, around a right-facing corner and into the offwidth. Do not be drawn left onto easy ground, where nothing can be protected all the way to the top. Bolts also mean you are off route, on Houses of the Holy to the left."
+          }
+        },
+        {
+          "ft": 100,
+          "t": {
+            "zh": "后面就好爬了，约 30 米，一直到一个有石堆的平台。",
+            "en": "Easy climbing from here, about 30 m (100 ft), to a flat area with a cairn."
+          }
+        }
+      ],
+      "descent": {
+        "zh": "第 3 段顶上是个有石堆的平台，往左走下来，2011 年有人说路不复杂。左边那条沟又陡又滑，碎石很多，怎么下看 Physical Graffiti 的下撤。\n2017 年有一队改往右走，从 Physical Graffiti 顶上用 70 米绳降到 Big Bad Wolf 第 3 站，再降两次到地。那边绳子经常卡住，也会降到别人头上，不建议这样走。",
+        "en": "There is a cairn on the flat area above pitch 3. Walk off to the left, which a climber in 2011 called straightforward. The gully on that side is steep and slick with loose rock, so see the Physical Graffiti descent for how to take it.\nA party in 2017 went right instead. With a 70 m rope they rappelled from the top of Physical Graffiti to belay 3 of Big Bad Wolf, then made two more rappels to the ground. Ropes often stick there and you come down on other parties, so it is not recommended."
+      },
+      "warn": {
+        "zh": "三个人都说比标的难，2023 年那位觉得有 5.10c，而且非常不安全：出屋檐后约 6 米没有能站稳的地方，塞子难放。屋檐附近剥落过大片岩石，左边的棱又碎又沙。",
+        "en": "Three climbers found it harder than the grade. One in 2023 called it 5.10c and very unsafe, with hard-to-place gear and no good stance for about 6 m (20 ft) above the roof. Big sheets of rock have peeled off here, and the arête to the left is flaky and sandy."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106775901/riding-hood",
+        "https://www.mountainproject.com/route/105732266/physical-graffiti",
+        "https://www.mountainproject.com/route/107339211/big-bad-wolf"
+      ],
+      "status": "unverified"
+    },
+    "116490330": {
+      "sum": {
+        "zh": "原来难在起步，可是最下面的挂片没了，现在要借 Big Bad Wolf 上去再横过来。往上是好爬的石板，第 2 段沿左边的细缝走，抓着好点翻到顶。",
+        "en": "The start used to be the hard part, but its bolts are gone, so you now get on by way of Big Bad Wolf. Easy slab follows. Pitch 2 takes a seam on the left and pulls over the top on good holds."
+      },
+      "loc": {
+        "zh": "Big Bad Wolf 左上方约 3 米，原来踩着一块卡石起步。现在要先爬 Big Bad Wolf 的开头，再往左横过来，那边常要排队。",
+        "en": "About 3 m (10 ft) up and left of Big Bad Wolf, where the old start stood on a chockstone. Now you climb the first part of Big Bad Wolf, which often has a queue, and cut back left."
+      },
+      "gear": {
+        "zh": "第 1 段原有 13 个挂片，最下面 3 个挂片已经没了，第 2 段少一些。2019 年有人说用料混杂，达不到标准。两站都是双挂片带环。连爬要 80 米绳，70 米绳不够，多带长快挂。",
+        "en": "Pitch 1 had 13 bolts, but the lowest 3 bolts are gone. Pitch 2 has fewer. In 2019 climbers said the hardware was mixed metal and below current standards. Both belays are two-bolt anchors with rings. Linking the pitches takes an 80 m rope, as a 70 m falls short. Bring long draws."
+      },
+      "pitches": [
+        {
+          "ft": 135,
+          "t": {
+            "zh": "先爬一小截 Big Bad Wolf，再往左横过来。原来的起步是在离地约 3.7 米的小台上站起来，再过第 2、3 个挂片，有人觉得有 5.10a。往上石板好爬，第 1 站在左边的岩台上。",
+            "en": "Climb a short way up Big Bad Wolf, then traverse left to this line. The original start meant standing up on a small ledge about 3.7 m (12 ft) off the ground, then passing bolts 2 and 3, which some call 5.10a. Easy slab leads to a belay ledge on the left."
+          }
+        },
+        {
+          "ft": 110,
+          "t": {
+            "zh": "沿左边的细缝往上，抓几个好点翻到顶。第 2 个挂片往右偏了约 1.5 米，2021 年有人建议跳过，挂了绳子会很涩。过了最后一个挂片，还要手脚并用走一小段。",
+            "en": "Follow the seam on the left, then pull over the top on good holds. Bolt 2 is about 1.5 m (5 ft) out to the right, and a climber in 2021 suggests skipping it to avoid rope drag. After the last bolt there is a short, easy scramble."
+          }
+        }
+      ],
+      "descent": {
+        "zh": "从第 2 段顶上走下来，那里和 Physical Graffiti 的顶差不多高。往左走要过一片不难但很空的石板，有人说滑下去会没命，接着是一条碎石多的 3 级沟，步骤看 Physical Graffiti 的下撤。\n别沿这条线绳降，2019 和 2021 年都有人这样劝。原来的说法是用 70 米绳先降到第 1 站，再从线左边的陡壁直下。2019 年有人照这样降，绳子只是勉强够，绳尾一定打结。第 1 段标的约 41 米，按这个长度 70 米绳对折不够。",
+        "en": "Walk off from the top of pitch 2, which is about level with the top of Physical Graffiti. The way left crosses an easy but exposed slab, where climbers say a slip would be fatal, then goes down a loose class 3 gully. See the Physical Graffiti descent for the steps.\nDo not rappel this line. Climbers advised against it in 2019 and 2021. The old plan was a 70 m rope to belay 1, then straight down the sheer wall left of the route. One party in 2019 only just made it that way and says to knot the ends. Pitch 1 is about 41 m (135 ft), more than a doubled 70 m rope covers on paper."
+      },
+      "warn": {
+        "zh": "最下面 3 个挂片 2025 年初被人拆了，2026 年 2 月还缺着，那几步放不了塞子。好几个人说挂片位置别扭，做完难的动作才挂得到下一个。第 2 段有一处难点在挂片上方至少两个身长，掉下来会撞到石板。",
+        "en": "The lowest 3 bolts were chopped by early 2025 and had not been replaced in February 2026, and those moves take no gear. Several climbers found the bolts awkwardly placed, so you often finish a hard move before you can clip. One hard section on pitch 2 is at least two body lengths above the last bolt, and a fall there would slam you into the slab."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116490330/town-dogs-and-coyotes",
+        "https://www.mountainproject.com/route/105732266/physical-graffiti",
+        "https://www.mountainproject.com/route/107339211/big-bad-wolf"
+      ],
+      "status": "unverified"
+    },
+    "120094953": {
+      "sum": {
+        "zh": "先抓着好用的小边和大点爬陡壁，绕过右边的棱换成石板，快到第 1 站有几步难。第 2 段从石板爬到直壁，再翻过一处鼓起的地方。",
+        "en": "Steep climbing on positive crimps and jugs rounds a corner to the right onto slab, with a few hard moves before belay 1. Pitch 2 goes from slab to a vertical face and over a bulge."
+      },
+      "loc": {
+        "zh": "Big Bad Wolf 和 Physical Graffiti 中间那条胶栓线。2022 年有人说，跟着镁粉印从胶栓左边约 3 米起步，难度更接近标的。",
+        "en": "The line of glue-ins with Big Bad Wolf on its left and Physical Graffiti on its right. A climber in 2022 says to follow the chalk and start about 3 m (10 ft) left of the bolts, which feels closer to the grade."
+      },
+      "gear": {
+        "zh": "第 1 段 12 个胶栓，第 2 段 9 个胶栓，都是不锈钢的。70 米绳可以两段连爬，但整条约 67 米，剩得不多，绳子也会很涩。60 米绳就分两段爬。",
+        "en": "12 glue-in bolts on pitch 1 and 9 glue-in bolts on pitch 2, all stainless. A 70 m rope lets you link both pitches, but at about 67 m (220 ft) in total it leaves little spare, and the drag is unpleasant. With a 60 m rope climb it in two pitches."
+      },
+      "pitches": [
+        {
+          "g": "5.9",
+          "t": {
+            "zh": "先是点很好抓的陡壁，绕过右边的棱换成石板，刚上石板时离下一个胶栓有点远。最难的在哪里说法不一：有人说是离地那几步，有 5.10a，也有人说是高处的石板，旁边就有胶栓。",
+            "en": "Steep rock with good holds, then slab once you round the corner on the right, with a short runout to the next bolt. Climbers disagree on the crux. Some say the moves off the ground, up to 5.10a, others the slab higher up, with a bolt right beside you."
+          }
+        },
+        {
+          "g": "5.8",
+          "t": {
+            "zh": "接着爬石板，再上一截直壁，翻过一处鼓起的石板。最后到站那截容易，保护隔得稍远。2024 年有人觉得站前仰起来那一下有 5.9。",
+            "en": "More slab, then a vertical face and a pull over a slabby bulge. The last easy stretch to the belay is slightly runout. A climber in 2024 thought the overhang below the anchor was 5.9."
+          }
+        }
+      ],
+      "descent": {
+        "zh": "最好走下来，2026 年还有人特地劝别绳降。从第 2 站到岩顶还有一截，2024 年有人沿挂片爬上去，再从沟里下山。到顶以后怎么走，看 Physical Graffiti 的下撤。\n一定要绳降，就用 70 米绳分两次：\n① 从第 2 站沿胶栓线降到第 1 站。\n② 从第 1 站继续降，面朝岩壁往左偏，回到起步的地方。好几个人说 70 米绳只是刚刚够，直着往下到不了地，绳尾要打结。\n第 2 步会横过 Big Bad Wolf，先看清那边有没有人。",
+        "en": "Walking off is best, and in 2026 a climber again urged people not to rappel. There is still a short way from belay 2 to the top. A climber in 2024 followed more bolts up it and came down the gully. From the top, see the Physical Graffiti descent.\nIf you must rappel, make two with a 70 m rope:\n① Follow the bolts down from belay 2 to belay 1.\n② From belay 1 angle left, facing the rock, back to where you started. Several climbers say a 70 m rope barely gets there and will not reach the ground straight below. Knot the ends.\nStep 2 crosses Big Bad Wolf, so check who is on it first."
+      },
+      "warn": {
+        "zh": "第 1 个胶栓离地约 4.9 米，之前没有保护，最好带杆预挂。没有杆，可以先挂 Big Bad Wolf 的第 1 个挂片，往右横过来挂上这条的，再回手取掉那边的快挂。",
+        "en": "Bolt 1 is about 4.9 m (16 ft) up with nothing below it, so bring a stick clip. Without one, clip the first bolt of Big Bad Wolf, traverse right to clip this route, then reach back and clean the other draw."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120094953/the-woodsman",
+        "https://www.mountainproject.com/route/105732266/physical-graffiti"
+      ],
+      "status": "unverified"
+    },
+    "114615096": {
+      "sum": {
+        "zh": "Physical Graffiti 或 Over the Hill 的另一种第 2 段。先是两截裂缝，中间隔一个挂片，后一截往右斜，再换成好爬的挂片石板。",
+        "en": "A different second pitch for Physical Graffiti or Over the Hill to Grandmother's House. Two cracks separated by a bolt, the second slanting right, lead to an easier bolted slab."
+      },
+      "loc": {
+        "zh": "从 Physical Graffiti 第 1 站的岩台往右上看，有道裂缝通到一个挂片就断了。2020 年有人说，后一截裂缝爬到一半就有挂片往上带，不用爬到头。",
+        "en": "Stand on the ledge at belay 1 of Physical Graffiti. Up to the right, a crack stops at a single bolt. A climber in 2020 says the upper bolts begin halfway along the second crack, so there is no need to follow it to the end."
+      },
+      "gear": {
+        "zh": "塞子最大带到约 5 厘米，全线 9 个挂片，快挂和扁带至少 10 条。顶站是双挂片，2020 年有人建议再往上约 4.5 米，在平地上用 1.3 到 3.8 厘米的塞子搭站。",
+        "en": "Trad gear up to about 5 cm (2 in) and at least 10 draws or slings for the 9 bolts. Two-bolt anchor. A climber in 2020 suggests going about 4.5 m (15 ft) higher and building a belay on flat ground with 1.3 to 3.8 cm (0.5 to 1.5 in) pieces."
+      },
+      "descent": {
+        "zh": "和 Physical Graffiti 一样下来。往左走，要过一片不难但很空的石板，有人说滑下去会没命，再下一条碎石多的 3 级沟。也可以往右绳降一次，从另一条沟走下去。两边的步骤都看那条线的下撤。",
+        "en": "Same as Physical Graffiti. Either walk left across an easy but exposed slab, where climbers say a slip would be fatal, and down a loose class 3 gully, or make one rappel on the right and walk down the gully there. The steps for both are in that route's descent."
+      },
+      "warn": {
+        "zh": "到第一个挂片之前岩石差，塞子也不牢，2023 年有人踩断过脚点。难度从 5.7 到 5.10a 都有人说，2020 年还有人说保护隔得稍远，刚会领 5.7 的人先别来。",
+        "en": "Rock and gear are poor before the first bolt, and a foothold broke off there in 2023. Grades from 5.7 to 5.10a have been suggested, and a climber in 2020 found it slightly runout, so skip it if you are new to leading 5.7."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/114615096/in-through-the-out-door",
+        "https://www.mountainproject.com/route/105732266/physical-graffiti",
+        "https://www.mountainproject.com/route/105732269/over-the-hill-to-grandmothers-house"
+      ],
+      "status": "unverified"
+    },
+    "105732269": {
+      "sum": {
+        "zh": "最难的在开头，2026 年有人说走左边是陡的指缝，脚点也不好找。翻过深色屋檐以后一下子容易很多，沿裂缝一路到顶。",
+        "en": "The hard part comes right away. On the left version a climber in 2026 found steep finger jams and feet that were hard to read. Past the dark roof it gets much easier, up the crack all the way to the top."
+      },
+      "loc": {
+        "zh": "在 Physical Graffiti 右边，认准一道从黑色屋檐中间穿过去的裂缝。",
+        "en": "Right of Physical Graffiti. Look for the crack that cuts through a black roof."
+      },
+      "gear": {
+        "zh": "常规一套，屋檐走右边再带 3 号和 4 号。第 1 站原来是塞在缝里的扁带，2023 年有人没找到。左边 Physical Graffiti 有双挂片站，被占了就在旁边自己搭，用 0.3 到 0.5 号。",
+        "en": "Standard rack, plus a #3 and #4 for the right side of the roof. A climber in 2023 could not find the slings once jammed in the crack at belay 1. Use the two-bolt belay of Physical Graffiti on the left, or if it is taken, build one beside it with #0.3 to #0.5 cams."
+      },
+      "pitches": [
+        {
+          "g": "5.9+",
+          "t": {
+            "zh": "起步下面落地不好，先把保护放稳。屋檐左边的裂缝约 5.9，右边是拳缝，好几个人觉得有 5.10。往上容易，缝里有沙，也可以往左走岩面到 Physical Graffiti 的站，只是保护少。",
+            "en": "Protect the opening moves well, because the landing is bad. At the roof the left crack is about 5.9. The right one is a fist crack, more strenuous, and several climbers call it 5.10. Easy, sandy climbing follows. You can also move left on the face to the Physical Graffiti belay, with sparse gear."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿同一条裂缝爬一整段绳长到顶。2018 年有人爬满 60 米才搭站，再接 Physical Graffiti 最后约 20 米。好几个人改走带挂片的 In Through the Out Door。",
+            "en": "The same crack continues for a whole rope length to the top. In 2018 a party ran out all 60 m, belayed off cams and finished up the last 20 m (65 ft) or so of Physical Graffiti. Several others have taken the bolted In Through the Out Door instead."
+          }
+        }
+      ],
+      "descent": {
+        "zh": "只爬第 1 段，就从 Physical Graffiti 第 1 站放绳或绳降，那里也能架顶绳。站离地约 29 米，一条 60 米绳只多出约 1 米，未必够，绳尾一定打结。\n爬到顶，和 Physical Graffiti 一样下来。往左走，要过一片不难但很空的石板，有人说滑下去会没命，再下一条碎石多的 3 级沟。也可以往右绳降一次，从另一条沟走下去。两边的步骤都看那条线的下撤。",
+        "en": "If you climb only pitch 1, lower or rappel from belay 1 of Physical Graffiti, which also works for a top-rope. It is about 29 m (95 ft) up, so a 60 m rope has only about 1 m (3 ft) to spare and may not reach. Knot the ends.\nFrom the top, descend as for Physical Graffiti. Either walk left across an easy but exposed slab, where climbers say a slip would be fatal, and down a loose class 3 gully, or make one rappel on the right and walk down the gully there. The steps for both are in that route's descent."
+      },
+      "warn": {
+        "zh": "起步那几步掉下来，落地的地方不好，2022 年有人说那是一道很难的抱石。走屋檐左边时，绳子会卡在檐口下，保护要接长，绳子放在裂缝左边。",
+        "en": "The landing under the opening moves is bad, and a climber in 2022 called them a hard boulder problem. On the left side of the roof the rope can jam under the lip. Extend your gear there and keep the rope left of the crack."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732269/over-the-hill-to-grandmothers-house",
+        "https://www.mountainproject.com/route/105732266/physical-graffiti",
+        "https://www.mountainproject.com/route/114615096/in-through-the-out-door"
+      ],
+      "status": "unverified"
+    },
+    "110357513": {
+      "sum": {
+        "zh": "先爬一片深色岩面够到裂缝，这几步最难。然后一直跟着裂缝往右上走，绕过转角进沟。也可以半路往左，换一道直上的裂缝爬到顶。",
+        "en": "The hardest moves come first, up dark rock to reach the crack. Follow it up and right until it rounds a corner into a gully. You can also move left partway up into a vertical crack that goes to the top."
+      },
+      "loc": {
+        "zh": "Over the Hill to Grandmother's House 右边约 12 米，有一道明显往右斜的裂缝。",
+        "en": "About 12 m (40 ft) right of Over the Hill to Grandmother's House, at an obvious crack slanting right."
+      },
+      "gear": {
+        "zh": "常规一套传统器材。裂缝顶上没有保护站，要到右边沟顶的扁带站才能下来。",
+        "en": "Standard trad rack. There is no anchor where the crack tops out. To get down you have to reach the slings at the top of the gully on the right."
+      },
+      "descent": {
+        "zh": "① 往右走到沟的顶上，那里有扁带穿过石孔做的站，带一个降环。扁带 2025 年 5 月换过。\n② 用一条绳降到沟底。绳子要多长没有写明，先核实。\n信不过扁带，就往沟里再走一点，那里有棵树，2024 年有人说牢靠得多。",
+        "en": "① Go right to where the gully tops out. A sling threaded through the rock there has a rappel ring. The sling was replaced in May 2025.\n② Rappel to the base of the gully on a single rope. Nobody says how long it must be, so check first.\nIf you do not trust the sling, a climber in 2024 found a much better tree a little farther into the gully."
+      },
+      "warn": {
+        "zh": "标的是 PG13，哪一截没保护没人说过。线上有好几块很大的松石块，整条都碎，起步尤其吓人。有人觉得比 5.9 难不少。",
+        "en": "It is rated PG13, but nobody says which part is runout. There are several massive loose blocks, the whole line is chossy, and the start is the spookiest part. One climber found it well above 5.9."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/110357513/lil-red"
+      ],
+      "status": "unverified"
+    },
+    "202429890": {
+      "sum": {
+        "zh": "沿一道圆钝的棱慢慢往上，过一个凹面，再接上裂缝。动作不难，危险的是岩石不结实，也放不了可靠的保护。",
+        "en": "Stroll up a blunt arête, through a scoop and into cracks. The moves are easy, but the rock is poor and there is nowhere reliable to place gear."
+      },
+      "loc": {
+        "zh": "去 Cut Your Teeth Crag 的路上，左手边有一块圆钝的岩柱，从那里起步。",
+        "en": "The rounded buttress on your left as you walk up to Cut Your Teeth Crag."
+      },
+      "gear": {
+        "zh": "别指望塞子，结实的岩石和可靠的塞位都找不到。岩台倒是很宽，可以在上面保护。",
+        "en": "Do not expect to place anything you can trust. The belay ledges, at least, are roomy."
+      },
+      "descent": {
+        "zh": "从顶上往左，有一条人踩出来的小路，通向旁边一座小山头。沿它手脚并用下来。",
+        "en": "Scramble down to the left on a beaten path, the one that leads to a nearby summit."
+      },
+      "warn": {
+        "zh": "标的是 X。整条都没有可靠的保护，岩石也不结实，有人劝大家干脆离它远点。",
+        "en": "Rated X. There is no reliable protection anywhere and the rock is not solid. The blunt advice is to leave it alone."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/202429890/the-goon-squad"
+      ],
+      "status": "unverified"
+    },
+    "105867058": {
+      "sum": {
+        "zh": "整面岩壁到处是点，一路 5.7，比从地面看起来长。开头有点碎，过了最后一个挂片，还要爬一截容易的才到岩顶的站。",
+        "en": "Holds everywhere on steady 5.7 climbing, and it is longer than it looks from below. The bottom is a bit crumbly, and past the last bolt an easy stretch leads to the anchor on top of the formation."
+      },
+      "loc": {
+        "zh": "从平台上方那面主壁的西边缘，再往西约 15 米。右边约 2.4 米是 September Knights，两条爬的是同一面岩壁。",
+        "en": "From the west edge of the main wall above the belay ledge, go about 15 m (50 ft) farther west. September Knights is on the same face, about 2.4 m (8 ft) to the right."
+      },
+      "gear": {
+        "zh": "9 个挂片，顶站有链条，2026 年有人说还有下降钩。站设在岩顶上，爬顶绳的话绳子会很涩。",
+        "en": "9 bolts. The anchor has chains, plus lowering hooks as of 2026. It sits on top of the formation, so a top-rope drags badly."
+      },
+      "descent": {
+        "zh": "从顶站放绳或绳降。标的约 30.5 米，按这个长度 60 米绳对折不够。也有人说实际只有 27 米左右，先核实。",
+        "en": "Lower or rappel from the anchor. It is listed at about 30.5 m (100 ft), too long for a doubled 60 m rope on paper. One climber puts it at about 27 m (90 ft), so check first."
+      },
+      "warn": {
+        "zh": "2026 年有两个人碰到松的挂片，一个说是第 4 个，另一个说有两三个会转，都该拧紧了。最后一个挂片到顶站隔得远，2021 年有人说有 8 到 9 米，2026 年有人说最多约 3.7 米，那一截很容易。",
+        "en": "Two climbers found loose bolts in 2026. One named bolt 4, the other felt two or three hangers spin, and all need tightening. It is a long way from the last bolt to the anchor, 8 to 9 m (25 to 30 ft) by a 2021 account and no more than about 3.7 m (12 ft) by one from 2026, though the climbing there is easy."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105867058/november-daze",
+        "https://www.mountainproject.com/route/105867062/september-knights"
+      ],
+      "status": "unverified"
+    },
+    "105867062": {
+      "sum": {
+        "zh": "直着往上的一面岩壁，看着容易的地方不容易，看着难的倒还好。高处要翻一处鼓起的岩面，看着吓人，其实没那么难。挂快挂时都能站稳。",
+        "en": "Straight up the face, harder than it looks where it seems easy and easier where it seems hard. The bulge up high looks scarier than it is, and the clipping stances are good."
+      },
+      "loc": {
+        "zh": "主壁左边缘往西约 12 米，左边紧挨着 November Daze。左侧有一块高出来的石台，从那里起步会跳过最下面几步难的。",
+        "en": "About 12 m (40 ft) west of the left edge of the main wall, just right of November Daze. Starting from the raised pedestal on the left skips the hard moves at the bottom."
+      },
+      "gear": {
+        "zh": "8 个挂片，顶站有链条，在一个很好的岩台上。",
+        "en": "8 bolts to a chain anchor on a good ledge."
+      },
+      "descent": {
+        "zh": "从顶站放绳下来。标的约 26 米，但有本指南写的是约 30.5 米，按那个长度 60 米绳对折不够，先核实。",
+        "en": "Lower from the anchor. It is listed at about 26 m (85 ft), but one guidebook says about 30.5 m (100 ft), which is too long for a doubled 60 m rope, so check first."
+      },
+      "warn": {
+        "zh": "半高处有一片很大的岩片，2012 年有人觉得里面是空的，不敢用力拉。避开这些脆岩片来爬，感觉像 5.9。",
+        "en": "A big flake about halfway up felt hollow to a climber in 2012, who avoided pulling on it. Staying off the fragile flakes makes the route feel like 5.9."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105867062/september-knights"
+      ],
+      "status": "unverified"
+    },
+    "105864760": {
+      "sum": {
+        "zh": "沿主壁左边缘往上，挂片很密。觉得不止 5.7 的时候，先低头找找脚点。",
+        "en": "Up the left edge of the main wall with closely spaced bolts. When it feels harder than 5.7, look again for footholds."
+      },
+      "loc": {
+        "zh": "主壁最左边（西边）的一条。起步处背后有两个挂片，那是 Head Gear 的顶站。",
+        "en": "The leftmost (westernmost) route on the main wall. The two bolts behind you at the start are the Head Gear anchor."
+      },
+      "gear": {
+        "zh": "7 个挂片，全涂成了黑色。从顶上能到右边 Laughing Gas 和 Braces and Bridges 的站，给它们架顶绳。架绳都要用自己的快挂。",
+        "en": "7 bolts, all painted black. From the top you can reach the Laughing Gas and Braces and Bridges anchors to set top-ropes. Use your own draws for all of them."
+      },
+      "descent": {
+        "zh": "顶站不一定能直接放绳。2009 年有人说那里只有挂片，没有链条和降环，要到右边 Laughing Gas 的站绳降，或者走一条又长又陡的路下来。后来有没有换过没人说，先核实。",
+        "en": "You may not be able to lower from this anchor. In 2009 it was bare hangers without chains or rings, so you had to rappel from the Laughing Gas anchor on the right or take a long, steep walk down. Nobody says whether it has changed since, so check first."
+      },
+      "warn": {
+        "zh": "快到顶站有一块松石，2010 年有人说往外拉可能整块掉下来，后果很严重，只能往下压。2011 年有人说整条已经没那么松，只是靠下有一个点还会动。别在攀爬的人正下方保护。",
+        "en": "There is a loose block just below the anchor. A climber in 2010 warned that pulling it outward could bring it down with disastrous results, though it held when pushed down. In 2011 the route seemed less loose, apart from one hold near the bottom. Do not belay directly underneath."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105864760/interproximal-stripper",
+        "https://www.mountainproject.com/route/105864770/laughing-gas",
+        "https://www.mountainproject.com/route/106814083/head-gear",
+        "https://www.mountainproject.com/area/105864749/cut-your-teeth-crag"
+      ],
+      "status": "unverified"
+    },
+    "105864770": {
+      "sum": {
+        "zh": "从正面直着往上，起步那几步最难，后面就很轻松。",
+        "en": "Straight up the face, with a tough start and easy climbing after that."
+      },
+      "loc": {
+        "zh": "夹在左边的 Interproximal Stripper 和右边的 Braces and Bridges 之间。",
+        "en": "Between Interproximal Stripper on the left and Braces and Bridges on the right."
+      },
+      "gear": {
+        "zh": "一直是顶绳线，2025 年 10 月有人说应该已经打上挂片，可以领攀了，先看清楚。架顶绳最省事是先爬 Interproximal Stripper 再过来，用自己的快挂，别让绳子直接磨链条。",
+        "en": "This has always been a top-rope, but in October 2025 a climber believed it had been bolted for leading, so check the wall first. The easiest way to hang a rope is to climb Interproximal Stripper and come across. Use your own draws so the rope does not wear the chains."
+      },
+      "warn": {
+        "zh": "石头很碎，2006 和 2007 年都有人说松石掉个不停，2025 年还有人觉得又少了几个抓点。别在攀爬的人正下方保护。从左边的沟绕上来架绳，走到顶站那一截很吓人。",
+        "en": "The rock is fragile. Climbers in 2006 and 2007 described constant rockfall, and one in 2025 thought more holds were missing. Do not belay directly underneath. If you come around by the gully on the left to hang a rope, the walk to the anchor is scary."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105864770/laughing-gas",
+        "https://www.mountainproject.com/route/105864760/interproximal-stripper",
+        "https://www.mountainproject.com/route/105864790/braces-and-bridges"
+      ],
+      "status": "unverified"
+    },
+    "105864790": {
+      "sum": {
+        "zh": "起步就有 5.8，越往上越容易。",
+        "en": "The start is 5.8, and it eases the higher you go."
+      },
+      "loc": {
+        "zh": "主壁中间有一道裂缝把岩壁分成两半，这条就在裂缝的左边。",
+        "en": "A crack splits the main wall into two halves. This route climbs just to its left."
+      },
+      "gear": {
+        "zh": "原来也是顶绳线，2025 年 10 月有人说已经打上挂片，有几个没人说过。爬顶绳的话，用自己的快挂架在顶站上。",
+        "en": "Once a top-rope, now bolted according to a climber in October 2025, though nobody gives the number. To top-rope it, hang your own draws on the anchor."
+      },
+      "warn": {
+        "zh": "从 Interproximal Stripper 那边过来架顶绳，要走一段容易的石板，中间没有保护。另一条路是从左边的沟上约 12 米，再往右从岩壁背面绕上来，好不好走说法不一。",
+        "en": "Coming across from Interproximal Stripper to hang a top-rope means an easy but runout slab. The other way is about 12 m (40 ft) up the gully on the left, then right and up the back of the wall. Opinions differ on how hard that is."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105864790/braces-and-bridges",
+        "https://www.mountainproject.com/area/105864749/cut-your-teeth-crag"
+      ],
+      "status": "unverified"
+    },
+    "105864794": {
+      "sum": {
+        "zh": "约 14 米的短线，2006 年有人说岩面有点沙，会掉碎屑。",
+        "en": "A short route of about 14 m (45 ft). In 2006 the rock was a bit sandy and crumbly."
+      },
+      "loc": {
+        "zh": "在主壁东半边，也就是那道分界裂缝的右边。",
+        "en": "On the east half of the main wall, to the right of the crack that divides it."
+      },
+      "gear": {
+        "zh": "5 个挂片。2026 年有人说顶站是新的，装了下降钩，比旧的低一点。",
+        "en": "5 bolts. As of 2026 there is a new anchor with lowering hooks, a little below the old one."
+      },
+      "warn": {
+        "zh": "要从上面架顶绳，得跨过分界裂缝，再手脚并用走一段不难但很空的地方才到站，记得用自己的快挂。",
+        "en": "To hang a top-rope from above, step across the dividing crack and scramble over easy ground with a big drop below. Use your own draws."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105864794/toothache"
+      ],
+      "status": "unverified"
+    },
+    "105864801": {
+      "sum": {
+        "zh": "约 12 米，有几步要想一想再动。挂片给得足，2015 年有人说适合刚开始领攀的人。",
+        "en": "About 12 m (40 ft), with a few moves to think through. A climber in 2015 found it well protected for new leaders."
+      },
+      "loc": {
+        "zh": "和 Toothache 一样，在主壁的东半边。",
+        "en": "On the east half of the main wall, like Toothache."
+      },
+      "gear": {
+        "zh": "4 个挂片，顶站是降环，可以绳降下来。爬顶绳别把绳子直接穿在环上，用自己的器材做一个均衡的站。",
+        "en": "4 bolts to rappel rings, which are fine for getting down. Do not top-rope through the rings. Build an equalized anchor with your own gear."
+      },
+      "warn": {
+        "zh": "好多抓点很脆，2007 年有人保护时一直在躲掉下来的石头。别站在攀爬的人正下方。",
+        "en": "Many holds are brittle, and in 2007 a belayer had to dodge rock the whole time. Do not stand directly below the climber."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105864801/impacted-molar",
+        "https://www.mountainproject.com/route/105867058/november-daze"
+      ],
+      "status": "unverified"
+    },
+    "105864806": {
+      "sum": {
+        "zh": "跟着往右斜的裂缝，爬到一个舒服的岩台。手脚多半用在岩面上，裂缝主要拿来放保护。",
+        "en": "Follow a right-leaning crack to a comfortable ledge. You mostly climb the face and use the crack for gear."
+      },
+      "loc": {
+        "zh": "一道往右斜的短裂缝，右边的岩台外面是 30 米以上的落差。",
+        "en": "A short crack leaning right. The ledge to its right drops away for more than 30 m (100 ft)."
+      },
+      "gear": {
+        "zh": "一套岩塞，加一两个中号机械塞和六角塞，塞位从下到上都有。保护站要再往沟里上一点，是不是现成的没人说过。",
+        "en": "A set of nuts, one or two medium cams and some hexes, with placements all the way up. The belay is a little farther up the gully. Nobody says whether it is fixed."
+      },
+      "descent": {
+        "zh": "① 从岩台往右走下去，有一步不难，但脚下极空。\n② 再往下一点，向左是一段好走的路，可以到 Braces and Bridges 的站，从那里绳降。\n也可以从上来时的沟走下去，有人说很吓人。",
+        "en": "① Walk off right from the ledge. One move is easy but extremely exposed.\n② Drop down a little, then follow easy ground left to the Braces and Bridges chains and rappel.\nYou can also walk down the approach gully, but it is scary."
+      },
+      "warn": {
+        "zh": "岩石有的地方会断，2025 年还有人说砂岩发脆，建议爬顶绳。放塞子要挑结实的位置，岩台边上非常空，别大意。",
+        "en": "The rock breaks in places. In 2025 a climber still found it brittle and advised top-roping. Choose placements carefully, and mind the big drop beside the ledge."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105864806/baby-teeth",
+        "https://www.mountainproject.com/route/105864790/braces-and-bridges"
+      ],
+      "status": "unverified"
+    },
+    "106814083": {
+      "sum": {
+        "zh": "起步先反拉几下，中间爬裂缝，最后钻一小段烟囱。出来就是 Cut Your Teeth Crag 各条线起步的平台。",
+        "en": "Layback off the ground, climb a crack through the middle, then squeeze up a short chimney. You come out on the ledge where the other routes here begin."
+      },
+      "loc": {
+        "zh": "在主壁平台的下方。走上来时找墙半腰的一个小洞，线在小洞左边。",
+        "en": "Below the ledge at the foot of the main wall. It climbs left of a small cave halfway up the rock, which you pass on the way in."
+      },
+      "gear": {
+        "zh": "带什么塞子没人说过。顶上有两个挂片，没有链条，在 Interproximal Stripper 起步处的背后，也可以用来架顶绳。",
+        "en": "Nobody says what gear to bring. On top are two bolts without chains, behind the start of Interproximal Stripper, which also work for a top-rope."
+      },
+      "descent": {
+        "zh": "爬完就在主壁脚下的平台上，其他线都从这里起步。",
+        "en": "You finish on the ledge at the foot of the main wall, where the other routes start."
+      },
+      "warn": {
+        "zh": "标的是 PG13，具体哪一截没人说过。",
+        "en": "Rated PG13, but nobody has said which section."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106814083/head-gear"
+      ],
+      "status": "unverified"
+    }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "crags": {
+    "the-triad": {
+      "warn": {
+        "zh": "车停 159 号公路旁，比从环线内 Oak Creek 走得远，不受环线关门时间限制。除了 Vegabondage，这里的线都是 52 到 64 米的一整段，多数说是一条 70 米绳能下来，按标的长度却差得很远。出门前就按两条绳准备，再看各条的下撤。",
+        "en": "Starting on SR 159 adds distance but avoids the loop closing time. Every route here except Vegabondage is one pitch of 52–64 m (170–210 ft). For most of them a single 70 m rope is said to get you down, but by the listed lengths it is far too short. Plan on two ropes before you leave home, then read the descent for your route."
+      }
+    },
+    "oakey-buttress": {
+      "way": {
+        "zh": "从 Middle Oak Creek 停车点穿过铁丝网小门，沿溪床北侧向西走，谷口前并入主路。沿 Oak Creek 到第一处分叉，去西侧从左边南支手脚并用上到 The Condo 附近。沿灌木斜坡折回下游方向，到俯瞰分叉的宽台。东侧的 Okie from Muskogee 不走这边，要从 Blood Wall 那边上，怎么走看那条线的位置。",
+        "en": "From Middle Oak Creek on SR 159, go through the fence gate and head west north of the wash, merging with the main trail just before the canyon mouth. Follow Oak Creek to its first fork. For the west side, scramble up the left (south) branch to The Condo, then double back downstream on a brushy ramp to a wide ledge overlooking the fork. Okie from Muskogee, on the east side, is not reached this way. Come in from the Blood Wall side instead, as its location explains."
+      }
+    }
+  },
+  "routes": {
+    "203068201": {
+      "descent": {
+        "zh": "怎么下来没人说过，先核实。左边挨着的 Calico Jack 是从顶上走下来的，从这条能不能照着走没人说过。",
+        "en": "Nobody says how to get down, so check first. Calico Jack, next on the left, is a walk-off, but whether that works from here is not stated."
+      }
+    },
+    "203068186": {
+      "descent": {
+        "zh": "怎么下来没人说过，先核实。右边挨着的 Flocket 顶站有下降钩，墙左边的 Calico Jack 是从顶上走下来的，从这条能不能过去都没人说过。真用 Flocket 的站，照它标的约 30.5 米算，60 米绳对折不够。",
+        "en": "Nobody says how to get down, so check first. Flocket, next on the right, has lowering hooks on top, and Calico Jack, farther left on the wall, is a walk-off. Whether you can reach either from here is not stated. If you do use the Flocket anchor, its listed 30.5 m (100 ft) is too long for a doubled 60 m rope."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/203068186/rap-bolters-need-to-be-famous",
+        "https://www.mountainproject.com/route/203068201/roasted-ramen",
+        "https://www.mountainproject.com/route/203068223/calico-jack",
+        "https://www.mountainproject.com/route/203068010/flocket"
+      ]
+    },
+    "203068175": {
+      "loc": {
+        "zh": "紧挨着 Flocket 右边，从墙的最右端往左数大约第 3 条。",
+        "en": "Just right of Flocket, about the third route in from the right end of the wall."
+      },
+      "descent": {
+        "zh": "怎么下来没人说过，先核实。左边挨着的 Flocket 顶站有下降钩，墙左边的 Calico Jack 是从顶上走下来的，从这条能不能过去都没人说过。真用 Flocket 的站，照它标的约 30.5 米算，60 米绳对折不够。",
+        "en": "Nobody says how to get down, so check first. Flocket, next on the left, has lowering hooks on top, and Calico Jack, farther left on the wall, is a walk-off. Whether you can reach either from here is not stated. If you do use the Flocket anchor, its listed 30.5 m (100 ft) is too long for a doubled 60 m rope."
+      }
+    },
+    "203068159": {
+      "loc": {
+        "zh": "夹在 Burnt Toast 和 Breakfast in America 中间，从墙的最右端往左数大约第 2 条。",
+        "en": "Between Burnt Toast and Breakfast in America, about the second route in from the right end."
+      }
+    },
+    "204078958": {
+      "warn": {
+        "zh": "第 1 个挂片到 2026 年 12 月下旬还没装，开线的人 10 月说过会尽快补上。没装的话，得爬到下一个挂片才有保护，有人说那一截好爬。",
+        "en": "In late December 2026 the first bolt was still missing. In October one of the climbers who put up the route had promised to add it soon. Without it nothing protects you before the next bolt, though that stretch is said to be easy."
+      }
+    },
+    "118346261": {
+      "descent": {
+        "zh": "怎么下来没人细说，先核实。按标的约 44.2 米算，80 米绳对折也差约 4.2 米，降不到起步处。\n走出去：从 Stratocaster 那边绕过来，能从上面手脚并用下到顶站的平台，反过来多半也能从这里走出去。\n绳降：右边的 Don't Come Line 有人用一条 70 米绳分两次降下来，绳子很紧，先看它的下撤。从这条顶上怎么过去没人说过。\n想爬顶绳的，有人建议从上面用单股绳降下来。",
+        "en": "Nobody spells out how to get down, so check first. At the listed 44.2 m (145 ft), even a doubled 80 m rope is about 4.2 m (14 ft) short of the start.\nWalking out: you can come around from Stratocaster and scramble down to the anchor ledge from above, so you can most likely leave the same way.\nRappelling: climbers get down Don't Come Line, to the right, in two rappels on one 70 m rope. It is tight, so read that descent first. Nobody says how to get over there from this top.\nFor top-roping, one suggestion is to rappel in from above on a single strand."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118346261/black-streak",
+        "https://www.mountainproject.com/area/118346228/bw-wall",
+        "https://www.mountainproject.com/route/118346479/dont-come-line"
+      ]
+    },
+    "111545893": {
+      "descent": {
+        "zh": "这条怎么下来没人说过，先核实。右边的 Blackstone 和 Tongue Mud 有两种下法：往左（面朝岩壁）手脚并用下来，或者用顶上绕了扁带的小树丛绳降。这条标约 30.5 米，真要绳降的话，60 米绳对折差约 0.5 米。",
+        "en": "Nobody says how to get down from here, so check first. Blackstone and Tongue Mud, to the right, have two ways off: scramble down to climber's left, or rappel from a small slung tree or bush on top. This route is listed at 30.5 m (100 ft), so for a rappel a doubled 60 m rope is about 0.5 m (2 ft) short."
+      }
+    },
+    "107049761": {
+      "gear": {
+        "zh": "小号到中号的塞子。有人说顶上的岩石做塞子站很不可靠，也有人到了顶上一时不知道该在哪里搭。",
+        "en": "Small to medium gear. One climber called the rock on top very suspect for a gear anchor, and another got confused about where to build one."
+      }
+    },
+    "107049389": {
+      "loc": {
+        "zh": "朝西。从 Alternate Lives 往左绕过拐角，约 15 米就到。也可以沿去 Yin and Yang 的步道（Trail of Tears）走高一点，再从墙脚岩台的上方往右横过来。",
+        "en": "Faces west. Go left around the corner from Alternate Lives, about 15 m (50 ft). Or stay on the Trail of Tears, the path toward Yin and Yang, a little longer and traverse right above the ledge that leads to the base."
+      },
+      "descent": {
+        "zh": "怎么下来没人细说，先核实。爬 The O.C. 变线的人说，从那边顶上翻过大石块，就能进这条的下山沟，没说沟在哪边。左边紧挨着的 Edge of Night 是到顶后往左（面朝岩壁）找路，有一队觉得 Tongue Mud 前面那条沟未必走得通。是不是同一条沟，也说不清。",
+        "en": "Nobody spells it out, so check first. A party on a variation of The O.C. says you can scramble up over blocks from there into the descent gully for this route, but not which side it is on. From Edge of Night, next on the left, you look for a way down to climber's left, and one party doubted that the gully before Tongue Mud would go. Whether it is the same gully is unclear."
+      }
+    },
+    "112441668": {
+      "sum": {
+        "zh": "先爬一道朝右的短内角上平台，往右走几步，再爬一道很陡的橙色直缝：塞手指太宽，塞手又太窄，好在脚下还有地方踩。只有两个身长，然后往左翻出去到顶。",
+        "en": "A short right-facing corner gains a ledge. Step right to a steep orange splitter that is too wide for fingers and too narrow for hands, though there are footholds. It is only two body lengths, then top out left and up."
+      }
+    },
+    "117067766": {
+      "warn": {
+        "zh": "右边那块岩体上垂着一截又薄又脆的石头，形状像小象鼻。2019 年有人说它撑不了多久，后来掉没掉没人说过。",
+        "en": "On the right-hand section hangs a thin, fragile piece of rock shaped like a small elephant trunk. In 2019 a climber did not expect it to stay up for long, and nobody has said since whether it has come down."
+      }
+    },
+    "108955478": {
+      "descent": {
+        "zh": "① 从顶上绳降到 Vegabondage 上方那个长满灌木的平台。\n② 从那里再降一次到地面。\n有人特地提醒，只有一条 70 米绳的话，不这样分两次就得倒攀一截。照 Vegabondage 标的约 24.4 米估，头一降约 30.5 米，60 米绳对折差约 0.5 米。用什么做站没有写明，先核实。\n顶上和 Beauty 在同一片大平台，不过要硬钻灌木才过得去，不建议走。",
+        "en": "① Rappel to the ledge with bushes above Vegabondage.\n② Rappel again from there to the ground.\nOne climber warns that with a single 70 m rope you either split it like this or downclimb part of the way. Going by the 24.4 m (80 ft) listed for Vegabondage, the first drop is about 30.5 m (100 ft), so a doubled 60 m rope is about 0.5 m (2 ft) short. The anchors are not described, so check first.\nThe top is on the same big ledge system as Beauty, but getting across means pushing through bushes and is not advised."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/108955478/virtue",
+        "https://www.mountainproject.com/route/108837646/vegabondage"
+      ]
+    },
+    "107493168": {
+      "sum": {
+        "zh": "沿一道明显的朝右内角往上。开头是宽缝，不想挤的话，旁边岩面上有手点，很容易绕过去。上了平台稍微往左，内角、宽缝、指缝混着爬。",
+        "en": "Climb an obvious right-facing corner. It begins as an offwidth, but face holds beside it let you skip that. From the ledge step a little left and mix corner, offwidth and finger crack to the top."
+      },
+      "descent": {
+        "zh": "说是从 Beauty 上方的树用一条 70 米绳放下来。可 Beauty 标长约 55 米，70 米绳对折只有 35 米，照这个长度到不了底。说这话的人在标长一样的 Virtue 又特地提醒，那边 70 米绳不够。照标长算，要两条 60 米绳接起来才够一次降到底，先核实，也看看中间有没有站。从这条顶上的树怎么走到 Beauty 的树没有写明。\n只有一条 70 米绳的话，Virtue 那边是分两次降的，中间停在 Vegabondage 上方的灌木平台。从这边顶上过去多半要钻灌木，先看它的下撤。",
+        "en": "The stated way down is a lower on a 70 m rope from a tree above Beauty. Beauty is listed at 55 m (180 ft) and a doubled 70 m covers only 35 m (115 ft), so by that length it will not reach. The same climber warns that a 70 m is too short on Virtue, which is listed at the same length. Going by the length, you need two 60 m ropes tied together to get down in one rappel. Check first, and look for an intermediate anchor. How to get from your tree to the one above Beauty is not stated.\nIf you have only one 70 m rope, Virtue is done in two rappels with a stop on the bushy ledge above Vegabondage. Getting over there from this top most likely means pushing through bushes, so read that descent first."
+      }
+    },
+    "107545748": {
+      "gear": {
+        "zh": "手缝大小的塞子几个，再带岩塞。大号机械塞和 Big Bro 宽缝撑杆带一样，或者两样都带几个。",
+        "en": "A few hand-size pieces, large cams or a few Big Bros or both, and some nuts."
+      }
+    },
+    "107749870": {
+      "descent": {
+        "zh": "两种下法，都要先核实。\n绳降：用 Wisdom 那个绕了扁带的站，说是一条 70 米绳。按标的约 52 米算，70 米绳对折只有 35 米，到不了底，要两条 60 米绳接起来才够。\n接着往上：爬完上面那道没有保护的烟囱，也许能到 Beauty 顶站所在的沟，或者倒攀下到那里，再照 Beauty 的下撤。走不走得通没人确认过。",
+        "en": "Two options, and both need checking first.\nRappel: from the slung anchor used for Wisdom. One 70 m rope is said to do it, but at the listed 52 m (170 ft) a doubled 70 m covers only 35 m (115 ft) and will not reach the ground. You need two 60 m ropes tied together.\nKeep climbing: go up the unprotected chimney above, from which you may be able to reach or downclimb into the gully with the Beauty anchor, then follow the Beauty descent. Nobody has confirmed that it works."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107749870/the-forgotten",
+        "https://www.mountainproject.com/route/107545748/wisdom",
+        "https://www.mountainproject.com/route/107493132/beauty"
+      ]
+    },
+    "106682114": {
+      "loc": {
+        "zh": "先照去 Blood Wall 的路走：沿 Oak Creek 溪床到快分叉处，顺石板往上，再折回左边。没到 Hypertension（地图上没有这条线）起步的沟就停下，在一大片深色岩漆左边的斜岩垛上，找一道朝右、往右斜的内角，从它紧左边的裂缝起步。",
+        "en": "Take the Blood Wall approach: follow the Oak Creek streambed almost to the fork, then go up slabs and back left. Stop before the gully where Hypertension starts (that route is not on this map). On the vague sloping buttress left of a big varnished face, start in the crack just left of a corner that faces and slants right."
+      }
+    },
+    "106682091": {
+      "gear": {
+        "zh": "常规一套，具体几号没有写明。两段共约 91 米，要多长的绳也没有写明，按长的准备。起步处、第 1 段顶上、墙顶手缝旁各有一个挂片站，2010 年前后有人说站上没有链条，也没有环。",
+        "en": "Standard rack, sizes not stated. The two pitches total about 91 m (300 ft) and no rope length is given, so bring a long one. There are bolted stations at the start, on top of pitch 1 and beside the hand crack at the summit. Around 2010 they had no chains or rings."
+      }
+    },
+    "118314494": {
+      "descent": {
+        "zh": "① 从平台往上，再往左（面朝岩壁）绕过橡树，约 5.6，到 Sunny Side Girl 上方的下降站，应该就是它的顶站。\n② 从那里绳降。Sunny Side Girl 的顶站是用绳子绑的，先检查。降多长、要几条绳没有写明。它标约 40 米，70 米绳对折不够，80 米绳对折也几乎没有余量，先核实。",
+        "en": "① From the ledge climb up and to climber's left past the oaks, about 5.6, to the rappel station above Sunny Side Girl. It should be that route's own top anchor.\n② Rappel from there. The Sunny Side Girl anchor is rigged with rope, so inspect it. The drop length and number of ropes are not given. That route is listed at 40 m (130 ft), so a doubled 70 m is too short and a doubled 80 m leaves almost no margin. Check first."
+      }
+    },
+    "118290407": {
+      "descent": {
+        "zh": "有两种说法，先核实。\n倒攀：有人从顶上放着保护倒攀了两段，4 级到约 5.4，到 A Tan Camel 上方，再从岩塞上绳降。降多长、落在哪、岩塞还在不在都没有写明。\n从树上绳降：第 1 段约 24 米和约 49 米高的地方有树，带辅绳可以自己做站，照这个高度两降各约 24 米。从顶上怎么退回缺口、再下到上面那棵树，都没有写明。",
+        "en": "Two accounts, so check first.\nDownclimb: one party down-led two pitches from the top, fourth class to about 5.4, and rappelled from nuts above A Tan Camel. The drop length, the landing and whether the nuts are still there are not stated.\nTree rappels: there are trees about 24 m (80 ft) and 49 m (160 ft) up pitch 1, and with cord you can rig them, for two drops of about 24 m (80 ft) each. How to get back from the summit to the notch, and from the notch down to the upper tree, is not stated."
+      }
+    },
+    "118290380": {
+      "descent": {
+        "zh": "下来还没有固定的走法，先核实。\n① 从顶上放着保护倒攀约 46 米，到一个下降站，它在第 1 段中途那丛橡树的上方。\n② 从那里绳降，降多长没有写明。站是什么样也没人说过，可能就是 Shadow Corner 的顶站：三个旧岩塞加一条扁带，2024 年有人在起步处捡到其中两个，又装了回去。先检查，带上新扁带和能补强的塞子。\n③ 要是落在橡树那层岩台，再从橡树降到地。岩台离地约 18 米。\n只爬第 1 段的，可以往左撤到 A Horse with No Name，也可以从橡树绳降。",
+        "en": "There is no settled way down, so check first.\n① Down-lead about 46 m (150 ft) from the top to a rappel anchor above the clump of oaks partway up pitch 1.\n② Rappel from it. The drop length is not stated, and nobody says what the anchor is. It could be the one on top of Shadow Corner: three old nuts and a sling. In 2024 a climber found two of the nuts at the base of that route and put them back. Inspect it, and carry fresh webbing and gear to back it up.\n③ If you land on the ledge with the oaks, rappel from the trees to the ground. The ledge is about 18 m (60 ft) up.\nAfter pitch 1 only, you can bail left onto A Horse with No Name or rappel from the oaks."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "先上到岩台最左头（面朝岩壁）的橡树丛，那里可以设站。上去有两种走法：左边的从墙脚的橡树里起步，爬烟囱和裂缝。右边的爬岩面，紧贴着一道卡满石块的烟囱左边。再沿内角和左边的坡道往上，在黑色直壁脚下设站。",
+            "en": "First gain the clump of oaks at the far left end of the ledge system, a possible belay. There are two ways up. The left one starts in the oaks at the base and takes a chimney and crack. The right one climbs the face just left of a chimney full of chockstones. Then follow the corner and the ramp on its left to a belay below the black headwall."
+          }
+        },
+        {}
+      ]
+    },
+    "118290341": {
+      "descent": {
+        "zh": "几种说法，先核实。\n倒攀：有人放着保护倒攀约 46 米，下到和 Slot Club Wall 下山路一样高的地方。从那里多半能照那条路走：往西横到 The Maw 脚下，再往下回到 Slot Club Wall 的墙脚，中间有一步 4 级，步骤看 Your Own Personal Torture Chamber 的下撤。进窄巷的路也从 The Maw 下面过。\n也许更省事的有两种：接着往上爬，到左边那些线的下降站再绳降，或者倒攀左边凹处那两道短裂缝。\n爬 A Horse with No Name 的人从这条上方的岩塞绳降过，那些岩塞还在不在没人说过。",
+        "en": "Several ideas, so check first.\nDownclimb: one party down-led about 46 m (150 ft) to the level of the walk-off from Slot Club Wall. From there you can most likely follow that walk-off: cross west to the foot of The Maw, then go down to the base of Slot Club Wall, with one class 4 move. The steps are in the Your Own Personal Torture Chamber descent. The approach to the corridor also passes below The Maw.\nTwo others may be easier: keep climbing to a rappel anchor on the routes to the left, or downclimb the two short cracks in the recess on the left.\nA party on A Horse with No Name rappelled from nuts above this route, but nobody says whether they are still there."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118290341/a-tan-camel",
+        "https://www.mountainproject.com/route/118290407/a-horse-with-no-name",
+        "https://www.mountainproject.com/route/116622922/your-own-personal-torture-chamber",
+        "https://www.mountainproject.com/area/118288737/the-amber-oasis"
+      ]
+    }
+  }
+}

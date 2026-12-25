@@ -262,9 +262,67 @@ def first_ascent(route, use_legacy):
     return fa
 
 
-def build_sector(a, use_legacy):
+def check_route_order(cfg, sectors):
+    label = f"{args.id} crags.json {cfg['key']}"
+    lr = cfg.get("lr", {})
+    alone = cfg.get("alone", [])
+    if "ordered" in cfg and cfg["ordered"] is not False:
+        raise ValueError(f"{label} ordered 只能写 false，要显示左右次序请删掉该字段")
+    if not isinstance(lr, dict):
+        raise ValueError(f"{label} lr 请写成线路编号到次序的对象")
+    if not isinstance(alone, list):
+        raise ValueError(f"{label} alone 请写成线路编号数组")
+    ids = {r["id"] for s in sectors for r in s["routes"]}
+    for ident, value in lr.items():
+        if ident not in ids:
+            raise ValueError(f"{label} lr 线路 {ident} 不在这面墙，请核对线路编号或移到所属岩壁")
+        if type(value) is not int or not 0 <= value < 999999:
+            raise ValueError(f"{label} 线路 {ident} 的 lr 为 {value!r}，请改成 0 到 999998 的整数")
+    seen = set()
+    for ident in alone:
+        if not isinstance(ident, str) or ident not in ids:
+            raise ValueError(f"{label} alone 线路 {ident!r} 不在这面墙，请用本岩壁的线路编号字符串")
+        if ident in seen:
+            raise ValueError(f"{label} alone 线路 {ident} 重复，请只列一次")
+        seen.add(ident)
+
+
+def check_route_types(cfg, sectors):
+    if "type" not in cfg:
+        return
+    label = f"{args.id} crags.json {cfg['key']}"
+    types = cfg["type"]
+    if not isinstance(types, dict):
+        raise ValueError(f"{label} type 请写成线路编号到类型的对象")
+    ids = {r["id"] for s in sectors for r in s["routes"]}
+    allowed = ("Trad", "Sport", "TR", "Boulder", "Aid")
+    for ident, value in types.items():
+        if ident not in ids:
+            raise ValueError(f"{label} type 线路 {ident} 不在这面墙，请核对线路编号或移到所属岩壁")
+        if value not in allowed:
+            raise ValueError(f"{label} 线路 {ident} 的 type 为 {value!r}，请改成 {'、'.join(allowed)} 之一")
+
+
+def build_sector(a, use_legacy, cfg):
     rs = []
     routes = a['routes']
+    lr = cfg.get("lr", {})
+    has_override = any(r["id"] in lr for r in routes)
+    if has_override:
+        routes = [dict(r, lr=lr[r["id"]]) if r["id"] in lr else r for r in routes]
+    missing = [r for r in routes if r.get("lr") is None or r["lr"] >= 999999]
+    if has_override:
+        if missing:
+            names = "、".join(f"{r['id']} {r['name']}" for r in missing)
+            raise ValueError(f"{args.id} crags.json {cfg['key']} 分区 {a['id']}（{a['name']}）"
+                             f"校正 lr 后仍有线路缺号（{names}），请在 lr 中也给这些线路写上次序")
+        positions = {}
+        for r in routes:
+            pos = r["lr"]
+            if pos in positions:
+                raise ValueError(f"{args.id} crags.json {cfg['key']} 分区 {a['id']} 线路 {positions[pos]} 和 "
+                                 f"{r['id']} 的 lr 重复（{pos}），请给同一分区的线路指定不同次序")
+            positions[pos] = r["id"]
     for r in routes:
         label = f"{r['id']} {r['name']}"
         for key, low, high in (("stars", 0, 4), ("votes", 0, math.inf), ("lr", 0, math.inf),
@@ -275,10 +333,17 @@ def build_sector(a, use_legacy):
             point([r.get("lng"), r.get("lat")], label)
         if not isinstance(r.get("type"), str):
             raise ValueError(f"{label}: invalid type")
-    ordered = all(isinstance(r.get('lr'), int) and 0 <= r['lr'] < 999999 for r in routes)
+    ordered = not missing
     if ordered:
         routes = sorted(routes, key=lambda r: r['lr'])
+    types = cfg.get("type", {})
     for r in routes:
+        if r["id"] in types:
+            original = r["type"].lstrip()
+            if original and not original.startswith(","):
+                raise ValueError(f"{args.id} crags.json {cfg['key']} 线路 {r['id']} {r['name']} 抓来的类型不为空"
+                                 f"（{r['type']!r}），请删掉 type 中的这一条")
+            r = dict(r, type=types[r["id"]] + original)
         k = route_kind(r.get('type'), r.get('grade'))
         grade = (r.get('grade') or '').strip() if k == 'boulder' else r['grade']
         vn = v_num(grade) if k == 'boulder' else None
@@ -312,8 +377,10 @@ def build_sector(a, use_legacy):
             'ph': photo_list(r, 'routes', use_legacy),
             'k': k, 'x': safety(r), **annotation('routes', r),
         })
+        if r["id"] in cfg.get("alone", ()):
+            rs[-1]["alone"] = True
     return {'id': a['id'], 'name': a['name'], 'lat': a['lat'], 'lng': a['lng'],
-            'url': area_url(a), 'ordered': ordered,
+            'url': area_url(a), 'ordered': ordered and cfg.get("ordered", True),
             'ph': photo_list(a, 'areas', use_legacy), **annotation('sectors', a), 'routes': rs}
 
 def leaves(a):
@@ -416,13 +483,16 @@ for cfg in crags:
     kind = cfg["kind"]
     if kind not in ("rope", "boulder") or cfg["zone"] not in zones:
         raise ValueError(f"wrong kind for {cfg['key']}")
-    sectors = []
+    parts = []
     for x in leaves(a):
         if x["id"] not in claimed:
-            sectors.append(build_sector(x, use_legacy))
+            parts.append(x)
             claimed.add(x["id"])
-    if not sectors:
+    if not parts:
         raise ValueError(f"no unique sectors for {cfg['key']}")
+    check_route_order(cfg, parts)
+    check_route_types(cfg, parts)
+    sectors = [build_sector(x, use_legacy, cfg) for x in parts]
     if "at" in cfg:
         point(cfg["at"][::-1], cfg["key"])
     lat, lng = cfg.get("at", (a["lat"], a["lng"]))
@@ -435,7 +505,7 @@ for cfg in crags:
             or ap["trail_m"] + ap["off_m"] >= max_total):
         raise ValueError(f"{args.id} {cfg['key']} ({a['name']}) 步道 {ap['trail_m']} 米，离路 {ap['off_m']} 米，"
                          f"请核对路网和坐标（离路上限 {max_off} 米，总距离须小于 {max_total} 米）")
-    c = {k: v for k, v in cfg.items() if k not in ("at", "mp")}
+    c = {k: v for k, v in cfg.items() if k not in ("at", "mp", "lr", "ordered", "alone", "type")}
     c.setdefault("walk", walk_text(ap))
     times = c["walk"].values() if isinstance(c["walk"], dict) else [c["walk"]]
     if not any(times) or any(not re.match(r"^(?:(?:约 )?\d+(?:–\d+)? 分钟|(?:about )?\d+(?:–\d+)? min\b)", t) for t in times if t):

@@ -1,0 +1,1406 @@
+{
+  "crags": {
+    "moderate-mecca-upper": {
+      "warn": {
+        "zh": "这面墙岩石偏脆，好几条线有松石和会断的抓点，2014 年有人在 From Soup to Nuts 抓断岩台，直接落地。Soupy Sales 顶上有块松脱的大石头，别拿来设站，2023 年有人说近来有两次保护站失效，一次造成重伤。Small Claims 旁边有人提到一窝蜜蜂。岩架几处要手脚并用，外侧临空，留意脚下。Calico Basin 不过收费站，无需预约。Red Spring 野餐区与环线同一时间开放，11 月至次年 2 月为 6:00–17:00。",
+        "en": "The rock here is on the brittle side, with loose blocks and holds that break on several routes. In 2014 a climber hit the ground on From Soup to Nuts when a piece of shelf broke. A detached block sits on top of Soupy Sales. Do not anchor to it. A 2023 warning tells of two recent anchor failures, one with a serious injury. A honeybee hive has been noted next to Small Claims. A few exposed scrambles break up the ledge, so watch your footing along the edge. Calico Basin bypasses the fee station and needs no reservation. Red Spring picnic area keeps Scenic Drive hours, 6:00–17:00 from November through February."
+      }
+    }
+  },
+  "routes": {
+    "105991181": {
+      "sum": {
+        "zh": "先爬一道像沟一样的烟囱，后壁有台阶可踩，很轻松。到了高处稍微往右，转到岩面上，那里的点最好。",
+        "en": "Start up an easy chimney, more of a gully, with steps at the back. Higher up, move slightly right onto the face, where the holds are best."
+      },
+      "loc": {
+        "zh": "挂片线左边的那道烟囱，夹在左边的 Lost Child 和右边的 Wayward Son 中间。",
+        "en": "The chimney left of the bolted routes, between Lost Child on the left and Wayward Son on the right."
+      },
+      "warn": {
+        "zh": "标的是 PG13。上面那段岩面保护稀，习惯一路都有保护的人会心里没底。有本指南给的是 5.9、约 18 米，和这里标的不一样。",
+        "en": "Rated PG13. Gear thins out on the face up high, which will unsettle anyone used to constant protection. One guidebook gives 5.9 and about 18 m (60 ft), unlike the figures here."
+      },
+      "gear": {
+        "zh": "有人只用了两三个大号机械塞，想多放也找得到位置。有本指南说带一套，最大到约 13 厘米。也能从右边 Wayward Son 的顶站架顶绳，不过只爬得了下半截的烟囱。",
+        "en": "One climber used only a couple of big cams, though there are more placements. A guidebook suggests a single rack up to about 13 cm. You can also top-rope from the Wayward Son anchor on the right, but only the lower half, the chimney."
+      },
+      "descent": {
+        "zh": "爬到高处往右横切，到 Wayward Son 的顶站，从那里放绳下来。那个站早年是开口下降环，后来换没换过没人说。要是直着爬到顶，怎么下来没人说过，先核实。",
+        "en": "Up high, traverse right to the Wayward Son anchor and lower from there. It used to have cold shuts, and nobody says whether they have been replaced. If you go straight to the top instead, nobody says how to get down, so check first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105991181/black-sheep",
+        "https://www.mountainproject.com/route/105991212/wayward-son"
+      ],
+      "status": "unverified"
+    },
+    "105991212": {
+      "sum": {
+        "zh": "起步最难，岩面也比看上去陡，第 2、3 把快挂会悬在空中。往上手脚点都不错，但动作大，难度几乎不松。",
+        "en": "The start is the toughest part, and the wall is steeper than it looks. Draws 2 and 3 hang clear of the rock. Holds and feet stay good above, but the moves are long and it hardly lets up."
+      },
+      "loc": {
+        "zh": "最左边的一条挂片线，在烟囱旁边起步。Conundrum Crag 的 Arrowhead Arete 左边还有一条，有人当成它爬过，结果难得多。",
+        "en": "The leftmost bolted line, starting beside the chimney. Someone once took the line left of Arrowhead Arete on Conundrum Crag for this one and found it much harder."
+      },
+      "warn": {
+        "zh": "左边有块石头，有人提醒，爬到第 4 个挂片附近掉下来都还可能撞上去，等于落地。上去之前先看好位置。",
+        "en": "Look at the rock on the left before you start. One climber warns that you could still hit it from around bolt 4, which amounts to a ground fall."
+      },
+      "gear": {
+        "zh": "全程挂片。顶站早年是开口下降环，后来换没换过没人说。想先爬顶绳，可以领最右边的 Family Affairs，再从上面走过来架绳。",
+        "en": "Bolts all the way. The anchor used to have cold shuts, and nobody says whether they have been replaced. To top-rope it first, lead Family Affairs on the far right and walk over from the top to hang the rope."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105991212/wayward-son",
+        "https://www.mountainproject.com/route/105991181/black-sheep",
+        "https://www.mountainproject.com/area/105991175/family-crag"
+      ],
+      "status": "unverified"
+    },
+    "105991222": {
+      "sum": {
+        "zh": "大部分不超过 5.8，难的集中在第 2 到第 4 个挂片之间，那里有点外仰，手点也差。整条比看上去更耗前臂。",
+        "en": "Mostly 5.8 or easier. The hard section runs from bolt 2 to bolt 4, slightly overhanging on poor holds, and the whole route is pumpier than it looks."
+      },
+      "loc": {
+        "zh": "三条挂片线里中间的那条，左边是 Wayward Son，右边是 Family Affairs。",
+        "en": "The middle of the three bolted lines, between Wayward Son on the left and Family Affairs on the right."
+      },
+      "warn": {
+        "zh": "挂第 3 个挂片时，人正好卡在最难的地方，5.9 刚够的人容易措手不及，有人觉得那一步有 5.10a。2026 年 11 月有人说，顶站前最后一个挂片松了。",
+        "en": "You clip bolt 3 from the middle of the crux, which can catch you out if 5.9 is your limit. One climber put that move at 5.9+ or 5.10a. In November 2026 the final bolt below the anchor was reported loose."
+      },
+      "gear": {
+        "zh": "全程挂片。右边的 Family Affairs 容易一些，领完它可以从上面走过来，给这条架顶绳。",
+        "en": "Bolts all the way. Family Affairs on the right is easier. After leading it you can walk over from the top and hang a rope on this one."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105991222/family-circus",
+        "https://www.mountainproject.com/area/105991175/family-crag"
+      ],
+      "status": "unverified"
+    },
+    "105991229": {
+      "sum": {
+        "zh": "起步很陡，第 2 个挂片上面那一步最难。接着换成石板，抓着大点做大动作，一直到顶站。有人说半路还有一处难点。",
+        "en": "A steep start, hardest just above bolt 2, gives way to slab with jugs and long moves to the anchor. One climber found another crux about halfway up."
+      },
+      "loc": {
+        "zh": "三条挂片线里最右边的一条，左边是 Family Circus。",
+        "en": "The rightmost of the three bolted lines, next to Family Circus."
+      },
+      "warn": {
+        "zh": "有人觉得第 2 个挂片上面那一步有 5.9+，个子高的可能容易些。这条线多长没有写明，左边两条标的都是约 24 米，放绳前先核对绳长。",
+        "en": "One climber rated the move above bolt 2 at 5.9+, though it may be easier if you are tall. The length of this route is not given. The two on its left are listed at about 24 m (80 ft), so check your rope before lowering."
+      },
+      "gear": {
+        "zh": "7 个挂片，头几把快挂很容易用杆预挂。顶站装的是降环，右边那颗挂片 2023 年 4 月松过，几天后就拧紧了。爬完可以从上面走过去，给旁边几条架顶绳。",
+        "en": "7 bolts, with the first draws easy to stick-clip. The anchor has rappel rings. Its right-hand bolt was loose in April 2023 and was tightened a few days later. From the top you can walk over and hang ropes on the neighboring routes."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105991229/family-affairs",
+        "https://www.mountainproject.com/area/105991175/family-crag"
+      ],
+      "status": "unverified"
+    },
+    "106601301": {
+      "sum": {
+        "zh": "起步是一截竖直的岩面，手点又斜又不好认，到第 3 个挂片才缓下来。过了低处的难点能歇一下，后半截没那么陡，要靠技术和平衡。",
+        "en": "The opening is vertical on sloping, hard-to-read holds and does not ease until bolt 3. After the low crux there is a quick rest, then gentler, more technical climbing with a balancy finish."
+      },
+      "loc": {
+        "zh": "整面墙最左边的一条，下面陡，往上慢慢变缓，抓点也多起来。",
+        "en": "The leftmost route on the wall. The bottom is steep, then it rolls back onto a more featured face."
+      },
+      "warn": {
+        "zh": "怎么爬到第 1 个挂片不太看得出来，也有点吓人，难度刚够的人最好预挂。顶站偏在右边，离好点远，有人觉得挂站才是最难的，还有人爬过了头，只好倒攀回来。",
+        "en": "It is not obvious how to reach bolt 1, and the moves feel a little committing, so stick-clip it if the grade is near your limit. The anchor sits off to the right, away from the good holds. One climber found clipping it the crux, and another climbed right past it and had to downclimb."
+      },
+      "gear": {
+        "zh": "5 个挂片到下降站。",
+        "en": "5 bolts to lower-offs."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106601301/claimjumpers-special"
+      ],
+      "status": "unverified"
+    },
+    "106625464": {
+      "sum": {
+        "zh": "略微外仰，没什么大点，靠抠小边和做大动作，低处可以挂脚跟。头 4 个挂片一直不松，但没有哪一步特别卡人，小边也不割手。",
+        "en": "Slightly overhanging, with crimps and big moves instead of jugs. A heel hook helps low down. The first four bolts are sustained, but no single move shuts you down and the crimps are not sharp."
+      },
+      "loc": {
+        "zh": "从左往右数第二条，难点以上是一片深色岩漆。",
+        "en": "Second route from the left. The rock above the crux is dark patina."
+      },
+      "gear": {
+        "zh": "5 个挂片到下降站，2013 年顶站加了不锈钢锁扣和连接环。",
+        "en": "5 bolts to lower-offs. Stainless carabiners and quick links went onto the anchor in 2013."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106625464/black-happy"
+      ],
+      "status": "unverified"
+    },
+    "106625471": {
+      "sum": {
+        "zh": "开头不难，一个很大的动作够到一个特别大的点，接着就是难点：先够到一个小边，再从它上面发力。动作都大，但好几个人说不用跳。",
+        "en": "The start is moderate, then one long move gains a massive hold. The crux follows: reach a small crimp, then move off it. Everything is far apart, but several climbers say you never have to jump."
+      },
+      "loc": {
+        "zh": "从左往右数第三条，左边是 Black Happy，右边是 Scorpions。",
+        "en": "Third route from the left, between Black Happy and Scorpions."
+      },
+      "gear": {
+        "zh": "5 个挂片到下降站，2013 年加了不锈钢锁扣和连接环。有人觉得最难的是挂第 3 个挂片，要先理顺难点后面那串别扭的小边。",
+        "en": "5 bolts to lower-offs, with stainless carabiners and quick links added in 2013. For one climber the third clip was the hardest part, until the awkward string of crimps after the crux made sense."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106625471/blackened"
+      ],
+      "status": "unverified"
+    },
+    "105949674": {
+      "sum": {
+        "zh": "先沿一道外仰的裂缝爬，越来越陡时往右转到岩面上，快到顶再翻一道屋檐。路上有地方可以卡膝歇一会儿。",
+        "en": "Climb an overhanging crack, move right onto the face as the wall steepens, and pull a roof near the top. There is a kneebar rest on the way."
+      },
+      "loc": {
+        "zh": "在左边的 Scorpions 和右边的 Sunny and Steep 中间，认准起步那道裂缝。",
+        "en": "Between Scorpions on the left and Sunny and Steep on the right. Look for the crack at the start."
+      },
+      "gear": {
+        "zh": "6 个挂片到下降站。2023 年有人说它有了自己的顶站，不用再和 Sunny and Steep 共用，取快挂也省事。",
+        "en": "6 bolts to lower-offs. As of 2023 it has its own anchor instead of sharing one with Sunny and Steep, which makes cleaning easier."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105949674/turtle-wax"
+      ],
+      "status": "unverified"
+    },
+    "106516267": {
+      "sum": {
+        "zh": "一道打了挂片的烟囱。先爬岩面，最难的是真正钻进烟囱那一下。进去以后撑、蹭、背靠着用脚蹬都要用上，快到头时又得爬到外面，脚下一下子很空。",
+        "en": "A bolted chimney. Face moves lead to the crux, the last move into the chimney itself. Inside you stem, squirm and push with back and feet, until it spits you out into some exposure near the end."
+      },
+      "loc": {
+        "zh": "主墙正中间那道很显眼的烟囱。",
+        "en": "The obvious chimney in the middle of the main wall."
+      },
+      "warn": {
+        "zh": "最难处在第 2 和第 3 个挂片之间，有人提醒，在那里掉下来会落地。",
+        "en": "The crux is between bolts 2 and 3, and a climber warns that falling there means hitting the ground."
+      },
+      "gear": {
+        "zh": "6 个挂片到下降站。不习惯爬烟囱的话，有人建议带一个约 10 厘米的大塞子（4 号）。",
+        "en": "6 bolts to lower-offs. For anyone new to chimneys, one climber suggests bringing a 10 cm (#4) cam."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106516267/sport-chimney"
+      ],
+      "status": "unverified"
+    },
+    "106959205": {
+      "sum": {
+        "zh": "和 Gimme Back My Bullets 同一个起步，先挂左边的挂片，再往左上走小边和洞点到站。比它难一点，比 Tour de Pump 容易一点。",
+        "en": "Start with Gimme Back My Bullets but clip the first bolt on the left, then work left along edges and the odd pocket and head up to the anchor. It is a touch harder than that route and a touch easier than Tour de Pump."
+      },
+      "loc": {
+        "zh": "中央那道烟囱右边的第一条陡线。",
+        "en": "The first steep line right of the central chimney."
+      },
+      "warn": {
+        "zh": "爬的人少，2019 年有两个人说岩面有点沙，其中一个还说有些小脚点是松的。",
+        "en": "It sees little traffic. Two climbers in 2019 found it a bit sandy, and one of them also noted loose footholds."
+      },
+      "gear": {
+        "zh": "6 个挂片到下降站。2019 年初已经有了自己的顶站，不再和旁边的 Sport Chimney 共用。",
+        "en": "6 bolts to lower-offs. By early 2019 it had its own anchor and no longer shared one with Sport Chimney."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106959205/slot-machine"
+      ],
+      "status": "unverified"
+    },
+    "107942192": {
+      "sum": {
+        "zh": "从一道低屋檐底下起步，翻出去马上就是难点。难点很短，却又陡又费手指，全是极小的边。过了它再爬岩面到顶。",
+        "en": "Start beneath a low roof, pull over it and go straight into the crux, which is short but steep and fingery on tiny crimps. Face climbing finishes it off."
+      },
+      "loc": {
+        "zh": "紧挨着 Steep Thrills 的右边。",
+        "en": "Directly right of Steep Thrills."
+      },
+      "warn": {
+        "zh": "首攀之后断过抓点，比原来难了一些。有人把这面墙上别的 5.12 都一次爬过，唯独解不开这条的难点，觉得在 5.12d 里也算硬的。",
+        "en": "Holds have broken since the first ascent, so it is a bit harder now. One climber got up every other 5.12 here first try but could not solve this crux, and found it hard even for 5.12d."
+      },
+      "gear": {
+        "zh": "7 个挂片到顶站。",
+        "en": "7 bolts to the anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107942192/turbo-dog"
+      ],
+      "status": "unverified"
+    },
+    "106516274": {
+      "sum": {
+        "zh": "抓着大点穿过一个大岩洞，接着翻一处鼓包，点一下子变薄，这里最难。上到陡壁后又是大而平的点。有人说难点有省力和费力两种走法。",
+        "en": "Jugs take you through a big hueco to a bulge where the holds turn thin, and that is the crux. Big flat holds return on the headwall. One climber found both an easy and a hard way through the crux."
+      },
+      "loc": {
+        "zh": "右侧那面陡壁上，从一块大石头后面起步。",
+        "en": "On the steep right-hand face. Start from behind a boulder."
+      },
+      "warn": {
+        "zh": "起步处的大石头看着吓人。好在难点那段挂片很密，有人说只要保护员用心，就不会撞上去。",
+        "en": "The boulder at the start looks intimidating. The crux is very closely bolted, though, and one climber says an attentive belayer can easily keep you off it."
+      },
+      "gear": {
+        "zh": "7 个挂片到下降站。顶站缺的零件 2019 年补上了，有下降钩。",
+        "en": "7 bolts to lower-offs. The missing anchor hardware was replaced in 2019 and includes lowering hooks."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106516274/peak-performance"
+      ],
+      "status": "unverified"
+    },
+    "120156551": {
+      "sum": {
+        "zh": "沿一道往左斜的细缝上。最难的几步就在低处，点很薄，要多试几次才找得到走法。和旁边又仰又费力的线不是一个路子。",
+        "en": "Follow a seam that leans left. The crux is low down on thin holds and may take a few tries to figure out. It climbs quite differently from its steep neighbors."
+      },
+      "loc": {
+        "zh": "在 Mr Choad’s Wild Ride 左边，找那道往左斜的细缝。",
+        "en": "Left of Mr Choad’s Wild Ride. Look for the seam slanting left."
+      },
+      "warn": {
+        "zh": "爬的人少。2023 年有人看到岩面上有不少石头掉过的疤，抓点以后可能还会变，2025 年有人觉得没那么碎。难度有争议，有人说有 5.12b/c，但他不确定爬的就是这条。",
+        "en": "It sees little traffic. In 2023 a climber noticed quite a few scars where rock had come off, so the holds may keep changing, though one in 2025 did not find it that chossy. The grade is disputed. Another climber felt 5.12b/c but was not sure it was this route."
+      },
+      "gear": {
+        "zh": "7 个挂片到顶站。",
+        "en": "7 bolts to the anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120156551/solar-flare"
+      ],
+      "status": "unverified"
+    },
+    "106601293": {
+      "sum": {
+        "zh": "一片坡缓的石板，点很薄，难就难在刚离地那几步，又怪又不好读。再往上约 5.7，沿明显的裂缝稍往右走，还能反拉几下。",
+        "en": "A thin, low-angle slab whose crux is right off the ground, with odd, hard-to-read moves. Higher up it is about 5.7, drifting right along the obvious crack with a few laybacks."
+      },
+      "loc": {
+        "zh": "整面墙最右边的一条，就在一道浅烟囱的右侧。从第 1 个挂片左边一点起步。",
+        "en": "The last route on the right, just past a shallow chimney. Start a little left of bolt 1."
+      },
+      "warn": {
+        "zh": "起步别掉，没有预挂杆更要小心，在第 1 和第 2 个挂片之间失手还可能落地，有人在那里加了一个小塞子。上半截挂片隔得远。好几个人说比看上去难，有人劝别拿来热身。",
+        "en": "Do not fall at the bottom, least of all without a stick clip. You can still hit the ground between bolts 1 and 2, and one climber placed a small piece there. The bolts are spaced out higher up. Several climbers found it harder than it looks, and one advises against using it as a warm-up."
+      },
+      "gear": {
+        "zh": "5 个挂片，顶站是链条。有人多带了两个小塞子，一个放在第 1 和第 2 个挂片之间防落地，一个放在高处给跟攀的人导绳。",
+        "en": "5 bolts to a chain anchor. One climber carried two small pieces, one between bolts 1 and 2 against a ground fall and one up high as a directional for the second."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106601293/working-for-peanuts"
+      ],
+      "status": "unverified"
+    },
+    "106323514": {
+      "sum": {
+        "zh": "真正难的只有一步，就是翻那个仰出来的鼓包，塞的是手缝。之前是一道陡内角，之后裂缝变缓，最后并进 The Route to Mecca。",
+        "en": "Only one move is really hard, pulling the overhanging bulge on hand jams. A steep corner leads up to it, and the crack above lies back and finally joins The Route to Mecca."
+      },
+      "loc": {
+        "zh": "The Route to Mecca 往左的下一道朝左内角，右壁上有一大片岩片。",
+        "en": "The next left-facing corner along from The Route to Mecca, on its left, with a big flake on the right wall."
+      },
+      "warn": {
+        "zh": "离地约 3 米、鼓包下面，右壁那片岩片 2009 年有人说很危险，要靠左走，别使劲碰，鼓包上面也松。2016 年有人说清理过，保护好放，没那么险，2025 年又有人说碎石很多，手脚放轻。",
+        "en": "The flake about 3 m (10 ft) up on the right wall, below the bulge, was called dangerous in 2009, with more loose rock above the bulge. Stay left and do not pull on it. In 2016 a climber found the route cleaned up, well protected and less serious, but in 2025 another still met plenty of choss and said to tread lightly."
+      },
+      "gear": {
+        "zh": "常规一套，有人说鼓包以上用岩塞很顺手。到 The Route to Mecca 的挂片下降站结束。",
+        "en": "Standard rack. One climber found nuts handy above the bulge. It ends at the bolted lower-off of The Route to Mecca."
+      },
+      "descent": {
+        "zh": "从 The Route to Mecca 顶上的挂片下降站放绳，它就装在第一层平台下面，不用爬上平台再横切。那里原来的站 2020 年底被人拆过，2023 年还没有，现在这个多半是后来加的。要是到了没看见站，看那条线的下撤。",
+        "en": "Lower from the bolted anchor of The Route to Mecca. It is below the first ledge, so there is no need to climb onto the ledge and traverse. The old anchor there was removed in late 2020 and was still missing in 2023, so this one most likely came later. If you find none, see that route’s descent."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106323514/treacherous-journey",
+        "https://www.mountainproject.com/route/105733010/the-route-to-mecca"
+      ],
+      "status": "unverified"
+    },
+    "108088078": {
+      "sum": {
+        "zh": "一道很陡的内角，沿左壁上的手缝往上爬，正对着头顶屋檐上的一个小洞。",
+        "en": "A steep corner with a hand crack in the left wall, heading for a small window in the roof overhead."
+      },
+      "loc": {
+        "zh": "起步在高处，The Route to Mecca 顶站往左约 8 米。怎么走到那里没人说过，那个顶站后来拆过又重装，距离可能不准。",
+        "en": "It starts high on the wall, about 8 m (25 ft) left of the top anchor of The Route to Mecca. Nobody says how to get there, and that anchor was later removed and replaced, so the distance may be off."
+      },
+      "gear": {
+        "zh": "自己放保护，机械塞带到 2 号。顶上没有固定保护站。",
+        "en": "Trad gear with cams to #2. There is no fixed anchor on top."
+      },
+      "descent": {
+        "zh": "顶上没有固定保护站，有人是原路倒攀下来的。回到起步处以后怎么下地没人说过，多半要借 The Route to Mecca 的顶站，先核实。",
+        "en": "There is no fixed anchor on top. The route has been downclimbed. Nobody says how to reach the ground from its base. You would most likely use the top anchor of The Route to Mecca, but check first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/108088078/you-who-jim",
+        "https://www.mountainproject.com/route/105733010/the-route-to-mecca"
+      ],
+      "status": "unverified"
+    },
+    "105733010": {
+      "sum": {
+        "zh": "先爬一小段朝左的内角，再翻过一处鼓包，那里最难，但保护很好放。往上还是朝左的内角裂缝，一直到平台下面的站。",
+        "en": "A short left-facing corner leads to the crux, a bulge that takes good gear. Stay with the corner crack above it until the anchor, a little below a ledge."
+      },
+      "loc": {
+        "zh": "岩壁左端，Sir Climbalot 左边约 3 米，两条中间现在还夹着 Sir Squeezalot。",
+        "en": "At the left end of the wall, about 3 m (10 ft) left of Sir Climbalot. Sir Squeezalot now runs between them."
+      },
+      "warn": {
+        "zh": "原来的顶站 2020 年底被人拆掉，到 2023 年还有人说没有站，只能往右横切去借别的。现在的下降站多半是那以后加的。这条线多长没有写明，放绳前先核对绳长。",
+        "en": "The old anchor was removed in late 2020. Climbers were still without one in 2023 and had to traverse right to borrow another. The present lower-off most likely went in after that. The length of the route is not given, so check your rope before lowering."
+      },
+      "gear": {
+        "zh": "常规一套，最大到 3 号（约 7.5 厘米）。有人说上面反拉那一步，要一个约 0.8 厘米的小塞子。顶上是挂片下降站。",
+        "en": "Standard rack up to #3 (about 7.5 cm). One climber wants a tiny cam, about 0.8 cm, for the layback move up high. Bolted lower-off on top."
+      },
+      "descent": {
+        "zh": "从顶上的挂片下降站放绳，它就装在第一层平台下面一点，不用再爬上平台。\n要是站又没了，往右横切约 9 米可能还有别的站：踩着小脚点过一条窄岩面，从 Sir Climbalot 顶上经过。有人这样走过，说岩石一般，绳子也很涩。",
+        "en": "Lower from the bolted anchor, a little below the first ledge. There is no need to climb onto the ledge.\nIf it has gone again, there may be other anchors about 9 m (30 ft) to the right, across a narrow apron with small footholds that passes above Sir Climbalot. Climbers have done this and found mediocre rock and heavy rope drag."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105733010/the-route-to-mecca",
+        "https://www.mountainproject.com/route/105733013/sir-climbalot"
+      ],
+      "status": "unverified"
+    },
+    "202927597": {
+      "sum": {
+        "zh": "踩着一根伸出来的石尖上去，翻过上面的陡鼓包，再爬一片缓石板到站。紧跟着挂片走才有 5.10a，往右靠会容易些。",
+        "en": "Climb a spike of rock, go through the steep bulge above it and finish up a low-angle slab. Follow the bolts for the full grade or drift right for an easier time."
+      },
+      "loc": {
+        "zh": "夹在两道内角中间，左边是 The Route to Mecca，右边是 Sir Climbalot。从墙上伸出来的一根石尖起步。",
+        "en": "In the narrow gap between two corners, with The Route to Mecca to the left and Sir Climbalot to the right. Start at the spike of rock that juts from the wall."
+      },
+      "gear": {
+        "zh": "5 个挂片，难的地方都护住了。靠上那截要自己放，带两三个 0.5 到 2 号的机械塞。",
+        "en": "5 bolts protect all the hard climbing. Take a couple of cams from #0.5 to #2 for the upper part."
+      },
+      "descent": {
+        "zh": "从和 Sir Climbalot 共用的顶站放绳下来。那条标长约 27 米，这条只标了约 18 米，绳子按长的算，60 米绳对折只多出约 2.6 米。",
+        "en": "Lower from the anchor shared with Sir Climbalot. That route is listed at 27 m (90 ft), this one at only 18 m (60 ft). By the longer figure, a doubled 60 m rope has just 2.6 m (9 ft) to spare."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/202927597/sir-squeezalot",
+        "https://www.mountainproject.com/route/105733013/sir-climbalot"
+      ],
+      "status": "unverified"
+    },
+    "105733013": {
+      "sum": {
+        "zh": "起步在一处带小洞的朝左内角，然后跟着裂缝和内角往左斜上。最难的在低处，半路有几步脚下很空，但不难。",
+        "en": "Start in a left-facing corner with a cave and follow cracks and corners up and left. The crux is low. The moves halfway up are exposed but easy."
+      },
+      "loc": {
+        "zh": "岩壁最左端，在左边的 The Route to Mecca 和右边的 The Haj 之间。",
+        "en": "At the far left end of the wall, right of The Route to Mecca and left of The Haj."
+      },
+      "warn": {
+        "zh": "2006 年有人提醒，有的地方岩石发酥。原来的顶站 2020 年底也被拆了，2022 年有人没找到站，只好横到很右边的 The Haj 才下来。现在的下降站多半是后来加的。",
+        "en": "In 2006 a climber warned of crumbly rock in places. The old anchor here was also removed in late 2020, and in 2022 someone who could not find it had to go far right to The Haj. The present lower-off most likely came later."
+      },
+      "gear": {
+        "zh": "常规一套。低处的难点放小号机械塞（C3 那么大）很合适。有人说每隔约 1.2 米就能放一个，也有人觉得塞位比左边的 The Route to Mecca 少。",
+        "en": "Standard rack. Small cams, C3 size, protect the low crux very well. One climber could place a cam every 1.2 m (4 ft), while another found fewer placements than on The Route to Mecca."
+      },
+      "descent": {
+        "zh": "从顶上的挂片下降站放绳，它就装在第一层平台边上。标的约 27 米，60 米绳对折只多出约 2.6 米。早年有人说实际只有 21 米左右，那是按旧站算的。",
+        "en": "Lower from the bolted anchor off the first ledge. The route is listed at about 27 m (90 ft), which leaves a doubled 60 m rope only about 2.6 m (9 ft) to spare. A climber once put it at about 21 m (70 ft), but that was to the old anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105733013/sir-climbalot"
+      ],
+      "status": "unverified"
+    },
+    "105732920": {
+      "sum": {
+        "zh": "这道往左斜的内角比看上去陡。最难的在低处的深色岩面，指缝又薄又别扭，塞着不太踏实。出内角还有一步要想一想，往上就容易了。",
+        "en": "This left-leaning corner is steeper than it looks. The crux is low in the dark varnish on thin, awkward finger jams that feel a bit insecure. There is one more thoughtful move to leave the corner, then easy ground."
+      },
+      "loc": {
+        "zh": "岩架上有块大石头，从它左边起步。左手边的下一条就是 Sir Climbalot。",
+        "en": "Find the big boulder on the ledge and start just left of it. Sir Climbalot is the next route to the left."
+      },
+      "warn": {
+        "zh": "有两个人说在 5.9 里偏硬。2022 年 2 月有人说原来的顶站被拆了，那时只能往右横切，去一个装得不好的站。现在的下降站多半是后来加的。",
+        "en": "Two climbers found it stiff for 5.9. In February 2022 the old anchor was reported gone, leaving only a traverse right to a badly placed one. The present lower-off most likely came later."
+      },
+      "gear": {
+        "zh": "常规一套。难点那道往左斜的细指缝放塞子很费劲，不过也有人说全程保护很好。顶上是挂片下降站。",
+        "en": "Standard rack. Gear is a struggle in the thin leaning finger crack at the crux, though another climber found the route well protected. Bolted lower-off on top."
+      },
+      "descent": {
+        "zh": "从顶上的挂片下降站放绳下来。别往左上绕去 The Route to Mecca 的站，那样要多爬约 12 米满是碎石的四级地形。",
+        "en": "Lower from the bolted anchor on top. Do not head up and left for the anchor of The Route to Mecca, which means about 12 m (40 ft) of extra fourth class covered in rubble."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732920/the-haj"
+      ],
+      "status": "unverified"
+    },
+    "202927616": {
+      "sum": {
+        "zh": "拼起来的一条小多段线，共三段。第 1 段在岩架下面，大多数人不爬，直接从岩架上的第 2 段开始。第 2 段最难，要翻过一处仰壁。",
+        "en": "A contrived little route in three pitches. Pitch 1 is below the base ledge and most people skip it, starting with pitch 2, the hardest, which pulls over an overhang."
+      },
+      "loc": {
+        "zh": "岩壁左端。第 2 段在岩架上那块大石头旁边，和 Mugwump 一起起步。第 1 段在它下方的崖脚，一处外悬岩石的右边。",
+        "en": "At the left end of the wall. Pitch 2 begins beside the big boulder on the ledge, together with Mugwump. Pitch 1 is below it at the foot of the cliff, just right of some overhung rock."
+      },
+      "gear": {
+        "zh": "常规一套加快挂。第 1 段 5 个挂片，第 2 段 3 个挂片，第 3 段 2 个挂片。第 1、2 站是现成的，顶上没有挂片站，要自己搭，塞位很多。",
+        "en": "Standard rack plus draws. There are 5 bolts on pitch 1, 3 bolts on pitch 2 and 2 bolts on pitch 3. The first two belays have anchors. The top has no bolts, but there are plenty of spots to build one."
+      },
+      "descent": {
+        "zh": "顶上没有挂片站。走下来很容易：手脚并用翻过岩顶，往下走到 Red Spring，或者绕回墙脚。\n想绳降就这样走：\n① 从顶上平台右边的窄沟手脚并用下去，找到 Mugwump 的顶站。\n② 从那里降回岩架，Mugwump 标长约 18 米。",
+        "en": "There is no bolted anchor on top. Walking off is easy: scramble over the top, then go down to Red Spring or around to the base.\nTo rappel instead:\n① Scramble down the narrow gully on the right of the top ledge to the Mugwump anchor.\n② Rappel from there to the base ledge. Mugwump is listed at about 18 m (60 ft)."
+      },
+      "pitches": [
+        {
+          "g": "5.9",
+          "ft": 40,
+          "t": {
+            "zh": "从崖脚往左上绕过一个凹面，再回到右边，翻过一处鼓包，到岩架边缘的站。从岩架走过来的人不用爬这段。",
+            "en": "From the foot of the cliff go up and left around a scoop, come back right and pull a bulge to the anchor at the edge of the base ledge. Skip it if you walked in along the ledge."
+          }
+        },
+        {
+          "g": "5.10b/c",
+          "ft": 75,
+          "t": {
+            "zh": "头 2 个挂片和 Mugwump 共用，然后往左，挂上仰壁处的第 3 个挂片，翻过去接一道往左斜的裂缝。往上一下子容易很多，到陡岩柱下面的平台设站。",
+            "en": "The first 2 bolts are shared with Mugwump. Then move left, clip the third bolt at the overhang and pull over into a left-leaning crack. It gets much easier on the way to an anchor on a ledge below a steep buttress."
+          }
+        },
+        {
+          "g": "5.10a",
+          "ft": 65,
+          "t": {
+            "zh": "过 2 个挂片到陡岩柱，沿上面的裂缝往上，裂缝慢慢变成内角。最后一截好爬，上到顶上的大平台。",
+            "en": "Pass 2 bolts to reach the steep buttress and climb its crack, which becomes a corner. Easy climbing finishes on a big ledge at the top."
+          }
+        }
+      ],
+      "p": 3,
+      "src": [
+        "https://www.mountainproject.com/route/202927616/mugshot",
+        "https://www.mountainproject.com/route/109896669/mugwump"
+      ],
+      "status": "unverified"
+    },
+    "109896669": {
+      "sum": {
+        "zh": "起步是略微外仰的粉红岩面，靠挂片保护。接着翻一处很陡的鼓包，抓点好，塞子也放得进，过了就容易了。",
+        "en": "Slightly overhanging pinkish rock with bolts leads to a steep bulge with good holds and gear. Above that it is easy."
+      },
+      "loc": {
+        "zh": "Carpetbagger 左边约 6 米，就在墙脚那块大石头前，从石头左端起步。",
+        "en": "About 6 m (20 ft) left of Carpetbagger at the big boulder. Start from the left end of the boulder."
+      },
+      "gear": {
+        "zh": "起步有 2 个挂片，往上自己放保护，常规一套，最大到 3 号（约 7.5 厘米）。",
+        "en": "2 bolts at the start, then your own gear from a standard rack to #3 (about 7.5 cm)."
+      },
+      "descent": {
+        "zh": "从 Carpetbagger 原来的链条站放绳，它在一段要手脚并用的内角下面。那个站 2010 年换过挂片，零件也更新过。",
+        "en": "Lower from the original chain anchor of Carpetbagger, below a scrambly bit of corner. Its bolts were replaced in 2010, and some of the hardware has been updated."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/109896669/mugwump",
+        "https://www.mountainproject.com/route/105732263/carpetbagger"
+      ],
+      "status": "unverified"
+    },
+    "202927691": {
+      "sum": {
+        "zh": "Carpetbagger 的另一种爬法。从它的内角上到约 2.4 米，往左翻上小平台，沿内角左边的裂缝爬到一道陡屋檐下，再选往左直上还是回右边。",
+        "en": "Another way up Carpetbagger. About 2.4 m (8 ft) up its corner, pull onto a ledge on the left and follow a crack left of the corner until a steep roof. From there finish left or go back right."
+      },
+      "loc": {
+        "zh": "从 Carpetbagger 的大内角起步，要爬的裂缝在内角左边约 2.4 米。",
+        "en": "Start in the big corner of Carpetbagger. The crack you want is about 2.4 m (8 ft) to its left."
+      },
+      "warn": {
+        "zh": "往左直上要翻 Triple Ache 最后那道屋檐，有 5.10，比这条标的 5.9 难。想避开它，就往右回到内角里。",
+        "en": "Going straight up on the left takes you over the last roof of Triple Ache, which is 5.10 and harder than the 5.9 given here. To avoid it, move back right into the corner."
+      },
+      "gear": {
+        "zh": "常规一套。",
+        "en": "Standard rack."
+      },
+      "descent": {
+        "zh": "往左收尾，从 Triple Ache 的顶站放绳，那里有下降钩。\n往右收尾，从 Carpetbagger 内角顶上的新站放绳。那条标长约 30.5 米，按这个长度 60 米绳对折不够，先核实。",
+        "en": "If you finish left, lower from the hooks on the Triple Ache anchor.\nIf you finish right, lower from the newer anchor at the top of the Carpetbagger corner. That route is listed at 30.5 m (100 ft), too long on paper for a doubled 60 m rope, so check first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/202927691/carpetbeggar",
+        "https://www.mountainproject.com/route/105732263/carpetbagger",
+        "https://www.mountainproject.com/route/202927669/triple-ache"
+      ],
+      "status": "unverified"
+    },
+    "105732263": {
+      "sum": {
+        "zh": "大内角里有四处小屋檐和鼓包要翻，中间都很好爬。最难的是约 4.5 米高的第一处，后半有一长截三级地形。",
+        "en": "Four small roofs and bulges break up a big open corner, with easy climbing between them. The first, about 4.5 m (15 ft) up, is the crux. The second half includes a long stretch of class 3."
+      },
+      "loc": {
+        "zh": "岩壁靠西（左）那一头的大内角。沿岩架走过 Chicken Gumbo、Valentine’s Day 和 Scalawag 那道大屋檐，再往前就能看到。",
+        "en": "The big open corner toward the far west (left) end of the wall. Follow the ledge past Chicken Gumbo, Valentine’s Day and the huge roof of Scalawag, and it comes into view."
+      },
+      "warn": {
+        "zh": "起步和第一处小屋檐偏难，有人说比 Red Rock 别的 5.6 难得多，还有人觉得像 5.9。2006 年有人说有几块松石，2014 年也有人觉得石头有点松。",
+        "en": "The start and first roof are hard for the grade. One climber found this much tougher than other 5.6s at Red Rock, and another thought those moves were nearer 5.9. A couple of loose blocks were reported in 2006 and some loose rock in 2014."
+      },
+      "gear": {
+        "zh": "常规一套。内角顶上有个新站，在旧站右边，放绳和跟攀取保护都更顺。旧站在出内角后的左上方，现在主要给 Mugwump 用。",
+        "en": "Standard rack. A newer anchor at the top of the corner, right of the old one, makes following and lowering simpler. The old anchor is up and left beyond the corner and now mainly serves Mugwump."
+      },
+      "descent": {
+        "zh": "从内角顶上的新站放绳下来。标的约 30.5 米，按这个长度 60 米绳对折不够，先核实。",
+        "en": "Lower from the newer anchor at the top of the corner. The route is listed at 30.5 m (100 ft), too long on paper for a doubled 60 m rope, so check first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732263/carpetbagger",
+        "https://www.mountainproject.com/route/109896669/mugwump"
+      ],
+      "status": "unverified"
+    },
+    "202927702": {
+      "sum": {
+        "zh": "先沿 Carpetbagger 的内角爬约 3.7 米，再往右出去，够到一道稍往右斜的裂缝。最难的是进裂缝前那处鼓包，过后靠左沿裂缝上。",
+        "en": "Go up the Carpetbagger corner for about 3.7 m (12 ft), then head out right for a crack with a slight right lean. The crux is the bulge just before it. Keep left after that and follow the crack."
+      },
+      "loc": {
+        "zh": "和 Carpetbagger 一起，从那道大内角起步。",
+        "en": "Starts in the same big corner as Carpetbagger."
+      },
+      "warn": {
+        "zh": "鼓包附近的塞子不太靠得住，爬起来很考验胆子。可以先挂上右边 Truth Ache 的第 3 个挂片，再过最难的几步。",
+        "en": "The gear around the bulge is not great, so it is a bold lead. You can clip bolt 3 of Truth Ache, on the right, before making the hardest moves."
+      },
+      "gear": {
+        "zh": "常规一套，另备一把快挂，挂 Truth Ache 的第 3 个挂片。",
+        "en": "Standard rack, plus a draw for bolt 3 of Truth Ache."
+      },
+      "descent": {
+        "zh": "从 Truth Ache 的顶站放绳下来，那里有下降钩。",
+        "en": "Lower from the hooks on the Truth Ache anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/202927702/rug-burn",
+        "https://www.mountainproject.com/route/202927714/truth-ache"
+      ],
+      "status": "unverified"
+    },
+    "202927714": {
+      "sum": {
+        "zh": "先爬一截岩面，到一处陡鼓包，翻过它是最难的。之后抠着小边往右上走，穿过一片黑色岩漆就到站。",
+        "en": "Climb the face to a steep bulge, the crux. Beyond it, small crimps trend right over black varnish to the anchor."
+      },
+      "loc": {
+        "zh": "紧挨着 Carpetbagger 的大内角，在它右边。顶站在一道往右斜的裂缝上方。",
+        "en": "Right beside the big Carpetbagger corner, on its right. The anchor is above a right-leaning crack."
+      },
+      "gear": {
+        "zh": "7 个挂片，顶站有下降钩。",
+        "en": "7 bolts to lowering hooks."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/202927714/truth-ache"
+      ],
+      "status": "unverified"
+    },
+    "106061017": {
+      "sum": {
+        "zh": "从一道内角起步，顺着岩壁上最明显的弱处往左上爬，岩石很软。",
+        "en": "Start in a corner and follow the most obvious weakness up and left. The rock is very soft."
+      },
+      "loc": {
+        "zh": "Scalawag 左边约 12 米的一道内角。",
+        "en": "In a corner about 12 m (40 ft) left of Scalawag."
+      },
+      "warn": {
+        "zh": "标的是 PG13，塞位隔得远，哪一截最差没人说过，5.8+ 爬得稳再来领。2015 年有人说抓点会断。Small Claims 那边有人提到一窝蜜蜂，应该离这里不远。",
+        "en": "Rated PG13. Placements are far apart and nobody says where it is worst, so be solid at 5.8+ before you lead it. In 2015 a climber warned that holds break. A honeybee hive has been mentioned near Small Claims, which should be close to here."
+      },
+      "gear": {
+        "zh": "小号岩塞、小号机械塞，机械塞最大带到约 9 厘米。",
+        "en": "Small wires and small cams, plus larger cams up to about 9 cm."
+      },
+      "descent": {
+        "zh": "2015 年有人看到顶站是一截绳子配一个六角塞，他没有用，走到右边的 Scalawag 那里下来。从那边怎么下，看 Scalawag 的下撤。",
+        "en": "In 2015 the anchor was a length of rope with a hex. The climber who saw it left it alone and went over to Scalawag on the right. See the Scalawag descent for the way down from there."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106061017/boodler",
+        "https://www.mountainproject.com/route/105732293/scalawag",
+        "https://www.mountainproject.com/route/109763644/small-claims"
+      ],
+      "status": "unverified"
+    },
+    "109763644": {
+      "sum": {
+        "zh": "先上一道碎石很多的棱，接着是外仰的指缝。最难的是翻过一道小屋檐，之后宽缝一直通到顶。",
+        "en": "A loose arête leads to an overhanging finger crack. Pulling a small roof is the crux, and an offwidth takes you to the top."
+      },
+      "loc": {
+        "zh": "在 Scalawag 左边，还没走到那窝蜜蜂的地方。",
+        "en": "Left of Scalawag, before you get to the honeybee hive."
+      },
+      "warn": {
+        "zh": "旁边有一窝蜜蜂，现在还在不在没人说过，走近前先看清楚。开头那道棱的岩石很碎。",
+        "en": "There is a honeybee hive next to it. Nobody says whether it is still active, so look before you get close. The rock on the opening arête is choss."
+      },
+      "gear": {
+        "zh": "用杆先把棱上方的挂片预挂好。机械塞从 0.2 到 6 号带一套，0.3 和 0.4 号各两个。",
+        "en": "Stick-clip the bolt above the arête first. Carry one set of cams from #0.2 to #6, with doubles in #0.3 and #0.4."
+      },
+      "descent": {
+        "zh": "顶上有没有站、怎么下来，都没人说过，线有多长也没有写明，绳子按长的准备。右边 Scalawag 的人是走到 Fleet Street 和 Abbey Road 共用的下降钩站下来的，这条能不能照走，先核实。",
+        "en": "Nobody says whether there is an anchor or how to get down, and the length is not given either, so bring a long rope. Climbers on Scalawag, to the right, get down from the hooks shared by Fleet Street and Abbey Road. Check whether you can do the same."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/109763644/small-claims",
+        "https://www.mountainproject.com/route/105732293/scalawag"
+      ],
+      "status": "unverified"
+    },
+    "105732293": {
+      "sum": {
+        "zh": "撑着左壁爬到大屋檐底下，边爬边在头顶放保护，再沿一道横裂缝翻出去，裂缝从手缝到接近拳缝宽。过了檐口有几个好点，往上坡缓，沿浅裂缝到顶。",
+        "en": "Stem up the left wall to the big roof, placing gear overhead as you go, then launch out the horizontal crack on hand to wide-hand jams. A few good holds wait past the lip, then lower-angled climbing follows a shallow crack."
+      },
+      "loc": {
+        "zh": "沿岩架走过 Valentine’s Day 继续往左，看到一道劈开大屋檐的裂缝就是，墙脚有块大石头。",
+        "en": "Follow the ledge left past Valentine’s Day until you see a crack splitting a big roof, with a boulder at its foot."
+      },
+      "warn": {
+        "zh": "有人说少了 4 号机械塞，掉下来可能离地很近。绳子还容易被檐口割坏，有两种情况要避开：檐下的保护没取就从右边的站放绳，或者跟攀的人没取完檐下的保护就坐在绳上。",
+        "en": "One climber says you need a #4, or a fall could put you close to the ground. The lip can also wreck your rope if you lower from the anchor to the right with gear still clipped below the roof, or if the second hangs on the rope before cleaning that gear."
+      },
+      "gear": {
+        "zh": "岩塞一套，机械塞带到 4 号（约 10 厘米），2 到 3 号最好带双份。屋檐很好放保护，有人在那里用了三个 3 号，4 号塞不进去，留到了上面容易的地方。",
+        "en": "Nuts and cams to #4 (about 10 cm), ideally with doubles from #2 to #3. The roof protects well. One climber used three #3s there but could not fit the #4 and saved it for easier ground higher up."
+      },
+      "descent": {
+        "zh": "① 在顶上自己用塞子搭站，把跟攀的人保护上来。别在右边 Muckraker 上方的挂片站那里保护，有人试过，绳子涩得厉害。\n② 往右走到 Fleet Street 和 Abbey Road 共用的下降钩站，放绳或绳降约 27 米到地，60 米绳对折只多出约 2.6 米。2022 年有人在顶上没找到别的站，就是从那里下来的。",
+        "en": "① Build a gear anchor on top and bring up your second. Do not belay from the bolts above Muckraker, to the right. One climber did, and the rope drag was bad.\n② Go right to the hooks shared by Fleet Street and Abbey Road and lower or rappel about 27 m (90 ft), which leaves a doubled 60 m rope only about 2.6 m (9 ft) to spare. A party in 2022 found no other anchor on top and got down this way."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732293/scalawag",
+        "https://www.mountainproject.com/route/105732296/muckraker",
+        "https://www.mountainproject.com/route/105732299/fleet-street",
+        "https://www.mountainproject.com/route/105733046/abbey-road",
+        "https://www.mountainproject.com/route/105732263/carpetbagger"
+      ],
+      "status": "unverified"
+    },
+    "105732296": {
+      "sum": {
+        "zh": "绕过 Scalawag 那道屋檐的右侧，再沿一道拳缝往上。最难的是低处翻檐那一下，塞子很好放，过了就容易。岩面有点脏。",
+        "en": "Go out around the right side of the Scalawag roof, then up a fist crack. The low roof move is the crux and takes good gear. It is easy from there, if a little dirty."
+      },
+      "loc": {
+        "zh": "先找到 Scalawag 那道屋檐裂缝，再往右 2 到 3 米，就是这条的裂缝。",
+        "en": "Find the roof crack of Scalawag first. This crack is another 2 to 3 m (6 to 10 ft) to the right."
+      },
+      "gear": {
+        "zh": "常规一套，不用带太多，最大到 4 号（约 10 厘米）。",
+        "en": "A light standard rack with cams to #4 (about 10 cm)."
+      },
+      "descent": {
+        "zh": "这条自己有没有顶站，说法对不上：2013 年有人说顶上有双挂片站，也有人说不记得有。可以往右走到 Fleet Street 和 Abbey Road 共用的下降钩站，放绳约 27 米到地，60 米绳对折只多出约 2.6 米。左边 Scalawag 顶上的站别指望，2022 年有人没找到。",
+        "en": "Accounts differ on whether this route has its own anchor. In 2013 a climber found a two-bolt anchor on top, while another did not recall one. You can go right to the hooks shared by Fleet Street and Abbey Road and lower about 27 m (90 ft), which leaves a doubled 60 m rope only about 2.6 m (9 ft) to spare. Do not count on an anchor above Scalawag on the left. A party in 2022 could not find one."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732296/muckraker",
+        "https://www.mountainproject.com/route/105732299/fleet-street",
+        "https://www.mountainproject.com/route/105733046/abbey-road",
+        "https://www.mountainproject.com/route/105732293/scalawag"
+      ],
+      "status": "unverified"
+    },
+    "105732299": {
+      "sum": {
+        "zh": "坡度不算陡，可脚下都是又小又斜的点，总觉得踩不踏实。有人说最难的几步就在第 1 个挂片上面一点。偶尔碰到一道浅裂缝，最后上到一个平台。",
+        "en": "The face is not steep, but the footing is all small sloping holds and always feels insecure. One climber puts the crux just above bolt 1. You meet a shallow crack now and then on the way to a ledge."
+      },
+      "loc": {
+        "zh": "Muckraker 右边那片坡缓的岩面，再往右就是 Abbey Road 的裂缝。",
+        "en": "The low-angled face just right of Muckraker. The cracks of Abbey Road are the next line right."
+      },
+      "warn": {
+        "zh": "标的是 R。全线只有 2 个挂片，第 1 个约 9 米高，隔得远。在它下面，有人说会放塞子、岩石也干，就放得出够用的保护，有人说只有一处能放，还有人一个信得过的都没放成。好几个人改从 Abbey Road 的站架顶绳。",
+        "en": "Rated R. There are only 2 bolts, far apart, the first about 9 m (30 ft) up. Below it, one climber says adequate gear exists if you are good at placing it and the rock is dry, another saw a single placement, and a third got nothing worth trusting. Several climbers top-rope it from the Abbey Road anchor instead."
+      },
+      "gear": {
+        "zh": "2 个挂片，2010 年换了新的，没有加密。可以带几个岩塞，但能放的地方很少。顶站和 Abbey Road 共用，2019 年装了下降钩。",
+        "en": "2 bolts, replaced in 2010 with none added. Bring a few nuts, though there is little to put them in. The anchor is shared with Abbey Road and got lowering hooks in 2019."
+      },
+      "descent": {
+        "zh": "从平台上和 Abbey Road 共用的站放绳或绳降，约 27 米到地。60 米绳对折只多出约 2.6 米，有人说 50 米绳多半不够。",
+        "en": "Lower or rappel about 27 m (90 ft) from the ledge anchor shared with Abbey Road. A doubled 60 m rope has only about 2.6 m (9 ft) to spare, and one climber doubts a 50 m would reach."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732299/fleet-street",
+        "https://www.mountainproject.com/route/105733046/abbey-road"
+      ],
+      "status": "unverified"
+    },
+    "105733046": {
+      "sum": {
+        "zh": "坡缓，脚点大，除了刚起步那截，塞子一路都好放。第 1 段快到站时有个小屋檐，翻过去就到。第 2 段更短，也更容易。",
+        "en": "Low-angled cracks with big footholds, and good gear almost everywhere except right at the start. A small roof guards the end of pitch 1. Pitch 2 is shorter and easier still."
+      },
+      "loc": {
+        "zh": "Fleet Street 那片石板右边、Penny Lane 的大内角左边的裂缝。",
+        "en": "The cracks right of the Fleet Street slab and left of the big corner of Penny Lane."
+      },
+      "warn": {
+        "zh": "第 1 段小屋檐右上方有块约 20 厘米的松石，2013 年有人提醒过。2021 年又有人说屋檐顶上那块石头是空的，别在那里放塞子。起步偏难，低处的塞位也不好认。裂缝里常有大蜥蜴，伸手前先看。",
+        "en": "On pitch 1 a loose block about 20 cm across sits just above the small roof, on the right, as noted in 2013. In 2021 a climber said the block forming the top of the roof is hollow, so do not place gear there. The start is hard for the grade and the low placements are tricky to spot. Chuckwallas, big lizards, live in the cracks, so look before you reach in."
+      },
+      "gear": {
+        "zh": "岩塞加 0.2 到 1 号机械塞基本够用，小屋檐下的手缝再带一个 3 号。有人说第 1 段不带机械塞也行。两站都有挂片，第 1 站装了下降钩。",
+        "en": "Nuts and cams from #0.2 to #1 cover most of it, plus a #3 for the hand crack below the small roof. One climber says pitch 1 goes without any cams. Both belays are bolted, and the first has lowering hooks."
+      },
+      "descent": {
+        "zh": "走下来：有人说从顶上很容易走回步道和停车场。往哪边走没有写明，同一面墙的 Goose Poop Roof 是沿崖顶往右走下来的。\n绳降：有人用 60 米绳分两次。\n① 从第 2 站降到第 1 站。\n② 从第 1 站的下降钩降到地，约 27 米，60 米绳对折只多出约 2.6 米，有人说 50 米绳多半不够。只爬第 1 段也从这里下。",
+        "en": "On foot: one climber found it an easy walk down to the trail and parking lot but does not say which way. Goose Poop Roof, on the same wall, walks off right along the cliff band.\nBy rope: one party made two rappels with a 60 m rope.\n① Belay 2 to belay 1.\n② From the hooks at belay 1 to the ground, about 27 m (90 ft). That leaves a doubled 60 m rope only about 2.6 m (9 ft) to spare, and one climber doubts a 50 m would reach. Come down here too if you climb only pitch 1."
+      },
+      "pitches": [
+        {
+          "g": "5.4",
+          "t": {
+            "zh": "裂缝下面窄，上面宽，先放小岩塞，再换机械塞。翻过小屋檐后往左，就到和 Fleet Street 共用的双挂片站。",
+            "en": "The crack is thin at first and widens, so start with small nuts and switch to cams. Pull the small roof, then go left to the two-bolt belay shared with Fleet Street."
+          }
+        },
+        {
+          "t": {
+            "zh": "从站往右，沿一道明显的裂缝上去，到鼓包处再偏左，就能看到左上方的第 2 站。机械塞最大用到 4 号，不带也行。",
+            "en": "Go right into the obvious crack, then trend left at the bulge until you see belay 2 up and left. It takes cams up to #4, though you do not need one that big."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/105733046/abbey-road",
+        "https://www.mountainproject.com/route/105732299/fleet-street",
+        "https://www.mountainproject.com/route/107431375/goose-poop-roof"
+      ],
+      "status": "unverified"
+    },
+    "105733043": {
+      "sum": {
+        "zh": "动作很容易，塞子也好放，就是石头松。沿大内角里的裂缝往上，过了半路那个单独的挂片，是一长段三四级的斜坡，一直通到顶上的树。",
+        "en": "Easy climbing with good gear but loose rock. Follow the cracks in a big corner. Past a lone bolt partway up, a long class 3 to 4 ramp runs to a tree at the top."
+      },
+      "loc": {
+        "zh": "Fleet Street 石板右边那道巨大的内角，左边紧挨着 Abbey Road。拐角那头还有一条碎得厉害的无名线，有人错当成它爬过。",
+        "en": "The huge corner right of the Fleet Street slab, just past Abbey Road. Around the corner is a very loose unnamed line that one party climbed by mistake."
+      },
+      "warn": {
+        "zh": "松石多，2006 年起好几个人这么说，2025 年还有人劝别爬，也有人觉得没那么糟。越往上越碎，单独挂片后面那道碎石缝尤其要当心，别把石头踩下去。",
+        "en": "Several climbers since 2006 have complained of loose rock, and one in 2025 says to skip the route, though others found it not that bad. It gets worse higher up, especially in the crevice past the lone bolt, so take care not to kick stones down."
+      },
+      "gear": {
+        "zh": "常规一套。标两段，其实中间没有像样的站：约 32 米高处只有一个单独的挂片，没有链条，有人加 3 号机械塞在那里设站，也有人在附近的裂缝里自己搭。顶上有两棵树可以做站。",
+        "en": "Standard rack. It is listed as two pitches, but there is no proper belay in between, only a lone bolt without chains about 32 m (105 ft) up. One party backed it up with a #3 cam, and another built a belay in a good crack nearby. On top, two trees have served as the anchor."
+      },
+      "descent": {
+        "zh": "走下来：有两个人说可以从顶上走，其中一个觉得很轻松。往哪边走没有写明，同一面墙的 Goose Poop Roof 是沿崖顶往右走下来的。\n绳降一定要分两次：\n① 穿过碎石缝后往左上找顶站，在树的左边（西边），约一人高，多半就是 Abbey Road 的第 2 站。从那里降到 Muckraker 上方的站，应该就是 Abbey Road 的第 1 站。\n② 再降约 27 米到地，60 米绳对折只多出约 2.6 米。\n有人说从顶上只降一次，60 米绳离地差得远。还有人说就算从半路降，60 米绳也短约 1.5 米。绳尾一定打结。",
+        "en": "On foot: two climbers say you can walk off the top, and one found it easy, but nobody says which way. Goose Poop Roof, on the same wall, walks off right along the cliff band.\nBy rope, always make two rappels:\n① Above the loose crevice, look up and left for the top anchor. It is left (west) of the tree at about head height and is most likely belay 2 of Abbey Road. Rappel to the anchor above Muckraker, which should be belay 1 of Abbey Road.\n② Rappel another 27 m (90 ft) or so to the ground, which leaves a doubled 60 m rope only about 2.6 m (9 ft) to spare.\nOne climber says a single rappel from the top on a 60 m rope ends nowhere near the ground. Another says that even from partway up a 60 m rope is about 1.5 m (5 ft) short. Always knot the ends."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105733043/penny-lane",
+        "https://www.mountainproject.com/route/105733046/abbey-road",
+        "https://www.mountainproject.com/route/105732299/fleet-street",
+        "https://www.mountainproject.com/route/107431375/goose-poop-roof"
+      ],
+      "status": "unverified"
+    },
+    "116368509": {
+      "sum": {
+        "zh": "一排挂片，中间夹着几个铆钉，踩绳梯上去。要准备踩到绳梯最高的几级，才够得到下一个。",
+        "en": "A bolt ladder with a few rivets mixed in. Plan on standing in the top steps of your aiders to reach the next piece."
+      },
+      "loc": {
+        "zh": "从一个由三个挂片组成的站起步。右边的 The Distance 也说从一个三挂片的低站找起，就在快到岩壁尽头的地方，多半是同一个站。",
+        "en": "Start from an anchor made of three bolts. The Distance, just to the right, is also found by a low three-bolt anchor near the end of the cliff, most likely the same one."
+      },
+      "gear": {
+        "zh": "带快挂和铆钉挂耳。顶站是两个挂片加一个铆钉。",
+        "en": "Bring draws and rivet hangers. The top anchor is two bolts plus a rivet."
+      },
+      "descent": {
+        "zh": "从顶站怎么下来没人说过，先核实。",
+        "en": "Nobody says how to get down from the top anchor, so check first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116368509/not-so-smart",
+        "https://www.mountainproject.com/route/120185041/the-distance"
+      ],
+      "status": "unverified"
+    },
+    "107025930": {
+      "sum": {
+        "zh": "离地就要力气和技术，沿细缝往右上爬过一段岩面，再抓着深色的斜点往左横切，这里最难。横过去以后，直上一截陡壁到站。",
+        "en": "Powerful, technical moves get you going, then a seam leads up and right across the face. The crux is a traverse left on dark slopers. After that, steep climbing goes straight up to the anchor."
+      },
+      "loc": {
+        "zh": "从一道敞口的缝起步，只放得下小塞子，应该在 Pending Disaster 左边约 4.5 米。",
+        "en": "Start at a flare that takes only small gear, most likely about 4.5 m (15 ft) left of Pending Disaster."
+      },
+      "warn": {
+        "zh": "标的是 R，领攀时千万别掉。起步到横切之间只放得了很细的保护，有人说横过去以后就好放了。抓点要往下压，别往外拽，横切上方有一个小边，2011 年就有人信不过。没有十足把握就爬顶绳。",
+        "en": "Rated R. Do not fall on lead. Gear is thin from the start to the traverse and good after it, by one account. Pull down on holds, never out. One crimp above the traverse was already suspect in 2011. Unless you are very confident, top-rope it."
+      },
+      "gear": {
+        "zh": "铜头小岩塞、中号岩塞、00 到 0.5 号机械塞，再看情况加一个 3 号或 4 号，带几条能接长的扁带。",
+        "en": "Brass nuts, medium nuts and cams from #00 to #0.5, with an optional #3 or #4 and a few extendable slings."
+      },
+      "descent": {
+        "zh": "从 Pending Disaster 的顶站放绳或绳降，2025 年那里装了链条和下降钩。架顶绳也用它，要接一段很长的延长。",
+        "en": "Lower or rappel from the Pending Disaster anchor, which got chains and hooks in 2025. It also works for a top-rope with a long extension."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107025930/not-so-moderate",
+        "https://www.mountainproject.com/route/105732290/pending-disaster"
+      ],
+      "status": "unverified"
+    },
+    "105732290": {
+      "sum": {
+        "zh": "沿一道往左斜的裂缝上去，接进上面的裂缝，有一两步要琢磨。途中有几道不难的小屋檐，手塞很舒服，能完全松手歇的地方也多。",
+        "en": "A left-leaning crack leads into a crack system with a move or two to puzzle over. Expect some small, easy roofs, good hand jams and plenty of no-hands rests."
+      },
+      "loc": {
+        "zh": "从 Scalawag 往右走，找一道被裂缝劈开的大棱，附近岩面上有大片白斑。",
+        "en": "Walk right from Scalawag to a large arête split by cracks, with big white splotches on the rock around it."
+      },
+      "gear": {
+        "zh": "一套不用太多，约 1.3 到 10 厘米。有人只在离地时用上了 4 号，其余最大到 2 号，也有人说 4 号根本不用带。",
+        "en": "A light rack from about 1.3 to 10 cm. One climber used a #4 right off the ground and nothing else bigger than a #2, while another saw no need for the #4."
+      },
+      "descent": {
+        "zh": "从顶站的下降钩放绳，回到墙脚那层乱石多、但够站人的岩架。链条和下降钩是 2025 年加的。有人用 40 米绳下来过，按标的长度几乎没有余量，保护员要站到一块大石头上才够。",
+        "en": "Lower from the hooks back to the scruffy but adequate base ledge. The chains and hooks were added in 2025. Someone managed it with a 40 m rope, which leaves almost nothing on paper, and the belayer had to stand on a boulder."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732290/pending-disaster"
+      ],
+      "status": "unverified"
+    },
+    "202927732": {
+      "sum": {
+        "zh": "一上来就要翻一道约 0.9 米的屋檐，全线最难。过后好爬，到一个长着草木的平台。第 2 段从平台上的大石头起，翻一处陡鼓包，再往上很容易。",
+        "en": "The crux comes at once, a roof about 0.9 m (3 ft) deep. Easier climbing leads to an overgrown ledge. Pitch 2 starts off the boulders there, pulls a steep bulge and then gets very easy."
+      },
+      "loc": {
+        "zh": "岩壁中段，Misbehaving Raven 那道内角左边约 4.5 米。从右边横过来，站到屋檐下的岩台上起步。",
+        "en": "In the middle of the wall, about 4.5 m (15 ft) left of the Misbehaving Raven corner. Traverse in from the right to the ledge below the roof."
+      },
+      "gear": {
+        "zh": "第 1 段 7 个挂片，第 2 段 4 个挂片，两站都是下降站。",
+        "en": "7 bolts on pitch 1 and 4 bolts on pitch 2, with lower-off anchors at both belays."
+      },
+      "descent": {
+        "zh": "走下来：从第 2 站手脚并用翻过岩顶。往哪边走没有写明，同一面墙的 Goose Poop Roof 是沿崖顶往右走下来的。\n绳降：没人说要降几次，按两个站的位置应该是这样：\n① 从第 2 站降到第 1 站，这一段标长约 15 米。\n② 从第 1 站降到地，这一段标长约 18 米。\n想一次到底，整条标的约 37 米，70 米绳对折不够。旁边的 Atavism 说平台上有松石，抛绳要当心。",
+        "en": "On foot: scramble up and over the top from belay 2. Nobody says which way to go from there. Goose Poop Roof, on the same wall, walks off right along the cliff band.\nBy rope: nobody says how many rappels, but from the two anchors it should go like this:\n① Belay 2 to belay 1, a pitch of about 15 m (50 ft).\n② Belay 1 to the ground, a pitch of about 18 m (60 ft).\nThe whole route is listed at about 37 m (120 ft), too long for a single rappel on a doubled 70 m rope. There is loose rock on the ledges next door on Atavism, so toss the rope with care."
+      },
+      "pitches": [
+        {
+          "g": "5.10c",
+          "ft": 60,
+          "t": {
+            "zh": "先挂上第 1 个挂片，再翻屋檐，这是最难的一步。上到岩面后就容易了，第 1 站装在那个长着草木的平台前面一点。",
+            "en": "Clip bolt 1, then pull the roof, the hardest move on the route. The face above is easier. The belay is just short of the overgrown ledge."
+          }
+        },
+        {
+          "g": "5.9",
+          "ft": 50,
+          "t": {
+            "zh": "从平台上的大石头翻过陡鼓包，这一段难就难在这里。往上约 9 米是很容易的 5.4，到站。平台左侧屋檐下还有一个站，那是 Pending Disaster 的。",
+            "en": "Step off the boulders on the ledge and pull the steep bulge, the crux of this pitch. Then scramble about 9 m (30 ft) of 5.4 to the belay. The anchor under a roof at the left side of the ledge belongs to Pending Disaster."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/202927732/truth-hurts",
+        "https://www.mountainproject.com/route/107431375/goose-poop-roof",
+        "https://www.mountainproject.com/route/202927748/atavism"
+      ],
+      "status": "unverified"
+    },
+    "202927748": {
+      "sum": {
+        "zh": "裂缝从仰壁里伸出来，往左斜上，约 12 米到一个堆着石块的平台。从左边绕过石堆，回到右边爬光滑石板，最后约 15 米很容易。",
+        "en": "A left-leaning crack comes out of an overhang and leads to a ledge with stacked blocks about 12 m (40 ft) up. Go around the stack on the left, return right to a smooth slab, then finish up about 15 m (50 ft) of easy rock."
+      },
+      "loc": {
+        "zh": "Misbehaving Raven 从烟囱那侧起步，这条在它左边约 0.6 米。",
+        "en": "About 0.6 m (2 ft) left of the chimney start of Misbehaving Raven."
+      },
+      "warn": {
+        "zh": "标的约 35 米，60 米和 70 米绳对折都不够从顶站一次到地。平台上有松石，抛绳要当心。",
+        "en": "It is listed at about 35 m (115 ft), too long for a single rappel on a doubled 60 m or 70 m rope. There is loose rock on the ledges, so toss the rope with care."
+      },
+      "gear": {
+        "zh": "常规一套，光滑石板那段有挂片。顶站是挂片站，就在岩顶平台下面。",
+        "en": "Standard rack. The smooth slab has bolts. The bolted anchor is just below the top ledge."
+      },
+      "descent": {
+        "zh": "走下来：顶站上面就是岩顶平台，从那里走。往哪边走没有写明，同一面墙的 Goose Poop Roof 是沿崖顶往右走下来的。\n绳降：一次到不了地，可能要借旁边 Truth Hurts 的站分成两次，怎么接没人细说，先核实。",
+        "en": "On foot: go up onto the top ledge and walk off from there. Nobody says which way. Goose Poop Roof, on the same wall, walks off right along the cliff band.\nBy rope: one rappel will not reach the ground. You may have to use the Truth Hurts anchors next door to split it in two. Nobody gives the details, so check first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/202927748/atavism",
+        "https://www.mountainproject.com/route/202927732/truth-hurts",
+        "https://www.mountainproject.com/route/200740679/misbehaving-raven",
+        "https://www.mountainproject.com/route/107431375/goose-poop-roof"
+      ],
+      "status": "unverified"
+    },
+    "202927763": {
+      "sum": {
+        "zh": "先钻烟囱，出来靠左翻一处小鼓包，到堆着石块的平台。从左边绕过石堆，回右边上光滑石板，再转到右侧陡壁，爬约 9 米到站。",
+        "en": "Start in a chimney, leave it over a small bulge on the left and reach a ledge with stacked blocks. Pass the stack on the left, come back right up a smooth slab, then move onto the steep wall to the right for the last 9 m (30 ft)."
+      },
+      "loc": {
+        "zh": "和 Misbehaving Raven 共用起步，走左边那道烟囱。",
+        "en": "Same start as Misbehaving Raven. Take the chimney on the left side."
+      },
+      "warn": {
+        "zh": "这条自己的第 1 个挂片约 9 米高，在烟囱顶上，之前可以挂 Misbehaving Raven 的头 2 个挂片。顶站正下方的角落和平台上有松石，放绳、抽绳都要小心。",
+        "en": "The first bolt of its own is about 9 m (30 ft) up, where the chimney ends, but you can clip the first 2 bolts of Misbehaving Raven on the way. Loose rock sits in the corners and ledges directly below the anchor, so take care when lowering and when pulling the rope."
+      },
+      "gear": {
+        "zh": "12 个挂片，顶站有下降钩。",
+        "en": "12 bolts to lowering hooks."
+      },
+      "descent": {
+        "zh": "从下降钩放绳下来。标的约 30.5 米，按这个长度 60 米绳对折不够，先核实。",
+        "en": "Lower from the hooks. The route is listed at 30.5 m (100 ft), too long on paper for a doubled 60 m rope, so check first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/202927763/atavistic-impulse",
+        "https://www.mountainproject.com/route/200740679/misbehaving-raven"
+      ],
+      "status": "unverified"
+    },
+    "107539675": {
+      "sum": {
+        "zh": "爬上朝左的内角，再往左横切约 3 到 3.7 米，这段最难：墙是直的，几乎没有脚点，全靠抠小边。横过去再直上，就容易了。",
+        "en": "Climb a left-facing corner, then traverse left for 3 to 3.7 m (10 to 12 ft). That is the crux, crimping across a vertical wall with almost nothing for your feet. Straight up from there is fairly easy."
+      },
+      "loc": {
+        "zh": "Ace of Hearts 左边，从一道朝左的内角起步。",
+        "en": "Left of Ace of Hearts. Start in a left-facing corner."
+      },
+      "gear": {
+        "zh": "2014 年初全线打了挂片，不用再带塞子，以前要混着自己放。顶站也是挂片，从那里沿线绳降。",
+        "en": "Fully bolted since early 2014, so you can leave the rack behind. Before that you needed some gear too. Rappel the route from the bolted anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107539675/immoral"
+      ],
+      "status": "unverified"
+    },
+    "124900152": {
+      "sum": {
+        "zh": "和 Immoral 一起起步，别往左横切，沿裂缝一直爬到岩顶，约 46 米。",
+        "en": "Start with Immoral, but skip its traverse and keep to the crack all the way to the top, about 46 m (150 ft)."
+      },
+      "loc": {
+        "zh": "从 Immoral 那道朝左的内角起步。",
+        "en": "Starts in the left-facing corner of Immoral."
+      },
+      "warn": {
+        "zh": "标的是 PG13，哪一截保护少没人说过。首攀的人没用绳子，裂缝里好不好放塞子说不准。",
+        "en": "Rated PG13, but nobody says which part is runout. The first ascent was done without a rope, so it is unclear how well the crack protects."
+      },
+      "gear": {
+        "zh": "开头可以挂 Immoral 的头几个挂片，再往上要自己放，带什么塞子没人说过。顶上没有挂片站，要自己搭。",
+        "en": "Clip the first few bolts of Immoral, then place your own gear. Nobody says what sizes. There are no bolts on top, so build your own anchor."
+      },
+      "descent": {
+        "zh": "顶上没有挂片站，走下来。往哪边走没有写明，先核实。同一面墙的 Goose Poop Roof 和 From Soup to Nuts 都是往右走下来的。标的约 46 米，80 米绳对折也不够放到地。",
+        "en": "There is no bolted anchor, so walk off from the top. Nobody says which way, so check first. Goose Poop Roof and From Soup to Nuts, on the same wall, both walk off right. At about 46 m (150 ft), even a doubled 80 m rope is too short to lower to the ground."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/124900152/souper-gyro",
+        "https://www.mountainproject.com/route/107539675/immoral",
+        "https://www.mountainproject.com/route/107431375/goose-poop-roof",
+        "https://www.mountainproject.com/route/105732239/from-soup-to-nuts"
+      ],
+      "status": "unverified"
+    },
+    "105889858": {
+      "sum": {
+        "zh": "几道很细的裂缝直通上去，动作很讲技术，能放的塞子都非常小。",
+        "en": "Very thin cracks run straight up the face. The moves are technical and the gear is tiny."
+      },
+      "loc": {
+        "zh": "Valentine’s Day 大内角左边约 3 米的岩面。",
+        "en": "On the face about 3 m (10 ft) left of the big Valentine’s Day corner."
+      },
+      "warn": {
+        "zh": "标的是 PG13。最难那几步有个小机械塞护着，可是做完时它已经在脚边了。2010 年有人掰断过一个大点，也有人怀疑塞子受不住大冲坠，领攀经验不多就先爬顶绳。靠顶的裂缝里可能有蝙蝠。",
+        "en": "Rated PG13. A good small cam covers the hardest moves, but it is down at your feet by the time you finish them. A big hold broke off in 2010, and one climber doubts the rock would hold gear in a big fall. Top-rope it if you lack trad mileage. Bats may be hiding in the cracks near the top."
+      },
+      "gear": {
+        "zh": "多带小号岩塞、铜头小岩塞和小号机械塞，有人说 Ballnut 也合用。2025 年起有自己的顶站，带下降钩，不用再借 Valentine’s Day 的。",
+        "en": "Mostly small wires, brass nuts and small cams. Climbers also like ballnuts. Since 2025 it has its own anchor with lowering hooks and no longer borrows the one on Valentine’s Day."
+      },
+      "descent": {
+        "zh": "从顶站的下降钩放绳下来。",
+        "en": "Lower from the hooks."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105889858/ace-of-hearts"
+      ],
+      "status": "unverified"
+    },
+    "105732245": {
+      "sum": {
+        "zh": "一道很大的朝左内角。起步那几步最难，往上手塞、撑开、抓岩面换着用，有点别扭，不过一路都有歇得稳的地方。",
+        "en": "A huge left-facing corner. The first moves are the hardest, then you switch between jamming, stemming and face holds. It is a bit awkward, but there are solid rests all the way up."
+      },
+      "loc": {
+        "zh": "岩壁上很显眼的一道大内角，走过头几条线、绕过转角就看得到。",
+        "en": "One of the most obvious lines here. Walk past the first few routes and around the corner to the big dihedral."
+      },
+      "warn": {
+        "zh": "好几个人说这是老派的 5.8+，更适合能领 5.9 的人。离地约 2.4 米那段细缝，塞子容易卡死，里面已经留着好几个机械塞，别塞得太紧。从上面架顶绳，要在很空的地方倒攀到站，很吓人。",
+        "en": "Several climbers call it old-school 5.8+, better suited to a 5.9 leader. Cams get stuck in the thin section about 2.4 m (8 ft) up, and several have been left there, so avoid tight placements. Reaching the anchor from above to hang a top-rope means a very exposed downclimb."
+      },
+      "gear": {
+        "zh": "常规一套，最大到 3 号，岩塞也好放，想放密一点就带 0.4 到 3 号双份。有两个人建议手上缠胶带。顶站是双挂片，在左上方。",
+        "en": "Standard rack to #3, with plenty of nut placements too. Double up from #0.4 to #3 to sew it up. Two climbers suggest taping your hands. The two-bolt anchor is at the top on the left."
+      },
+      "descent": {
+        "zh": "从左上方的双挂片站绳降下来，2011 年有人说挂片和链条状况都好。",
+        "en": "Rappel from the two-bolt anchor at the top left. In 2011 a climber found the bolts and chains in good condition."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732245/valentines-day"
+      ],
+      "status": "unverified"
+    },
+    "105733040": {
+      "sum": {
+        "zh": "从一个凹洞里沿一道脏裂缝爬出来，真正难的只有一步，别处到处是大点。",
+        "en": "A dirty crack leads out of an alcove. There is one real move, and the rest is jugs."
+      },
+      "loc": {
+        "zh": "Soupy Sales 那道内角往左约 9 到 12 米的凹洞里。",
+        "en": "In an alcove about 9 to 12 m (30 to 40 ft) left of the Soupy Sales corner."
+      },
+      "gear": {
+        "zh": "常规一套。顶站是双挂片加链条，2010 年换的，也可以拿来架顶绳。",
+        "en": "Standard rack. The two-bolt chain anchor was replaced in 2010 and also works for a top-rope."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105733040/singing-love-pen"
+      ],
+      "status": "unverified"
+    },
+    "106663718": {
+      "sum": {
+        "zh": "一离地就是最难的仰壁，从约 2.1 米高的两个好抓点发力，翻上一个酥脆的小平台。往右挪约 1.2 米再直上岩面，别碰右边裂缝的边。",
+        "en": "The overhanging start is the crux. From two good holds about 2.1 m (7 ft) up, pull onto a crumbly ledge, shift about 1.2 m (4 ft) right, then climb straight up the face without touching the edge of the crack on the right."
+      },
+      "loc": {
+        "zh": "From Soup to Nuts 左边约 2.7 米，Singing Love Pen 右边约 2.4 米。",
+        "en": "Between From Soup to Nuts, about 2.7 m (9 ft) to the right, and Singing Love Pen, about 2.4 m (8 ft) to the left."
+      },
+      "warn": {
+        "zh": "From Soup to Nuts 那道裂缝的左侧，离顶约 3 米处有一大块松石，2006 年起就有人说它随时会掉。这条线从裂缝左边上去，多半要从它旁边过，别碰它。",
+        "en": "A large loose block sits on the left side of the From Soup to Nuts crack, about 3 m (10 ft) below the top. Climbers have warned since 2006 that it could come down. This route runs just left of that crack, so it most likely passes right by the block. Do not touch it."
+      },
+      "gear": {
+        "zh": "只能爬顶绳，顶上没有挂片。可以从上面走过去用塞子搭站，也可以先领 5.7 的 From Soup to Nuts，用同一个塞子站。",
+        "en": "Top-rope only, with no bolts on top. Walk up and build a gear anchor, or lead the 5.7 next door, From Soup to Nuts, and use the same spot."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106663718/fly-from-soup-to-nuts",
+        "https://www.mountainproject.com/route/105732239/from-soup-to-nuts"
+      ],
+      "status": "unverified"
+    },
+    "105732239": {
+      "sum": {
+        "zh": "直着往上的一道宽裂缝。开头约 3 米最难，姿势别扭，塞子也不好放。往上容易，有一截是宽缝，岩石比较酥。",
+        "en": "A wide crack that goes straight up. The first 3 m (10 ft) are the crux, awkward and hard to protect. After that it is easy, with some offwidth on crumbly rock."
+      },
+      "loc": {
+        "zh": "Chicken Gumbo 那道深内角左边约 9 米的裂缝，它右边约 3 米就是 Soupy Sales。",
+        "en": "The crack about 9 m (30 ft) left of the deep Chicken Gumbo corner, and about 3 m (10 ft) left of Soupy Sales."
+      },
+      "warn": {
+        "zh": "离顶约 3 米、裂缝左侧有一大块松石，2006 年起就有人警告它会掉下来砸到保护员。2014 年有人在约 2.1 米高的难点抓断一大块岩台，直接落地。同伴建议保护员先固定好自己，免得两个人一起滚下岩架。",
+        "en": "A large, very loose block sits left of the crack about 3 m (10 ft) below the top. Climbers have warned since 2006 that it could come down on the belayer. In 2014 a big piece of the shelf broke off at the crux, about 2.1 m (7 ft) up, and the climber hit the ground. The partner advises anchoring the belayer so you do not both roll off the ledge."
+      },
+      "gear": {
+        "zh": "常规一套。顶上要用塞子搭站，多带几个大号的，有人用了 1 到 3 号里的两个，再加一个小的。",
+        "en": "Standard rack. You build a gear anchor on top, so carry extra large cams. One climber used two between #1 and #3 plus a much smaller piece."
+      },
+      "descent": {
+        "zh": "顶上没有现成的站，用塞子搭好站，再往右走下来。右边 Soupy Sales 顶上有块松脱的大石头，别拿来设站。",
+        "en": "There is no fixed anchor. Build one with gear, then walk off to the right. Do not anchor to the detached block on top of Soupy Sales, just to the right."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732239/from-soup-to-nuts",
+        "https://www.mountainproject.com/route/105732236/soupy-sales"
+      ],
+      "status": "unverified"
+    },
+    "120321858": {
+      "sum": {
+        "zh": "爬的是两道裂缝中间的岩面，两边的裂缝和边都不碰才算 5.9。最难的是开头约 4.5 米，往上大约 5.7。",
+        "en": "The face between two cracks. It is only 5.9 if you stay off both cracks and their edges. The bouldery first 4.5 m (15 ft) are the crux, then it drops to about 5.7."
+      },
+      "loc": {
+        "zh": "夹在左边的 From Soup to Nuts 和右边的 Soupy Sales 之间。",
+        "en": "Between From Soup to Nuts on the left and Soupy Sales on the right."
+      },
+      "warn": {
+        "zh": "搭站时别用右边 Soupy Sales 顶上那块松脱的大石头。2023 年有人说，近来有两次保护站失效，一次造成重伤。",
+        "en": "Do not use the detached block on top of Soupy Sales, to the right, for your anchor. A 2023 warning tells of two recent anchor failures, one with a serious injury."
+      },
+      "gear": {
+        "zh": "只能爬顶绳。顶上没有挂片也没有链条，要自己搭站。",
+        "en": "Top-rope only. There are no bolts or chains on top, so build your own anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120321858/mamma-mia",
+        "https://www.mountainproject.com/route/105732236/soupy-sales"
+      ],
+      "status": "unverified"
+    },
+    "105732236": {
+      "sum": {
+        "zh": "一道浅内角，只有开头几步稍难，往上很容易，到处都是塞位。",
+        "en": "A shallow corner with slightly harder moves at the start, then easy climbing with placements everywhere."
+      },
+      "loc": {
+        "zh": "Chicken Gumbo 那道深内角左边约 1.5 米，两条中间还挤着一条 Crackers for my Soup。",
+        "en": "About 1.5 m (5 ft) left of the deep Chicken Gumbo corner, with Crackers for my Soup squeezed in between."
+      },
+      "warn": {
+        "zh": "顶上有一块已经松脱的大石头，千万别拿来设站。2023 年有人说，近来有两次保护站失效，一次造成重伤。",
+        "en": "The big block on top is loose and detached from the wall. Never anchor to it. A 2023 warning tells of two recent anchor failures, one with a serious injury."
+      },
+      "gear": {
+        "zh": "有人说一套岩塞加几条扁带就够，机械塞可带可不带。顶上要自己用塞子搭站。",
+        "en": "One climber needed only a set of nuts and some slings, with cams optional. Build your own gear anchor on top."
+      },
+      "descent": {
+        "zh": "顶上没有现成的站，用塞子搭好站，再往右走下来，很好走。",
+        "en": "There is no fixed anchor. Build one with gear, then take the easy walk off to the right."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732236/soupy-sales"
+      ],
+      "status": "unverified"
+    },
+    "114013827": {
+      "sum": {
+        "zh": "贴着一道朝左的内角爬。先过一小段破碎的台阶，拳缝很快收窄成塞指尖的细缝，一直到顶。需要时借右壁，别踩到左边的 Soupy Sales 上。",
+        "en": "Stay in a left-facing corner. After a broken, scrambly bottom, a fist crack soon narrows to fingertip cracks that run to the top. Use the right wall if you need to, and keep off Soupy Sales on the left."
+      },
+      "loc": {
+        "zh": "夹在左边的 Soupy Sales 和右边的 Chicken Gumbo 中间。想多爬约 3.7 米，可以从下层岩架沿手缝上来。",
+        "en": "Between Soupy Sales on the left and Chicken Gumbo on the right. For about 3.7 m (12 ft) more, start on the lower tier and come up the hand crack."
+      },
+      "warn": {
+        "zh": "紧挨着的 Soupy Sales 顶上有块松脱的大石头，搭站时千万别用。2023 年有人说，近来有两次保护站失效，一次造成重伤。",
+        "en": "The block on top of Soupy Sales, right next door, is detached, so never use it in your anchor. A 2023 warning tells of two recent anchor failures, one with a serious injury."
+      },
+      "gear": {
+        "zh": "多半是塞指缝的小号，有人说只带一套岩塞也能放得很密。底下那截拳缝可以用一个 4 号，不带也行。顶上要自己搭站。",
+        "en": "Mostly finger-size gear, and one climber says a set of nuts alone would sew it up. A #4 fits the fist crack at the bottom but is optional. Build your own anchor on top."
+      },
+      "descent": {
+        "zh": "顶上没有现成的站，用塞子搭好站，再往右走下来。",
+        "en": "There is no fixed anchor. Build one with gear, then walk off to the right."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/114013827/crackers-for-my-soup",
+        "https://www.mountainproject.com/route/105732236/soupy-sales"
+      ],
+      "status": "unverified"
+    },
+    "105732233": {
+      "sum": {
+        "zh": "又大又深的一道内角。最费劲的是离地那一下，往上塞位很多，就是右壁老挡着身子，爬着别扭，脚下也要费点心思。",
+        "en": "A big, deep corner. Getting off the ground is the most powerful move. Above that the gear is plentiful, but the right wall keeps crowding you, so it feels awkward and the footwork is tricky."
+      },
+      "loc": {
+        "zh": "离停车场最近的那道大深内角，左边紧挨着 Crackers for my Soup。",
+        "en": "The big deep corner nearest the parking lot, with Crackers for my Soup just to its left."
+      },
+      "warn": {
+        "zh": "有人拿长绳套住顶上一块石头设站，别照做。左边 Soupy Sales 顶上那块大石头已经松脱，2023 年有人说近来有两次保护站失效，一次造成重伤，是不是同一块没人说过。",
+        "en": "One climber anchored by slinging a rock on top with a long cord. Do not copy that. The block above Soupy Sales, just to the left, is detached, and a 2023 warning tells of two recent anchor failures, one with a serious injury. Nobody says whether it is the same rock."
+      },
+      "gear": {
+        "zh": "常规一套，中号六角塞和大号岩塞用得上。起步头顶有条缝，放一个中号六角塞就能护住离地那一步。顶上要自己搭站。",
+        "en": "Standard rack. Medium hexes and large nuts work well, and a medium hex in the slot overhead protects the first move. Build your own anchor on top."
+      },
+      "descent": {
+        "zh": "顶上没有现成的站，用塞子搭好站，再往右走下来。",
+        "en": "There is no fixed anchor. Build one with gear, then walk off to the right."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732233/chicken-gumbo",
+        "https://www.mountainproject.com/route/105732236/soupy-sales"
+      ],
+      "status": "unverified"
+    },
+    "105732230": {
+      "sum": {
+        "zh": "只能爬顶绳。从内角往上一点，抓着很明显的大岩洞往右横到陡面，再直上。一路大点，有的会割手。",
+        "en": "Top-rope only. Go a short way up the corner, traverse right on the obvious huecos, then climb straight up the steep face on jugs, some of them sharp."
+      },
+      "loc": {
+        "zh": "从 Chicken Gumbo 的深内角起步，线在它右边的陡面上。有人说它和右边的 Soup Nazi 根本分不出来。",
+        "en": "Start in the deep corner of Chicken Gumbo. The route is on the steep face to its right. One climber could not tell it apart from Soup Nazi, the next route right."
+      },
+      "gear": {
+        "zh": "顶上有两个挂片，带链条，可以架顶绳，2018 年有人说很结实。",
+        "en": "There are two bolts with chains on top for the rope, and a climber in 2018 found them very solid."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732230/chicken-soup-for-the-soul"
+      ],
+      "status": "unverified"
+    },
+    "105929580": {
+      "sum": {
+        "zh": "从一个洞里爬出来，接着是稍微外仰的陡壁，上到一座石塔顶上。难熬的是挂上第 1 个挂片之前那一截，之后就轻松了。",
+        "en": "Climb out of a cave onto steep, slightly overhanging rock and finish on top of a tower. The serious part is over once you clip the first bolt."
+      },
+      "loc": {
+        "zh": "在左边的 Chicken Gumbo 和右边的 Is It Soup Yet 之间，从洞里起步。",
+        "en": "Between Chicken Gumbo on the left and Is It Soup Yet on the right. Start in the cave."
+      },
+      "warn": {
+        "zh": "2 个挂片都在靠近顶的地方，之前全靠很小的塞子，岩石又不让人放心。5.10a 爬得很稳的人才适合领，也可以架顶绳。",
+        "en": "The 2 bolts are both near the top. Until then you depend on very small gear in rock that does not inspire trust, so lead it only if you are solid at 5.10a. It can also be top-roped."
+      },
+      "gear": {
+        "zh": "下半截带小号机械塞、铜头小岩塞和 RP，有人放了三个小机械塞，最大用到 0.5 号。顶站是双挂片下降站。",
+        "en": "Small cams, brass nuts and RPs for the lower half. One climber placed three small cams, the largest a #0.5. The top is a two-bolt lower-off."
+      },
+      "descent": {
+        "zh": "从石塔顶上的双挂片下降站放绳下来。",
+        "en": "Lower from the two-bolt anchor that tops the tower."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105929580/soup-nazi"
+      ],
+      "status": "unverified"
+    },
+    "105889893": {
+      "sum": {
+        "zh": "难就难在离地第一下，看着容易，脚要抬得很高才踩得上点。翻过鼓包后，沿棱左边的细缝和小岩片往上，一下子容易很多。",
+        "en": "The first move is the crux. It looks easy, but it is a struggle to get your feet up onto the holds. Past the bulge, follow a thin seam and small flakes just left of the arête, which is much easier."
+      },
+      "loc": {
+        "zh": "和 Stew on This 隔着一道棱，在棱的左边。从一个挂片下面起步，翻过鼓包。",
+        "en": "Around the arête from Stew on This, on the left side. Start below the one bolt and pull a bulge."
+      },
+      "warn": {
+        "zh": "有人提醒这面墙岩石差，重重冲坠一下，塞子可能连着石头一起拔出来。挂片以上的塞子不好放，小平台往上最后一步，有人没找到好塞位，好在那里不难。",
+        "en": "A climber warns that the rock on this cliff is poor and a hard fall could rip out gear and rock together. Placements above the bolt are fiddly, and one climber found nothing good for the final move above the small ledge, though the climbing there is easy."
+      },
+      "gear": {
+        "zh": "1 个挂片护住起步，2010 年换过，往左挪了约 0.6 米，避开一片空心岩片。往上有人放 00 号机械塞和岩塞，有人往小洞里放 Tricam。顶站和 Stew on This 共用，同年换过。",
+        "en": "1 bolt protects the start. It was replaced in 2010 and moved about 0.6 m (2 ft) left, away from a hollow flake. Above it, climbers have placed a #00 cam, a nut and a Tricam in a small pocket. The anchor, shared with Stew on This, was also replaced in 2010."
+      },
+      "descent": {
+        "zh": "从和 Stew on This 共用的顶站绳降下来。",
+        "en": "Rappel from the anchor shared with Stew on This."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105889893/is-it-soup-yet"
+      ],
+      "status": "unverified"
+    },
+    "105732857": {
+      "sum": {
+        "zh": "难点就在起步，要在一道深色屋檐上方翻上去站稳。接着往右去第 2 个挂片，中间很好爬。",
+        "en": "The crux is the start, mantling to a stance above a dark overhang. Then move right to bolt 2 on much easier ground."
+      },
+      "loc": {
+        "zh": "在 Is It Soup Yet 右边，隔着一道棱。第 1 个挂片就在一道深色屋檐上方，用的是自制挂耳。",
+        "en": "Right of Is It Soup Yet, around the arête. The first bolt has a homemade hanger and sits just above a dark, varnished overhang."
+      },
+      "warn": {
+        "zh": "有人说在两个挂片之间失手会很惨，那里的塞子别省。快到顶有一片会响的松岩片，千万别在那儿掉。这面墙岩石差，重重冲坠可能把保护和石头一起拽下来。",
+        "en": "One climber warns that a mistake between the two bolts would be nasty, so do not skip the cam there. A loose flake near the top groans under load, and that is no place to fall. With rock this poor, a hard fall could pull out gear and stone together."
+      },
+      "gear": {
+        "zh": "2 个挂片，带 2 把快挂。中间有个洞，正好放一个 2 到 2.5 号的机械塞，没说是哪家的号数。顶站和 Is It Soup Yet 共用，2010 年换过。",
+        "en": "2 bolts, so bring 2 draws. A pocket between them fits a #2 to #2.5 cam, brand not given. The anchor is shared with Is It Soup Yet and was replaced in 2010."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732857/stew-on-this",
+        "https://www.mountainproject.com/route/105889893/is-it-soup-yet"
+      ],
+      "status": "unverified"
+    },
+    "106932478": {
+      "sum": {
+        "zh": "约 7.6 米的短挂片线。怎么爬没人说过，唯一的评价是很差。",
+        "en": "A short bolted line, about 7.6 m (25 ft). Nobody says how it climbs, and the only verdict is that it is bad."
+      },
+      "loc": {
+        "zh": "整面墙最右边、走过来碰到的第一条线，左边是 Stew on This。",
+        "en": "The first route you come to, at the right end of the wall, just right of Stew on This."
+      },
+      "warn": {
+        "zh": "顶上没有站，爬完怎么下来没人说过，上去之前先想好。",
+        "en": "There is no anchor on top and nobody says how to get down, so work that out before you start."
+      },
+      "gear": {
+        "zh": "3 个挂片，没有顶站。",
+        "en": "3 bolts, no anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106932478/bad-soup"
+      ],
+      "status": "unverified"
+    }
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "crags": {
+    "necromancer-wall": {
+      "warn": {
+        "zh": "不少单段长达 37–43 米，绳降常要两条绳。爬到岩壁顶上的，往东进下撤沟，从挂片站分两次绳降到墙脚最左边，步骤看 Hop Route 的下撤。第一降 28 到 29 米，按 70 米绳准备，绳尾要打结：2022 年有人说 70 米绳才刚刚够，2026 年 4 月有人用 60 米绳从容下来，但对折只多出 1 到 2 米。沟里有松石，树和灌木也多，抽绳容易挂住。环线冬季 17:00 关门，感恩节和圣诞节 12:00。长多段或关门后离场须提前办晚归许可。",
+        "en": "Many pitches run 37–43 m (120–140 ft) and often require two ropes to rappel. From the top of the wall, go east into the descent gully and make two rappels from bolted stations to the far left end of the base. The steps are in the Hop Route descent. The first rappel is 28–29 m (92–95 ft). Plan on a 70 m rope and knot the ends. In 2022 a climber found a 70 m only just enough. A party got down comfortably on a 60 m in April 2026, but that leaves only 1–2 m (3–6 ft) to spare. The gully has loose rock, and its trees and bushes can catch the rope. The loop closes at 17:00 in winter and 12:00 on Thanksgiving and Christmas. Get a Late Exit Pass in advance for long multipitch climbs or an exit after closing."
+      }
+    }
+  },
+  "routes": {
+    "105954072": {
+      "sum": {
+        "zh": "先过几个大岩洞，再翻两处鼓包，难的几截之间都能好好歇一下。起步、过鼓包和到顶站前各有一处难点，想一口气连到顶，关键看最后那处。",
+        "en": "Big huecos, then a couple of bulges, with decent rests between the hard bits. Those come at the start, through the bulge and just below the anchor, and the last is the one that decides a redpoint."
+      }
+    },
+    "121938167": {
+      "sum": {
+        "zh": "头两个挂片是一段很费力的抱石，手臂可能要张得很开。过了就越来越容易，最后进一道裂缝收尾。",
+        "en": "The first couple of bolts protect a strenuous boulder problem that may have you at full stretch. It eases from there into a crack at the top."
+      }
+    },
+    "107089591": {
+      "warn": {
+        "zh": "挂片隔得远，2014 年有人说有几个挂耳会转。过第 2 个挂片后，跟着一道细缝往左上走，有人直着往第 3 个挂片爬，摔了一大截。上面的岩漆有几处不牢。朝南，又全靠摩擦，天凉再来。",
+        "en": "The bolts are far apart, and in 2014 a climber found a few hangers spinning. After bolt 2 follow a seam up and left. One climber who went straight up toward bolt 3 took a long fall. Some of the varnish higher up is suspect. It faces south and depends on friction, so save it for a cool day."
+      }
+    },
+    "106109062": {
+      "warn": {
+        "zh": "过了第 2 个挂片，有块脱开的岩片，2026 年 11 月有人信不过它，翻上石板时还扳掉一块甜瓜大的石头。挂第 1 个挂片时脚下就很空，有人觉得该预挂。高处那段石板挂片隔得远，有人怕掉约 3 米砸到石板，也有人说只是吓人。",
+        "en": "In November 2026 a climber distrusted a detached flake after bolt 2 and pulled off a melon-size rock while getting onto the slab. The first clip is exposed, and one climber would have liked to stick-clip it. The slab up high is runout. One party feared a fall of about 3 m (10 ft) onto the slab, while others call it scary rather than dangerous."
+      }
+    },
+    "105733094": {
+      "warn": {
+        "zh": "别当成轻松的 5.6。2022 年两队人都说岩石差，裂缝外面和横切处最糟，有人踩断了脚点。第 1 段顶上只有旧扁带和一棵约 5 厘米粗的小树，一条 70 米绳降不到地，很难退。改走直上，保护少，也偏难。下撤第 3 降的站很难看到，上去以前先在下面认好。",
+        "en": "Do not treat this as an easy 5.6. Two parties in 2022 both found poor rock, worst outside the crack and at the traverse, and one broke a foothold. The top of pitch 1 has only old slings and a sapling about 5 cm (2 in) thick, and a single 70 m rope will not reach the ground, so bailing is hard. Going straight up instead is stiff, with sparse gear. The third rappel station on the way down is hard to see, so pick it out from below before you climb."
+      },
+      "descent": {
+        "zh": "从顶上下来和 Atras 一样，往右（西）进它和 Necromancer Wall 之间的沟，步骤看那条线的下撤。有一队绳降了三次，带的应该是一条 70 米绳，第 2 降差点卡绳。\n只爬第 1 段：有一队往右绕过转角，倒攀约 3 米，到 Atras 第 1 站那块套着扁带的石头，再用两条绳降下去。那几步倒攀有 5.8 到 5.9，跟攀的人几乎没有保护。",
+        "en": "From the top, go down as for Atras: right (west) into the gully between it and Necromancer Wall. The steps are in that route's descent. One party made three rappels, apparently on a single 70 m rope, and nearly got it stuck on the second.\nTo get off after pitch 1, one party went around the corner to the right, downclimbed about 3 m (10 ft) to the slung boulder at belay 1 of Atras and rappelled with two ropes. That downclimb is 5.8 to 5.9, and the follower has almost no protection on it."
+      },
+      "pitches": [
+        {},
+        {
+          "t": {
+            "zh": "原来的走法是往右横过 Atras，进大屋檐右边的烟囱。一队想横过去，岩石一碰就断，改从左边的岩面直着往上到顶，保护很少。另一队没敢过，从第 1 段撤了。",
+            "en": "As first described, cross Atras to the right and climb the chimney right of the big overhang. One party tried the traverse, broke rock and went straight up the face on the left to the top instead, with little gear. The other did not risk it and bailed after pitch 1."
+          }
+        }
+      ]
+    },
+    "105732926": {
+      "warn": {
+        "zh": "以前评 5.8，好几个人都说比这难，有两个人说要有领 5.10 的底子，刚学领攀的人别来。第 2 段烟囱里松岩片很多，会掉在第 1 站的人身上，屋檐左下方那块明显的大石头也别碰。下撤第 3 降的站很难看到，上去以前先在下面认好。",
+        "en": "It used to be graded 5.8. Several climbers found it harder than that, and two say you want 5.10 skills. Not for a new leader. The chimney on pitch 2 has a lot of loose flakes that rain down on the usual belay, and there is an obvious block below the roof on the left that is best left alone. The third rappel station on the way down is hard to see, so pick it out from below before you climb."
+      },
+      "descent": {
+        "zh": "从顶上往右（西）下：\n① 平顶右下方有棵带降环的树，不能直着过去，要先绕到背后那块大石头，再倒攀到树那里。有人说开头几步有点险，就借一棵树用绳子护着下。\n② 往下是 Atras 和 Necromancer Wall 之间的沟。有人每次都一路倒攀下去，也有一队绳降了三次，第一降应该就从这棵树开始。第 2 降经过一块卡在沟里的大石头，绳子差点卡进它旁边的缝。第 3 降的站躲在右边一条小沟里，很难看到，可能就是 Hop Route 下撤的第二个挂片站，在树后的窄缝里。\n③ 到沟底往右走，回到 Necromancer Wall 的墙脚。\n每降多长没人说过，先核实。那一队带的应该是一条 70 米绳。\n只爬第 1 段：从第 1 站用两条绳降，或者往右横到 Back in Time 的双挂片站，有人说很容易，再照那条线的下撤走，60 米绳对折不够。",
+        "en": "From the top, go down to the right (west):\n① Below the flat top on the right is a tree with rappel rings, but you cannot go straight to it. Go around to the block at the back and downclimb to the tree. One climber found the first moves a bit spicy and used a rope off a tree to protect them.\n② Below is the gully between Atras and Necromancer Wall. One climber always downclimbs it. Another party rappelled three times, probably starting from this tree. The second rappel passes a chockstone, and their rope nearly jammed in the crack beside it. The third station hides in a small gully on the right and is hard to see. It may be the second bolted station of the Hop Route descent, in a slot behind a tree.\n③ At the bottom of the gully go right, back to the base of Necromancer Wall.\nNobody says how long the rappels are, so check first. That party was apparently on a single 70 m rope.\nIf you climb only pitch 1, rappel from belay 1 with two ropes, or traverse right to the two-bolt anchor of Back in Time, which one climber found easy, and follow that route's descent. A doubled 60 m rope is too short there."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿内角往上，好几截宽缝，保护放得住。过了卡在缝里的石头，剩下约 6 米容易些，穿过草木和松石块到平台。有人把站移到右边烟囱底下的裂缝里，躲开第 2 段掉下来的碎片，不过之后往左横的一小段保护很差。",
+            "en": "Climb the corner through several wide sections with good gear. Past a chockstone, about 6 m (20 ft) of easier climbing leads through vegetation and loose blocks to the ledge. One leader belayed in the crack below the right-hand chimney to stay clear of flakes falling from pitch 2, but the short traverse back left is poorly protected."
+          }
+        },
+        {}
+      ]
+    },
+    "123036647": {
+      "sum": {
+        "zh": "第 1 段比从下面看起来费劲，前面约 12 米还好，收尾要挤出一道窄槽，有人说有 5.8+。往上好爬一些，最后沿岩面正中的裂缝到顶。",
+        "en": "Pitch 1 is more of a fight than it looks. The first 12 m (40 ft) are fine, but getting out of the slot takes commitment, 5.8+ to one climber. It eases above that and finishes up a crack in the middle of the face."
+      },
+      "descent": {
+        "zh": "第 3 段顶上是个明显的平台，有两种走法：沿平台往左走，跨过一处脚下很空但不难的缺口，直接进下撤沟；或者再往上爬约 27 米到岩顶，从后面下沟。\n沟里有两个挂片站，一条绳分两次降到墙脚最左边，应该离起步处不远。第一降 28 到 29 米，也有人说 70 米绳才刚刚够，按 70 米绳准备，绳尾打结。站怎么找，看 Hop Route 的下撤。\n从平台进沟的话，没人说过两个站在上面还是下面。按长度推，第一个多半在上面，第二个在下面。",
+        "en": "Pitch 3 ends on an obvious ledge, and there are two ways on. Walk left along the ledge and step across an airy but easy gap into the descent gully, or climb about 27 m (90 ft) more to the summit and drop into the gully from behind.\nThe gully has two bolted stations. Two rappels on one rope end at the far left of the base, which should be close to the start. The first is 28–29 m (92–95 ft), and one climber found a 70 m rope only just enough, so plan on a 70 m and knot the ends. How to find the stations is in the Hop Route descent.\nIf you enter from the ledge, nobody says whether the stations are above or below you. The lengths suggest the first is above and the second below."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/123036647/follow-the-seance",
+        "https://www.mountainproject.com/route/105732596/hop-route",
+        "https://www.mountainproject.com/area/105732111/necromancer-wall",
+        "https://www.mountainproject.com/route/105732605/fold-out"
+      ]
+    },
+    "123037206": {
+      "warn": {
+        "zh": "第 2 段第二处鼓包又沙又碎，保护不好放，有人塞进一个还算牢的 0.4 号 Totem，别的都不太行，好在难的只有一步。再往上约 12 米的碎岩槽要轻手轻脚。2023 年有人说第 1 段还有不少松动的碎石块。",
+        "en": "At the second bulge on pitch 2 the rock is sandy and crumbly and the gear poor. One climber got in a decent #0.4 Totem but nothing else as good, though it is just one hard move. Tread lightly in the chossy chute above, about 12 m (40 ft) long. In 2023 a climber found lots of loose bits on pitch 1."
+      },
+      "descent": {
+        "zh": "和 Hop Route 一样，从岩顶后面往左（东）下沟，沟里有两个挂片站，一条绳分两次降到墙脚最左边，再往右走回来。第一降 28 到 29 米，也有人说 70 米绳才刚刚够，按 70 米绳准备，绳尾打结。站怎么找，看 Hop Route 的下撤。",
+        "en": "As for Hop Route. Go left (east) from behind the summit into the gully with its two bolted stations, make two rappels on one rope to the far left of the base and walk back right. The first is 28–29 m (92–95 ft), and one climber found a 70 m rope only just enough, so plan on a 70 m and knot the ends. How to find the stations is in the Hop Route descent."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/123037206/grave-situation",
+        "https://www.mountainproject.com/route/105732596/hop-route",
+        "https://www.mountainproject.com/area/105732111/necromancer-wall",
+        "https://www.mountainproject.com/route/105732605/fold-out"
+      ]
+    },
+    "105732596": {
+      "gear": {
+        "zh": "常规一套到 3 号，2 号、3 号各两个，留一个 2 号搭站。宽缝那里好几个人放 5 号。没有也行，缝底能放 0.3 到 0.5 号，或者伸手往高处放 3 号。要登顶再带一截辅绳，下撤的站可能用得上。",
+        "en": "Standard rack to #3 with doubles of #2 and #3. Save a #2 for the belay. Several climbers use a #5 in the wide crack. Without one, a thin crack at the back takes #0.3 to #0.5, or you can reach high for a #3. If you are going to the top, carry some cord in case a rappel station needs it."
+      },
+      "warn": {
+        "zh": "开头宽缝那一两步，好几个人说比标的难，也有人说有 5.9，不过保护放得牢。爬到顶要从后面的沟绳降，按 70 米绳准备。沟里有松石，树和灌木也多，抽绳容易挂住。",
+        "en": "Several climbers say the first moves in the wide crack are harder than the grade, 5.9 by one account, though they protect well. From the top you rappel the gully behind, so plan on a 70 m rope. The gully has loose rock, and its trees and bushes can catch the rope."
+      },
+      "descent": {
+        "zh": "从岩顶走左边（东边）的下撤沟，绳降两次，按 70 米绳准备：\n① 翻到岩顶后面（南边），往左进沟，手脚并用下 6 到 12 米，右边岩壁上是第一个挂片站。沿顶上的窄岩台绕过去也有挂片站，可能是同一个，有一步往下踩不太稳，2026 年有人说带链条。\n② 第一降 28 到 29 米，到树后窄缝里的第二个挂片站，从上面看不见。2022 年有人说 70 米绳才刚刚够，绳尾一定打结。2026 年 4 月有人用 60 米绳从容下来，但对折只多出 1 到 2 米。\n③ 第二个站 2022 年是挂片上穿着辅绳，先检查，信不过就加上自己带的。再降一次到墙脚最左边，在 Atras 底下，往右走一两分钟回到起步处。这一降多长没人说过，用 60 米绳那队也到了底。\n有人说从树后面抽绳不顺。有两队只降第一次，剩下的倒攀，都说很容易，其中一队用的是 70 米绳。也有好几个人全程倒攀，有人说不难，有人提醒沟很陡。\n只爬第 1 段：2026 年 10 月有人说半路有个挂片站，多半就是绳降用的，离地多高没人说过。以前有人用一条 70 米绳，从内角里那团旧扁带下到地，可 2015 年有人说套扁带的石头信不过。",
+        "en": "From the top, take the descent gully on the left (east). It is two rappels, and you should plan on a 70 m rope:\n① Drop behind the summit (south), go left into the gully and scramble down 6–12 m (20–40 ft) to the first bolted station, on the right wall. Going around on the narrow ledge at the top, with one insecure step down, also leads to bolts, maybe the same station. They had chains in 2026.\n② The first rappel is 28–29 m (92–95 ft), to a second bolted station in a slot behind a tree, hidden from above. In 2022 a climber found a 70 m rope only just enough, so knot the ends. A party did it comfortably on a 60 m in April 2026, but that leaves only 1–2 m (3–6 ft) to spare.\n③ In 2022 the second station was cord through the bolts. Inspect it, and add your own cord if you do not trust it. Rappel again to the far left of the base, below Atras, and walk right for a minute or two to the start. Nobody says how long this one is, but the party on the 60 m reached the bottom.\nOne climber says the rope pulls badly from behind the tree. Two parties made only the first rappel and downclimbed the rest, which both called easy. One of them had a 70 m rope. Several climbers have downclimbed the whole gully. Some call it easy, others warn that it is steep.\nIf you climb only pitch 1, a climber in October 2026 saw a bolted station partway up, probably there for rappelling. Nobody says how high it is. Before that, climbers got to the ground on one 70 m rope from the old slings in the corner, but in 2015 one of them did not trust the chockstone that holds the slings."
+      }
+    },
+    "105732599": {
+      "descent": {
+        "zh": "翻过屋檐后自己搭站，或者往左横到 Hop Route。从屋檐上面怎么直接下来没人说过，先核实。到了 Hop Route，可以接着爬到岩顶，从后面的沟分两次绳降。第一降 28 到 29 米，也有人说 70 米绳才刚刚够，按 70 米绳准备，绳尾打结。站怎么找，看 Hop Route 的下撤。\n有人说带 70 或 80 米绳方便，按标的约 36.6 米算，70 米绳对折差约 1.6 米，80 米绳多出约 3.4 米。",
+        "en": "Build an anchor above the roof, or traverse left to Hop Route. Nobody says how to get down directly from above the roof, so check first. From Hop Route you can continue to the top and make two rappels down the gully behind. The first is 28–29 m (92–95 ft), and one climber found a 70 m rope only just enough, so plan on a 70 m and knot the ends. How to find the stations is in the Hop Route descent.\nOne climber suggests a 70 or 80 m rope. At 36.6 m (120 ft), a doubled 70 m rope is about 1.6 m (5 ft) short and an 80 m has about 3.4 m (11 ft) to spare."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732599/black-magic-panties",
+        "https://www.mountainproject.com/route/105732596/hop-route",
+        "https://www.mountainproject.com/route/105732605/fold-out"
+      ]
+    },
+    "105732605": {
+      "descent": {
+        "zh": "只爬到顶站：好几个人用一条 70 米绳降下来，落在离地约 2 米的起步平台，有人说只剩不到 1 米绳，绳尾一定打结。再从平台最右边几步爬下去。60 米绳不够。\n接着登顶：从顶站往左横约 15 米，绕过小鼓包到一个单独的挂片，再上到一棵小树，约 5.6，脚下很空，保护隔得远，横切要替跟攀的人放好保护。树上套过扁带和降环，旁边的挂片 2022 年只剩 1 个。从小树往左上，走烟囱左边那道裂缝到顶。这两段各约 33.5 米，绳子很容易涩，有两个人说线也不好认。\n从岩顶走后面的沟下来，绳降两次。2022 年有人说第一降 70 米绳才刚刚够，按 70 米绳准备，绳尾打结。步骤看 Hop Route 的下撤。",
+        "en": "From the anchor: several climbers have rappelled on one 70 m rope. It puts you on the starting ledge, about 2 m (6 ft) off the ground, with less than 1 m (3 ft) of rope left, so knot the ends. Then scramble off the far right end of the ledge. A 60 m rope is too short.\nTo go on to the top: traverse about 15 m (50 ft) left from the anchor, around a small bulge to a lone bolt, then climb to a small tree. It is about 5.6, airy and runout, so protect the traverse for your second. The tree has had webbing and rappel rings on it, and in 2022 only 1 bolt was left beside it. From there go up and left and take the crack left of the chimney to the top. Each pitch is about 33.5 m (110 ft). Rope drag builds easily, and two climbers found the line hard to follow.\nGo down the gully behind in two rappels. In 2022 a climber found a 70 m rope only just enough for the first, so plan on a 70 m and knot the ends. The steps are in the Hop Route descent."
+      }
+    },
+    "204318778": {
+      "descent": {
+        "zh": "从带链条的挂片站绳降。标长约 36.6 米，60 米绳对折不够，70 米绳按数也差约 1.6 米，先核实，绳尾打结。左边 Fold Out 的站比它略高，好几个人用 70 米绳从那里降到了离地约 2 米的起步平台。\n不想领的人，可以先爬 Fold Out，再从它最后那道裂缝一带往右、稍往下横约 3 米，就到这个站，在 Fold Out 上看得见。",
+        "en": "Rappel from the bolted anchor with chains. At 36.6 m (120 ft), a doubled 60 m rope is too short and a 70 m is about 1.6 m (5 ft) short on paper, so check first and knot the ends. The Fold Out anchor on the left is slightly higher, and several climbers have rappelled from there on a 70 m to the starting ledge, about 2 m (6 ft) off the ground.\nIf you would rather not lead it, climb Fold Out and move about 3 m (10 ft) right and slightly down from near its last crack to this anchor. You can see it from Fold Out."
+      }
+    },
+    "105957074": {
+      "sum": {
+        "zh": "先爬约 4.6 米的 5.7 到一个平台，再沿右边那道细缝过鼓包、翻屋檐，手法换来换去。有人说，过了开头那截，保护才好放。",
+        "en": "About 4.6 m (15 ft) of 5.7 gets you to a ledge. Then follow the right-hand thin crack past a bulge and a roof, with a real mix of styles. One climber says the gear only gets good once you are past that opening stretch."
+      }
+    },
+    "105957067": {
+      "descent": {
+        "zh": "从链条站绳降，有人降下来落进一棵树里。这条标约 21.3 米，到同一个站的 Tie me Tightly 却标约 27.4 米。按长的算，60 米绳对折只多出约 2.6 米，未必够，先核实。\n有的指南说还能再爬一段 5.8 到崖顶，从那里怎么下来没人说过。2005 年有人说，从右边的 Cold September Corner 往上多爬一段以后，是往左、往峡谷里走很远才找到下降站，用两条绳降的。",
+        "en": "Rappel from the chains. One climber came down into a tree. This is listed at 21.3 m (70 ft), but Tie me Tightly reaches the same anchor and is listed at 27.4 m (90 ft). By the longer figure a doubled 60 m rope has only about 2.6 m (9 ft) to spare, which may not be enough, so check first.\nOne guidebook gives a second pitch of 5.8 to the top of the cliff, but nobody says how to get down from there. In 2005 a climber described adding a pitch above Cold September Corner, farther right, then a long walk left, up canyon, to a rappel that took two ropes."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105957067/bad-day-at-black-rocks",
+        "https://www.mountainproject.com/route/105946280/tie-me-tightly",
+        "https://www.mountainproject.com/route/105732746/cold-september-corner"
+      ]
+    },
+    "105732752": {
+      "sum": {
+        "zh": "起步的内角又光又滑，头几步不太好做。往上在屋檐底下左绕右绕，转出来一下子很空。收尾抓点大，岩石却是碎的。",
+        "en": "The start is a slick, varnished corner with a few tricky moves. Higher up the route weaves left and right under a roof, comes out into big exposure and ends on juggy but crumbly rock."
+      },
+      "warn": {
+        "zh": "标的是 R：开头约 6 米没有保护，快到顶时岩石碎，塞子也不可靠，有人怕扳下大块石头。中间的横切不难，滑下来却会受伤。绳子可能卡进裂缝，绳阻会很大。也有人觉得保护够，算不上 R。",
+        "en": "R. The first 6 m (20 ft) have no gear, and near the top the rock is crumbly and placements are poor. One climber worried about pulling off big chunks. The traverse is easy, but a slip there would hurt. The rope can jam in a crack and cause serious drag. Some climbers think it does not deserve the R."
+      },
+      "descent": {
+        "zh": "和 Shady Ladies、Magellanic Cloud 共用一个站，到了先检查，情况看 Shady Ladies 的下撤。左边的 Starless and Bible Black 和 Aesop’s Arete 最后也并过来，2024 年有人说它们顶上的挂片没有挂耳，看到了别停，往右到这个站。\n这条只标约 15.2 米，可有人说实际略超过 30.5 米，一条绳绳降没问题，没说绳多长。按长的准备，60 米绳对折不够，带 70 米绳更稳。",
+        "en": "The anchor is shared with Shady Ladies and Magellanic Cloud. Inspect it when you arrive. The Shady Ladies descent covers it. Starless and Bible Black and Aesop’s Arete join from the left near the top, and in 2024 a climber said the bolts at their finish had no hangers. If you come to those, keep going right to this anchor.\nThis is listed at only 15.2 m (50 ft), but one climber says it is just over 30.5 m (100 ft) and that a one-rope rappel is fine, without saying how long the rope was. Plan on the longer figure: a doubled 60 m rope is not enough, and a 70 m is safer."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732752/van-allen-belt",
+        "https://www.mountainproject.com/route/105732749/shady-ladies",
+        "https://www.mountainproject.com/route/105732755/magellanic-cloud",
+        "https://www.mountainproject.com/route/117952585/starless-and-bible-black",
+        "https://www.mountainproject.com/route/117952618/aesops-arete"
+      ]
+    },
+    "107368035": {
+      "descent": {
+        "zh": "第 1 段顶上有绳降站，离地多高、要多长的绳没有写明，先核实。第 2 段很少有人爬，从顶上怎么下来没人说过。2005 年有人说，从紧挨着的 Cold September Corner 往上多爬一段以后，是往左、往峡谷里走很远才找到下降站，用两条绳降的。",
+        "en": "There is a rappel anchor at the top of pitch 1. Its height and the rope you need are not given, so check first. Pitch 2 is seldom climbed, and nobody says how to get down from the top. In 2005 a climber described adding a pitch above Cold September Corner, next door, then a long walk left, up canyon, to a rappel that took two ropes."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "抓岩片上的大点起步，挤过往下敞口的窄槽。到檐口以后坡度缓下来，再往上一小截就是绳降站。",
+            "en": "Start on jugs on a flake and work up through the flaring slot. Past the lip it eases, and the rappel anchor is just a little higher."
+          }
+        },
+        {}
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/107368035/meteor",
+        "https://www.mountainproject.com/route/105732746/cold-september-corner"
+      ]
+    },
+    "105813442": {
+      "warn": {
+        "zh": "裂缝很粗糙，有人没缠胶带，爬完手都是血。有些石头松。领完别直接放下来，绳子会把屋檐里的机械塞顶进深处，有人差点拿不出来，让跟攀的人上来收更稳。",
+        "en": "The crack is rough, and one climber without tape ended up bloody. Some of the rock is loose. Do not lower straight off after leading. The rope shoves the cams in the roof deep into the crack, and one party nearly lost theirs. Bring up your second to clean instead."
+      }
+    },
+    "119176288": {
+      "descent": {
+        "zh": "从顶站绳降，绳子应该落在线路右边。2024 年有人说那里是带链条的挂片站，早先那条套在石头上的扁带已经没有了。\n更早有两个人说一条绳就能降到地，其中一个写明是 70 米绳。按标的长度算差得很远，先看清落点再降，绳尾一定打结。",
+        "en": "Rappel from the top anchor. The rope should hang to the right of the route. In 2024 a climber found a bolted anchor with chains, and the old sling around a boulder was gone.\nBefore that, two climbers said one rope gets you to the ground, one of them naming a 70 m. By the listed length that is far too short, so look for your landing before you commit, and knot the ends."
+      }
+    }
+  }
+}

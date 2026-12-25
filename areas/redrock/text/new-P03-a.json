@@ -1,0 +1,810 @@
+{
+  "crags": {
+    "childrens-crag": {
+      "warn": {
+        "zh": "岩画等遗址及周围 15 米内禁止攀爬，部分线路已关闭。先核对现场标示。石板上的 Sumo Greatness、Ice Climb 和 Dean's List 这些年断了不少抓点，2018 年以来三条都有人说比原来难。",
+        "en": "Climbing is prohibited on and within 15 m (50 ft) of cultural sites including rock art. Some lines are closed. Check posted restrictions first. Many holds have broken on the slab routes Sumo Greatness, Ice Climb and Dean's List, and since 2018 climbers have found all three harder than before."
+      }
+    }
+  },
+  "routes": {
+    "109748067": {
+      "sum": {
+        "zh": "手缝爬到约 15 米就断了，从小屋檐右边上去，马上往左横到另一道裂缝。最后往右横过一片满是疙瘩的石板，到 Crooked Crack 顶上。",
+        "en": "A hand crack goes about 15 m (50 ft) before it runs out. Pass the small roof on its right, step straight back left into a second crack, then cross a knobby slab rightward to the top of Crooked Crack."
+      },
+      "loc": {
+        "zh": "Crooked Crack 左边约 4.5 米的那道裂缝。",
+        "en": "The crack about 4.5 m (15 ft) to the left of Crooked Crack."
+      },
+      "gear": {
+        "zh": "常规一套，最大到约 5 厘米。顶上不用自己搭站，往右走到 Crooked Crack 带链条的双挂片站。",
+        "en": "Standard rack up to about 5 cm. No need to build a belay on top. Move right to the two chained bolts of Crooked Crack."
+      },
+      "descent": {
+        "zh": "从 Crooked Crack 带链条的双挂片站绳降，落到它的起步平台。有人说从站到平台约 36 米，一条 70 米绳对折 35 米，算下来还差一点。爬这条的人有一个说刚好够，可在 Crooked Crack 上，有人差半米，有一队差了约 3 米。绳子短于 70 米就别从这里降，别的下法看 Crooked Crack 的下撤。",
+        "en": "Rappel from the two chained bolts of Crooked Crack to its starting ledge. One climber put the chains at 36 m (117 ft), and a doubled 70 m rope gives 35 m, slightly short on paper. One climber on this route found it just long enough, but on Crooked Crack some came up half a meter (2 ft) short and one party about 3 m (10 ft). With less than a 70 m rope, don't rappel here. See the other options in that route's descent."
+      },
+      "warn": {
+        "zh": "标的是 PG13。到顶前那一截只有 5.4 左右，可是保护隔得远。小屋檐那里，有人觉得比 5.6 难。从 Crooked Crack 的站绳降，70 米绳也只是勉强够，绳尾一定打结。",
+        "en": "Rated PG13. The last stretch to the top is only about 5.4 but runout. One climber found the small roof harder than 5.6. A 70 m rope only just does the rappel from the Crooked Crack anchor, so always knot the ends."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/109748067/unknown-crack",
+        "https://www.mountainproject.com/route/106133493/crooked-crack"
+      ],
+      "status": "unverified"
+    },
+    "106393572": {
+      "sum": {
+        "zh": "起步那截外仰最难，可以塞手，也可以抓岩面上的点，过了屋檐就沿裂缝直上。有人绕开起步来爬，觉得其余部分只比左边的 Crooked Crack 略难。",
+        "en": "The overhanging start is the hard part, on hand jams or face holds. Above it the crack runs straight up. A party that skipped the start found the rest a touch harder than Crooked Crack next door."
+      },
+      "loc": {
+        "zh": "Crooked Crack 右边有一根石柱，爬它左侧的裂缝。右侧那道是 Revoked。",
+        "en": "Right of Crooked Crack is a pillar. This is the crack up its left side, and Revoked takes the right."
+      },
+      "gear": {
+        "zh": "路上用中号的塞子，两个人说不难放。建站留大号的，左上方有一处好位置。2019 年有人劝大家别再拿灌木设站或架顶绳。",
+        "en": "Medium gear for the climbing, which two people found easy to protect. Keep large pieces for the belay. There is a good spot up and to the left, and in 2019 a climber asked people not to belay or top-rope off the bushes."
+      },
+      "descent": {
+        "zh": "爬到大平台，从右边那棵套着扁带的树上绳降，Revoked 也用它。要是继续上到左边的大岩台，得手脚并用退回树这里。树离地多高没人说过，有两队只用一条 60 米绳从这里下来过。可整条线标约 40 米，60 米和 70 米绳对折都不够，先核实，绳尾打结。\n2019 年 4 月有人说右边新装了挂片站，劝大家用它，别再用树，多半就是 Midnight 正上方后壁上几条线共用的那个。从它下来要多长的绳也没有写明。",
+        "en": "At the large flat area, rappel from the slung tree on the right, which also serves Revoked. If you carried on to the big ledge on the left, scramble back to it. Nobody gives the height of the tree. Two parties got down from it on a single 60 m rope, but the route is listed at 40 m (130 ft), too long for a doubled 60 m or 70 m rope, so check first and knot the ends.\nIn April 2019 a climber reported a new bolted anchor to the right and asked people to use it and spare the tree. It is probably the one that several lines share on the back wall above Midnight. The rope length for it isn't given either."
+      },
+      "warn": {
+        "zh": "屋檐离地低，起步掉下来容易伤脚踝，绳子又会拉长，跟攀的人也一样要当心。这几步有多难，说法差得远，从 5.6 到 V5 都有，也可能断过抓点。有人踩着裂缝右边的小树上去，绕开了起步。",
+        "en": "The roof is low, and a slip at the start could easily hurt an ankle. Rope stretch makes it worse for the second. Opinions on these moves run all the way from 5.6 to V5, and some holds may have broken off. One party climbed the small tree right of the crack instead."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106393572/diplomatic-immunity",
+        "https://www.mountainproject.com/route/106393583/revoked",
+        "https://www.mountainproject.com/route/106133493/crooked-crack",
+        "https://www.mountainproject.com/route/105732446/tonto",
+        "https://www.mountainproject.com/route/107337055/midnight"
+      ],
+      "status": "unverified"
+    },
+    "107613513": {
+      "sum": {
+        "zh": "只有约 12 米，沿裂缝从屋檐右边过去。难点是翻一处略微鼓起的地方，看着不像爬得上去，其实越往上越有把握，后面就没什么了。",
+        "en": "Just 12 m (40 ft) of crack passing to the right of an overhang. The crux is a slight bulge that looks unlikely but gets more reasonable the higher you go. Not much happens after it."
+      },
+      "loc": {
+        "zh": "不在墙脚，在 Diplomatic Immunity 几乎正上方的山坡上。有人说该归 Graduate Cliff，在 Pre skool 起步左边约 9 米。",
+        "en": "Not at the foot of the wall but on the hillside almost straight above Diplomatic Immunity. One climber says it really belongs to Graduate Cliff, about 9 m (30 ft) left of the start of Pre skool."
+      },
+      "gear": {
+        "zh": "常规一套就好保护。有人在最后放了个 4 号图安心，说多半用不上。建站用扁带套住顶上的卡石。",
+        "en": "A standard rack protects it well. One climber put a #4 cam near the end for peace of mind and doubts you need it. Sling the chockstone on top for the belay."
+      },
+      "descent": {
+        "zh": "从顶上走下来。往哪边走没人说过，先核实。",
+        "en": "Walk off from the top. Nobody says which way, so check first."
+      },
+      "warn": {
+        "zh": "Stratocaster Area 另有一条同名的 5.11b 运动线，翻指南时别弄混。",
+        "en": "A 5.11b sport route on Stratocaster Area has the same name. Don't mix them up in a guidebook."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107613513/footloose"
+      ],
+      "status": "unverified"
+    },
+    "106393583": {
+      "sum": {
+        "zh": "先踩着旁边的树上到小平台，再翻过鼓起的地方进裂缝，这里最难，缝里有个很好的右手塞点。裂缝爬着别扭，好在左边岩面上点多，越往上越容易。",
+        "en": "Step up from the small tree to gain a ledge, then pull over the bulges into the crack. That is the crux, helped by a good right-hand jam. The crack is awkward, but face holds are plentiful to its left and it gets easier with height."
+      },
+      "loc": {
+        "zh": "Crooked Crack 右边那根石柱，爬它右侧的裂缝。左侧那道是 Diplomatic Immunity。",
+        "en": "The crack up the right side of the pillar that stands right of Crooked Crack. Diplomatic Immunity takes the left side."
+      },
+      "gear": {
+        "zh": "路上带中号的塞子，再带几个 Tricam 塞岩洞。建站用中号到大号，左上方有一处好位置。2019 年有人劝大家别再拿灌木设站或架顶绳。",
+        "en": "Medium gear on the climb, plus a few Tricams for the huecos. Build the belay with medium to large pieces. There is a good spot up and left, and in 2019 a climber asked people to stop belaying or top-roping off the bushes."
+      },
+      "descent": {
+        "zh": "顶上和 Diplomatic Immunity 共用，从套着扁带的树上绳降。那棵树更像一大丛灌木，降环从上面不容易看见。树离地多高没人说过，有两队只用一条 60 米绳从这里下来过。可整条线标约 40 米，60 米和 70 米绳对折都不够，先核实，绳尾打结。\n2019 年 4 月有人说右边新装了挂片站，劝大家用它，别再用树，多半就是 Midnight 正上方后壁上几条线共用的那个。从它下来要多长的绳也没有写明。",
+        "en": "The top is shared with Diplomatic Immunity. Rappel from the slung tree, which is more of a giant bush, with rings that are hard to spot from above. Nobody gives its height. Two parties got down from it on a single 60 m rope, but the route is listed at 40 m (130 ft), too long for a doubled 60 m or 70 m rope, so check first and knot the ends.\nIn April 2019 a climber reported a new bolted anchor to the right and asked people to use it and spare the tree. It is probably the one that several lines share on the back wall above Midnight. The rope length for it isn't given either."
+      },
+      "warn": {
+        "zh": "难点下面就是平台，掉下来会摔在上面。再往上容易，保护却说法不一：有人说没有 Tricam 塞岩洞就等于没有保护，有人说除了快到顶都好放。两个人觉得难点接近 5.8，好几个人提醒，刚学领攀的人会吃苦头。",
+        "en": "Fall at the crux and you land on the ledge. Above, the climbing is easy but opinions on gear differ. One climber found none at all without Tricams for the huecos, another found plenty except near the top. Two put the crux close to 5.8, and several warn that new leaders are in for a hard time."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106393583/revoked",
+        "https://www.mountainproject.com/route/106393572/diplomatic-immunity",
+        "https://www.mountainproject.com/route/106133493/crooked-crack",
+        "https://www.mountainproject.com/route/105732446/tonto",
+        "https://www.mountainproject.com/route/107337055/midnight"
+      ],
+      "status": "unverified"
+    },
+    "109067419": {
+      "sum": {
+        "zh": "朝右的内角，靠两脚撑开往上爬，底下那截最难。到内角顶上往左转到岩面，再一路爬到长着灌木的平台。",
+        "en": "Stem up a right-facing corner with the crux near the bottom. Where the corner ends, move left to the face and carry on to a ledge with bushes."
+      },
+      "loc": {
+        "zh": "一道很薄的内角，右边一两步远就是 Midheight 的起步，再往右是 Midnight。",
+        "en": "The thin corner a step or two left of the start of Midheight, with Midnight a little farther right."
+      },
+      "gear": {
+        "zh": "机械塞一套，最大到约 5 厘米，再加 RP 微型岩塞。想爬顶绳，从右边 Midheight 顶上的站架，绳子要加一个导向。",
+        "en": "Single set of cams to about 5 cm, plus RPs. To top-rope it, use the Midheight anchor on the right with a directional."
+      },
+      "descent": {
+        "zh": "怎么下来没人说过，先核实。右边几条线都从 Midnight 正上方后壁上共用的挂片站绳降，这条多半也一样，要多长的绳没有写明。",
+        "en": "Nobody says how to get down, so check first. The next lines to the right all rappel from the shared bolts on the back wall above Midnight, and this one probably can too. The rope length isn't given."
+      },
+      "warn": {
+        "zh": "保护偏薄，有人建议对 5.9 有把握再领。起步那几步靠一个小岩塞护着，另一个人说薄归薄，还算过得去。",
+        "en": "Protection looks thin, and one climber suggests being solid at 5.9 before you lead it. A small nut covers the opening moves, which another climber called thin but reasonable."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/109067419/lethal-weapon-ii",
+        "https://www.mountainproject.com/route/105931732/midheight",
+        "https://www.mountainproject.com/route/107337055/midnight"
+      ],
+      "status": "unverified"
+    },
+    "105931732": {
+      "sum": {
+        "zh": "踩着小边、抓着岩洞爬岩面，岩石不错，就是短了点。难点来得早，过了它才放得下第一个像样的保护。",
+        "en": "Face climbing on edges and huecos over good rock, if a little short. The crux comes early, before the first gear worth trusting."
+      },
+      "loc": {
+        "zh": "从 Lethal Weapon II 的薄内角往右一两步起步，再往右约 3 米有一块靠着墙的白色巨石。",
+        "en": "Start a step or two right of the thin corner of Lethal Weapon II. The white boulder leaning on the wall is about 3 m (10 ft) farther right."
+      },
+      "gear": {
+        "zh": "能放的保护很少，有人说领攀时也不好放。平台上方有几条线共用的挂片站。",
+        "en": "Gear is sparse, and one climber expects it to be tricky to place on lead. Several lines share the bolted anchor above the finishing ledge."
+      },
+      "descent": {
+        "zh": "爬到和 Go Ahead and Jump 共用的平台，从上方后壁上的挂片站绳降。以前要往右走到那条线的树，2019 年有人劝大家改用挂片站。这条标约 21 米，挂片站比平台还高，要多长的绳没有写明，先核实。",
+        "en": "Finish on the ledge shared with Go Ahead and Jump and rappel from the bolts on the back wall above it. Climbers used to walk right to that route's tree, but one in 2019 asked people to use the bolts instead. The pitch is listed at 21 m (70 ft) and the anchor sits higher than the ledge. Rope length isn't given, so check first."
+      },
+      "warn": {
+        "zh": "标的是 R。爬到一半左右才有第一个靠得住的保护，难点却在那之前。起步上方能放一个机械塞，可到了难点它已经帮不上忙，在那里掉下来多半会落地。",
+        "en": "Rated R. The first gear you can trust comes about halfway up, after the crux. A cam goes in just above the start, but it no longer helps by the time you reach the hard moves, so a fall there would probably hit the ground."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105931732/midheight",
+        "https://www.mountainproject.com/route/107337055/midnight",
+        "https://www.mountainproject.com/route/105732947/go-ahead-and-jump"
+      ],
+      "status": "unverified"
+    },
+    "106965858": {
+      "sum": {
+        "zh": "从白色巨石顶上起步，先沿一道细缝爬岩面，上半截顺着水痕收尾。岩石结实，放保护却要动脑筋。",
+        "en": "Step off the top of a white boulder, follow a thin seam up the face and finish along the water streak. The rock is good, but the gear takes some thought."
+      },
+      "loc": {
+        "zh": "Go Ahead and Jump 左边那块白色巨石。Dumptruck 和 The Nightman Cometh 也从石头顶上起步，这条走水痕。",
+        "en": "The white boulder beside the start of Go Ahead and Jump, on its left. Dumptruck and The Nightman Cometh also set off from the top of it. This one takes the water streak."
+      },
+      "gear": {
+        "zh": "有人用 0.75 号、两个蓝色偏心岩塞和张到头的 4 号，说 2 号 Big Bro 也许更好。2021 年有人靠小号偏心岩塞和绿色 X4 爬到 1 个挂片，往上放个更小的。建站带手缝大小的。",
+        "en": "One climber used a #0.75, both blue offset nuts and a #4 cam opened to its limit, where a #2 Big Bro might fit better. In 2021 another reached 1 bolt with a small offset nut and a green X4, then placed an even smaller offset above it. Bring hand-size pieces for the belay."
+      },
+      "descent": {
+        "zh": "出顶后往左，从几条线共用的挂片站绳降，就是 Midnight 正上方后壁上那个。2019 年有人劝大家用它，别再用树。这条标约 18 米，挂片站比出顶处高，要多长的绳没有写明，先核实。",
+        "en": "Go left at the top and rappel from the bolted anchor that several lines share, the one on the back wall above Midnight. A climber in 2019 asked people to use it and spare the tree. The pitch is listed at 18 m (60 ft) and the anchor sits higher than the finish. Rope length isn't given, so check first."
+      },
+      "warn": {
+        "zh": "标的是 R。能放的保护不多，难点那一截塞位又小又少，掉下来会怎样没人说过。想先爬顶绳，从左边那个挂片站架，绳子要加一个导向。",
+        "en": "Rated R. There is not much gear, and through the crux it looks small and sparse. Nobody says how a fall there would end. To top-rope it first, use the anchor on the left with a directional."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106965858/getting-too-old-for-this-s-t",
+        "https://www.mountainproject.com/route/107337055/midnight"
+      ],
+      "status": "unverified"
+    },
+    "107337082": {
+      "sum": {
+        "zh": "从巨石顶上沿一道细缝往右斜着爬，到缝的最高处换成岩漆上的大点，穿过几个岩洞到顶。岩石结实。",
+        "en": "From the top of the boulder a seam leads rightward. Where it peaks, big varnished holds take over and lead through huecos to the top. The rock is solid."
+      },
+      "loc": {
+        "zh": "Go Ahead and Jump 左边那块白色巨石的顶上，和 Getting Too Old for This S--t 同一块石头起步。",
+        "en": "On top of the white boulder beside Go Ahead and Jump, on its left. Getting Too Old for This S--t starts from the same one."
+      },
+      "gear": {
+        "zh": "常规一套，最大到约 5 厘米。出顶处上方有几条线共用的挂片站。",
+        "en": "Standard rack to about 5 cm. Several lines share the bolted anchor above the finish."
+      },
+      "descent": {
+        "zh": "从 Midnight 正上方后壁上几条线共用的挂片站绳降。以前都用出顶处的树，2019 年有人劝大家改用挂片站。这条标约 18 米，挂片站比出顶处高，要多长的绳没有写明，先核实。",
+        "en": "Rappel from the shared bolts on the back wall above Midnight. People used to rappel off the tree at the finish, but a climber in 2019 asked them to switch to the bolts. The pitch is listed at 18 m (60 ft) and the anchor sits higher than the finish. Rope length isn't given, so check first."
+      },
+      "warn": {
+        "zh": "标的是 R。保护断断续续，有人甚至说，带着绳子领它还不如不带绳独攀来得安全。具体哪一截放不了，没人说过。",
+        "en": "Rated R. Gear comes and goes, and one climber went so far as to call soloing it safer than leading it. Nobody says exactly where the gaps are."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107337082/dumptruck",
+        "https://www.mountainproject.com/route/107337055/midnight"
+      ],
+      "status": "unverified"
+    },
+    "107337065": {
+      "sum": {
+        "zh": "岩洞和一道浅拱先把人往右带，做几步伸得很远的动作，再往左进一个能歇的凹洞。凹洞上面那片薄岩面最难，快到顶点才变大。",
+        "en": "Huecos and a shallow arch lead right to a few long reaches, then you cut left into a big pod with a rest. The thin face above it is the crux, easing as the holds grow near the top."
+      },
+      "loc": {
+        "zh": "Go Ahead and Jump 左边那块巨石顶上起步。往上走灰色水痕左边的岩漆，水痕多半属于 Getting Too Old for This S--t。",
+        "en": "Starts on top of the boulder beside Go Ahead and Jump, on its left. Higher up, stay on the varnish left of the grey water streak, which probably belongs to Getting Too Old for This S--t."
+      },
+      "gear": {
+        "zh": "常规一套，最大到约 5 厘米，岩塞带全套，尤其是最小的几个。出顶处左边有一道手缝，在那里放塞子建站。",
+        "en": "Standard rack to about 5 cm and a complete set of nuts, the tiniest ones above all. Belay from gear in the hand crack just left of the finish."
+      },
+      "descent": {
+        "zh": "原先是从 Go Ahead and Jump 的树上绳降。2019 年起 Midnight 正上方的后壁上有了几条线共用的挂片站，有人劝大家改用它，别再用树。要多长的绳没有写明，先核实。",
+        "en": "The original way down was a rappel from the tree on Go Ahead and Jump. Since 2019 there are shared bolts on the back wall above Midnight, and a climber asked people to use those and spare the tree. Rope length isn't given, so check first."
+      },
+      "warn": {
+        "zh": "起步全靠细缝里那一个保护才不至于落地，往左进凹洞以前那一个也很要紧。到了难点，脚下只有几个很小的岩塞，还只塞得进一半。",
+        "en": "At the start, a single piece in the seam is all that stops you hitting the ground. The one before you move left into the pod matters just as much. At the crux you are above tiny wires that only go halfway in."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107337065/the-nightman-cometh",
+        "https://www.mountainproject.com/route/106965858/getting-too-old-for-this-s-t",
+        "https://www.mountainproject.com/route/105732947/go-ahead-and-jump",
+        "https://www.mountainproject.com/route/107337055/midnight"
+      ],
+      "status": "unverified"
+    },
+    "105732947": {
+      "sum": {
+        "zh": "起步是一小段 5.6 的抱石难题，脚点多找找。之后沿黑色岩面的裂缝穿过烟囱，到中间平台的树，上面还有一截烟囱到顶。中间有几步要使劲，其余只有 5.4 到 5.5。",
+        "en": "A short 5.6 boulder problem, easier if you hunt for the footholds, leads to a crack in the black face, then a chimney and a tree on the midway ledge. A second chimney continues to the top. Apart from a few burly moves in the middle, the rest is more like 5.4 or 5.5."
+      },
+      "loc": {
+        "zh": "Kemosabe 左边约 23 米。先找靠在墙上的一块约 1.5 米高的白色巨石，裂缝在它右边约 1.5 米。",
+        "en": "About 23 m (75 ft) left of Kemosabe. Look for a white boulder about 1.5 m (5 ft) tall leaning on the wall. The crack is about 1.5 m (5 ft) to its right."
+      },
+      "gear": {
+        "zh": "常规一套就行，爬上半截的宽缝可以加一个 5 号。上半截也能走裂缝左边的岩面，约 5.7，点都有，就是保护隔得远。",
+        "en": "A standard rack will do. Add a #5 cam for the wide section in the upper half. You can also take the face left of the upper crack at about 5.7. The holds are there, but it is runout."
+      },
+      "descent": {
+        "zh": "只爬到中间平台，就从这里绳降。2019 年有人说左边有了挂片站，劝大家别再用树，树上 2023 年还挂着绳圈和锁扣。2026 年 10 月有人说，过了 3 级的那截烟囱，头一棵树后面就有挂片站，多半和 2019 年说的是同一个。那个人还提醒，绳子别落进裂缝里。左边几条线也从这一带下来，标约 18 到 21 米，要多长的绳没有写明，先核实。\n爬到顶，就在上面那棵树设站，再往右走到 Tonto 顶上绳降，步骤看那条线的下撤。一条 60 米绳靠拉长才勉强到地，有人说 70 米稳妥得多，半路还要翻过一个大屋檐。",
+        "en": "If you stop at the midway ledge, rappel from there. In 2019 a climber reported a bolted anchor to the left and asked people to spare the tree, which still had cord and carabiners on it in 2023. In October 2026 another described bolts behind the first tree after the class 3 chimney, probably the same anchor, and warned against letting the rope drop into the crack. The lines to the left come down from around here too and are listed at 18 to 21 m (60 to 70 ft). Rope length isn't given, so check first.\nIf you go to the top, belay at the upper tree, then walk right to the top of Tonto and rappel there, following that route's descent. A 60 m rope only just reaches on stretch. One climber says a 70 m is far better. You also go over a big overhang on the way."
+      },
+      "warn": {
+        "zh": "裂缝很深，机械塞会往里走。中间平台以上那截是宽缝，头几步掉下来可能摔到平台，有人在最深处放了一个 5 号，说也许护得住。平台左边那枚老式挂片别指望。多雨雪的冬天过后，4 月里缝中还在淌水。",
+        "en": "The crack is deep, and cams can walk. Above the midway ledge it turns wide, and falling off the first moves could land you on the ledge. One climber set a #5 far back and thought it might help. Don't rely on the antique bolt left of the ledge. One April, after a wet winter, water was still running down the crack."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732947/go-ahead-and-jump",
+        "https://www.mountainproject.com/route/107337055/midnight",
+        "https://www.mountainproject.com/route/105931732/midheight",
+        "https://www.mountainproject.com/route/105732446/tonto"
+      ],
+      "status": "unverified"
+    },
+    "107385089": {
+      "sum": {
+        "zh": "爬的是一片岩面，岩石好，难度从头到尾差不多。有人说适合拿来练放保护。",
+        "en": "Face climbing on good rock, about the same difficulty all the way. One climber recommends it for practicing gear placements."
+      },
+      "loc": {
+        "zh": "夹在 Go Ahead and Jump 和 Ok Ok Ok! 两道裂缝中间的那片岩面。",
+        "en": "The open face with Ok Ok Ok! on its right and Go Ahead and Jump on its left."
+      },
+      "gear": {
+        "zh": "机械塞带一套，小号到大号都要。有个圆洞正好放 3 号，往上一点的浅横缝放得下 2 号 TCU，别的洞和横缝也都好放。",
+        "en": "One set of cams, small to large. A round hole takes a #3, a shallow horizontal a little higher takes a #2 TCU, and the other holes and horizontals work well too."
+      },
+      "descent": {
+        "zh": "从顶上往左横到 Go Ahead and Jump 的树，在那里绳降。2019 年有人说那条线左边有了挂片站，劝大家别再用树，先看它的下撤。",
+        "en": "At the top, traverse left to the tree on Go Ahead and Jump and rappel from there. In 2019 a climber reported bolts left of that route and asked people to spare the tree, so read its descent first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107385089/go-ahead-ok",
+        "https://www.mountainproject.com/route/105732947/go-ahead-and-jump"
+      ],
+      "status": "unverified"
+    },
+    "106393593": {
+      "sum": {
+        "zh": "沿裂缝爬到一个大平台。底下好放保护的地方很多，难点在快到顶处，那里只有一道细缝能放保护，往右边找，点会多一些。",
+        "en": "Follow the crack to a large ledge. There are lots of good placements low down. The crux comes near the top with just a thin crack for gear. Look right there for more holds."
+      },
+      "loc": {
+        "zh": "Kemosabe 左边的第一道裂缝。右边紧挨着 Dense Dunce，左边是 Go Ahead and Jump。",
+        "en": "The first crack left of Kemosabe. Dense Dunce is immediately right, Go Ahead and Jump is to the left."
+      },
+      "gear": {
+        "zh": "以中号塞子为主。顶上不好建站：有人用 3 个中小号岩塞凑成，有人在站立处的大岩洞里挤进 4 号，说 3 号也许也行，有人用左边那道更宽的缝，说中间的横缝塞不住。小树也能套，长绳圈会有用。",
+        "en": "Mostly medium gear. The belay on top is hard to build. One climber made do with 3 small to medium nuts, another squeezed a #4 cam into the large hueco where you stand and thought a #3 might fit too, and a third used the wider crack on the left after failing in the middle horizontal. A small tree can be slung too, and a long cordelette helps."
+      },
+      "descent": {
+        "zh": "从顶上往左横到一个大烟囱，在那里的树上绳降，多半就是 Go Ahead and Jump 中间平台那棵。那条线左边 2019 年起有了挂片站，有人劝大家别再用树，先看它的下撤。",
+        "en": "At the top, traverse left to a big chimney and rappel from the tree there, probably the one on the midway ledge of Go Ahead and Jump. Bolts have been in place left of that route since 2019, and a climber asked people to spare the tree, so read its descent first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106393593/ok-ok-ok",
+        "https://www.mountainproject.com/route/105732947/go-ahead-and-jump"
+      ],
+      "status": "unverified"
+    },
+    "106309457": {
+      "sum": {
+        "zh": "黑色岩漆的一小片岩面，只有约 15 米，大半段没有地方放保护。",
+        "en": "A short face of black varnish, only about 15 m (50 ft), with nowhere to place gear for most of it."
+      },
+      "loc": {
+        "zh": "夹在 Ok Ok Ok! 的裂缝和 Kemosabe 之间。",
+        "en": "Between the crack of Ok Ok Ok! and Kemosabe."
+      },
+      "gear": {
+        "zh": "常规一套，多半要到高处才用得上。",
+        "en": "Standard rack, most of it useless until you are high up."
+      },
+      "descent": {
+        "zh": "怎么下来没人说过，先核实。左边的 Ok Ok Ok! 是从顶上往左横到一个大烟囱，在那里的树上绳降。",
+        "en": "Nobody says how to get down, so check first. Ok Ok Ok! on the left traverses left from the top to a big chimney and rappels from the tree there."
+      },
+      "warn": {
+        "zh": "没有标 R，可有人说离地 9 到 11 米才有第一处能放保护。另一个人说得更重：整条大半都是掉下来会没命的，要到约 15 米处才有几个不好放的塞位。",
+        "en": "Not marked R, but one climber found nothing to place until 9 to 11 m (30 to 35 ft) up. Another goes further and says a fall could kill you on most of the route, with a bit of fiddly gear only at about 15 m (50 ft)."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106309457/dense-dunce",
+        "https://www.mountainproject.com/route/106393593/ok-ok-ok"
+      ],
+      "status": "unverified"
+    },
+    "105732944": {
+      "sum": {
+        "zh": "沿一片大弧形岩片的棱往上，接一道右斜的细缝，缝没了就爬岩面到挂片，全靠平衡和脚下摩擦。过挂片走左边约 5.9，走右边 5.10a。",
+        "en": "Climb the edge of a big arching flake to a thin crack slanting right, then face climb to a bolt where it fades. It is all balance and smearing. Past the bolt, left goes at about 5.9 and right at 5.10a."
+      },
+      "loc": {
+        "zh": "过了 Ragged Edges 左端，有个背阴的凹处，Tonto 就在里面。它左边那片巨大的白色弧形岩片就是这条。",
+        "en": "Beyond the left end of Ragged Edges there is a shady recess with Tonto in it. This is the huge white arching flake to the left of Tonto."
+      },
+      "gear": {
+        "zh": "1 个挂片，其余靠小号：极小号机械塞、RP 微型岩塞、偏心岩塞，有些塞位很别扭，口子还外敞。挂片正下方能放 2 号，上方横缝里再放一个 2 号或 3 号，跟攀的人掉下来能少荡一些。",
+        "en": "1 bolt, and otherwise small gear: micro cams, RPs and offset nuts. Some placements are awkward to reach or flaring. A #2 cam fits just below the bolt. Put another #2 or a #3 in the horizontal above it to cut down the second's swing."
+      },
+      "descent": {
+        "zh": "2026 年 10 月和 11 月都有人提到顶上的挂片站，在线路右边很远，可能就是 6 月有人说的、Tonto 顶上新装的那个，带降环。从它到地多长没人说过，照这条标的约 30.5 米算，60 米绳对折还不够，差约 0.5 米，先核实，绳尾打结。\n以前是走到 Tonto 顶上从树上绳降，一条 60 米绳靠拉长才勉强到地。步骤，还有往右走下来的路，都看 Tonto 的下撤。",
+        "en": "Climbers in October and November 2026 mention a bolted anchor on top, far to the right of the line. It may be the new one with rap rings that another climber reported on top of Tonto that June. Nobody gives the drop. Going by the listed 30.5 m (100 ft), a doubled 60 m rope is about 0.5 m (2 ft) short, so check first and knot the ends.\nBefore that, people went to the tree on top of Tonto and rappelled, where a single 60 m rope only just reaches on stretch. The steps for that, and for walking off to the right, are in Tonto's descent."
+      },
+      "warn": {
+        "zh": "没有标 R，可好几个人说掉不得：底下是大屋檐和深沟，领攀、跟攀、爬顶绳都可能荡出棱外或撞到平台。有人在挂片上方放了 2 号，跟攀的人还是荡了出去，没受伤。走左边，跟攀照样危险。2016 年有人说挂片右上方像是掉了一块岩片，难到不像 5.10a。",
+        "en": "Not marked R, but several climbers say you must not fall. Below is a huge overhang and a chasm. Whether you lead, second or top-rope it, a fall could swing you out over the edge or into the ledge. One second went over the edge even with a #2 placed above the bolt, though unhurt. Finishing left is no safer for the second. In 2016 it looked as if a plate had sheared off up and right of the bolt, and that side felt far too hard for 5.10a."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732944/kemosabe",
+        "https://www.mountainproject.com/route/105732446/tonto"
+      ],
+      "status": "unverified"
+    },
+    "105732446": {
+      "sum": {
+        "zh": "平缓岩面上的一道指缝，开头脚踩光滑的浅窝，最难。往上塞手塞脚，爬到一半左右往右出裂缝，抓着大点越爬越容易，快到顶再翻一处小屋檐。",
+        "en": "A finger crack on a low-angle face. The delicate start, smearing on smooth dishes, is the hardest part. Jam higher up, then about halfway move right out of the crack and follow big holds. It keeps easing until a small overhang near the top."
+      },
+      "loc": {
+        "zh": "Ragged Edges 左边约 9 米。先找一片往右弯的大拱形岩片，它右边那道明显的指缝就是。",
+        "en": "About 9 m (30 ft) left of Ragged Edges. Find the large arch curving to the right. This is the obvious finger crack just right of it."
+      },
+      "gear": {
+        "zh": "岩塞一套，机械塞从极小号到 3 号。横出去前后的保护都接长，不然翻到顶时绳子会很涩。架顶绳也要把站接长到岩沿外面。沿裂缝直上翻屋檐是 5.7 的变线，加带 3 号或 4 号。",
+        "en": "A set of nuts and cams from tiny sizes to a #3. Extend the pieces before and after the move right, or the rope drags badly at the overhanging finish. For a top-rope, extend the anchor past the lip as well. Straight up the crack and over the roof is a 5.7 variation that takes a #3 or #4."
+      },
+      "descent": {
+        "zh": "2026 年 6 月有人说顶上新装了带降环的挂片，在大平台左边（面朝岩壁）、隔着一道小裂口，可能就是 10 月有人提到的 Kemosabe 顶站，快翻上有树的平台时可以往左横过去。从它到地多长没人说过，Kemosabe 标约 30.5 米，照它算 60 米绳对折差一点，先核实。\n以前都从树上的扁带绳降。这条标约 27 米，可好几个人说一条 60 米绳要靠拉长才刚好到地，剪短过的就不够，绳尾一定打结。绳子容易卡，岩沿已经磨出深槽，2021 年有人说两棵树的站都卡过，绳子要靠右放，离裂缝远一点。直着从屋檐上降下去，往左绕反而会荡。扁带被拿掉过几次，2023 年有人加固过，先检查。\n也可以走下来：面朝岩壁往右，过了 Ragged Edges 再下，有人说挺好走。",
+        "en": "In June 2026 a climber reported new bolts with rap rings on top, to the left (facing the wall) on the big ledge, across a small gap. They may be the Kemosabe anchor that another climber mentioned that October. You can traverse left to them just before topping out on the ledge with the tree. Nobody gives the drop. Kemosabe is listed at 30.5 m (100 ft), slightly more than a doubled 60 m rope covers, so check first.\nUntil then everyone used the slings on the tree. The pitch is listed at 27 m (90 ft), but several climbers say a single 60 m rope only just reaches on stretch. One that has been cut is too short. Always knot the ends. Ropes stick here. The edge is worn into deep grooves, and one climber had jams at both tree stations by 2021. Run the rope down the right side, well away from the crack. Go straight over the roof, because sidestepping left only sets you up to swing. The slings have gone missing a few times. Someone beefed them up in 2023, but check them first.\nYou can also walk to climber's right and descend past Ragged Edges, which one climber found easy."
+      },
+      "warn": {
+        "zh": "难点在低处，裂缝有几处外敞，塞子不好放，有人担心掉下来伤脚踝，也觉得比 5.5 难。往右出了裂缝，有一截没有保护，好在不难。别太早出来，有人说等缝宽到拳头大再走。常被推荐给新手，可有两个人不建议拿它当第一条领攀。",
+        "en": "The crux is low and some placements there flare. One climber worries about ankles if you come off, and found it hard for 5.5. Once you move right out of the crack there is a stretch with no gear, though it is easy. Don't leave too soon. One climber says to wait until the crack is fist size. It is often recommended to new leaders, but two climbers would not pick it as a first lead."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732446/tonto",
+        "https://www.mountainproject.com/route/105732944/kemosabe",
+        "https://www.mountainproject.com/route/105732437/ragged-edges",
+        "https://www.mountainproject.com/route/105732947/go-ahead-and-jump"
+      ],
+      "status": "unverified"
+    },
+    "105897574": {
+      "sum": {
+        "zh": "开头一段岩面平缓好走，接着是一道穿过黑色岩漆的宽缝，很短，却很费力气。再往上开阔成一个大烟囱，动作容易，岩石却差。",
+        "en": "Easy low-angle climbing leads to an offwidth through black varnish, short but strenuous. Above, it opens into a big chimney that is easy but on poor rock."
+      },
+      "loc": {
+        "zh": "Ragged Edges 左边有一个朝左的大内角，里面那道明显的裂缝就是。",
+        "en": "The obvious crack inside the big left-facing corner left of Ragged Edges."
+      },
+      "gear": {
+        "zh": "机械塞一套，一直带到 6 号。宽缝里最难的几步，就在 4 号和 6 号两个塞位之间。",
+        "en": "Single set of cams up to a #6. The hardest moves in the offwidth fall between the #4 and #6 placements."
+      },
+      "descent": {
+        "zh": "往左走到一棵套着扁带的树绳降，多半就是 Tonto 顶上那棵，步骤和绳长看那条线的下撤。\n也可以往右走，接上 Ragged Edges 的下山路：面朝岩壁往右，下到沟里继续靠右，就回到墙脚。",
+        "en": "Go left to a slung tree and rappel. It is probably the tree on top of Tonto, so see that route's descent for the steps and the rope length.\nYou can also go right and join the walk-off from Ragged Edges. Head to climber's right and keep right in the gully to get back to the base."
+      },
+      "warn": {
+        "zh": "宽缝以上，大烟囱里一长段几乎没有保护，岩石又松碎。2019 年有人看到宽缝上方留着扁带，像是有人不想爬那一段，从那里撤了。两个人都觉得宽缝在 5.9 里算很难的。",
+        "en": "Above the offwidth, the big chimney is a long stretch of chossy rock with almost no gear. In 2019 a climber saw slings left just above the offwidth, apparently by people backing off before the runout. Two climbers found the wide crack very hard for 5.9."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105897574/theme-book",
+        "https://www.mountainproject.com/route/105732446/tonto",
+        "https://www.mountainproject.com/route/105732437/ragged-edges"
+      ],
+      "status": "unverified"
+    },
+    "106508152": {
+      "sum": {
+        "zh": "从一片大岩片起步，头 23 米有 3 个挂片。先得过了难点才挂得到第 3 个，接着还有几步很薄的动作，才够到一个大点。",
+        "en": "Start up a big flake. The first 23 m (75 ft) has 3 bolts, and you have to climb the crux before you can clip the third. A few thin moves follow to a jug."
+      },
+      "loc": {
+        "zh": "夹在 Theme Book 和 Plan F 之间。认准那片大岩片，第 1 个挂片离地约 6 米。",
+        "en": "Between Theme Book and Plan F. Look for the big flake, with the first bolt about 6 m (20 ft) up."
+      },
+      "gear": {
+        "zh": "3 个挂片，2012 年全换成了不锈钢的。再带小号机械塞，最大到约 2.5 厘米，加 RP 微型岩塞。没有固定顶站，在 Vision Quest 上方自己搭，或者一直爬到顶。",
+        "en": "3 bolts, all replaced with stainless in 2012. Add small cams to about 2.5 cm and RPs. There is no fixed anchor. Build one above Vision Quest or climb to the top."
+      },
+      "descent": {
+        "zh": "说法有三种，先核实：\n从 Tonto 顶上绳降，步骤看那条线的下撤。\n从 Vision Quest 绳降，可那个站在哪里、要多长的绳，都没人说过。\n往左走下来。可右边的 Ragged Edges 是面朝岩壁往右走，左右可能是按面朝山下说的。",
+        "en": "There are three versions, so check first.\nRappel from the top of Tonto, following that route's descent.\nRappel from Vision Quest, though nobody says where that anchor is or what rope it takes.\nWalk off left. But Ragged Edges next door walks off to climber's right, so this left may be meant facing out."
+      },
+      "warn": {
+        "zh": "标的是 PG13，也有人说该算 R，还有一个人说像 X。挂上第 3 个挂片以前掉下来，会往旁边荡出去很远。说像 X 的那个人觉得大多数抓点都信不过，到了第 3 个挂片没敢挂，退了下来。",
+        "en": "Rated PG13, though some call it R. Fall before you clip bolt 3 and you take a huge sideways swing. One climber thinks it is closer to X. That climber found most of the holds suspect, reached bolt 3 without clipping it and backed off."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106508152/bodiddly",
+        "https://www.mountainproject.com/route/105732446/tonto",
+        "https://www.mountainproject.com/route/105732437/ragged-edges"
+      ],
+      "status": "unverified"
+    },
+    "105733169": {
+      "sum": {
+        "zh": "指缝很好塞，爬到斜平台左边换成又滑又薄的岩漆岩面，难点就在 2 个挂片那一截。过了就容易得多，一路爬到崖顶。",
+        "en": "A finger crack with great locks leads to the left side of a sloping ledge. Then comes thin, slick varnish, with the crux around the 2 bolts. After that it is much easier all the way to the top of the cliff."
+      },
+      "loc": {
+        "zh": "紧挨着 Ragged Edges 左边的那道明显指缝，和 Plan F - Early Exit 同一个起步。另有一条约 5.11c 的挂片线从下面直上并进来，别跟错。",
+        "en": "The obvious finger crack immediately left of Ragged Edges. Plan F - Early Exit has the same start. A separate bolted line at about 5.11c comes straight up from below and joins in, so don't follow those bolts by mistake."
+      },
+      "gear": {
+        "zh": "2 个挂片，2015 年有人说又新又结实。指缝带一套机械塞，最大到约 2.5 厘米，加几个岩塞。再多留几个，给难点以上和顶上建站用。",
+        "en": "2 bolts, called new and beefy in 2015. For the crack, one set of cams to about 2.5 cm and a few nuts. Keep some pieces back for the climbing above the crux and for the belay on top."
+      },
+      "descent": {
+        "zh": "爬到崖顶以后怎么下来，没人单独说过。右边紧挨着的 Ragged Edges 是面朝岩壁往右走，下到沟里继续靠右，就回到墙脚，这条多半也这样走。\n只爬指缝的话，停在 Plan F - Early Exit 的站，它在 Ragged Edges 第 1 站左边、高度一样。能不能直接放绳下来没有写明，看那条线的下撤。",
+        "en": "Nobody describes the way down from the top for this route. Ragged Edges next door walks off to climber's right and keeps right in the gully to get back to the base, and this one probably does the same.\nFor the crack alone, stop at the Plan F - Early Exit anchor, left of the first Ragged Edges anchor and level with it. Whether you can lower straight off it isn't stated, so see that route's descent."
+      },
+      "warn": {
+        "zh": "标的约 15 米应该只算到指缝顶上，到崖顶要长得多。难点的挂片打得正好，有人说很安全，可 2019 年有人过了难点才发现没有挂片站，塞子又少，只能抓着信不过的凸点爬，保护隔得很远。2025 年有人提到一个站，位置没说清，别指望。",
+        "en": "The listed 15 m (50 ft) probably covers only the finger crack. It is much farther to the top of the cliff. The bolts at the crux are right where you need them, and one climber calls them very safe. But in 2019 a climber got past them to find no bolted anchor, was short on gear and had to run it out on iffy chickenheads. Another mentioned an anchor in 2025 without saying clearly where it is, so don't count on it."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105733169/plan-f",
+        "https://www.mountainproject.com/route/107793518/plan-f-early-exit",
+        "https://www.mountainproject.com/route/105732437/ragged-edges"
+      ],
+      "status": "unverified"
+    },
+    "106554115": {
+      "sum": {
+        "zh": "抱石起步，过一截块状岩石，再小心爬到第 1 个挂片。真正的难点是去第 2 个挂片那一段，点又薄又小。过了它还有两个挂片和几处小塞位，才到平台。",
+        "en": "A boulder problem and a blocky section lead to careful moves up to bolt 1. The real crux is the thin climbing to bolt 2. After that come two more bolts and some small gear before the ledge."
+      },
+      "loc": {
+        "zh": "Ragged Edges 右边约 8 米，紧挨着 Chicken Eruptus 的右边。白色岩面上离地 3 到 4 米有一个挂片，从那里起步。",
+        "en": "About 8 m (25 ft) right of Ragged Edges and immediately right of Chicken Eruptus. The start is below a bolt 3 to 4 m (10 to 12 ft) up on a white face."
+      },
+      "gear": {
+        "zh": "4 个挂片，中间用 000 号 C3、小岩塞和偏心岩塞。顶上没有挂片站，留两个 3 号建站。想架顶绳，先爬 Chicken Eruptus，到横断处往右过来，用两个 3 号加一个岩塞。",
+        "en": "4 bolts, with a #000 C3, small nuts and offsets in between. There is no bolted anchor, so save 2 #3 cams for the belay. To hang a top-rope, climb Chicken Eruptus and escape right at the break. The anchor takes the same 2 #3 cams plus a nut."
+      },
+      "descent": {
+        "zh": "顶上是个平台，没有挂片站，2022 年有人抱怨还得从这个很临空的平台走下来。往哪边走没人说过，先核实。旁边的 Ragged Edges 和 Chicken Eruptus 都是面朝岩壁往右走。",
+        "en": "The route ends on a ledge without bolts. In 2022 a climber complained about having to walk off it, because it is rather exposed. Nobody says which way, so check first. Ragged Edges and Chicken Eruptus next door both walk off to climber's right."
+      },
+      "warn": {
+        "zh": "标的是 R。挂第 1 个挂片时掉下来就可能摔断脚踝。第 2 个离地约 12 米，路上只有极小的保护，拔出来就会落地，好几个人说极危险。有人掉过，小岩塞拉住了。断过关键抓点，好几个人说现在有 5.12，除非很强，先爬顶绳。",
+        "en": "Rated R. Fall while clipping bolt 1 and you could break an ankle. Bolt 2 is about 12 m (40 ft) up and only tiny gear protects the way there. If it rips, you hit the ground. Several climbers call this extremely dangerous, though one fell on a small nut and it held. Key holds have broken and several people now call it 5.12, so top-rope it first unless you are very strong."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106554115/aikido-gun-boy",
+        "https://www.mountainproject.com/route/105732836/chicken-eruptus",
+        "https://www.mountainproject.com/route/105732437/ragged-edges"
+      ],
+      "status": "unverified"
+    },
+    "105732812": {
+      "sum": {
+        "zh": "起步外仰，往右横到几道横缝，稍微折回左边，再往右上接一片很浅的朝左岩片，然后直上，高处瞄准平台下面一道缺口状的裂缝。墙面竖直，好几处要用力抠小边。",
+        "en": "The overhanging start goes right to some horizontals, back left a little, then up and right to a very shallow left-facing flake. From there head straight up, aiming high for a notch-like crack just under a ledge. The wall is vertical, with several bouts of powerful crimping."
+      },
+      "loc": {
+        "zh": "Ragged Edges 右边约 15 米，紧挨着带挂片的 Aikido Gun Boy 右边。从发白的岩石上起步，站在地上不容易看出怎么走。",
+        "en": "About 15 m (50 ft) right of Ragged Edges, just right of the bolted Aikido Gun Boy. It starts on whitish rock, and the line is hard to read from the ground."
+      },
+      "gear": {
+        "zh": "有人带 0.3 到 3 号各两个和一套岩塞，两个 3 号都用上了，一个放在起步横切半路、膝盖那么高的地方，不太看得见。顶上建站留中号到大号的，或者用树。",
+        "en": "One climber took doubles from #0.3 to #3 and a set of nuts and used both #3s, one of them at knee height midway along the opening traverse, where it is easy to miss. Save medium to large cams for the belay on top, or use a tree."
+      },
+      "descent": {
+        "zh": "顶上没有挂片站，也没有下降站。标约 37 米，有人说将近 43 米。有人把站设在崖边往里 6 到 9 米的大刺柏上，绳子很涩，70 米绳只剩 5 到 10 米，照这样算 60 米绳多半不够长。\n下来的路和 Ragged Edges 一样：面朝岩壁往右走，下到沟里继续靠右，就回到墙脚。\n也可以往左走到 Tonto 顶上绳降，步骤看那条线的下撤。",
+        "en": "There are no bolts or rappel station on top. The route is listed at 37 m (120 ft), but one climber says closer to 43 m (140 ft). Another belayed from a big juniper 6 to 9 m (20 to 30 ft) back from the edge, with lots of drag and only 5 to 10 m left of a 70 m rope, so a 60 m rope is probably too short for that.\nWalk off to climber's right as for Ragged Edges, and keep right in the gully to get back to the base.\nOr go left and rappel from the top of Tonto, following that route's descent."
+      },
+      "warn": {
+        "zh": "标的是 R。起步抱石那几步最难，没有保护。有人在离地约 3 米和 4.5 米处各放了一个，接着约 6 米没有保护。后面塞位多，但有些很浅，多半拉不住大的坠落，要多放几个。有人觉得难度有 5.10+ 到 5.11-。",
+        "en": "Rated R. The boulder start is the crux and has no gear. One climber got pieces in about 3 m and 4.5 m (10 and 15 ft) off the ground, then faced a 6 m (20 ft) runout. Placements are plentiful above, but some are shallow and probably won't hold a big fall, so place lots. One climber puts it at 5.10+ or 5.11-."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732812/sheep-trail",
+        "https://www.mountainproject.com/route/105732437/ragged-edges",
+        "https://www.mountainproject.com/route/105732446/tonto"
+      ],
+      "status": "unverified"
+    },
+    "121718105": {
+      "sum": {
+        "zh": "一上来是约 6 米很陡的朝右内角，往左出来有个能站住的地方，再踩着岩漆上的小边爬一段讲究技术的岩面，到一个大平台。",
+        "en": "Climb about 6 m (20 ft) of steep right-facing corner and step out left to a stance. Technical face climbing on varnished crimps then leads to a large ledge."
+      },
+      "loc": {
+        "zh": "Ragged Edges 右边有一道约 12 米长的斜坡，右低左高。沿长着灌木的平台走到那个很陡的朝右内角，有一队的保护员就留在地面。",
+        "en": "Right of Ragged Edges, a 12 m (40 ft) ramp rises from right to left. Follow the ledge through the brush until you reach a steep corner that faces right. One party left the belayer on the ground."
+      },
+      "gear": {
+        "zh": "机械塞 0.2 到 2 号一套，加岩塞和微型岩塞，中小号 Tricam 也好用。平台上要自己放塞子建站。",
+        "en": "Single set of cams from #0.2 to #2, plus nuts and micro nuts. Small to medium Tricams work too. Build a gear belay on the ledge."
+      },
+      "descent": {
+        "zh": "怎么从平台下来没人说过，先核实。左边的 Ragged Edges、Chicken Eruptus 和 Sheep Trail 爬到顶，都是面朝岩壁往右走。",
+        "en": "Nobody says how to get down from the ledge, so check first. From the top, Ragged Edges, Chicken Eruptus and Sheep Trail on the left all walk off to climber's right."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/121718105/dense-pack",
+        "https://www.mountainproject.com/route/105732437/ragged-edges",
+        "https://www.mountainproject.com/route/105732836/chicken-eruptus",
+        "https://www.mountainproject.com/route/105732812/sheep-trail"
+      ],
+      "status": "unverified"
+    },
+    "109688540": {
+      "sum": {
+        "zh": "放好保护，使劲翻过一道很显眼的屋檐，然后直上，并进左边的 Peaches。",
+        "en": "Place your gear, power through a very obvious roof, then go straight up until you join Peaches."
+      },
+      "loc": {
+        "zh": "紧挨着 Peaches 那个内角的右边，在屋檐正下方。起步藏在 Peaches 旁边那块大石头后面。",
+        "en": "Immediately right of the Peaches corner, below the roof. The start is tucked behind the boulder beside Peaches."
+      },
+      "gear": {
+        "zh": "常规一套。顶上在树上设站，那里有固定的扁带。",
+        "en": "Standard rack. Belay at the tree on top, which has fixed slings."
+      },
+      "descent": {
+        "zh": "从树上的扁带绳降，多半就是 Peaches 那棵树。有人说 70 米绳到得了地，可这条标约 33.5 米，70 米绳对折只多出约 1.5 米，未必够。Peaches 那边 2016 年以来好几个人说一条 70 米绳差一截，按两条绳准备。\n面朝岩壁往右也能走下来，有一处很临空，2023 年有人看了一眼就退回来绳降。",
+        "en": "Rappel from the slings on the tree, probably the same tree as Peaches. One climber says a 70 m rope reaches the ground, but this route is listed at 33.5 m (110 ft), so a doubled 70 m rope has only about 1.5 m (5 ft) to spare and may not reach. On Peaches several climbers since 2016 came up short with one 70 m rope. Plan on two ropes.\nYou can also walk off to climber's right, past one very exposed spot. In 2023 a party took one look at it and went back to rappel."
+      },
+      "warn": {
+        "zh": "上半截并进 Peaches，而 Peaches 因为离岩画太近已经关闭，岩画周围 15 米内都不许爬。这条算不算在内没人说过，没核实清楚就别爬。标的是 PG13，具体哪一截没人说过。",
+        "en": "The upper part joins Peaches, which is closed because it is too close to rock art. Climbing within 15 m (50 ft) of rock art is prohibited. Nobody says whether this route is included, so stay off it until you have checked. Rated PG13, but nobody says where the gaps are."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/109688540/son-of-a-peacher-man",
+        "https://www.mountainproject.com/route/105732950/peaches",
+        "https://www.mountainproject.com/area/105732180/childrens-crag"
+      ],
+      "status": "unverified"
+    },
+    "105732953": {
+      "sum": {
+        "zh": "沿岩面往上，再从一块鼻子形状的屋檐底下往右横，进到它右边的窄槽。起步和横切都轻松，横完开始往上，才真的难起来。",
+        "en": "Climb the face, then traverse right beneath a nose-shaped roof and into the slot on its right. The start and the traverse are easy. It gets serious once you head up again."
+      },
+      "loc": {
+        "zh": "墙脚岩画说明牌右边约 12 米。再往右约 9 米是 Mitten's Revenge 的起步。",
+        "en": "About 12 m (40 ft) right of the petroglyph sign at the base. Mitten's Revenge starts about 9 m (30 ft) farther right."
+      },
+      "gear": {
+        "zh": "常规一套，最大到 4 号。难点最好再加一个 4 号，或者旧款 4.5 号、5 号，两个人都这么说。顶上按自己建站准备。",
+        "en": "Standard rack up to a #4. For the crux, two climbers suggest a second #4, or an old #4.5 or a #5. Plan to build your own belay on top."
+      },
+      "descent": {
+        "zh": "从顶上往右走下来，绕回墙脚。从左边 Peaches 往右走的人说，路上有一处很临空，这条会不会经过没人说过。\n能不能绳降，说法对不上。2014 年有人说新装了顶站，还有 2 个挂片，2015 年有人说那 2 个挂片是右边 Mitten's Revenge 的。这条标约 37 米，70 米绳对折也不够，先核实。",
+        "en": "Walk off right from the top and circle back to the base. Climbers walking right from Peaches mention one very exposed spot. Nobody says whether you pass it from here.\nAccounts of a rappel anchor don't agree. In 2014 a climber reported a new one along with 2 bolts, but in 2015 another said those 2 bolts belong to Mitten's Revenge on the right. The route is listed at 37 m (120 ft), too long for a doubled 70 m rope, so check first."
+      },
+      "warn": {
+        "zh": "起步离岩画说明牌只有约 12 米，而岩画周围 15 米内不许爬，左边的 22 Minutes 'til Closing 就因为岩画关闭了。先看清岩画在哪里、现场怎么标的。岩石有点起皮，不算结实。",
+        "en": "The start is only about 12 m (40 ft) from the petroglyph sign, and climbing within 15 m (50 ft) of rock art is prohibited. 22 Minutes 'til Closing on the left is closed because of the art. Check where the art is and what the signs say. The rock is a little flaky."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732953/tarzans-arm",
+        "https://www.mountainproject.com/route/105844461/mittens-revenge",
+        "https://www.mountainproject.com/route/105732950/peaches",
+        "https://www.mountainproject.com/area/105732180/childrens-crag"
+      ],
+      "status": "unverified"
+    },
+    "105844461": {
+      "sum": {
+        "zh": "下面是好爬的裂缝，中间翻一处鼓包，看着吓人，其实小边都在。再过一小截宽缝，最后是纯岩面，踩着一个个浅窝往上，这是第二处难点。",
+        "en": "An easy crack leads to a bulge that looks scary but has all the crimps you need. After a short offwidth, the finish is pure face climbing on shallow dimples, the second crux."
+      },
+      "loc": {
+        "zh": "Tarzan's Arm 起步处右边约 9 米的那道明显裂缝。",
+        "en": "The obvious crack about 9 m (30 ft) to the right of where Tarzan's Arm starts."
+      },
+      "gear": {
+        "zh": "岩塞一套，机械塞有人带到约 7.5 厘米，有人带到 4 号 Friend。低处放保护要动点脑筋。最后约 6 米有 2 个挂片，顶站是带链条的挂片。",
+        "en": "Nuts, with cams to about 7.5 cm by one account and to a #4 Friend by another. Gear low down takes some thought. 2 bolts protect the last 6 m (20 ft), and the anchor is bolts with chains."
+      },
+      "descent": {
+        "zh": "从带链条的顶站绳降。这条标约 32 米，70 米绳对折多出约 3 米，有人说可以用。60 米绳对折差约 2 米，有人这样下来，最后约 2 米得倒攀。\n也可以从顶上往右走下来，绕回墙脚。从左边 Peaches 往右走的人说，路上有一处很临空，这条会不会经过没人说过。",
+        "en": "Rappel from the chained anchor. The pitch is listed at 32 m (105 ft). A doubled 70 m rope leaves about 3 m (10 ft) to spare, and one climber says it works. A doubled 60 m rope is about 2 m (7 ft) short, and you end up downclimbing the last 2 m (7 ft).\nYou can also walk off right from the top and circle back to the base. Climbers walking right from Peaches mention one very exposed spot. Nobody says whether you pass it from here."
+      },
+      "warn": {
+        "zh": "鼓包从左边过。有人走右边，觉得有 5.10，保护不可靠，脚下就是平台。有本指南把这条标成 22 Minutes 'til Closing，可因为岩画关闭的那条在 Tarzan's Arm 左边。名字容易混，先看现场标示。",
+        "en": "Take the bulge on the left. One climber who went right found 5.10 moves and sketchy gear with a ledge right below. One guidebook labels this route 22 Minutes 'til Closing, but the line of that name that is closed for rock art is left of Tarzan's Arm. The names are easy to mix up, so check the signs on site."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105844461/mittens-revenge",
+        "https://www.mountainproject.com/route/105732953/tarzans-arm",
+        "https://www.mountainproject.com/route/105732950/peaches",
+        "https://www.mountainproject.com/area/105732180/childrens-crag"
+      ],
+      "status": "unverified"
+    },
+    "105917187": {
+      "sum": {
+        "zh": "纯石板，全靠脚下摩擦，每一步都得小心，有人说岩面上还蒙着一层细沙，很滑。难点在第 2 个挂片往上 3 到 4 米。",
+        "en": "Pure friction slab on delicate moves. One climber found it coated in fine sand and very slippery. The crux is 3 to 4 m (10 to 12 ft) above bolt 2."
+      },
+      "loc": {
+        "zh": "石板上三条线里最左边的一条，往右依次是 Ice Climb 和 Dean's List。",
+        "en": "The leftmost of the three slab routes. Ice Climb and then Dean's List are to its right."
+      },
+      "gear": {
+        "zh": "2 个挂片，2017 年换过新的。第 1 个挂片以前也放得了保护，要动脑筋找，有人说也许能塞一个 RP 微型岩塞，可离得不够近还是会落地。顶站是双挂片。",
+        "en": "2 bolts, replaced in 2017. There is gear before bolt 1 if you get creative, perhaps a small RP, but unless it is close by you could still hit the ground. The anchor is two bolts."
+      },
+      "descent": {
+        "zh": "从双挂片站绳降。有人说一条 60 米绳到得了地，可这条长约 30.5 米，60 米绳对折不够，差约 0.5 米，先核实，绳尾打结。\n这面墙的线一般也可以从顶上往右走下来。双挂片站还不到顶，再往上爬到平台上的那棵树，才是原来的终点。",
+        "en": "Rappel from the two bolts. One climber says a single 60 m rope reaches the ground, but the route is about 30.5 m (100 ft) long, so a doubled 60 m rope is about 0.5 m (2 ft) short on paper. Check first and knot the ends.\nRoutes on this wall can generally be walked off to the right from the top. The two bolts are lower than that. The original finish is higher up, at the tree on the ledge."
+      },
+      "warn": {
+        "zh": "标的是 R。挂上第 2 个挂片以前掉下来，多半会撞到下面鼓起的岩面，甚至落地。过了它再掉，也有人摔断过鼻子。抓点断了不少，剩下的有些很脆，2023 年有人说已到 5.10-。两个人建议只爬顶绳。第 1 个挂片旁的岩片别用手拉。",
+        "en": "Rated R. Fall before you clip bolt 2 and you will probably hit the bulge below, or even the ground, as one climber did. Another fell above it and broke a nose. Many holds have snapped and some that are left are very fragile. In 2023 a climber put it at 5.10-. Two climbers recommend it only as a top-rope. Don't pull on the flake by bolt 1."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105917187/sumo-greatness",
+        "https://www.mountainproject.com/route/105732950/peaches",
+        "https://www.mountainproject.com/area/105732180/childrens-crag"
+      ],
+      "status": "unverified"
+    },
+    "105917196": {
+      "sum": {
+        "zh": "石板上只能靠摩擦，动作要很小心。有人觉得过挂片和岩钉那几步还算容易，真正的难点在凹处以上，那里放不了保护。",
+        "en": "Delicate friction slab. One climber found the moves past the bolt and pin easy. The real crux is above the alcove, where there is nothing to place."
+      },
+      "loc": {
+        "zh": "石板中间那条，在 Sumo Greatness 和 Dean's List 之间。底下有道外仰的槽，不一定算这条线，有 5.10b 到 5.10c，放不了保护。",
+        "en": "The middle line on the slab, between Sumo Greatness and Dean's List. The overhanging slot at the bottom may or may not belong to it. It goes at about 5.10b or 5.10c with no real gear."
+      },
+      "gear": {
+        "zh": "1 个挂片，1 枚老岩钉。岩钉不一定拉得住，有人用 0.3 号在旁边加固。凹处带 2 号或 3 号，放上了也不太可靠，还有人说那里根本没有拉得住人的塞位。",
+        "en": "1 bolt and 1 old pin. The pin may not hold, and one climber backed it up with a #0.3 cam. Bring a #2 or #3 for the alcove, but don't expect much from it. One climber found no placement there that would hold a fall at all."
+      },
+      "descent": {
+        "zh": "树的右上方有下降站，2023 年有人说用 70 米绳降得到地，原先套在树上的扁带已经没了。这条标约 30.5 米，60 米绳对折差约 0.5 米，先核实，绳尾打结。\n这面墙的线一般也可以从顶上往右走下来。",
+        "en": "The rappel anchors are up and to the right of the tree. In 2023 a climber said a 70 m rope does it and that the old slings on the tree are gone. The route is listed at 30.5 m (100 ft), so a doubled 60 m rope is about 0.5 m (2 ft) short. Check first and knot the ends.\nRoutes on this wall can generally be walked off to the right from the top."
+      },
+      "warn": {
+        "zh": "标的是 R，也有人说该算 X。从岩钉到顶约 12 米几乎没有靠得住的保护，难点就在这一截，掉下来多半要进医院。2018 年以来断过好几个抓点，难点上就有一个，有人说现在有 5.10b 到 5.10c。两个人劝先爬顶绳。",
+        "en": "Rated R, though one climber says X. From the pin to the top is about 12 m (40 ft) with almost no trustworthy gear. The crux is in that stretch, and a fall there would probably end in hospital. Several holds have broken since 2018, including one at the crux. Climbers now call it 5.10b to 5.10c, and two recommend top-roping it instead of leading."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105917196/ice-climb",
+        "https://www.mountainproject.com/area/105732180/childrens-crag"
+      ],
+      "status": "unverified"
+    },
+    "105917202": {
+      "sum": {
+        "zh": "石板摩擦线。稍微往左横，做几步很难的动作上到斜平台，在那里让脚歇一歇。再往右横一点，沿极薄的石板往上，靠几个很浅的洞点过难点。",
+        "en": "Friction slab. Traverse a little left and make hard moves to a sloping ledge, where you should rest your feet. Then work back right and up very thin slab, using a few very shallow pockets to get past the crux."
+      },
+      "loc": {
+        "zh": "石板上三条线里最右边的一条，左边是 Ice Climb。",
+        "en": "The rightmost of the three slab routes, with Ice Climb to its left."
+      },
+      "gear": {
+        "zh": "3 个挂片，2018 年换过新的。再带两三个小号机械塞，保护第 1 个挂片以前的起步。",
+        "en": "3 bolts, replaced in 2018. Bring two or three small cams for the moves before bolt 1."
+      },
+      "descent": {
+        "zh": "这条怎么下来没人单独说过。这面墙的线一般可以从顶上往右走下来。左边 Ice Climb 那棵树的右上方有下降站，2023 年有人说用 70 米绳降得到地。两条都标约 30.5 米，60 米绳对折差约 0.5 米，先核实，绳尾打结。",
+        "en": "Nobody describes the way down for this route. Routes on this wall can generally be walked off to the right from the top. There are also rappel anchors up and to the right of the tree on Ice Climb, and in 2023 a climber said a 70 m rope does it. Both routes are listed at 30.5 m (100 ft), so a doubled 60 m rope is about 0.5 m (2 ft) short. Check first and knot the ends."
+      },
+      "warn": {
+        "zh": "标的是 PG13。要来回横着走，挂片又隔得远，两个人说有些地方掉下来会很糟。水会顺着石板流下来，抓点越断越小，有人说现在至少 5.12a。身高不到 178 厘米，第 1 个挂片不好挂，也吓人。",
+        "en": "Rated PG13. You traverse back and forth between widely spaced bolts, and two climbers say falling would be a bad idea. Water runs down the slab and the holds keep breaking smaller. One climber now calls it at least 5.12a. If you are under 178 cm (5 ft 10 in), clipping bolt 1 is hard and scary."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105917202/deans-list",
+        "https://www.mountainproject.com/route/105917196/ice-climb",
+        "https://www.mountainproject.com/area/105732180/childrens-crag"
+      ],
+      "status": "unverified"
+    },
+    "106725230": {
+      "sum": {
+        "zh": "挑好走的地方爬进主内角，再两脚撑开一路往上，到有树的平台，也可以接着爬到顶。",
+        "en": "Pick an easy way up into the main corner system, then stem to a ledge with a tree, or keep going to the top."
+      },
+      "loc": {
+        "zh": "岩壁右侧有好几道内角，这是中间那道。有本指南的线画错了，真正的位置更靠左。起步处有绿色涂鸦，2019 年已经淡得几乎看不见。",
+        "en": "Of the several corners on the right side of the crag, this is the middle one. One guidebook draws the line in the wrong place, and the real corner is farther left. The green graffiti at the start had faded almost to nothing by 2019."
+      },
+      "gear": {
+        "zh": "常规一套，最大到约 10 厘米。",
+        "en": "Standard rack up to about 10 cm."
+      },
+      "descent": {
+        "zh": "在有树的平台绳降。2019 年 10 月树上只有一两截褪了色的旧扁带和细绳，有人照样降了下来，另一个人又补了两段 7 毫米的绳。后来换没换过没人说，先检查。\n也可以继续爬到顶再走下来，这面墙的线一般往右走。",
+        "en": "Rappel from the tree on the ledge. In October 2019 it held only a piece or two of faded sling and cord. One climber rappelled off it anyway, and another added 2 short lengths of 7 mm cord. Nobody says whether it has been replaced since, so check it.\nYou can also continue to the top and walk off, generally to the right on this wall."
+      },
+      "warn": {
+        "zh": "绳降用的那棵树，扁带 2019 年就很旧了，带上能替换的。有人从左边起步，后来又往右横过去，说那段横切有点悬。",
+        "en": "The slings on the rappel tree were already old in 2019, so bring something to replace them. One climber started on the left, then traversed over to the right side, and found that traverse a bit spicy."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106725230/stemming-corner",
+        "https://www.mountainproject.com/area/105732180/childrens-crag"
+      ],
+      "status": "unverified"
+    },
+    "113652847": {
+      "sum": {
+        "zh": "从屋檐下的凹处起步，那里岩石偏软。再往上很容易，到第一棵树就并进 Stemming Corner。",
+        "en": "Starts in an alcove under an overhang, on softish rock. Above that it is very easy, and it meets Stemming Corner at the first tree."
+      },
+      "loc": {
+        "zh": "Stemming Corner 左边那道屋檐底下。",
+        "en": "Below the overhang immediately left of Stemming Corner."
+      },
+      "gear": {
+        "zh": "常规一套。也可以先领 Stemming Corner，再给这条架顶绳。",
+        "en": "Standard rack. You can also lead Stemming Corner first and hang a top-rope on this one."
+      },
+      "descent": {
+        "zh": "并进 Stemming Corner 以后，和它一样从树上绳降。那里的扁带 2019 年就很旧，先看那条线的下撤。",
+        "en": "Once you join Stemming Corner, rappel from the tree as for that route. The slings there were already old in 2019, so read its descent first."
+      },
+      "warn": {
+        "zh": "凹处以上，有人说岩石不错、好放保护，可 2019 年有人发现岩片很薄，会弯，还拉掉了几块，庆幸自己爬的是顶绳。",
+        "en": "Above the alcove, one climber calls the rock good and easy to protect. In 2019 another found thin flakes that flexed, pulled some of them off and was glad to be on a top-rope."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/113652847/unknown-route",
+        "https://www.mountainproject.com/route/106725230/stemming-corner"
+      ],
+      "status": "unverified"
+    }
+  }
+}

@@ -18,7 +18,7 @@ areas/<id>/
   data.js               生成物：window.DATA=…（tools/build_area.py 生成）
   icon-180.png icon-512.png
 home/                   系列首页源文件
-tools/                  build_area.py（生成数据）、shots/（截图）
+tools/                  build_area.py（按岩壁配置校正线路次序，生成数据）、shots/（截图）
 scripts/build-shell.mjs 把 engine + areas/<id>/data.js 打成 site/<id>/，把 home 打成 site/index.html
 site/                   发布目录
 tests/
@@ -59,6 +59,13 @@ tests/
 - `sun`：朝向、日照、挡风、岩质这类一两句话。`way`：从停车点走到墙脚的走法。`warn`：可选，要紧的提醒（落石、易迷路、需要攀爬的路段）。
 - `at`：可选，`[纬度, 经度]`，Mountain Project 的坐标不准时用它覆盖。
 - `famous`：地图上空间足够且不遮挡其他标记时可以显示名字的岩壁，每个停车点至少一个。选中后只显示放大的编号。
+
+左右次序有误或线路类型缺失时，按需添加以下字段。重新抓取会覆盖 `data-src/`，所以改动都记在 `crags.json` 里。
+
+- `"lr": {"120580111": 7, "105733115": 8}` 按本岩壁的线路编号改次序，次序用 0 到 999998 的整数。只要列出分区里的一条线，校正后该分区的所有线路就都要有次序，且不能重号。已有正确次序的线路不用列。缺号时生成器会报出岩壁、分区和缺号线路的编号与名字，请在 `lr` 中补齐。生成器不检查其他分区的重号。
+- 岩壁分在几处、排不成一排时写 `"ordered": false`，整面墙都不提示左右邻线，次序齐全的分区仍按 `lr` 排。要显示时省略这个字段。
+- 只有个别线路从别处起步时写 `"alone": ["125521617"]`，每条线只列一次。这些线自己不显示左右邻线，别的线找左右邻线时也跳过它们。名单编号照旧。
+- 抓来的线路类型为空时，用 `"type": {"105732869": "Trad"}` 按本岩壁的线路编号补上类型，原有长度、段数和等级保留。每条线只能填 `Trad`、`Sport`、`TR`、`Boulder`、`Aid` 中的一种。重新抓取后已有类型时，生成器会报错，请删掉对应条目。
 
 区域、停车点、须知、走法、日照、提醒、分组、线路说明和逐段说明的手写文字都可用 `{"zh":"中文","en":"English"}`。只有一种时另一种界面也显示这份文字。单个字符串按中文处理。地图里从首页名单下方或须知页切换语言，首次打开跟随手机语言。浏览器标签的标题跟随界面语言。安装名称和 `index.html` 里写死的标题固定取中文，缺中文时取英文。
 
@@ -132,7 +139,8 @@ tests/
 ```
 
 - `grade` 保留自由攀和器械难度，例如 `5.10a A0`、`C1`、`5.9 A3+`。器械难度不计入自由攀数值。
-- `lr` 是面向岩壁从左到右的顺序号。分区有一条缺号或使用未知值 999999 时，保留资料顺序，隐藏左右相邻提示。`safety` 是保护评级（空、`PG13`、`R`、`X`）。`type` 保留 Mountain Project 的原样字符串（类型、长度、段数从它解析）。
+- `lr` 是面向岩壁从左到右的顺序号。字段缺失、值为 `null` 或大于等于 999999 都算缺号。分区里有线路缺号时，若 `crags.json` 的 `lr` 未列出该分区的任何线路，就保留资料顺序，隐藏左右邻线提示。若列出了该分区的线路，校正后仍缺号就会报错。
+- `safety` 是保护评级（空、`PG13`、`R`、`X`）。`type` 保留 Mountain Project 的原样字符串（类型、长度、段数从它解析）。
 - 抓取器和生成器逐层检查事实字段及值，名字和类型最多 150 字符，难度最多 40 字符，首攀最多 200 字符。文字均限单行，禁用标签和网址，包括 `//host.dev`、`host.dev/path`。历史记录中未抓详情（`page: false`）的空首攀允许为 `null`。照片说明和 `sections`、`comments` 等正文一律拒收，Red Rock 的旧文件也不例外。只有该区最早的 `mp.json`、`mp_more.json` 和 `mp_boulders.json` 可以多带两个不超过 40 字符的线路字段：`cls` 是页面上的类型，`gradeline` 是带保护评级的难度。普查中的准入提示只记 `access.present` 和 `access.links`，链接只存网址。
 
 每个区域节点都提供 `id`、`name`、`lat`、`lng`、`routes`、`children`。空列表写 `[]`。子节点与根节点结构相同，根节点的 id 必须匹配 `crags.json` 的 `mp`。所有 Mountain Project id 统一用字符串。线路至少写 `id`、`name`、`grade`、`type` 和 `url`。区域和线路的 `photos` 都可以省略，每张照片直接写图片网址，或用 `img` 和可选的 `id`、`page`，不保存 `alt`。生成器不会抓网页。
@@ -263,10 +271,10 @@ tests/
 - 顶层 `id, name, place, order, title, theme, accent, reminder, built, map, zones, info, sources` 来自上面的区域配置，填好默认值，`map.maxBounds` 为西南和东北角两个坐标。`cachePrefix` 是缓存前缀，`v5` 在系列地图中为 null。`offline` 包含算好的 `boxes, plan, counts`。
 - `drive` 含 `title, origin, markers, arrows, card, legs`。未给起点时 `origin` 为 null。卡片已替换距离。`legs` 按段名索引，每段有坐标数组 `line`、米数 `m`、布尔值 `exit`。
 - `trails` 和 `roads` 是 GeoJSON FeatureCollection，线为 LineString，属性有 `name`，道路另有环线标记 `loop` 和单行标记 `ow`。`marks` 是含 `n, lat, lng` 的地标数组，厕所另有 `k: "wc"`。
-- `crags[]` 按停车点顺序、进山总距离排列。保留岩壁配置中除 `mp, at` 之外的字段，补齐 `walk, famous`，另有 `name, lat, lng, url, ph, approach, sectors`。`approach` 含步道 `trail`、步道米数 `trail_m` 和离路总米数 `off_m`。有步道时，起步和末段的方向线分别为 `start`、`off`，对应 `start_m`、`end_m`。无步道时 `off` 直接连接停车点和目标。
-- `sectors[]` 含 `id, name, lat, lng, url, ph, routes`。有注释时加 `note`，值为 `notes.sectors[id]` 整个对象。`ordered` 为 true 时按 `lr` 排列，为 false 时按资料顺序显示。
-- `routes[]` 含 `id, n, g, gn, vn, t, type, k, x, ft, p, s, v, fa, url, ph, ns, tier`。有注释时加 `note`，值为 `notes.routes[id]` 整个对象。各层 `ph` 只含 `[{"u":"照片网址"}]`。岩壁、分区和线路的说明只来自 `crags.json`、`notes.json` 和 `text/`。
-- `n` 为线路名，`g` 为原难度，`gn` 为 YDS 数值（5.10d 为 10.75），`vn` 为 V 级数字，范围取较难端，无法解析或不适用时为 null。`type` 保留原字符串，`t` 是首项。`k` 取 `sport, trad, mixed, tr, boulder, aid, other`，优先级依次是 Aid 或难度含 A/C 数字、Sport 与 Trad 同时出现的 mixed、Boulder、Sport、Trad、TR、other。`Trad, Aid` 归入 aid。`x` 依次从 `safety`、历史 `gradeline`、`grade` 提取 PG13、R、X，无则为空字符串。`ft` 是总长英尺，`p` 为段数，`s, v` 是星级和票数，`fa` 是首攀记录。
+- `crags[]` 按停车点顺序、进山总距离排列。保留岩壁配置中除 `mp, at, lr, ordered, alone, type` 之外的字段，补齐 `walk, famous`，另有 `name, lat, lng, url, ph, approach, sectors`。`approach` 含步道 `trail`、步道米数 `trail_m` 和离路总米数 `off_m`。有步道时，起步和末段的方向线分别为 `start`、`off`，对应 `start_m`、`end_m`。无步道时 `off` 直接连接停车点和目标。
+- `sectors[]` 含 `id, name, lat, lng, url, ph, routes, ordered`。有注释时加 `note`，值为 `notes.sectors[id]` 整个对象。次序齐全时按校正后的 `lr` 排列。只有未经校正且缺号的分区才保留资料顺序。次序不全或岩壁写了 `"ordered": false` 时，`ordered` 为 false，不显示左右邻线。
+- `routes[]` 含 `id, n, g, gn, vn, t, type, k, x, ft, p, s, v, fa, url, ph, ns, tier`。只有岩壁的 `alone` 里列出的线路带 `"alone": true`。有注释时加 `note`，值为 `notes.routes[id]` 整个对象。各层 `ph` 只含 `[{"u":"照片网址"}]`。岩壁、分区和线路的说明只来自 `crags.json`、`notes.json` 和 `text/`。
+- `n` 为线路名，`g` 为原难度，`gn` 为 YDS 数值（5.10d 为 10.75），`vn` 为 V 级数字，范围取较难端，无法解析或不适用时为 null。`type` 保留原字符串，只有首项为空且岩壁配置指定了类型时才补齐首项。`t` 是补齐后的首项。`k` 取 `sport, trad, mixed, tr, boulder, aid, other`，优先级依次是 Aid 或难度含 A/C 数字、Sport 与 Trad 同时出现的 mixed、Boulder、Sport、Trad、TR、other。`Trad, Aid` 归入 aid。`x` 依次从 `safety`、历史 `gradeline`、`grade` 提取 PG13、R、X，无则为空字符串。`ft` 是总长英尺，`p` 为段数，`s, v` 是星级和票数，`fa` 是首攀记录。
 - 抱石线的 `grade` 缺失、只有空白或不能解析为 V 级时，统一生成 `g: ""`、`vn: null`，显示“难度不明”并归为范围外。按区域内所有抱石线计算，缺失比例超过 2% 时检查失败。
 - `ns` 沿用旧版非纯运动攀原因，`tier` 初始为 null。页面按 `k`、类型选择、段数和难度上限分档。运动和顶绳共用运动上限，传统和混合保护共用传统上限，抱石单独计算。器械和其他类型始终在范围外。在上限内且保护评级不是 R 或 X 的线路达到 2.75 星和 5 票，或有编辑推荐时，归为高评分。
 - 难度上限跨区共用 `cm-cap-sport, cm-cap-trad, cm-cap-boulder`，上限只接受范围内的非空整数，筛选只接受合法选项。缺值或非法时先尝试旧键，仍不合法才用默认值。运动和抱石旧键是 `rr-scap, rr-vcap`，传统默认未设。语言和类型分别存入 `cm-lang, cm-types`。筛选项 `cm-cf, cm-mp` 的旧键为 `rr-cf, rr-mp`。调试入口沿用 `window.__rr`。

@@ -1496,7 +1496,9 @@ function routeBody(sec,i) {
   }).join('');
   const pitches = (n.pitches || []).map((p,j) =>
     `<div class="detail pitch"><b>${esc(join([t('number',j+1),String(p.g ?? '').trim(),length(p.ft)]))}</b><span>${lines(local(p.t))}</span></div>`).join('');
-  const neighbors = !sec.ordered || isB(CRAG[S.crag]) ? [] : [i-1,i+1].map(j => {
+  const neighbors = !sec.ordered || r.alone || isB(CRAG[S.crag]) ? [] : [-1,1].map(step => {
+    let j = i + step;
+    while (sec.routes[j]?.alone) j += step;
     const a = sec.routes[j];
     return a ? t(j < i ? 'left' : 'right')+' #'+(j+1)+' '+esc(a.n) : '';
   });

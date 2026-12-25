@@ -197,17 +197,85 @@ function checkStepNumbersGuard() {
 }
 checkStepNumbersGuard();
 
+// Every entry in src must be a non-empty HTTPS URL so route, crag, info, and drive references never break.
+function badSourceUrls(id,{crags,info,drive}) {
+  const found = [];
+  const valid = value => {
+    if (typeof value !== 'string' || !value.startsWith('https://') || /\s/.test(value)) return false;
+    try {
+      const url = new URL(value);
+      return url.protocol === 'https:' && Boolean(url.hostname);
+    } catch { return false; }
+  };
+  const scan = (where,obj) => {
+    if (!obj || typeof obj !== 'object' || !('src' in obj)) return;
+    if (!Array.isArray(obj.src)) { found.push(`${where} src 不是数组（${JSON.stringify(obj.src)}）`); return; }
+    for (const [i,item] of obj.src.entries())
+      if (!valid(item)) found.push(`${where} src 第 ${i+1} 项（${JSON.stringify(item)}）`);
+  };
+  for (const crag of crags) {
+    scan(`${id} 岩壁 ${crag.key} ${crag.name}`,crag);
+    for (const sector of crag.sectors) {
+      scan(`${id} 分区 ${sector.id} ${sector.name}`,sector.note);
+      for (const r of sector.routes) scan(`${id} 线路 ${r.id} ${r.n}`,r.note);
+    }
+  }
+  for (const [i,section] of (info?.sections ?? []).entries()) {
+    scan(`${id} 须知 第 ${i+1} 节`,section);
+    for (const [j,item] of (section?.items ?? []).entries())
+      scan(`${id} 须知 第 ${i+1} 节 第 ${j+1} 项`,item);
+  }
+  for (const [i,card] of (drive?.card ?? []).entries())
+    scan(`${id} 行车卡片 第 ${i+1} 项`,card);
+  return found;
+}
+function checkSourceUrls(found) {
+  assert.ok(!found.length,`来源网址无效：${found.join('、')}。说明里的 src 每一项都必须是 https:// 开头的非空网址，请修改说明文件后重新生成`);
+}
+function checkSourceUrlsGuard() {
+  const sample = () => ({
+    crags:[{key:'wall',name:'Wall',src:['https://example.org/wall'],
+      sectors:[{id:'1',name:'Left',note:{src:['https://example.org/sector']},
+        routes:[{id:'2',n:'Route',note:{src:['https://example.org/route']}}]}]}],
+    info:{sections:[{title:'须知',src:['https://example.org/section'],
+      items:[{t:'条目',src:['https://example.org/item']},'纯文本',{t:'无来源',src:[]}]}]},
+    drive:{card:[{style:'way',text:'路线',src:['https://example.org/card']},{style:'warn',text:'无来源',src:[]}]},
+  });
+  checkSourceUrls(badSourceUrls('test',sample()));
+  for (const [where,pick] of [['岩壁 wall Wall',d=>d.crags[0]],['分区 1 Left',d=>d.crags[0].sectors[0].note],
+    ['线路 2 Route',d=>d.crags[0].sectors[0].routes[0].note],['须知 第 1 节',d=>d.info.sections[0]],
+    ['须知 第 1 节 第 1 项',d=>d.info.sections[0].items[0]],['行车卡片 第 1 项',d=>d.drive.card[0]]]) {
+    const empty = sample();
+    pick(empty).src = [];
+    checkSourceUrls(badSourceUrls('test',empty));
+    for (const bad of ['','   ','http://example.org/','https://','example.org',null]) {
+      const data = sample();
+      pick(data).src.push(bad);
+      assert.throws(()=>checkSourceUrls(badSourceUrls('test',data)),error=>
+        error.message.includes(`test ${where} src 第 2 项（${JSON.stringify(bad)}）`) &&
+        error.message.includes('https://'),`${where} ${bad}`);
+    }
+    const nonArray = sample();
+    pick(nonArray).src = 'https://example.org/';
+    assert.throws(()=>checkSourceUrls(badSourceUrls('test',nonArray)),error=>
+      error.message.includes(`test ${where} src 不是数组`),where);
+  }
+}
+checkSourceUrlsGuard();
+
 const ids = areaIds();
 assert.ok(ids.includes('redrock'));
 assert.ok(trackedSources('redrock').includes('mp.json'),'git 没有列出 data-src/ 里的文件。'+needsWorktree);
-const steps = [];
+const steps = [], badSources = [];
 for (const id of ids) {
   const data = JSON.parse(readFileSync(join('areas',id,'data.js'),'utf8').slice(12,-1));
   checkSourceFiles(id,trackedSources(id),JSON.parse(readFileSync(join('areas',id,'area.json'),'utf8')).legacy);
   checkCopiedText(id,data,copiedSources(id));
   steps.push(...inlineSteps(id,data));
+  badSources.push(...badSourceUrls(id,data));
 }
 checkStepNumbers(steps);
+checkSourceUrls(badSources);
 const prefixes = ids.map(id => JSON.parse(readFileSync(join('areas',id,'data.js'),'utf8').slice(12,-1)).cachePrefix);
 for (const path of ['site','site/redrock','site/new/child','site/../site/other']) assert.throws(()=>legacyDirectory(path),/--legacy/);
 assert.equal(new Set(prefixes).size, ids.length);
@@ -621,6 +689,7 @@ async function checkArea(id, root, site) {
   const body = ui.routeBody(sec,0);
   assert.doesNotMatch(body,/Copied|<details|Neighbor/);
   assert.ok(body.includes('src="https://example.org/p.jpg"'));
+  checkNeighbors(load,base);
   const unverified = r => [...ui.routeBody({routes:[{...sample,note:undefined,...r}]},0)
     .matchAll(/<b>([^<]*)<\/b><span><span class="alert">未核实<\/span>/g)].map(m=>m[1]);
   for (const r of [{},{k:'mixed'},{k:'sport',p:2}]) assert.deepEqual(unverified(r),['器材','下撤']);
@@ -957,4 +1026,31 @@ function checkPitchLayout(load,base) {
     for (const [i,title] of titles.entries())
       assert.ok(html.includes('<div class="detail pitch"><b>'+title+'</b><span>'+pitches[i].t+'</span></div>'),title);
   }
+}
+
+function checkNeighbors(load,base) {
+  const ui = load();
+  const crag = ui.D.crags[0];
+  crag.kind = 'rope';
+  ui.S.crag = crag.key;
+  const line = (id,n,alone) => ({...base,id,n,ph:[],url:'https://example.org/route/'+id,...(alone ? {alone:true} : {})});
+  const routes = [
+    line('1','头单独',true), line('2','左二'), line('3','中单',true), line('4','中四'),
+    line('5','中五'), line('6','连单一',true), line('7','连单二',true), line('8','右八'), line('9','尾单独',true),
+  ];
+  const shown = (sec,i) => [...ui.routeBody(sec,i).matchAll(/<small>(.*?)<\/small>/g)].map(m=>m[1]);
+  const ordered = {ordered:true,routes};
+  const expected = [
+    '', '右边 #4 中四', '', '左边 #2 左二 · 右边 #5 中五',
+    '左边 #4 中四 · 右边 #8 右八', '', '', '左边 #5 中五', '',
+  ];
+  for (const [i,want] of expected.entries())
+    assert.deepEqual(shown(ordered,i),want ? [want] : [],
+      `第 ${i+1} 条线（${routes[i].n}）的左右邻线不对，请检查 engine/app.js 的 routeBody()`);
+  const lone = {ordered:true,routes:[line('1','头单独',true),line('2','独线'),line('3','尾单独',true)]};
+  assert.deepEqual(shown(lone,1),[],'排头和排尾都是 alone 时两边都不应显示，请检查 engine/app.js 的 routeBody()');
+  const unordered = {ordered:false,routes};
+  for (const [i,r] of routes.entries())
+    assert.deepEqual(shown(unordered,i),[],
+      `ordered 为 false 时第 ${i+1} 条线（${r.n}）不应显示左右邻线，请检查 engine/app.js 的 routeBody()`);
 }

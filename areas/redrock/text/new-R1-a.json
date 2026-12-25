@@ -1,0 +1,377 @@
+{
+  "crags": {
+    "ragged-edges-area": {
+      "warn": {
+        "zh": "从墙顶下来，Ragged Edges 和它右边的线面朝岩壁往右走就行，好几个人都说好走。左半边的线多半要绳降：Crooked Crack 顶上有链条站，要 70 米绳；Midnight 一带用后壁上共用的挂片站；Revoked 顶上是套着扁带的树，先检查扁带，2019 年有人劝改用右边新装的挂片站，多半就是 Midnight 那个，怎么走过去没人说过；Tonto 顶上 2026 年 6 月有人说新装了带降环的挂片，在大平台左边（面朝岩壁）、隔着一道小裂口，60 米绳够不够没人说过，以前只能从树上降，绳子容易卡。这里人多，有人说想爬的线常常已经有人。",
+        "en": "To get down from Ragged Edges and the routes to its right, walk off to climber's right, which several parties found easy. Routes farther left mostly need a rappel. Crooked Crack has chains but takes a 70 m rope. The lines around Midnight share bolts on the back wall. Revoked has a slung tree on top, so check the slings. In 2019 a climber asked people to use new bolts to its right instead, most likely the Midnight ones, but nobody says how to get over to them. On top of Tonto a climber in June 2026 reported new bolts with rap rings, to the left (facing the wall) on the big ledge, across a small gap. Nobody has said whether a 60 m rope reaches from them. Before that everyone used the trees there, where ropes tend to stick. It gets busy here, and one climber said to expect someone on the line you want."
+      }
+    },
+    "childrens-crag": {
+      "warn": {
+        "zh": "岩画等遗址及周围 15 米内禁止攀爬，部分线路已关闭。先核对现场标示。牌子被人拿走过，没看到牌子不等于开放。石板上的 Sumo Greatness、Ice Climb 和 Dean's List 这些年断了不少抓点，2018 年以来三条都有人说比原来难。这面墙的线一般从崖顶往右走下来，从左端过来有一处很临空，好几个人提醒过，岩架上还有碎石。",
+        "en": "Climbing is prohibited on and within 15 m (50 ft) of cultural sites including rock art. Some lines are closed. Check posted restrictions first. Signs here have been taken away before, so no sign does not mean open. Many holds have broken on the slab routes Sumo Greatness, Ice Climb and Dean's List, and since 2018 climbers have found all three harder than before. Routes on this wall generally walk off to the right along the top. Coming from the left end there is one very exposed spot that several climbers warn about. There is loose scree on the shelf too."
+      }
+    },
+    "jabba-the-hutt-rock": {
+      "way": {
+        "zh": "从 Red Spring 停车场沿标记步道向西上坡，对准第一面朝东、有竖直细缝的大墙。到 Classic Corner 所在的大墙正下方就停，找并排的三块圆顶岩壁，每块中间都有裂缝。有人说从下面不好认，墙比听起来高，还得手脚并用往上走一截。",
+        "en": "Follow the marked uphill trail west from Red Spring parking toward the first east-facing cliff with fine vertical cracks. Stop below the upper wall of Classic Corner at three rounded buttresses, each split by a central crack. One party found it hard to pick out from below. The wall sits higher than it sounds, and you still have to scramble up a way."
+      }
+    },
+    "gnat-man-crag": {
+      "sun": {
+        "zh": "朝东北，上午过半就进阴影，有人说盛夏要到下午才阴。内角里有中等难度的裂缝。",
+        "en": "Northeast-facing, with shade from midmorning on, though one climber says it comes only in the afternoon at the height of summer. Moderate cracks in corners."
+      }
+    },
+    "amusement-park": {
+      "warn": {
+        "zh": "左起第 2 个顶站（Demon Drop 和 Haunted House 共用）右边那颗挂片，2022 年松得能用手拧下来，先检查。不少线最难的动作在第 1 个挂片以下，带上预挂杆。2025 年有人说，右边（应该是右墙六条，Big Dipper 到 Thunderbolt）断过不少手点，多半比标的难，最后一个挂片离顶站也远，刚学领攀的先爬左边。主墙九条都标 5.7，有的可能是 5.6 或 5.8。",
+        "en": "The right bolt of the second anchor from the left (shared by Demon Drop and Haunted House) was loose enough to unscrew by hand in 2022, so check it first. Many routes are hardest below the first bolt, so a stick clip helps. In 2025 a climber said the right side, most likely the six routes on the right wall (Big Dipper to Thunderbolt), had lost a lot of holds, mostly felt harder than graded and had its last bolts well below the anchors. Newer leaders should start on the left. All nine lines on the main wall are listed at 5.7, but some may really be 5.6 or 5.8."
+      }
+    }
+  },
+  "routes": {
+    "108781019": {
+      "loc": {
+        "zh": "夹在 Cocopuss 和 Stupid Cat 中间，从细缝和岩洞下面起步。",
+        "en": "Between Cocopuss and Stupid Cat. Start below the seams and pockets."
+      }
+    },
+    "107339211": {
+      "warn": {
+        "zh": "墙脚戴头盔：2013 年大石板砸中起步处，2021 年左边放包处有人被砸破头。第 4 站一带的挂片 2026 年有人说又松又没装对，别只靠它。Town Dogs、The Woodsman 也用这个起步，后者绳降会横过来。",
+        "en": "Wear a helmet on the ground too. In 2013 big slabs slid down and hit the start, and in 2021 a rock cut the head of someone sitting at the usual pack spot on the left. In 2026 a climber found the bolts around belay 4 loose and badly installed, so do not rely on them alone. Town Dogs and The Woodsman use this start too, and anyone rappelling The Woodsman crosses this route."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "在黑亮的直壁上往上爬，开头约 7.5 米最难。大把手断过不止一次，现在小点更多，2024 年以来三个人都说偏难。薄岩片也脆，轻点抓。雨后别爬：2015 年 10 月大雨后，有人掰断了一个关键的点，起步的平石也顺沟滑下约 1.5 米。",
+            "en": "Climb vertical varnish, hardest in the first 7.5 m (25 ft). Jugs have broken more than once, so expect more edges now. Since 2024 three climbers have found it hard for the grade. Thin flakes are brittle too, so pull gently. Stay off after rain. In October 2015, after heavy rain, someone broke a key hold here, and the flat starting block slid about 1.5 m (5 ft) down the gully."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/107339211/big-bad-wolf",
+        "https://www.mountainproject.com/route/105732266/physical-graffiti",
+        "https://www.mountainproject.com/route/116490330/town-dogs-and-coyotes",
+        "https://www.mountainproject.com/route/120094953/the-woodsman"
+      ]
+    },
+    "105732266": {
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿一道点很多的内角往上，翻过一个小屋檐，到双挂片站。Over the Hill 和 In Through the Out Door 的人也用这个站，还有人在这里架顶绳，会挤。开头约 6 米最陡最难，但保护好放。想从这里下来：站离地约 29 米，一条 60 米绳只多出约 1 米，有人这样到过地，绳尾一定打结。",
+            "en": "Follow the featured corner past a small roof to two bolts. Climbers on Over the Hill and In Through the Out Door use this belay too, and others hang top-ropes from it, so it gets crowded. The first 6 m (20 ft) are the steepest and hardest, but gear is good. To retreat from here, the belay is about 29 m (95 ft) up, so a single 60 m rope has only about 1 m (3 ft) to spare. Climbers have reached the ground that way, but always knot the ends."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/105732266/physical-graffiti",
+        "https://www.mountainproject.com/area/105732012/riding-hood-wall",
+        "https://www.mountainproject.com/route/107339211/big-bad-wolf",
+        "https://www.mountainproject.com/route/105732269/over-the-hill-to-grandmothers-house",
+        "https://www.mountainproject.com/route/114615096/in-through-the-out-door"
+      ]
+    },
+    "120081190": {
+      "sun": {
+        "zh": "有人说绕过墙角这边是阴面，不像主墙上午过半就开始晒。",
+        "en": "One climber found it in shade around the corner, unlike the main wall, which gets sun from midmorning on."
+      },
+      "warn": {
+        "zh": "2018 年还没打挂片时，有人在墙角这边爬了一条满是大点的陡线，说石头碎得厉害，多半就是这条。现在怎么样没人说过。",
+        "en": "In 2018, before the bolts went in, someone climbed a steep line of jugs around this corner and found the rock very chossy. It was most likely this route. Nobody says how it is now."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120081190/grit-your-teeth",
+        "https://www.mountainproject.com/area/105864749/cut-your-teeth-crag"
+      ]
+    },
+    "107431375": {
+      "warn": {
+        "zh": "要先爬的 Penny Lane 就有不少松石，好几个人说过。横切到屋檐下那截岩石也很差：有人手刚碰到一个点，它就整块掉了下来，人只好退回去。每个点先试再用力。",
+        "en": "Penny Lane, which you climb first, already has plenty of loose rock, as several climbers warn. The rock on the traverse to the roof is poor too. One climber had a hold come off at a touch and retreated. Test before pulling."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107431375/goose-poop-roof",
+        "https://www.mountainproject.com/route/105733043/penny-lane"
+      ]
+    },
+    "200740679": {
+      "loc": {
+        "zh": "Pending Disaster 和 Cherry DaBomb 之间，岩壁往里凹的那一块。左侧烟囱起步和头 2 个挂片跟 Atavistic Impulse 共用，再往左约 0.6 米是 Atavism 的起步。",
+        "en": "In the recess between Pending Disaster and Cherry DaBomb. Atavistic Impulse shares the start on the left, up the chimney, and climbers on it may clip the first 2 bolts. Atavism starts about 0.6 m (2 ft) farther left."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/200740679/misbehaving-raven",
+        "https://www.mountainproject.com/route/202927763/atavistic-impulse",
+        "https://www.mountainproject.com/route/202927748/atavism"
+      ]
+    },
+    "202927669": {
+      "warn": {
+        "zh": "起步那几步就很难，最好用预挂杆先把第一个挂片挂上。Carpetbeggar 往左收尾的人也会爬最后那道屋檐，用同一个顶站。",
+        "en": "The opening moves are hard, so it is best to stick-clip the first bolt. Climbers finishing left on Carpetbeggar also climb the last roof and use the same anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/202927669/triple-ache",
+        "https://www.mountainproject.com/route/202927691/carpetbeggar"
+      ]
+    },
+    "120185041": {
+      "loc": {
+        "zh": "在 Penny Lane 和 Pending Disaster 之间，找一个位置很低、由三个挂片组成的保护站。器械线 Not So Smart 就是同一条线。",
+        "en": "Between Penny Lane and Pending Disaster, look for a low three-bolt anchor. The aid route Not So Smart is this same line."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120185041/the-distance",
+        "https://www.mountainproject.com/route/116368509/not-so-smart"
+      ]
+    },
+    "105916629": {
+      "loc": {
+        "zh": "从主墙中央那道烟囱往右数，第二条线。Slot Machine 和它同一个起步，先挂左边挂片的是那条。",
+        "en": "Second line right of the central chimney on the main wall. Slot Machine shares the start, and it is the one that clips the bolt on the left first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105916629/gimme-back-my-bullets",
+        "https://www.mountainproject.com/route/106959205/slot-machine"
+      ]
+    },
+    "106133493": {
+      "loc": {
+        "zh": "在 Ragged Edges 这面墙的左侧。左边约 4.5 米还有一道裂缝，那是 Unknown crack，别认错。",
+        "en": "On the left side of Ragged Edges Area. The crack about 4.5 m (15 ft) farther left is a different route, Unknown crack."
+      },
+      "descent": {
+        "zh": "从顶上带链条的双挂片站降到起步平台，2016 年起就有这个站。2017 年有人说到链条站约 36 米，没有标的 46 米那么长。一条 70 米绳对折 35 米，算下来还差一点：多数人靠绳子的弹性刚好够到，有人差半米，2021 年有一队差了约 3 米，倒攀下来的。绳尾一定打结。\n绳子短于 70 米，就往右（面朝岩壁）走到 Tonto 顶上再降。2026 年 6 月有人说那里新装了带降环的挂片，在大平台左边、隔着一道小裂口的地方，可能就是 10 月有人提到的 Kemosabe 顶站。从新站到地有多长没人说过，Kemosabe 标约 30.5 米，照它算 60 米绳对折差一点，先核实。以前都是从套着扁带的树上降：标约 27 米，可好几个人说一条 60 米绳要靠拉长才刚好到地，剪短过的绳子就不够，绳尾一定打结。从树上降还容易卡绳，岩沿已经磨出深槽，2021 年有人说两棵树的站都卡过，绳子要靠右（面朝岩壁）放，离裂缝远一点。降的时候直着从屋檐上下去，往左绕反而会荡。\n近一点的 Revoked 顶上也有带降环的树，要手脚并用下一小段，沟里有水时不好走。2019 年 4 月有人说它右边新装了挂片站，劝大家别再用树，多半就是 Midnight 正上方后壁上那个，怎么走过去、要多长的绳都没人说过。2016 和 2019 年都有人只带一条 60 米绳，从 Revoked 那里下来过。可是它标约 40 米，60 米和 70 米绳对折都不够，他们降到哪里没有写明，先核实。",
+        "en": "Rappel from the two bolts with chains on top to the starting ledge. They have been there since 2016. In 2017 one climber put the chains at 36 m (117 ft), not the listed 46 m (150 ft). A doubled 70 m rope gives 35 m, which on paper falls slightly short. Most parties just touch down on rope stretch, some end up half a meter (2 ft) short, and one in 2021 was about 3 m (10 ft) short and downclimbed. Always knot the ends.\nWith less than a 70 m rope, walk climber's right and rappel from the top of Tonto. In June 2026 a climber reported new bolts with rap rings there, to the left on the big ledge, across a small gap. They may be the Kemosabe anchor that another climber mentioned that October. Nobody has given the drop from them. Kemosabe is listed at 30.5 m (100 ft), slightly more than a doubled 60 m rope covers, so check first. Until then everyone used the slung tree. The pitch is listed at 27 m (90 ft), but several climbers say a single 60 m rope only just touches down on stretch, so one that has been cut is too short. Always knot the ends. Ropes also stick when you rappel from the tree. The edge is worn into deep grooves, and one climber had jams at both tree stations by 2021. Run the rope down the right side (facing the wall), well away from the crack, and go straight over the roof. Sidestepping left only sets you up to swing.\nRevoked, closer by, has a tree with rings too. It takes a short scramble down, awkward when water runs in the groove. In April 2019 a climber reported a new bolted anchor to its right and asked people to spare the tree. It is most likely the one on the back wall above Midnight. Nobody says how to reach it from here or what rope it takes. Parties with a single 60 m rope came down by Revoked in 2016 and 2019. But that route is listed at 40 m (130 ft), too long for a doubled 60 m or 70 m, and they don't say where they landed, so check first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106133493/crooked-crack",
+        "https://www.mountainproject.com/route/105732836/chicken-eruptus",
+        "https://www.mountainproject.com/route/105732446/tonto",
+        "https://www.mountainproject.com/route/106393583/revoked",
+        "https://www.mountainproject.com/route/105732944/kemosabe",
+        "https://www.mountainproject.com/route/109748067/unknown-crack",
+        "https://www.mountainproject.com/route/107337055/midnight"
+      ]
+    },
+    "107337055": {
+      "descent": {
+        "zh": "出顶后，正上方的后壁上有一个几条线共用的挂片下降站。2019 年有人劝大家用它，别再绕那棵树。2026 年 10 月有人提醒，绳子别落进右边 Go Ahead and Jump 的裂缝，说的多半就是这个站。这条线标约 18 米，站比出顶的地方还高，要多长的绳没有写明，先核实。",
+        "en": "Use the shared bolted rappel on the back wall straight above the finish. A climber in 2019 asked people to use it and spare the tree. In October 2026 another, most likely talking about this same anchor, warned against letting the rope drop into the crack of Go Ahead and Jump on the right. The pitch is listed at 18 m (60 ft) and the anchor sits higher than the finish. Rope length isn't given, so check first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107337055/midnight",
+        "https://www.mountainproject.com/route/105732947/go-ahead-and-jump"
+      ]
+    },
+    "105732836": {
+      "loc": {
+        "zh": "在 Ragged Edges 右边 2 到 3 米，找一枚位置很高的挂片。约 8 米处离地 3 到 4 米的低挂片是 Aikido Gun Boy，难得多，还可能落地，别跟错。",
+        "en": "Look 2–3 m (5–10 ft) right of Ragged Edges for a high first bolt. The low bolt about 8 m (25 ft) right of Ragged Edges, 3 to 4 m (10 to 12 ft) up, is Aikido Gun Boy, far harder and with ground-fall risk. Don't start there."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732836/chicken-eruptus",
+        "https://www.mountainproject.com/route/105732437/ragged-edges",
+        "https://www.mountainproject.com/route/105732446/tonto",
+        "https://www.mountainproject.com/route/105732944/kemosabe",
+        "https://www.mountainproject.com/route/106554115/aikido-gun-boy"
+      ]
+    },
+    "107793518": {
+      "descent": {
+        "zh": "有自己的顶站，在 Ragged Edges 第 1 站左边、高度一样，有人说离地约 18 米，线路标的是约 15 米。能不能直接从上面放绳下来没有写明，到了先看清楚再决定。",
+        "en": "The line has its own anchor, left of the first Ragged Edges anchor and level with it. One climber puts it at about 18 m (60 ft) up, while the climb is listed at 15 m (50 ft). Whether you can lower straight off it isn't stated, so look it over first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107793518/plan-f-early-exit",
+        "https://www.mountainproject.com/route/105733169/plan-f"
+      ]
+    },
+    "105844485": {
+      "warn": {
+        "zh": "文化遗址和周围 15 米以内都不许攀爬。牌子被人拿走过，没看到牌子不等于开放。这条在 Tarzan's Arm 左边，有本指南把它右边的 Mitten's Revenge 也标成这个名字，那条没弄清楚也别爬。",
+        "en": "Climbing on or within 15 m (50 ft) of cultural sites is prohibited. Signs here have been taken away before, so no sign does not mean open. This route is left of Tarzan's Arm. One guidebook also puts the name on Mitten's Revenge, to the right of Tarzan's Arm. Don't climb that one either until you are sure."
+      },
+      "descent": {
+        "zh": "不要爬这条。万一人已经在顶上：这面墙的线一般从崖顶往右（面朝岩壁）走下来。从左边 Peaches 往右走的人说，路上有一处很临空，岩架上还有碎石，从这里会不会经过没人说过。",
+        "en": "Don't climb this route. If you are already on top, routes on this wall generally walk off to climber's right. Climbers coming from Peaches on the left mention one very exposed spot and loose scree on the shelf. Nobody says whether you pass them from here."
+      }
+    },
+    "105732950": {
+      "descent": {
+        "zh": "这条线已经关闭，不要爬。万一人已经在顶上：从树上绳降，要两条绳才到得了地。标约 37 米，一条 70 米绳对折只有 35 米，2016 年以来好几个人说到不了地。往右走下来有一处很临空，岩架上还有碎石，2023 年有人看了一眼就退回来绳降。",
+        "en": "The route is closed, so don't climb it. If you are already on top, the rappel from the tree needs two ropes to reach the ground. The drop is listed at 37 m (120 ft) and a doubled 70 m rope gives only 35 m. Several climbers since 2016 say one is not enough. The walk-off to the right has one very exposed spot and loose scree on the shelf, and in 2023 a party took one look and went back to rappel."
+      },
+      "warn": {
+        "zh": "文化遗址和周围 15 米以内都不许攀爬。2015 年管理员当面说过这条关了，牌子却总被拿走，2023 年有人没看到牌子就爬了。没有牌子不等于开放。右边 Son of a Peacher Man 的上半截就是这条，也别爬。",
+        "en": "Climbing on or within 15 m (50 ft) of cultural sites is prohibited. In 2015 a ranger told climbers in person that this route was closed and that the sign kept being taken down. In 2023 someone climbed it after finding no notice. No sign does not mean it is open. The upper part of Son of a Peacher Man, to the right, is this same route, so stay off that one too."
+      }
+    },
+    "105733115": {
+      "pitches": [
+        {},
+        {},
+        {
+          "t": {
+            "zh": "先走到平台最里面的右角，再往左看，有一道窄斜台通向左上方。别往右进短烟囱，那是 Tinkerbellfusse，标 X，最后约 15 米没有保护，不少人走错过。沿斜台往上，快到跟前才看得见挂片。从挂片左边直上，进一道朝右的细内角，再往右上到站。挂片前后都要放保护，不然掉下来会荡出去，跟攀的人也一样。",
+            "en": "From the back right, look left for a narrow ramp. Do not go right into the short chimney. That is Tinkerbellfusse, rated X, with no gear for the last 15 m (50 ft), and plenty of people have strayed onto it. Follow the ramp left to a bolt hidden until close. Climb just left of it to a thin corner, then angle right. Place gear both before and after the bolt, or a fall becomes a big swing, for the second too."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/105733115/birdland",
+        "https://www.mountainproject.com/area/105732063/brass-wall",
+        "https://www.mountainproject.com/route/106207526/tinkerbellfusse"
+      ]
+    },
+    "112499569": {
+      "descent": {
+        "zh": "顶站是两个挂片。直着往下降，应该就到起步的 No Laughing Matter 第 2 站，2024 年 11 月有人推荐从这里下。这一段标约 30.5 米，60 米绳对折不够，先核实。再照 No Laughing Matter 的下撤到地。",
+        "en": "The top anchor has two bolts. Rappel straight down, which should bring you back to belay 2 of No Laughing Matter. In November 2024 a climber recommended this way off. The pitch is listed at 30.5 m (100 ft), too long for a doubled 60 m rope, so check first. Then follow the No Laughing Matter descent to the ground."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/112499569/alternative-facts",
+        "https://www.mountainproject.com/route/125464651/varnishing-fact",
+        "https://www.mountainproject.com/route/105789533/no-laughing-matter"
+      ]
+    },
+    "125550812": {
+      "descent": {
+        "zh": "怎么下来没人说过，先核实。顶上就是 Super S 起步的平台，多半可以照 Varnishing Fact 的下撤走。从这条上来不经过半高的大平台，没法先看那里的站，按两条 60 米绳准备。",
+        "en": "How to get down is not stated, so check first. It ends on the ledge where Super S starts, so the Varnishing Fact descent most likely works. This way up does not pass the big ledge halfway, so you cannot look at its stations first. Plan on two 60 m ropes."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/125550812/super-greens",
+        "https://www.mountainproject.com/route/125464651/varnishing-fact",
+        "https://www.mountainproject.com/route/105789533/no-laughing-matter"
+      ]
+    },
+    "126261607": {
+      "descent": {
+        "zh": "要带 70 米绳才下得来。按标的长度（约 33.5 米）算，70 米绳对折只多出约 1.5 米，未必够，60 米绳更不够。从哪个站降、降到哪一层平台都没有写明，先核实。降回起步的平台以后，多半可以照 Varnishing Fact 的下撤走。",
+        "en": "You need a 70 m rope to get down. Going by the listed 33.5 m (110 ft), a doubled 70 m has only about 1.5 m (5 ft) to spare and may not reach, and a 60 m is too short. Which station to use and where you land are not stated, so check first. Once back on the ledge where it starts, the Varnishing Fact descent most likely works."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/126261607/shifting-narratives",
+        "https://www.mountainproject.com/route/125464651/varnishing-fact"
+      ]
+    },
+    "109971768": {
+      "loc": {
+        "zh": "起步和左边的 Chocolate Covered Bacon 是同一处，翻上黑色岩漆后，那条跟着指缝略往左，这条往右上。也可以先爬旁边的线，比如 Black Hole 第 1 段，再架顶绳爬这条。",
+        "en": "Shares its start with Chocolate Covered Bacon on the left. Once you are up on the black varnish, that route follows a finger crack slightly left and this one goes up and right. You can also lead a neighboring line, such as pitch 1 of Black Hole, and top-rope this one."
+      },
+      "descent": {
+        "zh": "2024 年 12 月有人说顶上有了自己的站，降下来要多长的绳没人说过。这条标的是约 30.5 米，60 米绳对折不够，先核实。",
+        "en": "In December 2024 a climber said the route now has its own anchor on top, but the rope length for getting down is not stated. Going by the listed 30.5 m (100 ft), a doubled 60 m rope is too short, so check first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/109971768/cut-away",
+        "https://www.mountainproject.com/route/106934339/chocolate-covered-bacon"
+      ]
+    },
+    "106326637": {
+      "descent": {
+        "zh": "有人用一条 70 米绳轻松放到地面。长度说法不一：这里标的是约 30.5 米，也有书上写约 43 米。照短的算，60 米绳对折也不够，先核实。从 Raptor 和 Super S 下来的人，最后一降也用这个顶站。",
+        "en": "One climber lowered to the ground easily on a 70 m rope. Lengths disagree: 30.5 m (100 ft) here, but 43 m (140 ft) in one guidebook. Even by the shorter figure, a doubled 60 m rope is too short, so check first. Climbers coming down from Raptor and Super S use this anchor for their last rappel too."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106326637/sky-dive",
+        "https://www.mountainproject.com/route/120087527/raptor",
+        "https://www.mountainproject.com/route/125464673/super-s"
+      ]
+    },
+    "105732362": {
+      "gear": {
+        "zh": "岩塞加到 2 号的机械塞就够，三个人都没用上 3 号。顶站是挂片，和 Heavy Spider Karma 共用，Sniveler 的人也会过来用。",
+        "en": "Nuts and cams up to #2 are enough. Three climbers never placed a #3. The bolted anchor is shared with Heavy Spider Karma, and climbers on Sniveler come over to use it too."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732362/topless-twins",
+        "https://www.mountainproject.com/route/105732359/heavy-spider-karma",
+        "https://www.mountainproject.com/route/105939256/sniveler"
+      ]
+    },
+    "105732350": {
+      "loc": {
+        "zh": "在 Topless Twins 附近，在它左边还是右边说法不一，认岩面更可靠：又黑又光，一条细缝往上通到一个巨大的圆形岩洞。左边紧挨着 Mystery Mushroom，那条线的人会横过来用这个顶站。",
+        "en": "Close to Topless Twins, though accounts differ on which side of it. Go by the rock: a thin seam runs up polished black rock to a huge round pocket. Mystery Mushroom is right beside it on the left, and climbers on that route traverse over to use this anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105732350/mushroom-people",
+        "https://www.mountainproject.com/route/105732680/mystery-mushroom"
+      ]
+    },
+    "120294847": {
+      "warn": {
+        "zh": "第 2 段有一截碎岩块，保护不好放。有人觉得不止 5.10b，更像 5.10+ 到 5.11-，要看身高。有本书的照片把右边的 Psycho Date（标 5.10b，往左走 5.10d）画到了这条的前半截上，别走错。",
+        "en": "Gear is sparse through the blocky rock on pitch 2. One climber thinks it is harder than 5.10b, more like 5.10+ to 5.11- depending on your height. A guidebook photo wrongly runs Psycho Date (listed at 5.10b, or 5.10d if you go left), which is to the right, up the first half of this pitch, so do not follow it."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120294847/birdlaw",
+        "https://www.mountainproject.com/route/106361654/psycho-date"
+      ]
+    },
+    "106608242": {
+      "loc": {
+        "zh": "从那道明显屋檐的右下角起步。有的指南把这条标成 The Rest is Silence。",
+        "en": "Find the obvious roof and start at its lower right. Some guidebooks call this one The Rest is Silence."
+      },
+      "gear": {
+        "zh": "只能顶绳。上面 The Hamlet 墙脚右侧的斜坡上有三组顶绳站，2015 年已经换成胶栓，有人说这条多半用最右边那组最合适，中间那组也行。以前是 2 个挂片、没有链条，现在有没有链条不清楚。",
+        "en": "Top-rope only. The anchors are on the ramp at the right side of The Hamlet above, three of them, rebuilt with glue-in bolts by 2015. One climber thought the one farthest right was probably best for this route and got by fine on the middle one. It used to be two bolts with no chains. Whether there are chains now is not clear."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106608242/the-madness-and-the-method",
+        "https://www.mountainproject.com/area/106118838"
+      ]
+    },
+    "106703738": {
+      "loc": {
+        "zh": "走仰角左侧，在 What Dreams May Come 右边。再右边是 The Madness and the Method，有的指南把这条也标成那个名字。",
+        "en": "Takes the left side of the overhang, right of What Dreams May Come. The next line right is The Madness and the Method, and some guidebooks give this one that name as well."
+      },
+      "gear": {
+        "zh": "顶绳线。上面 The Hamlet 墙脚右侧的斜坡上有三组顶绳站，2015 年已经换成胶栓，两个人都说这条用中间那组最顺。以前是 2 个挂片、没有链条，现在有没有链条不清楚。",
+        "en": "Top-rope. The anchors are on the ramp at the right side of The Hamlet above, three of them, rebuilt with glue-in bolts by 2015. Two climbers say the middle one suits this route best. It used to be two bolts without chains. Whether there are chains now is not clear."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106703738/monis-money",
+        "https://www.mountainproject.com/route/106608242/the-madness-and-the-method",
+        "https://www.mountainproject.com/area/106118838"
+      ]
+    },
+    "118289757": {
+      "warn": {
+        "zh": "注意落石，戴头盔。2020 年有人说头 12 米岩石大多不错，已经清过不少，但这条还有些松动、听着不对劲的石头。",
+        "en": "Watch for rockfall and wear a helmet. In 2020 a climber found the first 12 m (40 ft) mostly good rock, already well cleaned up, but still noted some loose or suspect-sounding rock on the route."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118289757/stand-dumb-and-speak-not",
+        "https://www.mountainproject.com/route/118289745/contageous-blastments"
+      ]
+    },
+    "107102936": {
+      "warn": {
+        "zh": "起步处在最后一组顶绳站右边约 8 米，中间要过一两步暴露的三级地形。不放心就从顶绳站拉绳保护过去，有两队这样做过。有人说左边 Stand Dumb and Speak Not 墙脚那 2 个保护挂片空着时，拉绳也方便。",
+        "en": "The start is about 8 m (25 ft) right of the last top-rope anchor, across one or two exposed 3rd-class moves. If they worry you, rope up from the top-rope anchors, as two parties have done. One climber suggests the 2 belay bolts at the base of Stand Dumb and Speak Not, to the left, as another handy place to do it when nobody is using them."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107102936/rosencrantz",
+        "https://www.mountainproject.com/route/118289745/contageous-blastments",
+        "https://www.mountainproject.com/route/118289757/stand-dumb-and-speak-not"
+      ]
+    },
+    "106337101": {
+      "gear": {
+        "zh": "8 个挂片，顶站有下降钩。",
+        "en": "Eight bolts to lowering hooks."
+      }
+    }
+  }
+}

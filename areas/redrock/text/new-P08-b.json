@@ -1,0 +1,263 @@
+{
+  "crags": {
+    "yin-and-yang-cliff": {
+      "way": {
+        "zh": "从 Kraft Mountain 停车场西端向西北接上 Kraft Mountain Loop Trail，绕山西侧爬上陡坡，翻过鞍部。步道开始下坡不久，右边露出岩壁朝西的一面，爬完也是从这一侧走下来。从 Miniwanka 到 Mamma Got Wanked 五条短线都在这一面，路上看得见一个凹角，左边是指缝，右边是宽缝。Yin and Yang、Atman 那几条在另一面，这里看不见：沿右下方的攀岩小径穿过一个明显的缺口，再往右看，就是有裂缝的短墙。",
+        "en": "From the west end of Kraft Mountain parking head northwest onto Kraft Mountain Loop Trail. Climb the steep west side of the mountain and cross the saddle. As the trail starts down, the west face of the cliff shows on your right. This is also the walk-off side. Five short routes, from Miniwanka to Mamma Got Wanked, are on this face. Look for an alcove with a finger crack on the left and an offwidth on the right. Yin and Yang, Atman and their neighbors are on the other side, out of sight from here. Take the climbers’ path down right through an obvious notch, then look right for the short crack wall."
+      }
+    },
+    "winter-heat-wall": {
+      "warn": {
+        "zh": "Nuttin Could be Finer 顶上没有固定站，要用长扁带套住崖沿往里约 12 米的两块大石头，怎么下来看那条线。西侧上鞍部的路很陡。Calico Basin 不过收费站，无需预约。Kraft Mountain 停车场车位少。",
+        "en": "Nuttin Could be Finer has no fixed anchor. Sling the two boulders about 12 m (40 ft) back from the edge, and see that route for the ways down. The west approach climbs steeply to the saddle. Calico Basin bypasses the fee station and needs no reservation. Parking is limited at Kraft Mountain."
+      }
+    },
+    "tank-peak-east-face": {
+      "warn": {
+        "zh": "这里的进山时间是徒步绕到上层的估算，爬 Full Disclosure 和 Full Spate 要从更低处起步。Calico Basin 不过收费站、无需预约，但 Kraft Mountain 停车场车位少。",
+        "en": "This approach estimate is for scrambling to the upper ledge, while Full Disclosure and Full Spate start much lower down. Calico Basin bypasses the fee station and needs no reservation, though parking at Kraft Mountain is limited."
+      }
+    }
+  },
+  "routes": {
+    "121779727": {
+      "loc": {
+        "zh": "Sandy Hole 左边有一块房子那么大的卡石，和 Glass Elevator 同在它底下起步。背包和器材先卸下来，从卡石下面的窄洞钻上岩台再吊上去，也可以从外面爬带沙的岩面。",
+        "en": "Left of Sandy Hole is a chockstone as big as a house. Glass Elevator starts under it too. Take off your pack and gear, squeeze through the tunnel below it to a ledge and haul them up. Or climb the sandy face outside."
+      },
+      "pitches": [
+        {},
+        {},
+        {
+          "t": {
+            "zh": "出站有一两步要琢磨，往上容易一截，再撑着两壁上去。到屋檐下抓大把手荡到右边，刚进手缝那一两步最难，好在保护好放。缝细成一条线之前就往左跨，在岩棱旁直上到上面的屋檐底下，再往左横约 4 步到小岩台。",
+            "en": "Work out a move or two off the belay, then easy ground leads into the box. Stem up it to a roof and swing right on a jug. Getting into the hand crack is the crux, but the gear there is good. Before the crack closes to a seam, step left and climb straight up beside the arête to the next roof, then go left about 4 moves to a small ledge."
+          }
+        }
+      ]
+    },
+    "121779797": {
+      "pitches": [
+        {},
+        {},
+        {},
+        {},
+        {
+          "t": {
+            "zh": "从岩台往左走，到 Domestic Bliss 那道方形竖槽底下，那条线把这段标成 5.7。最好把站挪过来，从松树直接爬要约 55 米。先过一个陡鼓包，抓着大点上去，再接笔直的手缝到顶。",
+            "en": "Walk left along the ledge to the square shaft on Domestic Bliss, where the same pitch is graded 5.7. Move the belay there, because from the pine the pitch is about 55 m (180 ft). Climb a steep bulge on jugs to the straight hand crack and the top."
+          }
+        }
+      ]
+    },
+    "106085157": {
+      "loc": {
+        "zh": "Tunnel Vision 左边约 9 米的内角，头 9 到 12 米和 Eigerwand 共用。有人从内角稍靠左的地方起步，觉得容易些。别和 Tunnel Vision 认错，有队爬了三段才发现。",
+        "en": "A corner about 9 m (30 ft) left of Tunnel Vision. The first 9–12 m (30–40 ft) are shared with Eigerwand. One climber started slightly left of the corner and found that easier. Do not mistake it for Tunnel Vision. One party climbed three pitches before noticing."
+      },
+      "warn": {
+        "zh": "爬上去就不好往回撤：三队绳降时都卡了绳，其中两队第二天才取回来。烟囱有几处很窄，块头大的人挤得很苦，有人过不去，背包也别背在身上。天黑前要出来：有人天黑后一直爬到烟囱顶，那里没有出口，得倒攀回来。",
+        "en": "Retreat is hard. Three parties got ropes stuck while rappelling, and two of them had to return for them the next day. The chimney has tight spots that are a struggle for big climbers, and one could not get through. Do not wear a pack in there. Get out before dark. One climber who went on to the very top of the chimney after sunset found no exit, and you have to downclimb to reach it."
+      },
+      "descent": {
+        "zh": "第 3 段只到 Tunnel Vision 的隧道口，还要接着爬它的第 5、6 段才到顶，隧道里又滑又难放保护。到顶后走下来，第 1 步的左右按往上爬的方向算，后面按往下走的方向算：\n① 最后一段别爬到最顶，往左横到大平台上收绳。从平台背后往西南翻过一道约 4.5 米高的岩脊，进墙背后的沟。\n② 左转，跟着石堆顺沟往东南下。大多是 3 级地形，夹着几处 4 级倒攀，有的地方脚下很空。别离开石堆自己找路，有的岔路通到断崖边。\n③ 快到墙脚时往左出沟，沿墙脚小路走回起点。东西都带在身上的靠右走，直接接上主路。\n最难那截倒攀怎么过、要不要绳降，看 Tunnel Vision 的下撤。\n走原线往左上的，最后上到一个大岩台，也从那里接这条沟。\n想撤只能趁早：2025 年有人说第 1、2 段附近有两处带环的扁带。2026 年 11 月另有人说，过了第 1 段的扁带就没有能撤的地方了，要自己留塞子，绳子又容易卡。",
+        "en": "Pitch 3 only gets you to the mouth of the tunnel on Tunnel Vision. You still have to climb pitches 5 and 6 of that route, and the tunnel is slick and hard to protect. Then walk off. In step 1, left is as you climb. After that, it is as you walk down.\n① Do not climb to the very top on the last pitch. Traverse left to the huge ledge and unrope there. Behind it, scramble southwest over a rib about 4.5 m (15 ft) high into the gully at the back of the wall.\n② Turn left. Follow the cairns southeast down the gully, mostly class 3 with a few class 4 downclimbs and some exposure. Stay with the cairns, because some side tracks end at a drop.\n③ Near the base, leave the gully on the left and take the path along the wall back to the start. If you carried everything, keep right and join the main trail directly.\nFor the ways past the hardest downclimb, and whether to rappel, see the Tunnel Vision descent.\nThe original line, up and left, ends on a large ledge that joins the same gully.\nIf you want to bail, do it early. In 2025 a climber saw two sets of slings with rings around pitches 1 and 2. In November 2026 another found no way off beyond the slings on pitch 1 unless you leave gear, and the rope is likely to jam."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "内角里宽缝和屋檐挤在一起，头 6 米最难，约 5.7，保护放得牢。内角收到头，有人往右出去，抓点看不见但好抓，也有人往左翻上大石头。再沿大点往右上，经过旧扁带，进大烟囱自己搭站。路上有些石头是空心的。中途能停的地方不止一处，有人就在那块大石头顶上先停了一站。",
+            "en": "The wide crack and overhang in the corner are the crux, about 5.7 for the first 6 m (20 ft), with solid gear. Where the corner closes, some exit right on blind but good holds, others climb left onto a big block. Then trend up and right on big holds, past old slings, into the huge chimney and build a belay. Some of the rock on the way is hollow. You can split the pitch in several places. One party belayed on top of that block."
+          }
+        },
+        {
+          "t": {
+            "zh": "往烟囱深处一直往上，里面有大堆蝙蝠粪，靠右绕开。看到铺着沙的岩台就走对了。再直上挤过几处窄口，爬到和亮光一样高，就横着往外走，别再往上。上半截保护好不好放说法不一，横切前一定放好、接长，不然跟攀的人会荡出去。看见那颗生锈的旧挂片，就在附近搭站，再往上爬就只能半悬着搭了。",
+            "en": "Keep going deeper and higher, staying right of the big piles of bat guano, until you reach a ledge covered in sand. Squeeze straight up from there until you are level with the light, then traverse out and go no higher. Climbers disagree on how well the upper part protects. Get gear in and extend it before the traverse, or your second could swing out onto harder ground. Belay near the rusty old bolt at the exit. One climber who carried on past it ended up half hanging."
+          }
+        }
+      ]
+    },
+    "106282150": {
+      "warn": {
+        "zh": "除了第 2 段，别的几段保护都隔得有点远，第 4 段最明显，塞子也不太牢。第 1 站附近有根套着扁带的石柱，2008 年就有人说松得厉害，别碰，也别拿它做站。2025 年有人在第 1 段快到头时断了手点，掉了约 7.6 米。第 2 段到鼓包为止岩石不好，掉下来的石头正好朝着保护员。",
+        "en": "Every pitch but the second is a bit runout, pitch 4 most of all, where the gear is marginal too. Near the first belay is a pillar with slings around it that was already very loose in 2008. Do not touch it or belay from it. In 2025 a hold broke near the end of pitch 1 and the leader fell about 7.6 m (25 ft). The rock on pitch 2 is poor as far as the bulge, and anything that comes off falls toward the belayer."
+      },
+      "descent": {
+        "zh": "收在一根石柱顶上，从那里走下来，和 Tunnel Vision 是同一条路：\n① 从石柱背后往西南，进墙背后的沟。多半和 Tunnel Vision 一样，要先翻过一道约 4.5 米高的岩脊。\n② 左转，跟着石堆顺沟往东南下。大多是 3 级地形，夹着几处 4 级倒攀，有的地方脚下很空。别离开石堆自己找路，有的岔路通到断崖边。\n③ 快到墙脚时往左出沟，沿墙脚小路走回起点。东西都带在身上的靠右走，直接接上主路。\n最难那截倒攀怎么过、要不要绳降，看 Tunnel Vision 的下撤。",
+        "en": "You finish on top of a pillar and walk off the same way as from Tunnel Vision:\n① From behind the pillar go southwest into the gully at the back of the wall. As on Tunnel Vision, you probably have to scramble over a rib about 4.5 m (15 ft) high first.\n② Turn left. Follow the cairns southeast down the gully, mostly class 3 with a few class 4 downclimbs and some exposure. Stay with the cairns, because some side tracks end at a drop.\n③ Near the base, leave the gully on the left and take the path along the wall back to the start. If you carried everything, keep right and join the main trail directly.\nFor the ways past the hardest downclimb, and whether to rappel, see the Tunnel Vision descent."
+      },
+      "pitches": [
+        {},
+        {},
+        {
+          "t": {
+            "zh": "往上，再往右横约 7.6 米，到一道笔直的宽缝底下，这里就是 Tunnel Vision 隧道口的保护站一带。路上那几颗挂片应该是 Tele-vision 的。",
+            "en": "Go up, then right about 7.6 m (25 ft) to the foot of a straight wide crack, right by the belay at the mouth of the tunnel on Tunnel Vision. The bolts you pass probably belong to Tele-vision."
+          }
+        },
+        {
+          "t": {
+            "zh": "爬这道宽缝，从 Tunnel Vision 的隧道上方过去，再往左转进一串弯弯的内角，到石柱顶上的好岩台自己搭站。有几截 5.6 到 5.7，塞子隔得远，也不太牢。",
+            "en": "Climb the wide crack, which passes above the tunnel on Tunnel Vision, then cross left to a set of curving corners. Belay on gear at the good ledge on top of a pillar. Some of the 5.6 to 5.7 climbing is well above marginal gear."
+          }
+        }
+      ]
+    },
+    "105732851": {
+      "descent": {
+        "zh": "这条线一直爬到墙顶，和这面墙别的线走同一条沟下来：\n① 往西南翻过 Tunnel Vision 顶后面的岩脊，进墙背后的沟。从这条线的顶上怎么走过去没人说过，多半和从 Tunnel Vision 爬到最顶上差不多：有队翻过几块大石头，沿左边小沟上去，再翻过左边的墙进沟，也有人说上去了没有好走的路退回沟里。想避开最顶上，第 5 段末的大岩台有条小隧道，往左钻回 Tunnel Vision 的第 6 段。\n② 左转，跟着石堆顺沟往东南下。大多是 3 级地形，夹着几处 4 级倒攀，有的地方脚下很空。别离开石堆自己找路，有的岔路通到断崖边。\n③ 快到墙脚时往左出沟，沿墙脚小路走回起点。东西都带在身上的靠右走，直接接上主路。\n最难那截倒攀怎么过、要不要绳降，看 Tunnel Vision 的下撤。",
+        "en": "This route goes to the very top of the wall and shares the gully used by the other lines:\n① Go southwest over the rib behind the top of Tunnel Vision into the gully at the back of the wall. Nobody says how to get there from the top of this route. It is probably much the same as for people who top out on Tunnel Vision. One party crossed big boulders, went up a small gully on the left and climbed over the wall to its left, but another climber warns there is no easy way back to the gully from up there. To avoid the very top, use the small tunnel on the big ledge at the end of pitch 5, which cuts left to pitch 6 of Tunnel Vision.\n② Turn left. Follow the cairns southeast down the gully, mostly class 3 with a few class 4 downclimbs and some exposure. Stay with the cairns, because some side tracks end at a drop.\n③ Near the base, leave the gully on the left and take the path along the wall back to the start. If you carried everything, keep right and join the main trail directly.\nFor the ways past the hardest downclimb, and whether to rappel, see the Tunnel Vision descent."
+      },
+      "pitches": [
+        {},
+        {},
+        {},
+        {},
+        {
+          "t": {
+            "zh": "不钻隧道，沿正上方朝右的内角往上。贴着一层层鼓起来的外沿爬，别钻到里面，绳子才不涩，代价是塞子少。有几步 5.8，中间能歇。翻过三层到一个大岩台。岩台上有条小隧道，能往左钻回 Tunnel Vision，多半就是 Tunnel vision / stilgar variation 走的那条。",
+            "en": "Skip the tunnel and climb the right-facing corner directly above. Stay on the outer edges of the scoops, not deep inside, to keep the rope running, though that means less gear. There are a few 5.8 moves with rests between. After three scoops you reach another big ledge. A small tunnel there leads left back to Tunnel Vision, most likely the one used by the Tunnel vision / stilgar variation."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/105732851/stilgars-wild-ride",
+        "https://www.mountainproject.com/route/105732509/tunnel-vision",
+        "https://www.mountainproject.com/route/108141213/tele-vision",
+        "https://www.mountainproject.com/area/105732102/angel-food-wall",
+        "https://www.mountainproject.com/route/123759749/tunnel-vision-stilgar-variation"
+      ]
+    },
+    "105732473": {
+      "loc": {
+        "zh": "从 Tunnel Vision 往右走 30 米多一点，第一个有大松树的凹处，抬头能看见黄色岩面上的宽缝。可以先往右上手脚并用约 9 米，再往左横回大烟囱（Healy's Haunted House）左脚下的平台起步，有人认一块汽车大小的石头，有人认一棵小树。一直往右上走就是 Purblind Pillar。",
+        "en": "A little over 30 m (100 ft) right of Tunnel Vision, at the first alcove with a big pine. The wide crack you want splits the yellow face above. You can scramble up right about 9 m (30 ft), then cut back left to a platform at the left foot of the huge chimney of Healy's Haunted House and start there. One climber looked for a block the size of a car, another for a small tree. Straight on up right is Purblind Pillar."
+      },
+      "warn": {
+        "zh": "别当成轻松的 5.7，好几个人劝领 5.8 还吃力的人别来。第 5 段最险：去屋檐那截掉下来会砸到岩台，过了屋檐又有 6 到 15 米几乎放不了保护，有人说掉了可能没命。第 2 段宽缝里的薄岩片是空的，塞子信不过。第 4 段末的灌木站上方，斜坡上有块车门大小的岩片，2020 年整块掉下来，又被放了回去。现在还在不在没人说过，别碰。",
+        "en": "Not an easy 5.7. Several climbers say to stay away if leading 5.8 is still a fight for you. Pitch 5 is the dangerous one. On the way to the roof you could fall onto the ledge, and above it there is almost nothing to place for 6–15 m (20–50 ft). One party thought a fall there could be fatal. The thin flakes inside the wide crack on pitch 2 are hollow, so do not trust gear behind them. On the ramp directly above the bushy belay at the end of pitch 4 is a flake the size of a car door. In 2020 it came right off and was set back in place. Nobody has said whether it is still there, so leave it alone."
+      },
+      "descent": {
+        "zh": "走下来，石堆摆得很密，和 Tunnel Vision 走同一条沟。第 1 步的左右按往上爬的方向算，后面按往下走的方向算。\n① 从铺满大石头的平台往左绕过一块大石头，再往右上过一丛灌木，才约 4.5 米就能下到一条往左下的窄沟。另有人说，是经过一块竖着的尖岩片，再倒攀约 4.5 米的 4 级烟囱进窄缝，应该是同一处。没看上去那么难，怕的话系着绳子下。\n② 顺窄沟下不远，接上 Tunnel Vision 的下撤沟，跟着石堆往东南下。大多是 3 级地形，夹着几处 4 级倒攀，摔了会掉很远。两个人都说要靠右走，其中一个说，碰到觉得非绳降不可的地方就是走偏了。\n③ 快到墙脚时往左出沟，沿墙脚小路走回起点。东西都带在身上的靠右走，直接接上主路。\n2011 年有人说，沟里有一处，右边要从洞里往下钻约 6 米，洞顶压着松石，左边有扁带，能短降一次避开。可能就是 Tunnel Vision 下撤里那块黑色大岩块，过法看那条线。2016 年有人在沟里降了两次。\n直着翻上去收尾的，从最顶怎么接这条沟没人细说，只说要多一截不好走的倒攀。\n有人从顶上回到墙脚用了 30 到 40 分钟。走路的鞋带上去。",
+        "en": "Walk off down the same gully as Tunnel Vision. The way is thick with cairns. In step 1, left and right are as you climb. After that, they are as you walk down.\n① From the ledge covered in big blocks go left past a block, then curve right and up past a bush. After only about 4.5 m (15 ft) in all you can drop into a narrow gully that runs down to the left. Another climber passed a sharp upright flake, then went down a class 4 chimney of about 4.5 m (15 ft) into a narrow slot, probably the same place. It is easier than it looks, but rope up if you are unsure.\n② The narrow gully soon joins the one used from Tunnel Vision. Follow the cairns southeast. It is mostly class 3 with a few class 4 downclimbs, and a slip would take you a long way. Two climbers say to keep right, and one of them adds that if you seem to need a rappel, you have strayed.\n③ Near the base, leave the gully on the left and take the path along the wall back to the start. If you carried everything, keep right and join the main trail directly.\nIn 2011 a climber described a spot where on the right you drop about 6 m (20 ft) through a hole under loose blocks, while slings on the left let you avoid it with a short rappel. It may be the big black block in the Tunnel Vision descent, which explains the ways past. Someone else made two rappels in the gully in 2016.\nIf you finish straight up, nobody describes how to reach the gully from the very top, only that it adds some tricky downclimbing.\nOne party took 30–40 minutes from the top to the base. Carry your approach shoes."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "从凹处起步，朝头上的大烟囱爬一小段，再往左转到点很多的岩面。从平台起步的，直接往左跨上去。过一个好爬的鼓包，在宽缝脚下的岩台搭站。要早点往左，沿裂缝直上会偏到右边约 4.5 米。站不明显，别爬进宽缝太高才停。",
+            "en": "From the alcove climb a little way toward the huge chimney, then go left to a face covered in holds. From the platform step left straight onto it. Go over an easy bulge to ledges below the wide crack. Go left early. Following the crack straight up leaves you about 4.5 m (15 ft) too far right. The belay is not obvious, so stop before you are far into the wide section."
+          }
+        },
+        {},
+        {},
+        {
+          "t": {
+            "zh": "继续沿裂缝往上，快到树时右边又有一道裂缝直通过去，找地方换过去。长着灌木和小树的岩台，左上和右下各有一个能停，停左上那个，下一段要先往右横回宽缝。和第 3 段并作一段，70 米绳多半够到右下那个。有一队爬到左上那个，短了 3 到 4.5 米，只好把下面的站往上挪。",
+            "en": "Follow the crack. Near the tree another crack appears on the right and runs straight to it, so switch over. Belay on ledges with bushes and small trees, either the upper left one or the lower right one. From the upper left, the next pitch starts with a traverse back right to the wide crack. If you link this with pitch 3, a 70 m rope probably reaches the lower right ledge. A party going for the upper left one came up 3–4.5 m (10–15 ft) short and had to shift the belay up."
+          }
+        },
+        {
+          "t": {
+            "zh": "到屋檐约 24 米：走右边的宽烟囱，约 5.5，别跟往左岔的细缝，不然还得横回来，绳子会很涩。那块松岩片在旁边的缓坡上，不在烟囱里。这一截很难放保护，有个没带 6 号的人说，真掉下来会一路砸到岩台。\n翻屋檐：先往里放 5 号，没有大号的，入口右壁的横缝能放 0.4 号，难点下面有个方孔能放 3 号。再往右转到外面，抓大点翻出去，头 6 米最难。往上不远能放 4 号，再往上很长一截几乎没有保护，只有几个凸点能套扁带，直到壁上满是小洞的凹洞，在那里设站。\n在哪停：有人推荐停在屋檐正下方。也有人嫌那里挤，岩石不太可靠，领攀的人掉下来还会砸到保护员，劝人停在有树的岩台。从树那里到凹洞，60 米绳要拉满。",
+            "en": "From the ledge to the roof, about 24 m (80 ft): take the wide chimney on the right, about 5.5, not the thin crack that branches left, or you will have to traverse back with bad drag. The loose flake is on the ramp beside it, not in the chimney. Gear is hard to find here. One leader without a #6 would have hit the ledge in a fall.\nThe roof: reach in to place a #5. Without big cams, a #0.4 fits the horizontal crack on the right wall and a #3 fits a square hole just below the crux. Then move out right to big holds and pull over. The first 6 m (20 ft) are the hardest. A little higher a #4 fits. After that a long stretch has almost nothing except a few knobs you can sling, until an alcove pitted with small holes, where you belay.\nWhere to stop: one climber recommends belaying right under the roof. Others find it cramped and the rock doubtful, warn that a falling leader would land on the belayer, and advise using the ledge with the tree. From the tree to the alcove, a 60 m rope is at full stretch."
+          }
+        },
+        {
+          "t": {
+            "zh": "先往上 6 到 9 米，没有保护，再往左跨上岩台，起点的横缝有人放了 4 号。横走约 15 米，脚下很空，塞子放早了绳子会很涩，最后几步约 5.6，上到铺满大石头的平台。2023 年有人说，这样走必须拉一块松岩片，旁边又放不了可靠的保护，就改走了直上的 5.8。\n也可以直着翻上去，左右两道裂缝都约 5.8，大塞子护得住，再往上不难，但放不了什么。岩石带沙，有的点会动。好几个人更喜欢这样收尾，只是下山要多一截倒攀。",
+            "en": "Go up 6–9 m (20–30 ft) without gear, then step left onto a ledge, where one climber got a #4 in a horizontal crack. Walk about 15 m (50 ft) across, very exposed, to a few last moves of about 5.6 up to a ledge covered in big blocks. Gear placed early causes drag. In 2023 a climber said this way makes you pull on a loose flake with no reliable gear, and took the 5.8 finish instead.\nYou can also go straight up. The left and right cracks are both about 5.8 and take big gear. Above them it is not hard, but there is little to place. The rock is sandy and a few holds move. Several climbers prefer this finish, but it adds more downclimbing to the descent."
+          }
+        }
+      ]
+    },
+    "105732569": {
+      "warn": {
+        "zh": "标的是 X，指第 2 段：离站 3 到 6 米才有一颗挂片，最难的几步都在它下面，中间一个塞子都放不了。掉下来会先撞上平台，再落进下面约 9 米深的黑坑。挂片 2026 年还在，可 2012 年有人说松，2015 年说螺母该拧紧，后来没人说修过。别的几段也有保护隔得远的地方。",
+        "en": "The X is for pitch 2. The only bolt is 3–6 m (10–20 ft) above the belay, the hardest moves are below it and nothing else fits on the way. A fall would hit the ledge and then drop into a dark pit about 9 m (30 ft) deep. The bolt was still there in 2026, but it was called loose in 2012, its nut needed tightening in 2015, and nobody has reported a fix. Other pitches have runouts too."
+      },
+      "pitches": [
+        {},
+        {},
+        {},
+        {
+          "t": {
+            "zh": "继续沿窄烟囱和宽缝往上，大多约 5.5，偶尔有一步 5.7，到烟囱里一个很好的岩台。有几小截石板放得了保护，图快不放，就是一长段没有保护。",
+            "en": "Keep on up the narrow chimney and wide crack, mostly about 5.5 with the odd 5.7 move, to a beautiful ledge inside the chimney. A few short slabs take gear, but become runouts if you skip it."
+          }
+        },
+        {
+          "t": {
+            "zh": "有三种走法，顶上有两颗挂片，再高一点自己搭站更舒服。\n往右绕：出了烟囱，沿容易但没有保护的岩面到陡墙底下，往右横约 12 米，再爬一道岩石很烂的宽缝，5.7 到 5.8，要 5 号那么大的塞子。绳子会很涩，最好中间加一站。\n直上：走窄烟囱右边的岩面，连翻三个鼓包，约 5.8。鼓包底下放 0.5 或 0.75 号，再往上不远有道看不见的横缝，能摸着放一个很牢的 2 号。\n钻正上方的窄烟囱：约 5.9，3 号、4 号和小塞子护得住。",
+            "en": "There are three ways. All end near two bolts, but a gear belay a little higher is more comfortable.\nAround to the right: leave the chimney on easy, unprotected face to a steep wall, traverse right about 12 m (40 ft) and climb a wide crack in rotten rock, 5.7 to 5.8, with cams up to #5. Drag is bad, so split it with a belay.\nStraight up: climb the face right of the narrow chimney over three bulges, about 5.8. Place a #0.5 or #0.75 under the bulge, then feel a little higher for a hidden horizontal that takes a solid #2.\nThe narrow chimney itself: about 5.9, with a #3, #4 and small cams."
+          }
+        }
+      ]
+    },
+    "111946025": {
+      "pitches": [
+        {},
+        {},
+        {},
+        {
+          "t": {
+            "zh": "接着爬同一道内角。头约 9 米保护够用，往上变宽，有 6 到 8 米放不了。过了最滑的几步往深处放 5 号，再放 4 号。看到上方约 1.5 米有一枚固定六角塞，就别再往上，也别去挂它，往右上抓大点绕出去，有道横缝能放 0.75 号。已经爬到它跟前的，先退一步。在树旁的巨石顶上设站。也有人只评 5.8。",
+            "en": "Stay with the same corner. The first 9 m (30 ft) protect well enough, then it widens and nothing fits for 6–8 m (20–25 ft). Past the slickest moves reach deep for a #5, then a #4. When you see a fixed hex about 1.5 m (5 ft) above you, stop and do not clip it. Swing up right on big holds, where a horizontal takes a #0.75. If you are already at the hex, step back down first. Belay on top of a huge boulder by a tree. Some call this only 5.8."
+          }
+        }
+      ]
+    },
+    "123033796": {
+      "sum": {
+        "zh": "先钻进洞里，沿竖直的通道爬上去，出来往右上绕过一丛灌木，沿裂缝到和 Fools Rush In 共用的凹洞，在洞的右侧设站。再从右侧往上，跟着那条线到顶。",
+        "en": "Go into a cave and up a vertical tunnel, pass a bush on the way up right and climb a crack to an alcove where you meet Fools Rush In. Belay on its right side, leave on the right and take that route to the top."
+      }
+    },
+    "105732860": {
+      "loc": {
+        "zh": "在走过来时看不见的那一面，Atman 左边那道显眼的烟囱。",
+        "en": "On the side you cannot see as you walk in, the obvious chimney just left of Atman."
+      },
+      "gear": {
+        "zh": "往里走 3 到 4.5 米，有块倒下来斜靠着的巨石，能放 1 号。再往里就没有保护了，不过说的人觉得那里也掉不下去。快到顶时靠左走，离宽的那道烟囱远一点更稳。架顶绳用扁带套凸点，加几个 0.4 号，顶上 2026 年 12 月没有挂片。",
+        "en": "Walk in 3–4.5 m (10–15 ft) to a giant leaning block that takes a #1. There is no gear beyond that, though the climber who described it saw nowhere to fall. Near the top keep left, away from the wider chimney. For a top-rope, sling a knob and add several #0.4s. There were no bolts on top in December 2026."
+      }
+    },
+    "105926086": {
+      "loc": {
+        "zh": "和 Atman 在同一面，走过来时看不见。Atman 右边有条运动线，挂片早就被砍掉了，它右边那道内角就是。",
+        "en": "On the same side as Atman, hidden as you walk in. Right of Atman is a sport route whose bolts were chopped long ago. This is the corner just right of it."
+      }
+    },
+    "108092699": {
+      "loc": {
+        "zh": "找一道显眼的黑色内角，怎么走有两种说法。一个说就在 Conundrum Crag 正上方，先到那里再往左上，顺着从 Black Sheep（在 Family Crag）下来的路走。另一个说从 Conundrum Crag 往右约 30 米是下一面墙，它在那面墙三条挂片线的左边。",
+        "en": "Look for an obvious black corner. There are two accounts of the way. One puts it directly above Conundrum Crag: go there first, then up and left along the way down from Black Sheep (on Family Crag). The other says the next wall is about 30 m (100 ft) right of Conundrum Crag, and this is left of its three bolted lines."
+      }
+    },
+    "124800734": {
+      "warn": {
+        "zh": "Hippie Vest 旁边那根石柱，2012 年有人说是松的，能不碰就不碰，可能就是第 2 段贴着爬的那座小石塔。Spate 那几段也有松石，看那条线的提醒。第 3 段爬完，还有一截没有保护的缓坡才到岩架。",
+        "en": "In 2012 a climber called the pillar next to Hippie Vest loose, so touch it as little as you can. It may be the same small tower you climb beside on pitch 2. Spate has loose blocks too, covered in its own notes. After pitch 3 there is an easy but unprotected stretch to the ledge."
+      }
+    },
+    "124794857": {
+      "descent": {
+        "zh": "可以走下来，也可以绳降。\n走下来：有人说不难，只是几处要找路，也有一队觉得比爬线还累。\n① 从山顶先往爬上来的方向，下到一道内角的底下，再面朝山下往右，进一条长满灌木的沟。\n② 沿沟往下约 137 米，在左侧找有石堆的那个山肩。已经走进红色岩层还没看到石堆，就是走过了。从石堆那里往东，跟着石堆下到上层 Midway 岩架。\n③ 右转往南，沿岩架走约 46 米到 The Kragle，从那里手脚并用下到 Ash Canyon 谷底，这一截的步骤看 Full Disclosure 的下撤。\n绳降：沿线降回上层 Midway 岩架，好几队都这样下来过。第 3 段约 32 米，60 米绳对折不够，70 米绳多出约 3 米。从第 3 段降下来，那个岩台上有三个站，有队用的是中间那个，觉得用最左边的得一路往右偏。回到岩架再往南走约 152 米到 The Kragle，接着下谷。",
+        "en": "Walk off or rappel.\nWalk-off: some find it easy apart from a little route-finding, while one party found it more tiring than the climb.\n① From the summit go back down toward the climb to the foot of a corner, then turn right as you face downhill into a brushy wash.\n② After about 137 m (450 ft) look on the left for the shoulder with a cairn. If you are already in red rock and have seen no cairn, you went too far. From the cairn go east, following more cairns down to the upper Midway ledge.\n③ Turn right (south) along the ledge for about 46 m (150 ft) to The Kragle and scramble down from there into Ash Canyon. The Full Disclosure descent has the steps for that part.\nRappel: go down the route to the upper Midway ledge, as several parties have done. Pitch 3 is about 32 m (105 ft), so a doubled 60 m rope is too short and a 70 m has about 3 m (10 ft) to spare. Below pitch 3 there are three anchors on the ledge. One party used the middle one and thought the far left one would force you a long way right. Back on the Midway ledge, walk south about 152 m (500 ft) to The Kragle and go down from there."
+      }
+    },
+    "113546093": {
+      "gear": {
+        "zh": "要小号塞子，挺难摆。顶上没有固定站，崖沿往里约 12 米有两块大石头，拿长扁带套住做站。架顶绳可以从墙最左边的 A-OK 爬上去，那条线地图上没有。",
+        "en": "Small gear that takes some fiddling. There is no fixed anchor on top. Sling the two boulders about 12 m (40 ft) back from the edge. To set a top-rope, climb A-OK at the far left of the wall, a route that is not on this map."
+      }
+    },
+    "105953648": {
+      "descent": {
+        "zh": "斜坡到头，往左横约 3 米，到和 Winter Heat 共用的双环站。有人说一条 60 米绳就能绳降，多半是降回起步的高台。Winter Heat 从更低的地方起步，到同一个站标约 30.5 米，直着降到它脚下，60 米绳对折不够。先看清落在哪里，带 70 米绳更稳，绳尾打结。有人劝，最好让第二个人跟着爬上来收塞子。",
+        "en": "Where the ramp ends, traverse left about 3 m (10 ft) to the two-ring anchor shared with Winter Heat. One rappel on a 60 m rope is said to do, most likely back to the high ledge where you started. Winter Heat starts lower and is listed at 30.5 m (100 ft) to the same anchor, more than a doubled 60 m covers if you go straight down to its base. See where you will land first. A 70 m rope is safer. Knot the ends. One climber advises having your second follow to clean the gear."
+      }
+    }
+  }
+}

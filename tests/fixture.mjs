@@ -139,6 +139,180 @@ function checkSphericalCrop(config,mp,osm,write,build) {
     ['arc0','arc2','arc3'],'高纬度和跨日界线的球面裁剪');
 }
 
+function checkRouteOrder(crags,mp,write,build,rejected) {
+  const before = build();
+  const factual = structuredClone(mp);
+  factual.wall.routes.forEach((r,i) => { r.lr = i + 1; });
+  write('data-src/mp',factual);
+  const plain = build();
+  assert.equal(plain.crags[0].key,'wall');
+  assert.equal(plain.crags[0].sectors[0].ordered,true);
+  assert.deepEqual(plain.crags[0].sectors[0].routes.map(r=>r.id),factual.wall.routes.map(r=>r.id));
+  assert.deepEqual(build(),plain,'未写 lr、ordered、alone 时同一份小区域两次生成应一致');
+
+  const withWall = extra => write('crags',[{...crags[0],...extra},...crags.slice(1)]);
+
+  withWall({lr:{456:999998,458:0},alone:['457','461']});
+  const sorted = build(), wall = sorted.crags[0], sec = wall.sectors[0];
+  assert.equal(sec.ordered,true);
+  assert.deepEqual(sec.routes.map(r=>r.id),['458','457','459','460','461','462','463','456']);
+  for (const r of sec.routes) {
+    if (r.id === '457' || r.id === '461') assert.equal(r.alone,true);
+    else assert.ok(!('alone' in r),r.id+' 不应带 alone');
+  }
+  for (const field of ['lr','ordered','alone']) assert.ok(!(field in wall),'生成的岩壁对象不应保留 '+field);
+
+  withWall({lr:{456:999998,458:0},ordered:false,alone:['457']});
+  const unordered = build(), uWall = unordered.crags[0], uSec = uWall.sectors[0];
+  assert.equal(uSec.ordered,false);
+  assert.deepEqual(uSec.routes.map(r=>r.id),['458','457','459','460','461','462','463','456']);
+  for (const r of uSec.routes) {
+    if (r.id === '457') assert.equal(r.alone,true);
+    else assert.ok(!('alone' in r),r.id+' 不应带 alone');
+  }
+  for (const field of ['lr','ordered','alone']) assert.ok(!(field in uWall),'生成的岩壁对象不应保留 '+field);
+
+  withWall({lr:{464:1}});
+  rejected(/wall.*lr.*464.*不在这面墙/);
+  withWall({lr:{456:2}});
+  rejected(/wall.*456.*457.*重复/);
+  withWall({lr:{456:10,457:10}});
+  rejected(/wall.*456.*457.*重复/);
+  for (const bad of [[1],'1',null]) {
+    withWall({lr:bad});
+    rejected(/wall.*lr 请写成线路编号到次序的对象/);
+  }
+  for (const bad of [1.5,-1,'2',999999,true]) {
+    withWall({lr:{456:bad}});
+    rejected(/wall.*456.*lr.*0 到 999998 的整数/);
+  }
+  for (const bad of [true,'false',null]) {
+    withWall({ordered:bad});
+    rejected(/wall.*ordered 只能写 false/);
+  }
+  for (const bad of [{457:true},'457']) {
+    withWall({alone:bad});
+    rejected(/wall.*alone 请写成线路编号数组/);
+  }
+  withWall({alone:[457]});
+  rejected(/wall.*alone.*457.*字符串/);
+  withWall({alone:['464']});
+  rejected(/wall.*alone.*464.*不在这面墙/);
+  withWall({alone:['457','457']});
+  rejected(/wall.*alone.*457.*重复/);
+
+  for (const miss of [null,999999]) {
+    const partial = structuredClone(factual);
+    partial.wall.routes[1].lr = miss;
+    write('data-src/mp',partial);
+    withWall({lr:{456:10}});
+    rejected(/wall.*123.*缺号.*457/);
+    withWall({lr:{456:10,457:0}});
+    const fixed = build().crags[0].sectors[0];
+    assert.equal(fixed.ordered,true);
+    assert.deepEqual(fixed.routes.map(r=>r.id),['457','458','459','460','461','462','463','456']);
+  }
+
+  const multi = structuredClone(factual);
+  const [left,right] = [multi.wall.routes.slice(0,4),multi.wall.routes.slice(4)];
+  right.forEach((r,i) => { r.lr = i < 2 ? 1 : i + 1; });
+  right[1].type = ', 65 ft';
+  multi.wall = {...multi.wall,routes:[],children:[
+    {id:'1231',name:'Left Wall',lat:multi.wall.lat,lng:multi.wall.lng,children:[],routes:left},
+    {id:'1232',name:'Right Wall',lat:multi.wall.lat,lng:multi.wall.lng,children:[],routes:right},
+  ]};
+  write('crags',crags);
+  write('data-src/mp',multi);
+  const multiPlain = build();
+  assert.deepEqual(multiPlain.crags[0].sectors.map(s=>s.id),['1231','1232']);
+  assert.deepEqual(multiPlain.crags[0].sectors.map(s=>s.ordered),[true,true]);
+
+  withWall({lr:{456:10,458:0}});
+  const onlyFirst = build();
+  assert.equal(onlyFirst.crags[0].sectors[0].ordered,true);
+  assert.deepEqual(onlyFirst.crags[0].sectors[0].routes.map(r=>r.id),['458','457','459','456']);
+  assert.deepEqual(onlyFirst.crags[0].sectors[1],multiPlain.crags[0].sectors[1]);
+
+  withWall({lr:{456:10,458:0,460:10,461:0}});
+  const sharedLr = build();
+  assert.deepEqual(sharedLr.crags[0].sectors.map(s=>s.ordered),[true,true]);
+  assert.deepEqual(sharedLr.crags[0].sectors.map(s=>s.routes.map(r=>r.id)),
+    [['458','457','459','456'],['461','462','463','460']]);
+
+  withWall({ordered:false});
+  assert.deepEqual(build().crags[0].sectors.map(s=>s.ordered),[false,false]);
+
+  withWall({lr:{456:10,458:0,460:10,461:0},ordered:false,alone:['457','461'],type:{461:'Trad'}});
+  const combined = build(), cWall = combined.crags[0], [s1,s2] = cWall.sectors;
+  assert.deepEqual([s1.ordered,s2.ordered],[false,false]);
+  assert.deepEqual([s1.routes.map(r=>r.id),s2.routes.map(r=>r.id)],
+    [['458','457','459','456'],['461','462','463','460']]);
+  for (const r of [...s1.routes,...s2.routes]) {
+    if (r.id === '457' || r.id === '461') assert.equal(r.alone,true);
+    else assert.ok(!('alone' in r),r.id+' 不应带 alone');
+  }
+  const r461 = s2.routes[0];
+  assert.deepEqual([r461.id,r461.type,r461.t,r461.k,r461.ft,r461.ns,r461.alone],
+    ['461','Trad, 65 ft','Trad','trad',65,'传统攀',true]);
+  assert.deepEqual(s2.routes[1],multiPlain.crags[0].sectors[1].routes[2],'未在字段中列出的线路不应受影响');
+  for (const field of ['lr','ordered','alone','type']) assert.ok(!(field in cWall),'生成的岩壁对象不应保留 '+field);
+
+  write('data-src/mp',factual);
+  write('crags',crags);
+  assert.deepEqual(build(),plain,'去掉 lr、ordered、alone 后生成结果应与未写时一致');
+  write('data-src/mp',mp);
+  assert.deepEqual(build(),before,'恢复原始小区域后生成结果应与最初一致');
+}
+
+function checkRouteTypes(crags,mp,write,build,rejected) {
+  const before = build();
+  const factual = structuredClone(mp);
+  factual.wall.routes.find(r=>r.id==='461').type = ', 400 ft (121 m), 4 pitches, Grade II';
+  factual.wall.routes.find(r=>r.id==='459').type = '';
+  write('data-src/mp',factual);
+  const plain = build();
+  assert.equal(plain.crags[0].key,'wall');
+  const byId = data => Object.fromEntries(data.crags[0].sectors[0].routes.map(r=>[r.id,r]));
+  const plainRoutes = byId(plain);
+  assert.deepEqual([plainRoutes['461'].type,plainRoutes['461'].p,plainRoutes['461'].ft,plainRoutes['461'].k,plainRoutes['461'].t],
+    [', 400 ft (121 m), 4 pitches, Grade II',4,400,'other','']);
+  assert.deepEqual([plainRoutes['459'].type,plainRoutes['459'].p,plainRoutes['459'].ft,plainRoutes['459'].k,plainRoutes['459'].t],
+    ['',1,null,'other','']);
+  assert.deepEqual(build(),plain,'未写 type 时同一份小区域两次生成应一致');
+
+  const withWall = extra => write('crags',[{...crags[0],...extra},...crags.slice(1)]);
+
+  withWall({type:{461:'Trad',459:'Trad'}});
+  const filled = build(), wall = filled.crags[0], routes = byId(filled);
+  assert.equal(wall.key,'wall');
+  assert.ok(!('type' in wall),'生成的岩壁对象不应保留 type');
+  assert.deepEqual([routes['461'].type,routes['461'].p,routes['461'].ft,routes['461'].k,routes['461'].t,routes['461'].ns],
+    ['Trad, 400 ft (121 m), 4 pitches, Grade II',4,400,'trad','Trad','传统攀']);
+  assert.deepEqual([routes['459'].type,routes['459'].p,routes['459'].ft,routes['459'].k,routes['459'].t,routes['459'].ns],
+    ['Trad',1,null,'trad','Trad','传统攀']);
+  assert.deepEqual(routes['463'],plainRoutes['463'],'未在 type 中列出的线路不应受影响');
+
+  for (const id of ['462','463']) {
+    withWall({type:{[id]:'Trad'}});
+    rejected(new RegExp(`wall.*${id}.*抓来的类型不为空`));
+  }
+  withWall({type:{464:'Trad'}});
+  rejected(/wall.*type.*464.*不在这面墙/);
+  for (const bad of ['Mixed','Ice','Alpine','Snow','trad','Rock','',1,true,null,['Trad'],'Trad, Sport']) {
+    withWall({type:{461:bad}});
+    rejected(/wall.*461.*type.*请改成 Trad、Sport、TR、Boulder、Aid 之一/);
+  }
+  for (const bad of ['Trad',['Trad'],1,true,null]) {
+    withWall({type:bad});
+    rejected(/wall.*type 请写成线路编号到类型的对象/);
+  }
+
+  write('crags',crags);
+  assert.deepEqual(build(),plain,'去掉 type 后生成结果应与未写时一致');
+  write('data-src/mp',mp);
+  assert.deepEqual(build(),before,'恢复原始小区域后生成结果应与最初一致');
+}
+
 // Exercise changes to a second copy so screenshots always use the documented sample.
 async function checkInputs(tmp,check) {
   const [id,root,site] = createFixture(tmp);
@@ -233,6 +407,8 @@ async function checkInputs(tmp,check) {
   write('data-src/osm',{elements:osm.elements.slice(2)});
   rejected(/tiny-area.*osm.json.*没有可用车道/);
   write('data-src/osm',osm);
+  checkRouteOrder(crags,mp,write,build,rejected);
+  checkRouteTypes(crags,mp,write,build,rejected);
   crags[0].at = [37.001,-110.005]; // close to a disconnected trail
   write('crags',crags);
   rejected(/tiny-area wall .*步道 \d+ 米，离路 458 米.*400 米/);

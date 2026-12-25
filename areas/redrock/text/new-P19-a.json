@@ -1,0 +1,1185 @@
+{
+  "crags": {
+    "the-schoolyard": {
+      "warn": {
+        "zh": "至少留一小时。2023 年有人说，这里只有 Return of the Jedi 的顶站是挂片加链条，Discipline Problem 和 Somebody Else's Splitter 的挂片还缺快接环，别的线顶上都是旧扁带和旧岩塞。2025 年有人在 School of Rock 顶上见到双挂片，不过接在上面的扁带已经褪色得厉害。所以自己带上扁带和快接环。地图末段约 347 米只是直线，没画出上脊岔路。",
+        "en": "Allow at least an hour. In 2023 only Return of the Jedi had bolts with chains on top. Discipline Problem and Somebody Else's Splitter had bolts that still needed quick links, and the other routes relied on old slings and nuts. In 2025 a climber found two bolts on top of School of Rock as well, but the slings on them were badly faded. Carry webbing and quick links. The final 347 m (1,138 ft) on the map are a straight line only and miss the ridge turnoff."
+      }
+    },
+    "bearclaw-spire": {
+      "warn": {
+        "zh": "从峰顶走下来要过一道窄脊，再沿东北沟手脚并用下到底，途中有绳梯，还要钻洞，带一双好走的鞋。沟的头一截是倒攀，有人算 4 级，有人说到了低 5 级。沟里遇到的第一条固定绳，2023 年 1 月有人说已经老化，2025 年 4 月又有人说外皮磨破、露出了绳芯，该换了，用之前先检查。下到底离起步处很远，要登顶就别把包留在墙脚。",
+        "en": "The summit walk-off crosses a narrow ridge and then scrambles down the northeast gully past rope ladders and tunnels, so bring approach shoes. The top of the gully is a downclimb that some call class 4 and others low fifth class. The first fixed rope in the gully was aging in January 2023, and by April 2025 a climber found it worn through to the core and due for replacement. Inspect it before use. The gully lets you out a long way from the start of the routes, so if you are going to the summit do not leave your pack at the base."
+      }
+    }
+  },
+  "routes": {
+    "114192775": {
+      "sum": {
+        "zh": "沿黑色岩漆的薄片往上，既爬岩面也爬裂缝。岩石总的来说不错，只是薄片边缘还有些脆，爬的人多了才会干净。",
+        "en": "Face and crack climbing on black varnish flakes. The rock is good overall, though the edges are still brittle and need more ascents to clean up."
+      },
+      "loc": {
+        "zh": "Coffin Corner 左边约 12 米有个石洞，洞口前面立着一个石台，从台顶起步。",
+        "en": "About 12 m (40 ft) left of Coffin Corner. Start on the pedestal that stands in front of a blow hole."
+      },
+      "warn": {
+        "zh": "下来要先倒攀到 Coffin Corner 的站，再绳降约 43 米到地，得带两条绳。",
+        "en": "Getting down means downclimbing to the Coffin Corner anchor and then rappelling about 43 m (140 ft), so bring two ropes."
+      },
+      "gear": {
+        "zh": "很吃装备。机械塞从绿色 Alien 大小到 4 号，指缝到窄手缝的尺寸多带，岩塞也要很多，扁带用过肩长的。有人觉得用双绳爬更方便。",
+        "en": "It eats gear. Bring cams from green Alien size to #4, heavy on fingers to thin hands, plenty of nuts and shoulder-length slings. One party found double ropes handy."
+      },
+      "descent": {
+        "zh": "① 从顶上倒攀到 Coffin Corner 的顶站，那是套着扁带的岩角。这一截多长、多难没有写明。\n② 从那里用两条绳降到地，有一队用的是两条 60 米绳。照 Coffin Corner 标的长度，这一降约 43 米。有人说得用 80 米绳，可它对折只有 40 米，先核实。70 米绳更不够，那边有人用过，离地还差约 3 米。绳尾打结。\n岩角上的扁带 2018 年就已经磨旧，降之前先检查。别的下法看 Coffin Corner 的下撤。",
+        "en": "① Downclimb to the Coffin Corner anchor, which is slings around rock horns. Nobody says how long or how hard this bit is.\n② Rappel to the ground from there on two ropes. One party used a pair of 60 m ropes. By the length listed for Coffin Corner the drop is about 43 m (140 ft). One climber says it takes an 80 m rope, but doubled that gives only 40 m (131 ft), so check first. A 70 m is shorter still, and left a climber on that route about 3 m (10 ft) off the ground. Knot the ends.\nThe slings on the horns already looked worn in 2018, so inspect them before you rappel. The Coffin Corner descent lists other options."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/114192775/blackboard-technique",
+        "https://www.mountainproject.com/route/106355595/coffin-corner"
+      ],
+      "status": "unverified"
+    },
+    "116614810": {
+      "sum": {
+        "zh": "下半截顺着一道往右弯的裂缝爬，岩漆碎得有时让人害怕。到约 12 米高换进一道干净的宽缝，往右斜着爬到靠后墙的平台。",
+        "en": "The lower part follows a crack arching right through patina that is alarmingly broken in places. At about 12 m (40 ft) you move into a clean, wide crack leaning right and climb it to a ledge against the back wall."
+      },
+      "loc": {
+        "zh": "Coffin Corner 右边约 6 米起步。先认准约 12 米高处那道往右斜的宽缝，朝着它爬。",
+        "en": "Start about 6 m (20 ft) right of Coffin Corner and head for the big right-leaning crack about 12 m (40 ft) up."
+      },
+      "warn": {
+        "zh": "标的是 PG13，具体哪一截没人说过。起步那截岩石很碎，不过保护还算不错。下来按两条绳准备。",
+        "en": "Rated PG13, though nobody says which part. The rock at the start is very broken, but it takes decent gear. Plan on two ropes to get down."
+      },
+      "gear": {
+        "zh": "有一队带了 0.3 到 4 号各两个，2 号和 3 号再各加一个，说有 5 号也用得上。约四分之三高处有个小平台，绳子太涩的话，可以在那里拆成两段。",
+        "en": "One party carried doubles from #0.3 to #4 plus a third #2 and #3, and thought a #5 would fit too. If rope drag gets too bad, there is a small ledge about three quarters of the way up where you can split the pitch."
+      },
+      "descent": {
+        "zh": "从顶上往右下约 1.5 米有个小凹洞，有一队是从里面两颗岩塞绳降的。岩塞现在还在不在、牢不牢没人说过，先检查。\n他们用的是两条绳，觉得一条 70 米绳也许行。可按标的约 43 米算，70 米绳对折差约 7.7 米，80 米绳也差约 2.7 米，还是带两条绳，绳尾打结。",
+        "en": "About 1.5 m (5 ft) below the top, on the right, is a little alcove where one party rappelled off a pair of nuts. Nobody says whether those are still there or still solid, so inspect them.\nThat party used two ropes and thought one 70 m might do. The pitch is listed at 43 m (140 ft), though, so a doubled 70 m is about 7.7 m (25 ft) short and even an 80 m is about 2.7 m (9 ft) short. Bring two ropes and knot the ends."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116614810/across-the-choss"
+      ],
+      "status": "unverified"
+    },
+    "116098515": {
+      "sum": {
+        "zh": "先爬一道小内角和它左边的棱，再上岩面，从一道短内角缝的右边过去，抓住缝顶的大把手接着往上。比 Improbable Prose 稍容易，保护也稍好一点。",
+        "en": "Climb a small corner and the arête on its left, then the face above. Pass to the right of a short, wide corner crack, grab the jugs at its top and keep going. Slightly easier than Improbable Prose, with slightly better gear."
+      },
+      "loc": {
+        "zh": "起步是一道朝右的小内角，正好在 Return of the Jedi 和 Improbable Prose 的正中间。",
+        "en": "The small right-facing corner halfway from Return of the Jedi to Improbable Prose."
+      },
+      "warn": {
+        "zh": "标的是 PG13：能放的塞子都很小，要耐着性子一个个放。不过两个人爬完都说放得很牢，细缝里面常常会张开，岩塞能塞得又深又稳。领起来还是很考验胆量。",
+        "en": "Rated PG13 because nearly all the gear is small and takes patience to place. Two climbers found it solid all the same, and one of them says the seam often opens up inside and takes deep, secure nuts. It is still a heady lead."
+      },
+      "gear": {
+        "zh": "3 到 8 号岩塞各三颗，要有偏心的。小号机械塞多带，从最小号到约 2.5 厘米，也要有偏心的，再往上到 5 厘米的各一个就行。快挂和扁带要多，用双绳更方便。",
+        "en": "Three each of BD nuts #3 to #8, including offsets. Lots of small cams up to about 2.5 cm (1 in), offsets too, then maybe one of each size up to 5 cm (2 in). Bring plenty of draws and slings. Double ropes help."
+      },
+      "descent": {
+        "zh": "从顶上的不锈钢双挂片站绳降，和 Improbable Prose 共用，2019 年装的。2022 年有人加了快接环，2023 年又有人说还缺一对，自己带上两个。\n以前是往左跨到 Return of the Jedi 的站下来，2019 年那个站往上挪过。",
+        "en": "Rappel from the stainless two-bolt anchor on top. It went in during 2019 and is shared with Improbable Prose. Quick links were added in 2022, but in 2023 a climber said a pair was still needed, so bring two.\nPeople used to step left to the Return of the Jedi station instead. That one was moved higher in 2019."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116098515/discipline-problem",
+        "https://www.mountainproject.com/route/106449155/improbable-prose",
+        "https://www.mountainproject.com/route/106355722/return-of-the-jedi",
+        "https://www.mountainproject.com/area/106355158/the-schoolyard"
+      ],
+      "status": "unverified"
+    },
+    "106449155": {
+      "sum": {
+        "zh": "岩面边缘上一道极细的裂缝。开头几步别扭，要靠平衡，约 9 米高有个好平台，再沿裂缝往右上爬，直到它消失。",
+        "en": "A very thin crack along the edge of the face. A few awkward balance moves gain a good ledge about 9 m (30 ft) up, then the crack leads up and right until it dies."
+      },
+      "loc": {
+        "zh": "Return of the Jedi 右边约 9 米，中间隔着 Discipline Problem。",
+        "en": "About 9 m (30 ft) right of Return of the Jedi, with Discipline Problem in between."
+      },
+      "warn": {
+        "zh": "裂缝到头后要往左横去站上。直接横过去，跟攀的人多半会荡得很远。有人的办法是先直着往上再爬一步难的，在裂缝正上方的岩漆里搭站，然后短短横一段容易的过去。",
+        "en": "Where the crack runs out you have to go left to the anchor. Traverse straight across and your second probably faces a big swing. One party instead made another hard move straight up, belayed in the varnish just above the crack, and then crossed over on a short, easy traverse."
+      },
+      "gear": {
+        "zh": "带岩塞和小号机械塞。保护够用，但要花工夫才放得好，有人觉得领攀时相当难放。先爬 Return of the Jedi 的话，上去以后很容易在这条的站上架顶绳。",
+        "en": "Nuts and small cams. There is enough gear, but it takes work to arrange, and one climber thought it would be quite tricky on lead. If you climb Return of the Jedi first, it is easy to hang a top-rope on this anchor."
+      },
+      "descent": {
+        "zh": "从和 Discipline Problem 共用的不锈钢双挂片站绳降，2019 年装的。2022 年有人加了快接环，2023 年又有人说还缺一对，自己带上两个。按标的长度算，60 米绳对折只多出约 2.6 米，看好绳尾。",
+        "en": "Rappel from the stainless two-bolt anchor shared with Discipline Problem, installed in 2019. Quick links were added in 2022, but in 2023 a climber said a pair was still needed, so bring two. By the listed length a doubled 60 m rope has only about 2.6 m (9 ft) to spare, so watch the ends."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106449155/improbable-prose",
+        "https://www.mountainproject.com/route/116098515/discipline-problem",
+        "https://www.mountainproject.com/area/106355158/the-schoolyard"
+      ],
+      "status": "unverified"
+    },
+    "106356137": {
+      "sum": {
+        "zh": "一道内角，石头不太好。难度没有准数，有人爬完觉得轻松，大概 5.6 到 5.7。",
+        "en": "A corner on rock that is not so good. Nobody is sure of the grade, but one party found it easy, about 5.6 to 5.7."
+      },
+      "loc": {
+        "zh": "Short Subject 左边的那道内角。内角右边还有一道斜着的宽缝，有人分不清哪条才是，不过攀岩指南画的是内角。",
+        "en": "The corner left of Short Subject. Just right of it is a wider leaning crack that has caused some confusion, but a guidebook draws the route up the corner."
+      },
+      "warn": {
+        "zh": "保护可能不好放。爬到平台就停，内角再往上有摇摇欲坠的大石头。站周围松石也多，别从那里给下面的线架顶绳，会把石头碰下去。",
+        "en": "Protection may be a problem. Stop at the ledge, because the corner above holds big, precarious rocks. Loose rock surrounds the anchor too, so do not top-rope the climbs below from it. You could knock some down."
+      },
+      "gear": {
+        "zh": "常规一套。平台右边有个六角塞做的站，2021 年有人用过，先检查。",
+        "en": "Standard rack. There is a hex anchor off the right side of the ledge. A party used it in 2021, so inspect it first."
+      },
+      "descent": {
+        "zh": "从平台往右走出去，到六角塞做的站，在那里把跟攀的人保护上来，再绳降。这一降多长没有写明，先核实。",
+        "en": "Leave the ledge on the right to reach the hex anchor. Belay your second up from there, then rappel. The length of the drop is not given, so check first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106356137/dunces-corner"
+      ],
+      "status": "unverified"
+    },
+    "106356125": {
+      "sum": {
+        "zh": "一小面岩壁上两道并排的裂缝，很短。难度是凭很模糊的印象估的，只能当个参考。",
+        "en": "A short pitch up twin cracks on a small face. The grade comes from a very hazy memory, so take it as a rough guess."
+      },
+      "loc": {
+        "zh": "在 Schoolyard Bully 左下方那面不大的岩壁上，左边挨着 Dunce's Corner 那道内角。",
+        "en": "On the small face below and left of Schoolyard Bully, just right of the corner of Dunce's Corner."
+      },
+      "gear": {
+        "zh": "常规一套。顶上是什么站没人说过。",
+        "en": "Standard rack. Nobody describes the anchor."
+      },
+      "descent": {
+        "zh": "怎么下来没人说过，先核实。左边 Dunce's Corner 平台右侧有个六角塞做的站，2021 年有人从那里绳降，多半就在这条线上方，周围松石多。",
+        "en": "Nobody says how to get down, so check first. Dunce's Corner, to the left, has a hex anchor off the right side of its ledge, and a party rappelled from it in 2021. It is probably above this route, with a lot of loose rock around it."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106356125/short-subject",
+        "https://www.mountainproject.com/route/106356137/dunces-corner"
+      ],
+      "status": "unverified"
+    },
+    "106355741": {
+      "sum": {
+        "zh": "墙上三道裂缝在底下汇到一处，这条沿最左边那道爬，约 30 米。",
+        "en": "Three cracks come together at the foot of this face. This route takes the left one for about 30 m (100 ft)."
+      },
+      "loc": {
+        "zh": "Schoolyard Bully 左边的岩壁上，从三道裂缝汇合的地方起步。中间那道是 Sunday School，右边是 Pop Quiz。",
+        "en": "On the face left of Schoolyard Bully, starting where the three cracks meet. The middle one is Sunday School and the right one Pop Quiz."
+      },
+      "gear": {
+        "zh": "常规一套。顶上是什么站没人说过，2023 年有人说这一带多半是旧扁带、旧岩塞和套着的岩角，带上扁带和快接环。",
+        "en": "Standard rack. Nobody describes the anchor. In 2023 a climber said most routes at this crag end at old slings, old nuts or slung horns, so carry webbing and quick links."
+      },
+      "descent": {
+        "zh": "怎么下来没人说过，先核实。按标的长度算，60 米绳对折差约 0.5 米。",
+        "en": "Nobody says how to get down, so check first. By the listed length a doubled 60 m rope is about 0.5 m (2 ft) short."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106355741/multiple-choice",
+        "https://www.mountainproject.com/area/106355158/the-schoolyard"
+      ],
+      "status": "unverified"
+    },
+    "106355745": {
+      "sum": {
+        "zh": "走三道裂缝里居中的那道。上半截从头到尾都是宽缝。",
+        "en": "The middle of the three cracks. The upper half is offwidth from start to finish."
+      },
+      "loc": {
+        "zh": "和 Multiple Choice、Pop Quiz 从同一处起步，在 Schoolyard Bully 左边的岩壁上。三道裂缝分开以后走中间。",
+        "en": "Shares its start with Multiple Choice and Pop Quiz, on the face left of Schoolyard Bully. Stay in the middle crack where the three split."
+      },
+      "gear": {
+        "zh": "除了常规一套，上半截的宽缝要靠大号机械塞，有人说得带到 7 号。顶上是什么站没人说过，2023 年有人说这一带多半是旧扁带、旧岩塞和套着的岩角，带上扁带和快接环。",
+        "en": "A standard rack plus big cams for the offwidth. One climber says to carry them up to #7. Nobody describes the anchor. In 2023 a climber said most routes at this crag end at old slings, old nuts or slung horns, so carry webbing and quick links."
+      },
+      "descent": {
+        "zh": "怎么下来没人说过，先核实。标约 30.5 米，60 米绳对折差约 0.5 米。",
+        "en": "How to get down is not described, so check first. The route is listed at 30.5 m (100 ft), about 0.5 m (2 ft) more than half a 60 m rope."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106355745/sunday-school",
+        "https://www.mountainproject.com/area/106355158/the-schoolyard"
+      ],
+      "status": "unverified"
+    },
+    "106355737": {
+      "sum": {
+        "zh": "三道裂缝里最右边那道，途中有一截石头又软又掉沙。",
+        "en": "The right-hand of the three cracks. Part of the way is on soft, sandy rock."
+      },
+      "loc": {
+        "zh": "Schoolyard Bully 左边的岩壁上，和 Multiple Choice、Sunday School 从同一处起步，走右边那道裂缝。",
+        "en": "On the face left of Schoolyard Bully. Start where Multiple Choice and Sunday School do and follow the crack on the right."
+      },
+      "gear": {
+        "zh": "带小号机械塞。顶上是什么站没人说过，2023 年有人说这一带多半是旧扁带、旧岩塞和套着的岩角，带上扁带和快接环。",
+        "en": "Small cams. Nobody describes the anchor. In 2023 a climber said most routes at this crag end at old slings, old nuts or slung horns, so carry webbing and quick links."
+      },
+      "descent": {
+        "zh": "没人说过怎么下来，先核实。60 米绳对折比标的长度短约 0.5 米。",
+        "en": "Nobody describes the way down, so check first. Half of a 60 m rope is about 0.5 m (2 ft) shorter than the listed length."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106355737/pop-quiz",
+        "https://www.mountainproject.com/area/106355158/the-schoolyard"
+      ],
+      "status": "unverified"
+    },
+    "106355600": {
+      "sum": {
+        "zh": "一道看着很凶的宽缝，真爬上去其实没那么难。",
+        "en": "An offwidth that looks nasty but turns out to be reasonable once you commit to it."
+      },
+      "loc": {
+        "zh": "它左边的岩壁上有三道在底下汇合的裂缝，右边紧挨着一道破碎的烟囱，那是 School of Rock。",
+        "en": "The face on its left has three cracks that meet at the bottom. The broken chimney just to its right is School of Rock."
+      },
+      "gear": {
+        "zh": "裂缝比常见的大号机械塞还要宽一点，不过旁边能放小一些的塞子。顶上是什么站没人说过。",
+        "en": "The crack is slightly too wide for the usual big cams, but there are places for smaller gear. Nobody describes the anchor."
+      },
+      "descent": {
+        "zh": "怎么下来没人说过，先核实。右边的 School of Rock 顶上有双挂片站，2025 年有人从那里用一条 70 米绳降下来，从这条的顶上能不能走过去没人说过。这条标约 37 米，70 米绳对折差约 1.6 米。",
+        "en": "Nobody says how to get down, so check first. School of Rock on the right has a two-bolt anchor on top, and a climber rappelled from it on one 70 m rope in 2025. Whether you can walk over to it from here is not known. This route is listed at 37 m (120 ft), about 1.6 m (5 ft) more than half a 70 m rope."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106355600/schoolyard-bully",
+        "https://www.mountainproject.com/route/106355752/school-of-rock"
+      ],
+      "status": "unverified"
+    },
+    "106355752": {
+      "sum": {
+        "zh": "沿一道破碎的烟囱弯弯绕绕往上，难度不高，路上有松石。",
+        "en": "A broken chimney that winds its way up the face at a modest grade, with loose rock along it."
+      },
+      "loc": {
+        "zh": "紧挨着 Schoolyard Bully 的右边，走右手那道烟囱。",
+        "en": "Immediately right of Schoolyard Bully, up the right-hand chimney system."
+      },
+      "warn": {
+        "zh": "松石多，2025 年有人爬这一趟就掰下来至少四块。顶站上的扁带那时也褪色得厉害，带上新的。",
+        "en": "Watch for loose rock. A climber in 2025 pulled off at least four rocks on a single ascent. The slings on the anchor were badly faded by then too, so bring new webbing."
+      },
+      "gear": {
+        "zh": "常规一套，有人最大放到 5 号。顶上是双挂片站。",
+        "en": "Standard rack. One climber placed cams up to #5. The anchor on top has two bolts."
+      },
+      "descent": {
+        "zh": "从双挂片站绳降。上面的裂缝在一块大石头底下分叉，往左走直接到站，往右走就得先登顶，再走过去。\n2025 年站上是两个快接环各接一条扁带，再用一个快接环穿绳。扁带褪色得厉害，该换了。那个人用一条 70 米绳降下来，60 米绳对折按标的长度差约 0.5 米。",
+        "en": "Rappel from the two bolts. Higher up the crack splits below a boulder. Go left and you arrive at the anchor. Go right and you have to top out first, then walk over to it.\nIn 2025 the anchor was a quick link and a sling on each bolt, joined by one more quick link for the rope. The slings were badly faded and due for replacement. That climber came down on one 70 m rope. A doubled 60 m is about 0.5 m (2 ft) short by the listed length."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106355752/school-of-rock"
+      ],
+      "status": "unverified"
+    },
+    "116497609": {
+      "sum": {
+        "zh": "全程都是宽的。先沿宽缝上平台，走进裂口深处爬最里面的宽缝，再从左边那道又宽又黑的裂口钻出来。",
+        "en": "Wide all the way. A broad crack gains a ledge, then you walk deep into the chasm, climb the wide cracks at the back and finish up the big black slot on the left."
+      },
+      "loc": {
+        "zh": "去 The Maw 的小路上方约 6 米有个长着树的平台，在那里保护。平台边是一道朝右的内角，里面是宽缝，上面张成一道大裂口，左边的岩体和 Slot Club 这面墙就是从这里分开的。",
+        "en": "Belay on a ledge with a tree, about 6 m (20 ft) above the trail to The Maw. Look for a right-facing corner with a wide crack in it and a chasm above. That split divides the main Slot Club face from the rock on the left."
+      },
+      "gear": {
+        "zh": "从 Metolius 0 号小塞子到 VG12 特大号机械塞，每样一个，再带岩塞。身上挂得下的话，再加一个 6 号和一个 VG9。有人说不如带一条 70 米绳，两段一口气爬完。",
+        "en": "One of everything from a Metolius 0 up to a VG12, plus nuts. If your harness has room, add a second #6 and a second VG9. One climber would rather take a 70 m rope and do it as a single pitch."
+      },
+      "descent": {
+        "zh": "从裂口出来就是能走的坡地，不用绳降。怎么走回墙脚没人说过。右边的 Winner Winner Chicken Wing Dinner 是往左走（面朝岩壁），绕进一条沟下到墙脚，沟里有一小段 4 级岩阶，这条多半也这么走。",
+        "en": "The chasm lets you out onto walkable ground, so there is no rappel. Nobody says how to get back to the base. From Winner Winner Chicken Wing Dinner, on the right, you go climber's left and loop down a gully with a short class 4 step. This route is most likely the same."
+      },
+      "sun": {
+        "zh": "整面墙向阳，这条钻在裂口里，阴凉的地方多。",
+        "en": "The wall is sunny, but this route has plenty of shade inside the chasm."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "沿宽缝爬到平台，往黑洞深处走，再爬最里面和裂口垂直的那几道宽缝。用大石块搭站。",
+            "en": "The wide crack leads to a ledge. Walk far back into the dark and go up the wide cracks that run at right angles at the rear. Belay on blocks."
+          }
+        },
+        {
+          "t": {
+            "zh": "回到左边那道又宽又黑的裂口，沿它往上，出来就能走了。",
+            "en": "Return to the big black chasm on your left and climb it until you can walk off."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/116497609/the-bathypelagic-zone",
+        "https://www.mountainproject.com/route/116549966/winner-winner-chicken-wing-dinner"
+      ],
+      "status": "unverified"
+    },
+    "116622922": {
+      "sum": {
+        "zh": "两段烟囱。第 1 段最难：先贴着外沿往上，挪出去够一道悬空的宽缝，再挤上一条窄得难受的烟囱。第 2 段容易些，只是从凹洞翻出去那几步，看着不像能过。",
+        "en": "Two chimney pitches. The first is the hard one: stay near the outside, move out to a hanging offwidth, then squeeze up a painfully tight chimney. The second is easier, apart from an unlikely sequence over the lip of an alcove."
+      },
+      "loc": {
+        "zh": "The Closet 左边那道张着大口的烟囱，再往左就是 Winner Winner Chicken Wing Dinner。",
+        "en": "The gaping chimney between Winner Winner Chicken Wing Dinner on the left and The Closet on the right."
+      },
+      "warn": {
+        "zh": "第 1 段后半截的烟囱极窄，没有约 23 厘米宽的特大号塞子，保护就隔得很远。最好让队里个子最小的人领这段。别想从烟囱深处钻过去，有人试过，没成。",
+        "en": "The very tight chimney high on pitch 1 is runout without a 23 cm (9 in) cam. It is best led by the smallest person on the team. Do not try to tunnel through the back, because one party did and it did not work."
+      },
+      "gear": {
+        "zh": "机械塞到约 7.5 厘米（3 号）各一个，再加一个约 15 厘米宽的（6 号）。有一队说，要是有约 23 厘米宽的特大号塞子，第 1 段顶上就用得着。",
+        "en": "Single cams to 7.5 cm (3 in, about #3) plus one for 15 cm (6 in, #6). One party would have used a 23 cm (9 in) cam near the top of pitch 1 if they had owned one."
+      },
+      "descent": {
+        "zh": "走下来，不用绳降。\n① 从岩柱顶上直着往后走，倒攀一小段 5 级，下到裂口里。\n② 接着往左（西）走到开阔的地方，横过山坡，到 The Maw 脚下。\n③ 从那里往下走，面朝山下靠左，回到 Slot Club Wall 的墙脚，中间有一步 4 级。",
+        "en": "Walk off, no rappel needed.\n① Go straight back from the top of the pillar and downclimb a short bit of fifth class into the chasm.\n② Keep left (west) until the ground opens up, then cross the slope to the foot of The Maw.\n③ Head down from there, bearing left as you face downhill, to the base of Slot Club Wall. There is one class 4 move on the way."
+      },
+      "pitches": [
+        {
+          "g": "5.10-",
+          "ft": 80,
+          "t": {
+            "zh": "手脚并用进烟囱，贴着外沿往上。挪出去爬那道悬空的宽缝，这里最难。过了它再一寸一寸挤上窄烟囱，到宽敞的平台设站。",
+            "en": "Scramble into the chimney and climb it near the outside. Swing out to the hanging offwidth, the crux, then inch up the tight chimney to a roomy, open ledge."
+          }
+        },
+        {
+          "g": "5.8",
+          "ft": 110,
+          "t": {
+            "zh": "上到脚下没有底的烟囱里，好爬，夹着几步别扭的，到一个大凹洞。从洞的左边翻檐出去，站稳后在左边放个微型机械塞，免得绳子夹进檐口。再沿手缝往上，往左换到一道指缝左边的一串大把手，站搭在几道横着的岩架上。",
+            "en": "Pull into the bottomless chimney and climb easy ground, with a couple of odd moves, to a large alcove. Go over the lip on its left side. Once you are standing, place a micro cam out left so the rope does not get pinched. Follow the hand crack, then shift left to a ladder of jugs beside a finger crack and belay on horizontal shelves."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/116622922/your-own-personal-torture-chamber"
+      ],
+      "status": "unverified"
+    },
+    "107888885": {
+      "sum": {
+        "zh": "一道又长又费力的挤身烟囱，偶尔有岩面上的点可以借力。外侧的岩石花纹多，却常常一碰就碎，缝里面大多结实。",
+        "en": "A long, sustained squeeze chimney with an occasional face hold to help. The features on the outside are often fragile, while the rock inside is mostly sound."
+      },
+      "loc": {
+        "zh": "墙上三道大裂缝里左边那道，往右依次是 Pinball Crack 和 Slot Club。先从放包的地方沿一道容易的宽缝手脚并用上到平台，再起步。",
+        "en": "The left-hand of the wall's three big cracks, with Pinball Crack and then Slot Club to its right. Scramble up an easy wide crack from where people drop their packs to the ledge where it starts."
+      },
+      "gear": {
+        "zh": "主要靠 6 号机械塞和几根 Big Bro 宽缝撑杆。有人拿 VG9 和 VG12 各一个推着往上走，约四分之三高处撑一根 5 号 Big Bro，另带约 1.3 到 6.4 厘米的机械塞和偏心岩塞。要爬到顶，再加一个 5 号、一两个 6 号。那个人后悔没戴护膝。",
+        "en": "Mostly #6 cams and several Big Bros. One climber bumped a VG9 and then a VG12 up the crack, set a #5 Big Bro about three quarters of the way up, and also had single cams from 1.3 to 6.4 cm (0.5 to 2.5 in) and offset nuts. To go on to the top, add a #5 and one or two #6. That climber wished for knee pads."
+      },
+      "descent": {
+        "zh": "看你爬到哪里。\n只爬到中间的双挂片站：标长约 30.5 米，有人说从这里下最省事。挂片 2012 年就在了，先检查。60 米绳对折差约 0.5 米，绳尾打结。\n接着爬到顶：再往上挤约 24 米，出来往西走下去，不用绳降。具体怎么走没有写明，左边的 Winner Winner Chicken Wing Dinner 是往左（面朝岩壁）绕进一条沟，下到墙脚，沟里有一小段 4 级岩阶，多半就是这条路。",
+        "en": "It depends on how far you climb.\nTo the two-bolt anchor partway: the listed length is 30.5 m (100 ft), and one climber calls this the easiest way down. The bolts have been there since at least 2012, so inspect them. A doubled 60 m rope is about 0.5 m (2 ft) short, so knot the ends.\nTo the top: squeeze up another 24 m (80 ft) or so and walk off to the west, with no rappel. The exact way is not described. From Winner Winner Chicken Wing Dinner, farther left, you loop down a gully on climber's left with a short class 4 step, and that is most likely the path."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107888885/the-closet",
+        "https://www.mountainproject.com/area/106405832/slot-club-wall",
+        "https://www.mountainproject.com/route/116549966/winner-winner-chicken-wing-dinner",
+        "https://www.mountainproject.com/route/116246136/sugar-on-top"
+      ],
+      "status": "unverified"
+    },
+    "106405836": {
+      "sum": {
+        "zh": "大半是手缝，夹着几截内角和宽缝，从头到尾都陡。脚要踩得很细，手和身体得换着法子塞。",
+        "en": "Mostly hand crack, with some corner climbing and offwidth mixed in, and steep the whole way. It takes careful feet and all sorts of hand and body jams."
+      },
+      "loc": {
+        "zh": "墙上三道大裂缝里居中的那道，左边是 The Closet，右边是 Slot Club。",
+        "en": "The middle one of the wall's three big cracks, between The Closet on the left and Slot Club on the right."
+      },
+      "warn": {
+        "zh": "约 30 米高处有个屋檐，2012 年有人说檐上有一块已经脱开的大石头，周围都是碎石，很难避开，碰下来后果严重。后来清没清掉没人说过。",
+        "en": "There is a roof about 30 m (100 ft) up. In 2012 a climber found a detached block and a pile of choss above it, hard to avoid and possibly disastrous if you touch it off. Nobody has said since whether it is gone."
+      },
+      "gear": {
+        "zh": "机械塞到约 10 厘米（4 号），约 2.5 到 7.5 厘米的多带几个。再带一个 6 号，往左横去 The Closet 的站时用得上。从那个站也能给这条架顶绳。",
+        "en": "Cams to 10 cm (4 in, #4), with several between 2.5 and 7.5 cm (1 to 3 in). Take a #6 too for the traverse left to The Closet anchor. You can also top-rope this route from there."
+      },
+      "descent": {
+        "zh": "爬到约 30 米高的屋檐，有三种出法，绳尾都打结。\n往左：过了那堆松石横到 The Closet 的双挂片站，有人说从这里下最省事。横的那截用 6 号保护才安心。照 The Closet 标的约 30.5 米算，60 米绳对折差约 0.5 米。\n往右：从屋檐下面横约 7.6 米，脚下很空，到岩柱顶上，用 Slot Club 的站，再用一条 70 米绳沿岩面降到地。有人用 60 米绳，差了约 4.6 米。这样算，实际约有 34.6 米，70 米绳也几乎没有余量。那个站先看 Slot Club 的下撤。\n往上：沿宽缝翻过鼓包，和 The Closet 一样爬到顶，再往西走下去。",
+        "en": "At the roof about 30 m (100 ft) up you have three ways out. Knot the ends whichever way you rappel.\nLeft: get past the loose rock and traverse to the two-bolt anchor on The Closet, which one climber calls the easiest way down. A #6 makes that traverse feel much safer. The Closet is listed at 30.5 m (100 ft) to that anchor, so a doubled 60 m rope is about 0.5 m (2 ft) short.\nRight: traverse about 7.6 m (25 ft) below the roof, airy, to a pillar top and the Slot Club anchor. Rappel the face from there on one 70 m rope. A party on a 60 m rope came up about 4.6 m (15 ft) short. That makes the drop about 34.6 m (114 ft), so even a 70 m has almost nothing to spare. Read the Slot Club descent about that anchor.\nUp: follow the wide crack over a bulge, finish as for The Closet and walk off to the west."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106405836/pinball-crack",
+        "https://www.mountainproject.com/route/107888885/the-closet",
+        "https://www.mountainproject.com/route/107563938/slot-club",
+        "https://www.mountainproject.com/area/106405832/slot-club-wall"
+      ],
+      "status": "unverified"
+    },
+    "107563938": {
+      "sum": {
+        "zh": "光滑石头上一道往外张的宽缝内角。岩面上的点一没，就只能一心爬缝，最难的是翻过一个鼓包，得多动脑子。",
+        "en": "A flaring offwidth corner on smooth rock. It gets serious once the face holds disappear and you have to commit to the crack. The crux is a bulge that rewards some creative thinking."
+      },
+      "loc": {
+        "zh": "墙上三道大裂缝里右边那道，左边挨着 Pinball Crack。和 The Closet 一样，先沿容易的宽缝手脚并用上到平台再起步。",
+        "en": "The right-hand of the wall's three big cracks, next to Pinball Crack. As for The Closet, scramble up an easy wide crack to the ledge first."
+      },
+      "warn": {
+        "zh": "60 米绳从顶站降不到地，两个人都说过，带 70 米的，绳尾打结。",
+        "en": "A 60 m rope does not reach the ground from the anchor, as two climbers found. Bring a 70 m and knot the ends."
+      },
+      "gear": {
+        "zh": "0.5 到 6 号机械塞，4 到 6 号各两个，另外最好有一个旧款 3.5 号或 4 号固定保护员。有人只带两个 4 号，说这是起码的，5 号和 6 号要一路倒腾着带上去。小号也用得上。",
+        "en": "#0.5 to #6 with doubles from #4 to #6, and ideally one more old-style #3.5 or #4 to anchor the belayer. One climber with two #4s called that the minimum and had to keep shuffling the #5 and #6 upward. The small cams earn their place too."
+      },
+      "descent": {
+        "zh": "从顶上的站绳降，那是固定岩塞加绳套。2017 年有人说还很好，不过这条晒得厉害，多带一段辅绳换上。\n60 米绳不够，有人差了约 4.6 米。70 米绳有人说能沿岩面降到地，照前面那个人差的长度算，也几乎没有余量。",
+        "en": "Rappel from the anchor on top, fixed nuts and cord. A climber found it in great shape in 2017, but the route gets baked by the sun, so carry extra cord to replace it.\nA 60 m rope is too short. One party ended up about 4.6 m (15 ft) off the ground. A single 70 m is said to reach down the face, but going by that party's shortfall it has almost nothing to spare."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107563938/slot-club",
+        "https://www.mountainproject.com/route/106405836/pinball-crack",
+        "https://www.mountainproject.com/route/116246136/sugar-on-top"
+      ],
+      "status": "unverified"
+    },
+    "116246136": {
+      "sum": {
+        "zh": "只有约 9 米是好石头上的手缝和拳缝，前后都是掉沙的岩石。有人直说别费这个劲。",
+        "en": "About 9 m (30 ft) of good hand and fist jamming on solid rock, with sand before and after it. One climber says not to bother."
+      },
+      "loc": {
+        "zh": "墙脚有道容易的宽缝，大家在那里放下包，再手脚并用上去爬 The Closet 和 Slot Club，这条也从那里起步。到了平台别停，沿右边的宽缝接着往上。",
+        "en": "Begin at the easy wide crack where people leave their packs and scramble up for The Closet and Slot Club. Do not stop at that ledge. Keep going up the wide crack on the right."
+      },
+      "gear": {
+        "zh": "常规一套，3 号也许多带一个。中间要小心往右绕过一道棱，绳子容易在那里涩住，过了棱才是内角里的手缝。终点是长着树的平台。",
+        "en": "Standard rack, perhaps with an extra #3. Partway up you tiptoe right around an arête, where the rope can start to drag, to reach the crack in the corner. It ends on a ledge with a tree."
+      },
+      "descent": {
+        "zh": "从终点平台的树上绳降，绳子很容易卡在那堆塌下来的石柱里。这棵树多半就是 Ms. Guided 顶上那棵矮橡树，2020 年 1 月上面有绳套，先检查。\n爬那条线的人说，可以往右上挪到 Coming of Age 上方再降，避开两条线中间那条沟里的石块。那边到地可能更长，先看 Coming of Age 的下撤。\n按标的长度算，60 米绳对折差约 0.5 米，绳尾打结。",
+        "en": "Rappel from the tree on the finishing ledge. The rope tends to snag in the pile of collapsed columns. This is most likely the scrub oak at the top of Ms. Guided, which had a cord anchor in January 2020, so inspect it.\nA climber on that route says you can move up and right and rappel from above Coming of Age, which avoids the blocks in the gully between the two routes. That drop may be longer, so read the Coming of Age descent first.\nBy the listed length a doubled 60 m rope is about 0.5 m (2 ft) short, so knot the ends."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116246136/sugar-on-top",
+        "https://www.mountainproject.com/route/118219383/ms-guided",
+        "https://www.mountainproject.com/route/116246164/coming-of-age"
+      ],
+      "status": "unverified"
+    },
+    "118219383": {
+      "sum": {
+        "zh": "前后两道朝左的岩漆内角。爬进第一道以后就轻松了，撑开双腿、抓着大岩洞往上，第二道有点脏。",
+        "en": "Two left-facing corners of varnished rock, one above the other. Once you are established in the first, it is relaxed stemming on big huecos. The second is a little dirty."
+      },
+      "loc": {
+        "zh": "从 Slot Club 脚下往右看，有个凹处，里面一根断掉的石柱往右斜靠在另一根石柱上。后面这根的右侧就是第一道内角，从 Slot Club 墙脚走过去就到。",
+        "en": "From the foot of Slot Club look right for an alcove where a broken column leans right against a second one. The right side of that second column is the first corner. You can walk over from Slot Club."
+      },
+      "warn": {
+        "zh": "标的是 PG13，险在起步。低处石板上能放几个塞子，至少不会滚进仙人掌。再往上那几步，偏心塞放了也多半兜不住，右边的大把手还有几个看着不牢，要轻点用。爬进内角，就能放指缝大小的塞子了。",
+        "en": "Rated PG13 for the start. Gear low on the slab should at least keep you out of the cactus. For the moves above, the offset cam probably would not hold much, and a few of the great holds on the right look loose, so treat them gently. From inside the corner you can place a finger-size cam."
+      },
+      "gear": {
+        "zh": "常规一套，最大到约 7.5 厘米（3 号）。起步能塞一个 0.4/0.5 号的偏心机械塞，主要是图个心安。",
+        "en": "Standard rack to 7.5 cm (3 in, #3). An offset cam, BD 0.4/0.5, goes in near the start but mainly for peace of mind."
+      },
+      "descent": {
+        "zh": "从终点那棵矮橡树绳降，2020 年 1 月树上有绳套，先检查，有人说一条 60 米绳就行。绳子容易卡在它和 Sugar on Top 中间那条沟的石块里，可以往右上挪到 Coming of Age 上方再降，不过那边到地可能更长，先看那条线的下撤。\n也可以接着爬上一层的 The Polygon Petting Zoo，再照那条线走下来。",
+        "en": "Rappel from the scrub oak at the top. It had a cord anchor in January 2020, so inspect it. A 60 m rope is said to be enough. The rope can catch on blocks in the gully between this route and Sugar on Top. You can move up and right and rappel from above Coming of Age instead, but that drop may be longer, so read its descent first.\nOr carry on up The Polygon Petting Zoo on the next tier and walk off as for that route."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118219383/ms-guided",
+        "https://www.mountainproject.com/route/116246136/sugar-on-top",
+        "https://www.mountainproject.com/route/116246164/coming-of-age",
+        "https://www.mountainproject.com/route/116498010/the-polygon-petting-zoo"
+      ],
+      "status": "unverified"
+    },
+    "116497977": {
+      "sum": {
+        "zh": "先想办法进到裂缝里，走法很多，躲开那片掉沙的白色岩石就好。再沿裂缝翻过一处屋檐似的鼓包，一直到顶。",
+        "en": "There are plenty of ways into the crack. Just stay off the sandy white rock. Then follow the crack over a roof-like bulge to the top."
+      },
+      "loc": {
+        "zh": "紧挨着 Coming of Age 的左边。再往左是个倒着石柱的凹处，过去就是 Slot Club。",
+        "en": "Immediately left of Coming of Age. Farther left come the alcove with the fallen column and then Slot Club."
+      },
+      "warn": {
+        "zh": "从顶上降到地，一条 70 米绳未必够，先看下撤。",
+        "en": "One 70 m rope may not get you from the top to the ground, so read the descent first."
+      },
+      "gear": {
+        "zh": "常规一套，再加一个 5 号或 6 号，两个都带也行。",
+        "en": "Standard rack plus a #5, a #6 or both."
+      },
+      "descent": {
+        "zh": "没人单独说过这条怎么下来。它的顶上和 Coming of Age 连着，多半也用那边的站，先看那条线的下撤。有人说从那里到地约 37 米，这条标的也是这么长，70 米绳对折差约 1.6 米，先核实，绳尾打结。",
+        "en": "Nobody describes the descent for this route on its own. Its top joins the top of Coming of Age, so you most likely use the same anchor. Read that route's descent first. One party put that rappel at about 37 m (120 ft), which is also the length listed here, so a doubled 70 m rope is about 1.6 m (5 ft) short. Check first and knot the ends."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116497977/bighorn-campus-coffee-house",
+        "https://www.mountainproject.com/route/116246164/coming-of-age",
+        "https://www.mountainproject.com/route/116374562/humidity-police-fugitives",
+        "https://www.mountainproject.com/route/116498555/escondite"
+      ],
+      "status": "unverified"
+    },
+    "116246164": {
+      "sum": {
+        "zh": "先爬岩面上的裂缝，再沿朝左内角里宽一些的缝到大平台。接着是朝右内角里左边那道缝，反拉加塞手，一口气松不得，难不难要看手的大小。最后走右边的宽缝到顶。",
+        "en": "Climb a crack in the face, then a wider one in a left-facing corner to a big ledge. Next comes the crux, the left crack in a right-facing corner: sustained liebacks and jams whose difficulty depends on your hands. Finish up the wide crack on the right."
+      },
+      "loc": {
+        "zh": "从 The Closet 和 Slot Club 底下放包的地方，往右（下游方向）绕过一座岩堡的脚下，马上再往上走。有条窄得憋气的夹道，口上长着一棵小橡树，从那里起步。",
+        "en": "From the spot below The Closet and Slot Club where people leave their packs, go climber's right (down canyon) under a rock buttress and straight back up. Start at the opening of a cramped corridor with a small oak in front."
+      },
+      "warn": {
+        "zh": "有人说最难那截很吃力。从顶上降到地，一条 70 米绳也未必够，先看下撤。",
+        "en": "One climber found the crux very hard. Even a 70 m rope may not get you from the top to the ground, so read the descent."
+      },
+      "gear": {
+        "zh": "常规一套，到 4 号，窄手缝和拳缝的尺寸可以多带。来这面墙多半已经背了两个 4 号，这里也用得上。",
+        "en": "Standard rack to #4, with extra pieces for thin hands and fists if you like. A second #4 is useful here too."
+      },
+      "descent": {
+        "zh": "顶上有个绳子做的站，2022 年有人说从那里能放绳下来，也能架顶绳，先检查。\n绳子要多长，两种说法对不上：这条标约 27 米，60 米绳对折只多出约 2.6 米。可爬 Humidity Police Fugitives 的人说，从这条的顶上降到地约 37 米，那样 70 米绳对折还差约 1.6 米。先核实，绳尾打结。\n往左（面朝岩壁）的灌木和树底下有会卡绳的石块，爬 Escondite 的人说最好靠右边降。",
+        "en": "There is a rope anchor at the top. A climber in 2022 said you can lower off it or set up a top-rope. Inspect it first.\nThe rope length is unclear. This route is listed at 27 m (90 ft), which leaves a doubled 60 m only about 2.6 m (9 ft) to spare. But a party on Humidity Police Fugitives put the drop from the top of this route at about 37 m (120 ft), and then even a doubled 70 m is about 1.6 m (5 ft) short. Check first and knot the ends.\nThe blocks under the bushes and tree to climber's left tend to grab ropes, and a party on Escondite advises rappelling from the right instead."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116246164/coming-of-age",
+        "https://www.mountainproject.com/route/116374562/humidity-police-fugitives",
+        "https://www.mountainproject.com/route/116498555/escondite"
+      ],
+      "status": "unverified"
+    },
+    "116375828": {
+      "sum": {
+        "zh": "一道 5.9 的烟囱，一会儿钻到里面，一会儿又得探到外面，再从一截很陡的拳缝出去，上面还有一道好爬的裂缝。",
+        "en": "A wild 5.9 chimney that sends you deep inside and then back out to the edge, with a steep fist-crack exit and a pleasant crack above."
+      },
+      "loc": {
+        "zh": "紧挨着 Coming of Age 的右边，在一片橡树灌木里起步。从 Slot Club 往右约 30 米，要先下去再上来。",
+        "en": "Among the oak brush immediately right of Coming of Age. From Slot Club it is about 30 m (100 ft) to the right, down and then up again."
+      },
+      "gear": {
+        "zh": "常规一套，从约 1.3 厘米到约 11.4 厘米（4 号），3 号多带几个，4 号也许再加一个。再带一个 6 号，有 VG12 特大号机械塞更好。标的是两段，在哪里分段没有写明。",
+        "en": "Standard rack from 1.3 to 11.4 cm (0.5 to 4.5 in, up to #4), with extra #3s and maybe a second #4. Add a #6, and a VG12 if you have one. It is listed as two pitches, but nobody says where to split it."
+      },
+      "descent": {
+        "zh": "怎么下来没人说过，先核实。左边紧挨着的 Coming of Age 顶上有站，能不能从这条的顶上过去没人说过。爬 Humidity Police Fugitives 的人说从那里到地约 37 米，70 米绳对折差约 1.6 米。",
+        "en": "Nobody says how to get down, so check first. There is an anchor on top of Coming of Age, right next door on the left, but whether you can reach it from here is not known. A party on Humidity Police Fugitives put the drop from there at about 37 m (120 ft), about 1.6 m (5 ft) more than half a 70 m rope."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116375828/i-dont-need-it-anymore",
+        "https://www.mountainproject.com/route/116246164/coming-of-age",
+        "https://www.mountainproject.com/route/116374562/humidity-police-fugitives"
+      ],
+      "status": "unverified"
+    },
+    "116498555": {
+      "sum": {
+        "zh": "先沿内角里的手缝钻进黑洞，过一截容易的碎石地形，再回到亮处。往上是窄烟囱和沙缝，最后一段是要靠 5 号机械塞的内角裂缝。",
+        "en": "A hand crack in a corner leads into a dark cave, over some easy rubble and back out to daylight. Above are a squeeze and a sandy crack, then a corner crack that takes a #5 cam."
+      },
+      "loc": {
+        "zh": "找一道约 9 米高、很显眼的巧克力色内角，里面是手缝，正上方是个洞口。第 1 站和 Humidity Police Fugitives 共用，应该也在从 Coming of Age 转过岩角往上走的地方。",
+        "en": "Look for an obvious 9 m (30 ft) corner of chocolate-colored rock with a hand crack, right below a cave mouth. It shares its first belay with Humidity Police Fugitives, so it should likewise be around the corner and uphill from Coming of Age."
+      },
+      "warn": {
+        "zh": "第 2 段末尾约 6 米是沙缝，要爬上去一截才有放在好石头里的保护。下来要降三次，抽绳很费劲，还有两处会卡绳，先看下撤。",
+        "en": "The last 6 m (20 ft) or so of pitch 2 is a sandy crack, and you climb a way before any gear sits in good rock. The descent takes three rappels with hard pulls and two places that eat ropes, so read it first."
+      },
+      "gear": {
+        "zh": "机械塞从指缝大小到 4 号，第 3 段要用 5 号，有一队到 5 号各一个就够了。第 2 段末尾的沙缝里，头一个放得牢的是 6 号，带不带看你。洞里黑，有人戴了头灯。",
+        "en": "Cams from finger size to #4, plus #5 for pitch 3. One party got by with singles to #5. In the sandy crack that ends pitch 2, the first solid placement is a #6, though that size is optional. The cave is dark, and one climber wore a headlamp."
+      },
+      "descent": {
+        "zh": "沿线绳降三次，有一队只用一条绳，没说多长。抽绳都很费劲，每次绳尾打结。\n① 从顶上套着扁带的大石块降约 30 米，落在长着小橡树的斜平台。有人说这 30 米偏长，60 米绳未必够。中间有个洞会吞绳子，把绳子盘好挂在身上带下去。\n② 从斜平台再降一次，不到 30 米，到 Coming of Age 顶上的平台，应该就是有人说的那块往外伸的白色大石头。只爬前两段的，从这一步接着下。\n③ 往右（面朝岩壁）走，用扁带加岩塞的站降到地。别从左边的灌木和树上降，底下的石块会卡绳。这一降有人说约 37 米，70 米绳对折差约 1.6 米，先核实。",
+        "en": "Three rappels down the route. One party did it on a single rope but did not say how long it was. The pulls are stiff. Knot the ends every time.\n① From the slung block on top, rappel about 30 m (100 ft) to a sloping ledge with small oaks. It is said to be a long 30 m, so a 60 m rope may not reach. A cave on the way swallows rope, so carry the coils down on your harness.\n② Rappel again from the sloping ledge, less than 30 m (100 ft), to the top of Coming of Age, which should be the giant white block sticking out that one party describes. If you only climb the first two pitches, start here.\n③ Go climber's right to an anchor of slings and a nut and rappel to the ground. Avoid the bushes and tree on the left, because the blocks below them catch ropes. One party put this drop at about 37 m (120 ft), about 1.6 m (5 ft) more than half a 70 m rope, so check first."
+      },
+      "pitches": [
+        {
+          "ft": 160,
+          "t": {
+            "zh": "沿内角里的手缝往上，钻进黑洞。里面有一截碎石很多，不过很容易，过去是一片花纹很多的岩漆面。爬到亮处，在宽敞的平台设站。",
+            "en": "Follow the hand crack in the corner into the dark chasm. Inside, a stretch of loose but very easy ground leads to well-featured varnish. Climb out into the light and belay on a big ledge."
+          }
+        },
+        {
+          "ft": 80,
+          "t": {
+            "zh": "小心跨过深裂口，沿内角和一道窄一些的裂口挤上去，3 到 5 号都用得上，有人把别的装备吊在身下。翻过石块，爬约 6 米沙缝，走左边那道，右边那道有一步别扭的卡膝，约 5.9。站在长着小橡树的斜平台上。",
+            "en": "Step carefully over the chasm, then squeeze up the corner and a narrower slot. #3 to #5 protect it, and one party hung the rest of the rack below them. Beyond the blocks climb about 6 m (20 ft) of sandy crack. Take the left one, since the right one has an odd kneebar at about 5.9. Belay on a sloping ledge with small oaks."
+          }
+        },
+        {
+          "ft": 75,
+          "t": {
+            "zh": "沿岩阶上到一道内角底下，里面的裂缝有点脆。难的是进到缝里那一步。5 号先一路往上推，等 4 号放得下了，再把 5 号带走接着用。最后是碎块地形，到套着扁带的大石块。",
+            "en": "Scramble up ledges to a corner with a slightly crisp crack. The awkward part is getting into it. Push the #5 along until a #4 fits, then keep the #5 with you for the rest. Blocky ground leads to a slung block."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/116498555/escondite",
+        "https://www.mountainproject.com/route/116374562/humidity-police-fugitives",
+        "https://www.mountainproject.com/route/116246164/coming-of-age"
+      ],
+      "status": "unverified"
+    },
+    "116374562": {
+      "sum": {
+        "zh": "三段裂缝，晒得足，手点还有不少是松的。第 2 段要边爬边挑结实的石头，一路往右上。第 3 段的裂缝从宽手缝开始，越往上越宽。",
+        "en": "Three pitches of cracks in plenty of sun, still with a fair number of loose holds. Pitch 2 is about picking the best rock up and right. The pitch 3 crack starts at wide hands and keeps getting wider."
+      },
+      "loc": {
+        "zh": "在 Slot Club 右边 90 米开外，先下去再上来，从 Coming of Age 转过岩角往上走。凹处里有棵挺大的橡树，从那里起步。",
+        "en": "More than 90 m (300 ft) right of Slot Club, down and then back up. Go around the corner from Coming of Age and uphill to an alcove with a good-sized oak, where it starts."
+      },
+      "warn": {
+        "zh": "松的手点还没清干净，第 2 段有几处石头很脆。下来第一降和最后一降都卡着绳长，先看下撤。",
+        "en": "The loose holds have not been cleaned up yet, and parts of pitch 2 are brittle. Rope length is tight on the first and last rappels, so read the descent."
+      },
+      "gear": {
+        "zh": "常规一套，第 3 段顶上要用 4 到 6 号的大塞子，至少带一个。",
+        "en": "Normal rack, and at least one big cam between #4 and #6 for the top of pitch 3."
+      },
+      "descent": {
+        "zh": "从顶上往左下（面朝岩壁）找到套着扁带的大石块，再和 Escondite 一样降三次，每次绳尾打结。\n① 沿 Escondite 第 3 段降约 30 米，到长着橡树的平台。有人说这 30 米偏长，60 米绳未必够。\n② 再短短降一次，到 Coming of Age 顶上。\n③ 降约 37 米到地，70 米绳对折差约 1.6 米，先核实。\n哪里会卡绳、最后一降用哪个站，看 Escondite 的下撤。",
+        "en": "From the top go down and climber's left to a slung block, then make the same three rappels as Escondite. Knot the ends every time.\n① Rappel about 30 m (100 ft) down pitch 3 of Escondite to a ledge with oak trees. It is said to be a long 30 m, so a 60 m rope may not reach.\n② Make a short rappel to where Coming of Age tops out.\n③ Rappel about 37 m (120 ft) to the ground. A doubled 70 m rope is about 1.6 m (5 ft) short of that, so check first.\nThe Escondite descent says where ropes get stuck and which anchor to use last."
+      },
+      "pitches": [
+        {
+          "ft": 80,
+          "t": {
+            "zh": "沿内角往上，到一个石块很多的平台，平台里侧是一道深裂口。这个站和 Escondite 共用。",
+            "en": "Follow the corner to a blocky ledge with a chasm behind it. Escondite uses the same belay."
+          }
+        },
+        {
+          "ft": 120,
+          "t": {
+            "zh": "往右跨进一串裂缝，爬到一截陡的地方，再沿裂缝挑最好的石头往右上走，有几处很脆。站在一片又斜又满是石块的平台上。",
+            "en": "Step right into a line of cracks and climb to a steeper section. Follow the cracks and the best rock you can find up and right, brittle in places. Belay on sloping, blocky ledges."
+          }
+        },
+        {
+          "ft": 80,
+          "t": {
+            "zh": "沿一道往右斜的裂缝，从宽手缝爬起，越往上越宽，大塞子留到顶上用。",
+            "en": "Climb the crack that angles right. It begins as wide hands and keeps opening up, so save the big cams for the top."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/116374562/humidity-police-fugitives",
+        "https://www.mountainproject.com/route/116498555/escondite",
+        "https://www.mountainproject.com/route/116246164/coming-of-age"
+      ],
+      "status": "unverified"
+    },
+    "116499647": {
+      "sum": {
+        "zh": "短短一段，却一路不松劲，适合头一回学爬宽缝的人。",
+        "en": "Short but sustained, and a gentle way to get started on wide cracks."
+      },
+      "loc": {
+        "zh": "从 Slot Club 往右下走约 200 米，在 Escondite 和 Humidity Police Fugitives 的左下方有个凹处，里面有三道短裂缝。这条是左侧那道朝右的内角宽缝，前面挡着一棵橡树。",
+        "en": "Below and left of Escondite and Humidity Police Fugitives, about 200 m (660 ft) down and right from Slot Club, look for a recess holding three short cracks. This is the one on the left, a right-facing corner with a wide crack, behind an oak."
+      },
+      "gear": {
+        "zh": "从指缝大小到 5 号机械塞。手缝尺寸也许多带一个，6 号可带可不带。",
+        "en": "Finger sizes up to a #5 cam, maybe with an extra hand-size piece. A #6 is optional."
+      },
+      "descent": {
+        "zh": "不用绳降，往左（面朝岩壁）手脚并用下来。",
+        "en": "No rappel. Scramble down to climber's left."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116499647/extortion-among-friends"
+      ],
+      "status": "unverified"
+    },
+    "116499666": {
+      "sum": {
+        "zh": "撑开双腿爬上巧克力色岩面，在屋檐下往左跨出去，沿朝左的内角和烟囱往上，最后爬一道朝右的内角到顶。",
+        "en": "Stem up chocolate-colored rock, swing left beneath the roof, work up a left-facing corner and chimney, then take a right-facing corner to the top."
+      },
+      "loc": {
+        "zh": "从 Slot Club 往右下走约 200 米，在 Escondite 左下方的凹处里，三道短裂缝中间那道。左边是 Extortion Among Friends，右边是 Hopscotch。",
+        "en": "In a recess below and left of Escondite, about 200 m (660 ft) down and right from Slot Club. It is the middle of three short cracks, between Extortion Among Friends on the left and Hopscotch on the right."
+      },
+      "warn": {
+        "zh": "能领 5.10 的人爬着轻松。刚开始领 5.6 的人要当心，掉下来可能砸到平台，绳子也容易涩。",
+        "en": "Fun for someone who leads 5.10. If 5.6 is new to you on lead, take care: a fall could land you on a ledge, and the rope tends to drag."
+      },
+      "gear": {
+        "zh": "机械塞到 4 号。到顶以后往里走，用一棵树做保护站。",
+        "en": "Cams to #4. On top, walk back to a tree for the belay."
+      },
+      "descent": {
+        "zh": "不用绳降。从树那里往左（面朝岩壁）走，手脚并用下来，沿面朝山下时右手边的岩壁走最容易，到底下有一小截倒攀。",
+        "en": "No rappel. Walk and scramble down to climber's left. It is easiest to hug the wall on your right as you face downhill. Expect a brief downclimb at the bottom."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116499666/jungle-gem",
+        "https://www.mountainproject.com/route/116499647/extortion-among-friends",
+        "https://www.mountainproject.com/route/116499682/hopscotch"
+      ],
+      "status": "unverified"
+    },
+    "116499682": {
+      "sum": {
+        "zh": "开头是一道费脑子的内角，塞手还是撑开自己挑，再往上就轻松到顶。难不难，要看手的大小和裂缝功夫。",
+        "en": "A puzzling corner to begin with, where you can jam or stem, then easy climbing to the top. How hard it feels depends on your hand size and crack skills."
+      },
+      "loc": {
+        "zh": "和 Jungle Gem 在同一个凹处，从 Slot Club 往右下走约 200 米，三道短裂缝里最右边那道。内角朝左，缝从指缝到窄手缝。",
+        "en": "In the same recess as Jungle Gem, about 200 m (660 ft) down and right from Slot Club. It is the right-hand one of the three short cracks, a left-facing corner with a crack from fingers to thin hands."
+      },
+      "gear": {
+        "zh": "常规一套，顶上用一棵树做保护站。",
+        "en": "Standard rack. Belay from a tree on top."
+      },
+      "descent": {
+        "zh": "和 Jungle Gem 一样，不用绳降：往左（面朝岩壁）走，手脚并用下来，沿面朝山下时右手边的岩壁走最容易，到底下有一小截倒攀。",
+        "en": "As for Jungle Gem, no rappel. Walk and scramble down to climber's left, hugging the wall on your right as you face downhill. Expect a brief downclimb at the bottom."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116499682/hopscotch",
+        "https://www.mountainproject.com/route/116499666/jungle-gem"
+      ],
+      "status": "unverified"
+    },
+    "118286260": {
+      "sum": {
+        "zh": "先爬进一道往下张开的宽槽，约 23 厘米宽，怎么弄都别扭，最难就在这里。再沿内角里的宽缝和烟囱往上，看到右壁上有指缝和手缝斜着往右上走，就从那里出来。",
+        "en": "Claw your way into a bomb-bay slot about 23 cm (9 in) wide. Every way through it is contorted, and it is the crux. Carry on up the wide corner until a finger and hand crack splits off up the right wall, and get out that way."
+      },
+      "loc": {
+        "zh": "照 Playing on Credit 的走法进去，但别踩着横跨深沟的大树干过去，留在这一侧。那道宽缝加烟囱的内角很显眼。",
+        "en": "Follow the approach for Playing on Credit, but stay on the near side and do not cross the gap on the big log. The wide corner is hard to miss from there."
+      },
+      "gear": {
+        "zh": "从小号一直到约 30 厘米宽的，每样一个。那道宽槽里放得下 VG9 和 VG12 特大号机械塞。",
+        "en": "One of everything up to 30 cm (12 in). A VG9 and a VG12 both fit in the slot."
+      },
+      "descent": {
+        "zh": "从顶上的站绳降，那是岩塞加套在岩疙瘩上的扁带，现在牢不牢没人说过，先检查。",
+        "en": "Rappel from the anchor at the top, a nut plus a slung chickenhead. Nobody says what shape it is in, so inspect it."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118286260/wedged-and-hedged",
+        "https://www.mountainproject.com/route/116515044/playing-on-credit"
+      ],
+      "status": "unverified"
+    },
+    "114111580": {
+      "sum": {
+        "zh": "一条很长的线，内角、烟囱和岩面都有，难的在前四段，第 2 段最难。再往上难度一路降，石头也更碎，最后一大截是容易的石板。",
+        "en": "A long route on corners, chimneys and open face. The hard climbing is in the first four pitches, with the crux on pitch 2. Higher up it gets easier but looser, and the last stretch is easy slab."
+      },
+      "loc": {
+        "zh": "先到 Slot Club Wall，沿墙往左，手脚并用上到高一层，走过 The Maw 脚下，下一条又短又陡的沟，再上到一片台阶状的斜坡，末尾灌木多。起步处左边有道拐弯的裂缝，右边有条沟，都很好认。",
+        "en": "Go up to Slot Club Wall and keep left along it. Scramble up a tier, pass under The Maw, drop down a short, steep gully and climb back up to a ledgy slope, brushy at the end. The start sits between an obvious dogleg crack on the left and a gully on the right."
+      },
+      "warn": {
+        "zh": "保护好不好，说法对不上：有人觉得处处放得下，也有人说每段都有隔得远的地方，石头又脆，该算 PG13。还有人说上面几段碎石多、保护靠不住，5.7、5.8 要爬得很稳才行。高处的站 2019 年有人说很差，要自己重放岩塞加固，别打算沿线绳降。",
+        "en": "Climbers disagree about the protection. Some find gear wherever they need it, while others report runouts and brittle rock on every pitch and would call it PG13. One says the upper pitches have a fair amount of choss and doubtful gear, and that you need to be very solid at 5.7 and 5.8. In 2019 a climber found the anchors up there poor. Be ready to reset the nuts and back them up, and do not plan on rappelling the route."
+      },
+      "gear": {
+        "zh": "机械塞到 4 号各一个，小机械塞和小号岩塞多带。想把几段连着爬，0.2 到 1 号带双份，有人就这样分三大截到顶。2024 年有人说挂片看着都好。标的是 10 段，下面照 6 段讲，最后约 60 米没单独算。",
+        "en": "Single cams to #4, with extra small cams and nuts. Double up from #0.2 to #1 if you want to link pitches. One party reached the top in three long leads that way. In 2024 a climber thought all the bolts looked good. The route is listed as 10 pitches. Six are described here, without the last 60 m (200 ft) or so."
+      },
+      "descent": {
+        "zh": "到顶后走下来，不沿线绳降。下到底离起步处很远，包别留在墙脚：要么在车上就把装备理好，要么上坡前藏在溪边。\n① 沿峰顶的窄脊一直走到头，到登顶处对面那道碎块岩壁的脚下。\n② 从那里往北，下进一条朝东的沟。头一截要倒攀，抓的踩的都多，但很空：有人说约 15 米，4 级；有人说约 30 米，低 5 级。2025 年 11 月有一队摸黑下来，在沟顶一棵小树上留了扁带和主锁，绳降过去。\n③ 沿沟一直往下，路好认，中间有固定绳、绳梯，还要钻洞。遇到的第一条固定绳 2025 年 4 月已经磨破外皮、露出绳芯，先检查。再往下那条，2023 年看着还很新。\n④ 坡缓下来以后，可以横着切回墙脚，只是费时间，还要钻灌木。沟底怎么接回步道没有写明。",
+        "en": "Walk off from the summit rather than rappelling the route. The gully lets you out a long way from the start, so do not leave your pack at the base. Either rack up at the car or stash it by the creek before the uphill.\n① Follow the narrow summit ridge to its end, at the foot of the blocky wall across from where you topped out.\n② Drop north from there into a gully that faces east. It starts with a downclimb, exposed but with plenty of holds. One climber calls it about 15 m (50 ft) of class 4, another about 30 m (100 ft) of low fifth class. In November 2025 a party that got there in the dark left a sling and a carabiner on a small tree at the top and rappelled.\n③ Keep going down the gully. The way is obvious, with fixed ropes, rope ladders and tunnels. In April 2025 the first fixed rope was worn through to the core, so inspect it. The next one down looked almost new in 2023.\n④ Once the slope eases you can cut back across to the base of the route, but it is slow and brushy. How the bottom of the gully joins the trail is not described."
+      },
+      "time": {
+        "zh": "有人估计全天要 10 小时以上，下山不算难，但很费时间。十一月下旬有一队到天黑才收尾。",
+        "en": "One climber reckons on 10 hours or more for the day. The descent is not hard but takes a long time. A party in late November finished in the dark."
+      },
+      "sun": {
+        "zh": "一直晒到下午过半。十二月和一月，南边那道山脊会在那之后遮住中下段。",
+        "en": "In the sun until mid-afternoon. In December and January the next ridge to the south shades the middle and lower pitches after that."
+      },
+      "pitches": [
+        {
+          "g": "5.9",
+          "t": {
+            "zh": "沿朝右的内角往上，过一个挂片，比看上去难，小号塞子用得上。在凹洞里设站。",
+            "en": "Climb the right-facing corner past one bolt. It is harder than it looks, and small gear helps. Belay in an alcove."
+          }
+        },
+        {
+          "g": "5.10a",
+          "t": {
+            "zh": "从站上方起，在烟囱外面撑开双腿往上，很考技巧。过后容易一大截，末尾那道手缝看着简单，未必好爬。在一棵大树旁设站，再手脚并用上到朝左内角底下的平台。2025 年这段有一颗固定岩塞。",
+            "en": "Go up above the belay and stem on the outside of the chimney, which is tricky. Then comes easier ground, but the simple-looking hand crack at the end may surprise you. Belay at a huge tree, then scramble to the ledge where the next corner starts, facing left. There was a fixed nut on this pitch in 2025."
+          }
+        },
+        {
+          "g": "5.9",
+          "t": {
+            "zh": "沿岩漆内角往上，到双挂片站。石头结实又好爬的地方，保护反而少。到站后沿平台往右走，另有一颗单独的挂片给你设站。",
+            "en": "Climb the varnished corner to a two-bolt anchor. Gear is thin on the solid, easy sections. From the anchor walk right along the ledge to a single bolt for the next belay."
+          }
+        },
+        {
+          "g": "5.9+",
+          "t": {
+            "zh": "爬岩面，过三个挂片，稍往左偏，到挂片站。",
+            "en": "Face climbing past three bolts, trending slightly left, to a bolted belay."
+          }
+        },
+        {
+          "g": "5.8",
+          "t": {
+            "zh": "只稍微往右偏着往上，见到能放保护的地方就别放过，有人放了约十个。挂片站是半悬空的，站着不太舒服。",
+            "en": "Work up and only slightly right, taking every piece of gear you can get. One climber placed about ten. The bolted belay is semi-hanging and not very comfortable."
+          }
+        },
+        {
+          "g": "5.7",
+          "t": {
+            "zh": "容易些，石头更脆。沿好石头往右偏，直到保护员看不见你，在裂缝或烟囱里用约 5 到 7.5 厘米的塞子搭站。指南说去左边远一点的绳降站，有人觉得右边更好保护。再往上约 60 米越来越容易，多数人还是会留着绳子，保护着爬或者结组走。最后一块大石头，从左上翻过去稳当，从右下绕也行。顶上没有挂片。",
+            "en": "Easier but crunchier. Trend right on the best rock until you are out of sight, then belay in the crack or chimney with 5 to 7.5 cm (2 to 3 in) gear. A guidebook uses a rappel station farther left, but one party found better gear on the right. The last 60 m (200 ft) or so keeps easing. Most people will still want the rope, either belayed or simul-climbing. A final boulder blocks the summit. Up and left is secure, and down and right works too. There are no bolts on top."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/114111580/dirtbaggers-compensation",
+        "https://www.mountainproject.com/area/116505177/bearclaw-spire"
+      ],
+      "status": "unverified"
+    },
+    "111545952": {
+      "sum": {
+        "zh": "两段内角裂缝到塔顶，再加短短一小段。第 1 段塞手、侧拉都很顺，只有一步要下决心。第 2 段最难，撑开双腿爬一片板状的岩漆，再进烟囱。",
+        "en": "Two corner-crack pitches to the top of a tower, plus a short one. Pitch 1 has good jams and sidepulls and one committing step. Pitch 2 is the hardest, stemming past varnished plates into a chimney."
+      },
+      "loc": {
+        "zh": "沿 Slot Club Wall 左边的沟手脚并用上去，跟着石堆横过一长片长灌木的石板，从岩壁和带刺灌木中间挤过去，到一块卡在内角里的大石头。那里有两道朝右的内角，爬左边那道，右边宽的那道是降下来的路。",
+        "en": "Left of Slot Club Wall, scramble up the gully and follow cairns across a long stretch of brushy slab. Squeeze between the wall and thorny bushes to a boulder tucked in a corner. You will see two right-facing corners there. Climb the left one. You come down the wider one on the right."
+      },
+      "warn": {
+        "zh": "绳降用的扁带和快接环 2018 年换过，后来没人再提，先检查。第一降 60 米绳未必够，先看下撤。",
+        "en": "The webbing and quick links for the rappels were replaced in 2018 and nobody has mentioned them since, so inspect them. A 60 m rope may not reach on the first rappel. Read the descent first."
+      },
+      "gear": {
+        "zh": "常规一套，到 4 号。第 1 站靠树，第 2 段底下要自己搭站。顶上是套在白色大石头上的绳套，2018 年有人加了快接环。",
+        "en": "Standard rack to #4. The first belay is on trees, and the one below pitch 2 is on gear. On top there is cord around a white boulder, with quick links added in 2018."
+      },
+      "descent": {
+        "zh": "用一条绳降两次，走线路右边（面朝岩壁）那道宽内角。\n① 从顶上白色大石头的绳套降到第 1 段顶上的橡树。\n② 从橡树上的扁带降到地。\n有一队用 70 米绳这样下来，觉得 60 米绳应该也行。可第 2、3 段加起来标约 34 米，60 米绳对折差约 3.5 米，70 米绳也只多出约 1.5 米，未必够。第 1 段标约 27 米，60 米绳只多出约 2.6 米。先核实，绳尾打结。",
+        "en": "Two rappels on one rope, down the wider corner on climber's right of the route.\n① From the cord around the white boulder on top, rappel to the oaks at the top of pitch 1.\n② From the webbing on the oaks, rappel to the ground.\nOne party came down this way on a 70 m rope and thought a 60 m would do. But pitches 2 and 3 are listed at about 34 m (110 ft) together, so a doubled 60 m is about 3.5 m (11 ft) short and a 70 m has only about 1.5 m (5 ft) to spare, which may not be enough. Pitch 1 is listed at about 27 m (90 ft), leaving a 60 m only about 2.6 m (9 ft). Check first and knot the ends."
+      },
+      "pitches": [
+        {
+          "g": "5.7",
+          "ft": 90,
+          "t": {
+            "zh": "沿朝右的内角往上，塞手和侧拉都很好，到一步要下决心的，才够进上面的裂缝。站在一丛树旁，有点挤，有人干脆接着走到第 2 段底下才搭站。",
+            "en": "Good jams and sidepulls lead up the right-facing corner to a committing step into the upper crack. Belay at a clump of trees. It is cramped, so one party carried on to the gear belay below pitch 2."
+          }
+        },
+        {
+          "g": "5.8",
+          "ft": 80,
+          "t": {
+            "zh": "先绕过几棵树，往左跨一步，在一道朝左的内角底下用塞子搭站。再撑着爬过内角里一片片硬实的岩漆，跟着裂缝往左进烟囱，到塔顶。",
+            "en": "Go past some trees, then step left and build an anchor under a left-facing corner. Stem up its solid, plated varnish and follow the crack left into a chimney, then on to the top of the tower."
+          }
+        },
+        {
+          "g": "5.6",
+          "ft": 30,
+          "t": {
+            "zh": "再往上短短一截，到一个大平台。和第 2 段连着爬，绳子只是稍微有点涩。",
+            "en": "A short step up to a large ledge. Linked with pitch 2 there is only a little rope drag."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/111545952/clyde-finds-wellington",
+        "https://www.mountainproject.com/route/116100267/wellington-finds-walloon-brabant"
+      ],
+      "status": "unverified"
+    },
+    "116370236": {
+      "sum": {
+        "zh": "顺着同一串裂缝一路爬到峰顶，几乎不用横切，路好找。除了第 7 段那道又短又难受的屋檐裂缝，别处都不到 5.10。",
+        "en": "One line of cracks runs almost straight up to the summit, so the way is easy to find. Everything stays under 5.10 apart from a short, miserable roof crack on pitch 7."
+      },
+      "loc": {
+        "zh": "Dirtbagger's Compensation 右边（东）的下一座岩垛。从 Slot Club Wall 沿墙脚往左上走，爬一条 4 级的沟，经过 The Maw 那道巨缝，再往左过几组裂缝，就是起步的浅槽。第 1 段就是 Wellington finds Walloon Brabant。",
+        "en": "On the next buttress right (east) of Dirtbagger's Compensation. From Slot Club Wall go up and left along the base, climb a class 4 gully, pass the huge crack of The Maw and go a few crack systems farther left to a shallow trough. Pitch 1 is the same climb as Wellington finds Walloon Brabant."
+      },
+      "warn": {
+        "zh": "有的地方保护隔得远，石头掉沙，有些会碎。有人说吓人的地方都不难，但要能稳稳领松沙石头上的 5.8，别掉下来。第 1 段和第 10 段标的是 PG13。",
+        "en": "Expect runouts, sandy rock and some that breaks. One climber says the scary parts are easy, but you must be confident leading 5.8 on loose, sandy rock, and you must not fall. Pitches 1 and 10 are rated PG13."
+      },
+      "gear": {
+        "zh": "常规一套，到约 7.5 厘米（3 号），加微型塞子，第 3 段的难点要用。有人说 3 号带一个就够，4 号留在家里。70 米绳好连段，1 接 2、3 接 4、5 接 6、8 接 9 都容易，有人说这样其实就是六段左右。",
+        "en": "Standard rack to 7.5 cm (3 in, #3) plus micro gear for the crux of pitch 3. One climber says a single #3 is enough and to leave the #4 at home. A 70 m rope lets you link pitches: 1 into 2, 3 into 4, 5 into 6 and 8 into 9 all go easily. One climber says it is really about six pitches."
+      },
+      "descent": {
+        "zh": "和 Dirtbagger's Compensation 到的是同一个峰顶，也走同一条路下来，不绳降。下到底离起步处很远，包别留在墙脚。\n① 沿峰顶的窄脊走到头，到一道碎块岩壁的脚下，往北下进一条背阴的深沟。\n② 沟的头一截要倒攀，4 级到低 5 级。\n③ 再沿沟一直往下，有几处要拉着固定绳下，还要钻洞。遇到的第一条固定绳 2025 年 4 月已经露出绳芯，先检查。\n更细的步骤看 Dirtbagger's Compensation 的下撤。",
+        "en": "You reach the same summit as Dirtbagger's Compensation and come down the same way, with no rappels. The gully lets you out a long way from the start, so do not leave your pack at the base.\n① Follow the narrow summit ridge to its end at the foot of a blocky wall, then drop north into a deep, shady gully.\n② The first part is a downclimb, class 4 to low fifth class.\n③ Keep going down the gully, hauling on fixed ropes in several places and passing through tunnels. In April 2025 the first fixed rope was worn through to the core, so inspect it.\nThe Dirtbagger's Compensation descent has the finer details."
+      },
+      "time": {
+        "zh": "有一队从墙脚到峰顶花了约 4 小时。",
+        "en": "One party took about 4 hours from base to summit."
+      },
+      "pitches": [
+        {
+          "g": "5.8",
+          "ft": 80,
+          "t": {
+            "zh": "沿浅槽往上，接一道更窄的沟槽。快到顶时最难，保护也差，标的是 PG13。站上是扁带。",
+            "en": "Climb a trough into a narrower groove. The crux is near the top and poorly protected. Rated PG13. The anchor is webbing."
+          }
+        },
+        {
+          "g": "5.7",
+          "ft": 60,
+          "t": {
+            "zh": "从树旁挤过去，爬一道往外张的宽缝，再从很密的灌木里钻过去，到一道明显的细缝底下设站。",
+            "en": "Squeeze by the tree into a flaring offwidth, then burrow through thick brush to a belay under an obvious thin crack."
+          }
+        },
+        {
+          "g": "5.9",
+          "ft": 100,
+          "t": {
+            "zh": "开头约 9 米的细缝很考验平衡，难点要用微型塞子护住。往上变宽，成了岩漆上的手缝，爬到裂缝往左拐的地方，自己搭站。",
+            "en": "The first 9 m (30 ft) or so is a thin, balancy crack whose crux takes micro gear. It opens into a varnished hand crack. Build a belay where the crack jogs left."
+          }
+        },
+        {
+          "g": "5.7",
+          "ft": 100,
+          "t": {
+            "zh": "跟着裂缝斜着往左，再直上，石头是一道道粉色条纹的。站在岩柱顶上，宽敞舒服。",
+            "en": "Follow the crack diagonally left and then straight up through pink-striped rock. The belay on top of the pillar is roomy and comfortable."
+          }
+        },
+        {
+          "g": "5.8",
+          "ft": 80,
+          "t": {
+            "zh": "沿细缝先往右拐，再拐回左边，上到宽棱上的石台，从这里由南面转到西面。石台左侧有个双挂片站，没有降环。",
+            "en": "The thin crack swings right, doubles back left and ends at a pedestal on the wide arête, where the route moves from the south face to the west face. The two-bolt anchor on the left side of the pedestal has no rappel rings."
+          }
+        },
+        {
+          "g": "5.8",
+          "ft": 80,
+          "t": {
+            "zh": "沿往左斜的坡道接着走，末尾是一截更陡的手缝。站在大平台上，头顶就是那道屋檐裂缝。左边约 9 米处有颗挂片，再上去棱上还有，那是另一条线。",
+            "en": "Continue up the left-leaning ramp to a steeper hand-crack finish. Belay on a big ledge below the roof crack. The bolt about 9 m (30 ft) to the left, and the ones on the arête above it, belong to another line."
+          }
+        },
+        {
+          "g": "5.10d",
+          "ft": 90,
+          "t": {
+            "zh": "先翻屋檐，老老实实塞手、反提，裂缝外面的烂石头别碰，有人觉得比标的还难。再沿手缝进一个古怪的凹洞，出来接着爬手缝，到长着一棵活树的大平台。",
+            "en": "Pull the roof crack on jams and underclings and leave the junk outside the crack alone. One climber found it harder than the grade. Then follow a hand crack into an odd alcove, exit, and jam on to a large ledge where a live tree grows."
+          }
+        },
+        {
+          "g": "4th",
+          "ft": 100,
+          "t": {
+            "zh": "直着穿过一条夹道，再手脚并用上几级平台，在 Red Pinnacle 脚下设站。",
+            "en": "Walk through a corridor and scramble up ledges to a belay at the foot of the Red Pinnacle."
+          }
+        },
+        {
+          "g": "5.2",
+          "ft": 100,
+          "t": {
+            "zh": "往左上爬到 Red Pinnacle 朝南的波纹石板上，一路只有一两处勉强的保护。从尖顶直着下到另一侧，进一条长满灌木的沟，在一道明显的粉色手缝底下设站。",
+            "en": "Go up and left onto the rippled, south-facing slab of the Red Pinnacle, with only one or two marginal pieces. Climb straight down the far side into a brushy gully and belay below an obvious pink hand crack."
+          }
+        },
+        {
+          "g": "5.8",
+          "ft": 90,
+          "t": {
+            "zh": "沿粉色手缝进岩漆烟囱，顺一道横着的岩架往右，到一片光滑岩面底下。那里只放得了勉强的保护，然后得一路抠着小边上去，到宽敞的平台。标的是 PG13。",
+            "en": "Jam the pink crack into a varnished chimney, then move right on a horizontal shelf to a stance under a smooth face. Gear there is marginal. Commit to the crimps above and follow them to a roomy ledge. Rated PG13."
+          }
+        },
+        {
+          "g": "5.8",
+          "ft": 160,
+          "t": {
+            "zh": "沿明显的细缝往上，再爬容易的石板，朝峰顶那座小尖塔去，绳子太涩就在半路设站。最后那块大石头，左侧有道往左斜的手缝，从那里很容易翻上去。",
+            "en": "Climb the obvious thin crack, then easy slabs toward the summit pyramid, stopping to belay on the way if the rope drags too much. The final block has an easy left-leaning hand crack on its left side."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/116370236/dirtbag-geologist",
+        "https://www.mountainproject.com/route/114111580/dirtbaggers-compensation",
+        "https://www.mountainproject.com/area/116505177/bearclaw-spire",
+        "https://www.mountainproject.com/route/116100267/wellington-finds-walloon-brabant"
+      ],
+      "status": "unverified"
+    },
+    "116100267": {
+      "sum": {
+        "zh": "大部分石头结实，也好爬。最难的在快到顶处，裂缝往外张开，得先抓几个掉沙的岩面点往上，才够到下一个好塞手的地方。",
+        "en": "Mostly solid, enjoyable climbing. The crux is near the top where the crack flares. You move up on a few sandy face holds to reach the next good jam."
+      },
+      "loc": {
+        "zh": "Clyde Finds Wellington 右边那道朝右的内角，也就是那条线绳降下来的地方。Dirtbag Geologist 的第 1 段就是它。",
+        "en": "Right of Clyde Finds Wellington, in the right-facing corner where that route rappels. It is also pitch 1 of Dirtbag Geologist."
+      },
+      "warn": {
+        "zh": "标的是 PG13，险在快到顶的难点：最后一个保护放在脚下的沙缝里，要先爬过去才放得了下一个。",
+        "en": "Rated PG13 for the crux near the top. Your last piece is in a sandy crack below your feet, and you have to climb through before you can place another."
+      },
+      "gear": {
+        "zh": "机械塞从 0.1 或 0.2 号到 4 号，各种尺寸都带上。偏心的有就带，多半用不着。",
+        "en": "A wide spread of cams from #0.1 or #0.2 to #4. Offsets are nice to have but probably not needed."
+      },
+      "descent": {
+        "zh": "从顶上的扁带站绳降到地，应该就是 Clyde Finds Wellington 第二降用的那几棵橡树。扁带是 2018 年换的，先检查。按标的长度算，60 米绳对折只多出约 2.6 米，看好绳尾。",
+        "en": "Rappel to the ground from the webbing anchor at the top, which should be the same oaks used for the second rappel of Clyde Finds Wellington. The webbing was replaced in 2018, so inspect it. By the listed length a doubled 60 m rope has only about 2.6 m (9 ft) to spare, so watch the ends."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116100267/wellington-finds-walloon-brabant",
+        "https://www.mountainproject.com/route/111545952/clyde-finds-wellington",
+        "https://www.mountainproject.com/route/116370236/dirtbag-geologist"
+      ],
+      "status": "unverified"
+    },
+    "113729916": {
+      "sum": {
+        "zh": "先是手缝和指缝，再沿朝右的内角一直到上面的平台。大部分不超过 5.6，只有过挂片那约 3 米明显难一截，有人给 5.9-，也有人觉得整条都没有 5.7 难。",
+        "en": "Hand and finger cracks give way to a right-facing corner that ends at ledges. The bulk of it stays at 5.6 or below. The 3 m (10 ft) or so past the bolt is clearly harder, and one party calls it 5.9-, though another climber found the whole route easier than 5.7."
+      },
+      "loc": {
+        "zh": "进来的小路一碰到石板，就能看到一道显眼的手缝，从那里起步。往上约 24 米的深色岩漆里，应该看得见一颗挂片。",
+        "en": "Start at the obvious hand crack right where the approach trail reaches the slab. You should be able to see a bolt in dark varnish about 24 m (80 ft) up."
+      },
+      "warn": {
+        "zh": "下来比爬上去麻烦：原来的走法又横又倒攀，脚下很空，有一队系着绳子一直到地面。几种下法从第 3 段就分开了，起步前先想好。第 3 段石头要挑着用，墙顶缓坡上搁着小松石。",
+        "en": "Getting down is more trouble than going up. The original way is an exposed traverse with downclimbing, and one party stayed roped until they reached the ground. The options split on pitch 3, so choose before you start. Pick your holds with care on pitch 3, and watch for small loose rocks perched on the easy ground at the top."
+      },
+      "gear": {
+        "zh": "常规一套，小号岩塞多带。全线只有难点那一颗挂片，没有固定的站，都要自己搭，有人说搭站的地方不好认。从墙顶绳降的话，带两条绳最稳。",
+        "en": "Standard rack with lots of small nuts. The only fixed gear is the bolt at the crux, so build every belay yourself. One climber says the belay spots are not obvious. If you plan to rappel from the top of the wall, two ropes are the safe choice."
+      },
+      "descent": {
+        "zh": "有好几种下法。左右都按面朝岩壁说，绳降时绳尾都打结。\n翻过墙顶往右绳降，有两个人推荐：\n① 第 3 段别往左横，沿越来越容易的岩石爬到墙顶。\n② 往右（西）沿斜坡和石板下去，朝主水沟走，倒攀一小段容易的，水沟左边就是挂片站。\n③ 从那里绳降，接上 Tongue and Groove、The Undertone 的站。有人说一条 70 米绳够，80 米更好。可照那两条线标的段长，80 米绳对折也不够，带两条绳更稳。\n翻过墙顶往左走下去：走一段容易的 2 级地形，到一棵小树旁的陡沟，倒攀约 15 米 4 级的烟囱到地，再穿过灌木回到溪沟。走过的人没讲左是按哪边算，应该是面朝岩壁的左边，看清楚再下。\n不上墙顶，照原来的走法：\n① 第 3 段末尾往左横，到堆着碎石的落脚处。\n② 接着往左横约 30 米，夹着几步倒攀，到一道光滑缓内角的顶上，5.2。\n③ 先倒攀一点内角，再往左一边横一边往下，约 37 米，进沟，5.2。\n④ 沿沟手脚并用下去，石头松，有灌木，最后往右绕回石板底下。\n还有一队分三次绳降，多半用的是左边 Burn Your Feelings 的站：第一降比 80 米绳对折还长，要在绳上接细绳来抽；第二降 70 米绳就行，有个缺口可能卡绳；第三降最好用 80 米绳。",
+        "en": "There are several ways down. Left and right are as you face the wall. Knot the ends on every rappel.\nOver the top and rappel on the right, recommended by two climbers:\n① Do not traverse left on pitch 3. Climb easier and easier rock to the top of the wall.\n② Head right (west) down ramps and slabs toward the main watercourse. A short, easy downclimb gets you to a bolted anchor just left of it.\n③ Rappel from there to join the anchors of Tongue and Groove and The Undertone. One climber says a single 70 m rope is enough and an 80 m is better. By the pitch lengths listed for those routes, though, even a doubled 80 m is too short, so two ropes are safer.\nOver the top and walk off left: follow easy class 2 ground until you reach a steep gully beside a small tree, downclimb about 15 m (50 ft) of class 4 chimneys to the ground, then push through some brush to the wash. The climber who went this way did not say which way they were facing. It should be left as you face the wall, but look before you commit.\nThe original way, without going to the top:\n① At the end of pitch 3 traverse left to a stance covered in rubble.\n② Traverse left another 30 m (100 ft) with a little downclimbing to the top of a blank, low-angle corner, 5.2.\n③ Downclimb the first bit of the corner, then work left and down for about 37 m (120 ft) into the gully, 5.2.\n④ Scramble down the gully, loose and brushy in places, and circle back right to the bottom of the slab.\nAnother party came down in three rappels, most likely using the anchors of Burn Your Feelings on the left. The first was longer than a doubled 80 m rope reaches, so they needed cord tied to the rope to pull it. The second worked with a 70 m but has a notch that could catch the rope. For the third they suggest an 80 m."
+      },
+      "pitches": [
+        {
+          "g": "5.9-",
+          "t": {
+            "zh": "沿容易的手缝和指缝上到平台，再上一步，挂上那颗挂片。它在一道光滑的朝右内角里，走内角或者棱都行，约 3 米最难。再往上岩面很容易，差不多直着上到一道指缝，沿它爬到绳子快用完或者太涩为止，自己搭站，这时离起步约 49 到 61 米。",
+            "en": "An easy crack, hands and fingers, brings you to a ledge. Step up to the bolt, which is in a blank right-facing corner. Use the corner or the arête for about 3 m (10 ft), the crux. Easy face climbing then goes roughly straight up to a finger crack. Follow it as far as rope and drag allow, and build a belay 49 to 61 m (160 to 200 ft) from the start."
+          }
+        },
+        {
+          "g": "5.6",
+          "ft": 200,
+          "t": {
+            "zh": "接着爬指缝，它会变成一道朝右的内角，中途往左上到棱上走几步。裂缝在陡墙底下到头，往左跨进另一道朝右的内角，爬到平台。绳子不涩的话，再往左上进一个大凹洞，头顶是发白的棱和裂缝。",
+            "en": "Keep following the finger crack as it becomes a right-facing corner, with a brief step left onto the arête. Where it ends below a steep wall, step left into another right-facing corner and climb to ledges. If the rope still runs, go on up left into a big alcove beneath a whitish arête and crack."
+          }
+        },
+        {
+          "g": "5.6",
+          "ft": 100,
+          "t": {
+            "zh": "沿发白的棱和上面的裂缝往上。攀岩指南说开头是没有保护的 5.7，有一队觉得保护还过得去，也就 5.6，只是石头要挑着用。裂缝到头后分两路：直接往上到墙顶，或者沿好踩的脚台往左横一长段，过一小片靠摩擦的石板，到碎石落脚处。也有一队起步就从巨石底下往右上绕，再爬低 5 级，约 60 米到墙顶附近的横缝搭站。",
+            "en": "Climb the whitish arête and the crack above it. A guidebook calls the start unprotected 5.7, but one party found reasonable gear and thought it was about 5.6, on rock that needs care. Where the crack ends you can climb on to the top of the wall, or traverse far left on an easy foot ledge and over a bit of friction slab to the rubble stance. Another party began by going up and right under some huge blocks, then up low fifth class for about 60 m (200 ft) to a belay in a horizontal crack near the top."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/113729916/slip-of-the-arrow",
+        "https://www.mountainproject.com/route/111754544/tongue-and-groove",
+        "https://www.mountainproject.com/route/111754565/the-undertone",
+        "https://www.mountainproject.com/route/200425543/burn-your-feelings"
+      ],
+      "status": "unverified"
+    },
+    "111754494": {
+      "sum": {
+        "zh": "第 1 段质量最好：在石板上翻过第一个挂片，往上一路很顺。第 2 段短，要别扭地绕过屋檐右边，再撑着爬一道沟槽。第 3 段就是 Tongue and Groove 的第 2 段。",
+        "en": "Pitch 1 is the best: a mantle at the first bolt, then smooth slab climbing. Pitch 2 is short, with an awkward move around the right side of a roof, then a groove you chimney up. Pitch 3 is pitch 2 of Tongue and Groove."
+      },
+      "loc": {
+        "zh": "在石板的中间偏左起步，左边是 Slip of the Arrow，右边是 Tongue and Groove。别从 Slip of the Arrow 横过来，2024 年有人说中间那片灌木特别难钻。",
+        "en": "Start left of center on the slab, between Slip of the Arrow on the left and Tongue and Groove on the right. Don't cross over from Slip of the Arrow. One climber in 2024 found the brush in between dreadful."
+      },
+      "warn": {
+        "zh": "第 1 段开头不久有很长一截没有挂片，全靠一个灰色 Alien 大小的塞子护着，一定要放。有人觉得过第一个挂片那步远不止 5.10a，怀疑是手点断了，爬两次都得拉快挂。再往上不超过 5.9，但挂片隔得远，中间的塞位也不太好。",
+        "en": "Low on pitch 1 there is a long gap that only a grey Alien size cam protects, so be sure to place it. One climber found the move past the first bolt far harder than 5.10a, wondered if a hold had broken, and had to pull on a draw on both tries. Above that it is no harder than 5.9, but the bolts are well spaced and the gear between them is not great."
+      },
+      "gear": {
+        "zh": "小号到 1 号机械塞各一个，加岩塞和快挂。绳子要一条 80 米的，或者两条，两条更稳。",
+        "en": "Single cams from small to #1, nuts and draws. One 80 m rope or two ropes, and two is safer."
+      },
+      "descent": {
+        "zh": "和 Tongue and Groove 一样，从右侧（面朝岩壁）的挂片站直着往下降两次到地，全程盯住绳尾。有人说一条 80 米绳或者两条绳都能下来，但按标的长度算，80 米绳对折不够，带两条绳更稳妥，绳尾打结。\n只爬第 1 段的，有人用 80 米绳上到站时，离绳子中点只剩约 3 米。70 米绳对折差约 1.6 米。",
+        "en": "As for Tongue and Groove, rappel straight down twice from the bolted station on climber's right and watch the rope ends. One 80 m rope or two ropes are said to do it, but by the listed lengths a doubled 80 m is too short, so two ropes are safer. Knot the ends.\nIf you only climb pitch 1, a climber on an 80 m rope reached the anchor with only about 3 m (10 ft) left before the middle of the rope. A doubled 70 m is about 1.6 m (5 ft) short."
+      },
+      "pitches": [
+        {
+          "g": "5.10a",
+          "ft": 120,
+          "t": {
+            "zh": "先轻松上到第一个挂片，做一个翻上去的动作，再一路往上，到内角里那道大裂口的平台，挂片站就在那里。",
+            "en": "Easy climbing gains the first bolt. Mantle there, then cruise up to a bolted anchor on a ledge, inside the big chasm that opens in the corner."
+          }
+        },
+        {
+          "g": "5.10b",
+          "ft": 50,
+          "t": {
+            "zh": "离开保护站，挂上高处那颗挂片，上到屋檐下，别扭地从右边绕过去。再在沟槽里撑着往上，到和 Tongue and Groove 第 1 段共用的站。",
+            "en": "Leave the belay, clip a high bolt and step up to the roof, then get around it on the right with some awkward moves. Chimney up the groove to the anchor shared with pitch 1 of Tongue and Groove."
+          }
+        },
+        {
+          "g": "5.10b",
+          "ft": 140,
+          "t": {
+            "zh": "就是 Tongue and Groove 的第 2 段。沿内角往上，没上一段那么别扭，头顶正上方那个站别停，往右穿过一丛矮橡树，到供绳降用的挂片站。",
+            "en": "This is pitch 2 of Tongue and Groove. The corner is less awkward from here. Skip the anchor straight above and go right through scrub oak to the bolted rappel station."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/111754494/slippermen",
+        "https://www.mountainproject.com/route/111754544/tongue-and-groove",
+        "https://www.mountainproject.com/route/111754565/the-undertone"
+      ],
+      "status": "unverified"
+    }
+  }
+}

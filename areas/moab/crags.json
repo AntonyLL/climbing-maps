@@ -5,7 +5,10 @@
   "zone": "wall-street",
   "kind": "rope",
   "zh": "Wall Street",
-  "famous": true
+  "famous": true,
+  "type": {
+   "105718267": "Trad"
+  }
  },
  {
   "key": "mars",
@@ -302,7 +305,10 @@
   "zone": "switchback",
   "kind": "rope",
   "zh": "Reptilian Wall",
-  "famous": true
+  "famous": true,
+  "type": {
+   "105718612": "Trad"
+  }
  },
  {
   "key": "warrior-tower",
