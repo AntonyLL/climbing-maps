@@ -1,0 +1,995 @@
+{
+  "routes": {
+    "120162878": {
+      "sum": {
+        "zh": "坐着起步，右手抓一道窄槽，左手抠低处的小洞点，再沿一片岩漆面往上爬。",
+        "en": "Sit start with the right hand in a slot and the left in a small pocket lower down, then climb the patina face."
+      },
+      "loc": {
+        "zh": "不在 Fool's Gold 那块石头上，而在峡谷边沿，Worms Eat Dirt 的左上方。走进 Moe's 的路上往右看，很容易看到。",
+        "en": "Not on the Fool's Gold boulder but on the canyon rim, above and to the left of Worms Eat Dirt. It is easy to spot on your right as you walk into the valley."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120162878/the-little-tortellini-that-could",
+        "https://www.mountainproject.com/route/120144633/worms-eat-dirt",
+        "https://www.mountainproject.com/route/118284930/fools-gold"
+      ]
+    },
+    "118591193": {
+      "sum": {
+        "zh": "从一个浅窝起步，往上的动作都很简单，没什么花样。",
+        "en": "Start from the dish. The moves are easy and there is nothing tricky about them."
+      },
+      "loc": {
+        "zh": "应该在石头的最左边，右边是 Tic Tac。Tick Tack Toe 也从这里起步，往右横移。",
+        "en": "Probably the leftmost line on the boulder, with Tic Tac to its right. Tick Tack Toe also starts here and traverses right."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118591193/tic-talk",
+        "https://www.mountainproject.com/route/125412318/tick-tack-toe",
+        "https://www.mountainproject.com/route/119908888/toe"
+      ]
+    },
+    "125412318": {
+      "sum": {
+        "zh": "从 Tic Talk 底部的大把手起步，往右横穿整块石头，最后从 Playdate 翻顶。",
+        "en": "Start on the jug at the bottom of Tic Talk, cross the whole boulder to the right and top out on Playdate."
+      },
+      "loc": {
+        "zh": "从石头左边一直横到右边，中间经过 Tic Tac。",
+        "en": "It runs from the left side of the boulder to the right, passing Tic Tac on the way."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/125412318/tick-tack-toe",
+        "https://www.mountainproject.com/route/118591193/tic-talk",
+        "https://www.mountainproject.com/route/118591156/playdate",
+        "https://www.mountainproject.com/route/119908888/toe"
+      ]
+    },
+    "118591182": {
+      "sum": {
+        "zh": "抓住那个很明显的把手，从那里往上爬就行。",
+        "en": "Grab the obvious handle and climb up from there."
+      },
+      "loc": {
+        "zh": "在 Playdate 左边、Tic Talk 右边。Toe 从 Playdate 往左横移，最后也在这里翻顶。",
+        "en": "Left of Playdate and right of Tic Talk. Toe traverses left from Playdate and tops out here too."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118591182/tic-tac",
+        "https://www.mountainproject.com/route/119908888/toe"
+      ]
+    },
+    "119908888": {
+      "sum": {
+        "zh": "从 Playdate 起步，抠着小边往左横移，脚点不错。最后顺势倒过去，抓住 Tic Tac 右边的侧拉翻顶。",
+        "en": "Start as for Playdate and go left on small crimps with good footholds. Fall across to the right-hand sidepull of Tic Tac and top out there."
+      },
+      "loc": {
+        "zh": "起步处和 Playdate 相同，终点在它左边的 Tic Tac。",
+        "en": "Shares its start with Playdate and ends at Tic Tac, to the left."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/119908888/toe",
+        "https://www.mountainproject.com/route/118591156/playdate",
+        "https://www.mountainproject.com/route/118591182/tic-tac"
+      ]
+    },
+    "118591156": {
+      "sum": {
+        "zh": "起步抓的是大把手。难就难在从它往上拉的那一下，要先把身子摆舒服。",
+        "en": "You start on a jug, and the crux is getting your body settled enough to pull up from it."
+      },
+      "loc": {
+        "zh": "在 Tic Tac 右边，再往右就是石头右侧的棱。Toe 也从这里起步，往左横移。",
+        "en": "Right of Tic Tac, with the boulder's right arête next along. Toe also starts here and goes left."
+      },
+      "warn": {
+        "zh": "2023 年有人说，没找到指南书写的大把手，只有两个还行的小边，比 Tic Tac 难得多，怀疑断过手点。",
+        "en": "In 2023 one climber found no sign of the guidebook's big holds, only two reasonable crimps, and thought it far harder than Tic Tac. They wondered if a hold had broken."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118591156/playdate",
+        "https://www.mountainproject.com/route/119908888/toe",
+        "https://www.mountainproject.com/route/120099163/lime-orange"
+      ]
+    },
+    "120099163": {
+      "sum": {
+        "zh": "起步那几个手点方方正正的，抓着别扭。往上一拍，够到斜面点和几个还不错的手点。",
+        "en": "The blocky starting holds on the arête are awkward. Slap up from them to a sloper and some decent holds."
+      },
+      "loc": {
+        "zh": "在石头右侧的棱上，Playdate 的右边。",
+        "en": "On the right arête of the boulder, right of Playdate."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120099163/lime-orange",
+        "https://www.mountainproject.com/route/118591156/playdate"
+      ]
+    },
+    "112487612": {
+      "sum": {
+        "zh": "站着起步，最难的是开头。往上是小边和岩片，能抓的地方很多，后面就轻松了。",
+        "en": "Stand start. The opening is the hard part. Above it, crimps and flakes give you plenty to grab and the climbing eases."
+      },
+      "loc": {
+        "zh": "石头西侧是 Crash Landing，南面是 Sentinel，这条爬的就是两条线中间的棱。",
+        "en": "Up the arête between Crash Landing on the west side and Sentinel on the south face."
+      },
+      "descent": {
+        "zh": "从石头北面倒攀下来。",
+        "en": "Downclimb the north face."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/112487612/shoetester",
+        "https://www.mountainproject.com/route/106325156/crash-landing",
+        "https://www.mountainproject.com/route/109947810/sentinel",
+        "https://www.mountainproject.com/area/106325153/sentinel-boulder"
+      ],
+      "status": "verified"
+    },
+    "116696321": {
+      "sum": {
+        "zh": "在大岩洞里坐着起步，沿偏小的边直着往上。右手有一大把，要够到顶沿下面带横裂缝的小边。",
+        "en": "Sit start in the big hueco and go straight up on smallish crimps. A long right-hand reach takes you to an edge and a horizontal crack just under the lip."
+      },
+      "loc": {
+        "zh": "在石头南面，紧挨着 Sentinel 的右边。",
+        "en": "On the south face, immediately right of Sentinel."
+      },
+      "warn": {
+        "zh": "翻顶处高，线长约 5.5 米。带 1 到 2 块垫子。",
+        "en": "The top-out is high, and the line is about 5.5 m (18 ft) long. Bring 1–2 pads."
+      },
+      "descent": {
+        "zh": "从石头北面倒攀下来。",
+        "en": "Downclimb the north face."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116696321/a-word-from-our-sponsors",
+        "https://www.mountainproject.com/route/109947810/sentinel",
+        "https://www.mountainproject.com/area/106325153/sentinel-boulder"
+      ],
+      "status": "verified"
+    },
+    "125580376": {
+      "sum": {
+        "zh": "和 I'm on a Boat 抓同一个大把手坐着起步，往上抠几个又难又割手的小边，接进 Huntsman Graffiti 爬完。难不难很看身高。",
+        "en": "Sit start on the jug that also begins I'm on a Boat. Hard moves on sharp crimps take you up into Huntsman Graffiti, which you then finish. Height makes a big difference."
+      },
+      "loc": {
+        "zh": "在石头南面，起步处在 Huntsman Graffiti 下方。",
+        "en": "On the south face, starting below Huntsman Graffiti."
+      },
+      "warn": {
+        "zh": "后半段就是 Huntsman Graffiti，翻顶处偏高，好在落地区又平又好。带 2–3 块垫子。",
+        "en": "The second half is Huntsman Graffiti. It tops out fairly high, but the landing is good and flat. Bring 2–3 pads."
+      },
+      "descent": {
+        "zh": "从石头北面倒攀下来。",
+        "en": "Downclimb the north face."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/125580376/the-huntsman-sit",
+        "https://www.mountainproject.com/route/118591099/im-on-a-boat",
+        "https://www.mountainproject.com/route/108008529/huntsman-graffiti",
+        "https://www.mountainproject.com/area/106325153/sentinel-boulder"
+      ],
+      "status": "verified"
+    },
+    "118268460": {
+      "sum": {
+        "zh": "贴着顶沿横移，往哪边都行，适合热身。有人建议从左边起步，那里的大把手抬手就能抓到，再一路往右，到 Right Anviloid 右边一点翻顶。",
+        "en": "Traverse the lip in either direction. It makes a good warm-up. One climber likes to start on the left, where obvious jugs are within easy reach, then go right and top out slightly past Right Anviloid."
+      },
+      "loc": {
+        "zh": "在石头的顶沿上，横着经过 Left Anviloid 和 Right Anviloid。",
+        "en": "Along the lip of the boulder, passing Left Anviloid and Right Anviloid."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118268460/anvil-traverse",
+        "https://www.mountainproject.com/route/118268500/right-anviloid"
+      ]
+    },
+    "118268500": {
+      "sum": {
+        "zh": "坐着起步有点别扭，得先坐对位置。接着抠住薄边拉一大把，沿小内角往上。",
+        "en": "The sit start is a bit awkward, so find the right place to sit. Follow with a long pull on thin edges and go up the small dihedral."
+      },
+      "loc": {
+        "zh": "在岩面右侧的小内角里。Most Right Anviloid 就在旁边，翻顶处更靠右。",
+        "en": "On the right side of the face, in the small dihedral. Most Right Anviloid is next to it and finishes farther right."
+      },
+      "warn": {
+        "zh": "先把手指热开再上。带一块垫子。",
+        "en": "Warm up your fingers first. Bring one pad."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118268500/right-anviloid",
+        "https://www.mountainproject.com/route/122079525/most-right-anviloid"
+      ]
+    },
+    "122079525": {
+      "sum": {
+        "zh": "左手抠斜面横条右边的小边，右手抠岩面上那个明显的小边，坐着起步。身子蜷得紧，小边又割手，先借别的点调好身位，再一把甩到棱右边的顶沿。",
+        "en": "Sit start with the left hand on a crimp right of the sloping rail and the right on the obvious face crimp. It is cramped, sharp and powerful. Get into a better position with whatever you can find, then fire for the lip right of the arête."
+      },
+      "loc": {
+        "zh": "在岩面右侧，挨着 Right Anviloid。那条用棱，在小内角里翻顶。这条在内角右边翻顶，容易得多。",
+        "en": "On the right side of the face, beside Right Anviloid. That one uses the arête and finishes in the dihedral. This one finishes to the right of it and is much easier."
+      },
+      "warn": {
+        "zh": "带一块垫子。",
+        "en": "Bring one pad."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/122079525/most-right-anviloid",
+        "https://www.mountainproject.com/route/118268500/right-anviloid"
+      ]
+    },
+    "120320426": {
+      "sum": {
+        "zh": "右手抓那个明显的侧拉，左手抠小边，站着起步，往上一路是缓板。岩质很好。",
+        "en": "Stand start with the right hand on the obvious sidepull and the left on a crimp, then climb the slab. The rock is excellent."
+      },
+      "loc": {
+        "zh": "在石头东面的缓板上。",
+        "en": "On the slab on the east side of the boulder."
+      },
+      "warn": {
+        "zh": "标的是 PG13，哪一截危险没人说过。约 6 米高，同一块石头上的 Shot Hole 翻顶处下方有道落差。上去之前先看好怎么下来。",
+        "en": "Marked PG13, though nobody has said which part is dangerous. It is about 6 m (20 ft) tall, and Shot Hole, on the same boulder, tops out above a drop-off. Work out the way down before you climb."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120320426/convexity",
+        "https://www.mountainproject.com/route/107017522/shot-hole"
+      ]
+    },
+    "120121870": {
+      "sum": {
+        "zh": "从一道明显的边起步，沿左边的棱往上，抓住石头最高点的大把手翻顶。",
+        "en": "Start on an obvious edge, follow the left arête and top out on the jug at the very top of the boulder."
+      },
+      "loc": {
+        "zh": "过了 Shot Hole 再走几步，往下跳到那个小坑里就是。",
+        "en": "Walk a few steps past Shot Hole and hop down into the little hole."
+      },
+      "warn": {
+        "zh": "落地区有乱石。",
+        "en": "The landing is rocky."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120121870/double-dab",
+        "https://www.mountainproject.com/area/120121843/double-dab-boulder"
+      ]
+    },
+    "123770948": {
+      "sum": {
+        "zh": "从屋檐里面形状很好的大把手起步。踩稳脚，做一个大动作够到外沿前的另一个大把手，再想办法翻出去，翻顶处是斜面。",
+        "en": "Start inside the roof on beautifully shaped jugs. Paste your feet and throw long to a second jug close to the lip, then find a way over it. The top-out is slopey."
+      },
+      "loc": {
+        "zh": "就在主径旁边，离开 Sentinel 一带、开始上坡的地方。找那块带屋檐的矮石头。",
+        "en": "Right beside the main trail, where it leaves the Sentinel area and starts uphill. Look for the low block with a roof."
+      },
+      "warn": {
+        "zh": "带 1 到 2 块垫子。",
+        "en": "Bring 1–2 pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/123770948/sandfest-2023",
+        "https://www.mountainproject.com/area/123770941/sandstone-boulder"
+      ]
+    },
+    "117936027": {
+      "sum": {
+        "zh": "从洞里低处起步，在屋檐底下沿几道好抓的岩阶往左横移。难的是绕出外沿那几步，外沿上还很脏。",
+        "en": "Start low in the cave and traverse left under the roof on good ledges. The hard moves come as you turn the lip, which is also dirty."
+      },
+      "loc": {
+        "zh": "在那个大洞里，别的几条线的右边，手点上看得见镁粉。",
+        "en": "Inside the big cave, to the right of the other problems. Look for the chalked holds."
+      },
+      "warn": {
+        "zh": "2019 年有人觉得标 V8 偏低，怀疑断过手点。2020 年又有人猜石头会掉渣，有些手点可能磨掉了。",
+        "en": "In 2019 one climber found it hard for V8 and wondered if a hold had broken. In 2020 another suspected crumbly rock and worn-away holds."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/117936027/beast"
+      ]
+    },
+    "112450847": {
+      "sum": {
+        "zh": "坐着起步，沿左边的棱往上爬，途中要够左边一个很锋利的小边。",
+        "en": "Sit start and climb the left arête. Along the way there is a very sharp crimp out to the left."
+      },
+      "loc": {
+        "zh": "在 Beast 那个洞西南边的石头上，走左边的棱。右边紧挨着的是 Right。",
+        "en": "Up the left arête of the boulder just southwest of the Beast cave. The line called Right is next to it, on the right."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/112450847/left",
+        "https://www.mountainproject.com/route/112450856/right"
+      ]
+    },
+    "112450856": {
+      "sum": {
+        "zh": "抓着很好的手点坐着起步。",
+        "en": "Sit start on good holds."
+      },
+      "loc": {
+        "zh": "在 Beast 那个洞西南边的石头上，紧挨着 Left 的右边。",
+        "en": "On the boulder southwest of the Beast cave, just right of the line called Left."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/112450856/right",
+        "https://www.mountainproject.com/route/112450847/left"
+      ]
+    },
+    "125410164": {
+      "sum": {
+        "zh": "双手并在岩洞里的反提点上，坐着起步。比看上去难。",
+        "en": "Sit start with both hands matched on an undercling inside a hueco. It is harder than it looks."
+      },
+      "loc": {
+        "zh": "不在 Guns and Peanut Butter 那块石头上，而在它东边约 4.6 米的一块小石头上。",
+        "en": "This one is on a small block about 4.6 m (15 ft) east of the Guns and Peanut Butter boulder."
+      },
+      "warn": {
+        "zh": "带 1 到 2 块垫子。",
+        "en": "Bring 1–2 pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/125410164/little-diamond",
+        "https://www.mountainproject.com/route/118607362/guns-and-peanut-butter"
+      ]
+    },
+    "118607362": {
+      "sum": {
+        "zh": "从低处那道横条起步，抠着偏小的手点使劲往上拉。",
+        "en": "Start on the low rail and pull hard on smallish holds."
+      },
+      "loc": {
+        "zh": "在石头正中间，朝着山谷的那一面。",
+        "en": "In the center of the boulder, on the side that looks out over the valley."
+      },
+      "warn": {
+        "zh": "带 1 到 2 块垫子。",
+        "en": "Bring 1–2 pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118607362/guns-and-peanut-butter"
+      ]
+    },
+    "118607378": {
+      "sum": {
+        "zh": "起步是大把手，接着几个简单的动作，就能抓到很好的手点。",
+        "en": "Start on a jug and make simple moves up to great holds."
+      },
+      "loc": {
+        "zh": "和 Guns and Peanut Butter 同一块石头，应该在它右边。Mercy Flush 也从这里起步，往右爬出去。",
+        "en": "On the same boulder as Guns and Peanut Butter, probably to its right. Mercy Flush starts here too and exits right."
+      },
+      "warn": {
+        "zh": "带 1 到 2 块垫子。",
+        "en": "Bring 1–2 pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118607378/gibraltar",
+        "https://www.mountainproject.com/route/118607362/guns-and-peanut-butter",
+        "https://www.mountainproject.com/route/118607394/mercy-flush"
+      ]
+    },
+    "118607394": {
+      "sum": {
+        "zh": "和 Gibraltar 抓同一个大把手起步，但往右爬出去。中间一段手点会小一点，别停，接着往上倒。",
+        "en": "Same starting jug as Gibraltar, but finish out right. The holds get slightly smaller in the middle, so keep moving."
+      },
+      "loc": {
+        "zh": "和 Guns and Peanut Butter 同一块石头，起步处与 Gibraltar 相同。",
+        "en": "On the Guns and Peanut Butter boulder, at the same start as Gibraltar."
+      },
+      "warn": {
+        "zh": "带 1 到 2 块垫子。",
+        "en": "Bring 1–2 pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118607394/mercy-flush",
+        "https://www.mountainproject.com/route/118607378/gibraltar",
+        "https://www.mountainproject.com/route/118607362/guns-and-peanut-butter"
+      ]
+    },
+    "108718465": {
+      "sum": {
+        "zh": "双手抠住最低的两道边坐着起步，先往左够到小边，再沿锋利的小边和洞点往上，越往上越容易。起步怎么做，看身高和柔韧性。",
+        "en": "Sit start with both hands on the two lowest edges. Reach left to a crimp, then climb sharp crimps and pockets that ease off with height. How you do the start depends on how tall and flexible you are."
+      },
+      "loc": {
+        "zh": "在石头围出来的“屋子”里，中间那条，很明显。",
+        "en": "The obvious middle line inside the Padded Room."
+      },
+      "warn": {
+        "zh": "手点特别割手，有人说在整个 Moe's 数一数二。铺好垫子就行，不用人保护。",
+        "en": "The holds are extremely sharp, one climber says among the worst in the park. Pads are enough and you do not need a spotter."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/108718465/pressed-for-jess"
+      ]
+    },
+    "116385666": {
+      "sum": {
+        "zh": "从 Pressed For Jess 起步，抠着好边往右横穿墙面中央，接上 Petri-dish 最上面的小边翻顶。横移很吃肩膀。",
+        "en": "Begin as for Pressed For Jess, then traverse right through the middle of the wall on good edges. It is hard on the shoulders and finishes on the top crimps of Petri-dish."
+      },
+      "loc": {
+        "zh": "在石头围出来的“屋子”里，从中间的 Pressed For Jess 横到右边的 Petri-dish。",
+        "en": "Inside the Padded Room, going from Pressed For Jess in the middle to Petri-dish on the right."
+      },
+      "warn": {
+        "zh": "翻顶就是 Petri-dish 那一截，掉下来很危险，正后方有块大石头，多带垫子，找人保护。横移中有个小边正在碎，靠右有个大把手也信不过。中间的大把手和翻顶处有沙，墙中间的落地区还有个坑。",
+        "en": "The top-out is the Petri-dish one, where a fall is very dangerous because a large block sits right behind you. Bring several pads and a spotter. One crimp on the traverse is crumbling, and a jug toward the right is suspect. The middle jugs and the top-out are sandy, and there is a pit in the landing below the center of the wall."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116385666/press-for-less",
+        "https://www.mountainproject.com/route/108718465/pressed-for-jess",
+        "https://www.mountainproject.com/route/108718583/petri-dish",
+        "https://www.mountainproject.com/route/118293987/padded-room-dyno"
+      ]
+    },
+    "118221920": {
+      "sum": {
+        "zh": "和 Jabberwocky 抓同一个扁口大把手起步，但不横移，直着往上。手点起先不错，后来慢慢没了，最后一段缓板比较容易。",
+        "en": "Start on the same slot-shaped jug as Jabberwocky, but go straight up instead of traversing. The holds are decent until they run out at an easier slab finish."
+      },
+      "loc": {
+        "zh": "起步处和 Jabberwocky 相同，应该在石头北面靠右的低处。有人觉得它和 Mad Hatter 是同一条。",
+        "en": "Same start as Jabberwocky, low down and probably toward the right of the north side. One climber thinks it is the same problem as Mad Hatter."
+      },
+      "descent": {
+        "zh": "这块石头很好下，倒攀就行。",
+        "en": "The downclimb is easy."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118221920/jabberwock-direct",
+        "https://www.mountainproject.com/route/112849772/jabberwocky",
+        "https://www.mountainproject.com/route/112246713/mad-hatter",
+        "https://www.mountainproject.com/area/112354384/jabberwock-boulder"
+      ],
+      "status": "verified"
+    },
+    "120083172": {
+      "sum": {
+        "zh": "钻进两块石头中间的烟囱缝，脸朝缓板，背顶着身后的仰角，挤着往上蹭，再抓大把手到顶。",
+        "en": "Squeeze into the chimney with your face to the slab and the overhang at your back. Press with your back, wriggle up and use a jug to reach the top."
+      },
+      "loc": {
+        "zh": "从 Jabberwocky 绕过转角，在 Jabberwock 和旁边那块石头中间的缝里。",
+        "en": "Around the corner from Jabberwocky, in the gap between Jabberwock and the boulder next to it."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120083172/rock-and-a-hard-place",
+        "https://www.mountainproject.com/route/112849772/jabberwocky"
+      ]
+    },
+    "120205606": {
+      "sum": {
+        "zh": "右手插洞点、左手抠一道竖边坐着起步，抱夹着左右两道棱往上。有人怎么都翻不上顶，也有人说右边的棱上再高一点有个好小边，抓住就容易了。",
+        "en": "Sit start with the right hand in a pocket and the left on a vertical edge, then compress up both arêtes. One climber could not find a way over the top. Another says a good crimp higher on the right arête makes it easy."
+      },
+      "loc": {
+        "zh": "在石头东面，也有人说是东北面。Fridge Magnet 同一处起步，往右绕过棱。",
+        "en": "On the east side of the boulder, or the northeast side by another account. Fridge Magnet has the same start but pulls around the right arête."
+      },
+      "warn": {
+        "zh": "一块大垫子就够。",
+        "en": "One large pad is enough."
+      },
+      "descent": {
+        "zh": "这块石头很好下，倒攀就行。",
+        "en": "The downclimb is easy."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120205606/the-fridges-big-brother-unknown",
+        "https://www.mountainproject.com/route/200226080/fridge-magnet",
+        "https://www.mountainproject.com/area/112354384/jabberwock-boulder"
+      ],
+      "status": "verified"
+    },
+    "123444693": {
+      "sum": {
+        "zh": "坐着起步，先往左挪，再往上爬。指南书标 V3，有人觉得比附近好几条 V4 还难。",
+        "en": "Sit start, move left, then climb up. The guidebook gives it V3, but one climber found it harder than several V4s nearby."
+      },
+      "loc": {
+        "zh": "不在 Jabberwock 上，在紧挨着它的那块石头上，找屋檐。Camacho for President 从左边横移过来，在它右边一点出去。",
+        "en": "Not on Jabberwock itself but at the roof on the boulder right beside it. Camacho for President traverses in from the left and exits slightly to its right."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/123444693/donald-trump-for-president",
+        "https://www.mountainproject.com/route/125465422/camacho-for-president",
+        "https://www.mountainproject.com/route/125609532/maga"
+      ]
+    },
+    "125609532": {
+      "sum": {
+        "zh": "和 Donald Trump for President 同一处坐着起步，但马上往左上，去够屋檐里的斜面反提点。找到夹膝再翻过仰角，留点力气把脚抬过去。",
+        "en": "Same sit start as Donald Trump for President, but go up and left at once to a sloping undercling in the roof. Use a kneebar to get over the steep bulge, and save some strength for bringing your feet over."
+      },
+      "loc": {
+        "zh": "在紧挨着 Jabberwock 的那块石头上，起步处和 Donald Trump for President 相同。",
+        "en": "On the boulder right beside Jabberwock, at the start of Donald Trump for President."
+      },
+      "warn": {
+        "zh": "有一块小垫子就行。",
+        "en": "One small spotting pad is enough."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/125609532/maga",
+        "https://www.mountainproject.com/route/123444693/donald-trump-for-president"
+      ]
+    },
+    "125465406": {
+      "sum": {
+        "zh": "坐着起步，脚踩 Banana Stand Money 的起步处，往左上够到两个鞋子大小的岩洞，再照 Kerfuffle 爬完。头几步很蜷，个子矮的可能更顺。",
+        "en": "Sit start with your feet where Banana Stand Money begins. Work up and left to the two shoe-size huecos and finish as for Kerfuffle. The first moves are cramped and may suit shorter climbers."
+      },
+      "loc": {
+        "zh": "在紧挨着 Jabberwock 的那块石头上，南面的正中间，起步处在 Kerfuffle 右下方。",
+        "en": "In the middle of the south face of the boulder right beside Jabberwock, starting down and right of Kerfuffle."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/125465406/kerfuffle-sds",
+        "https://www.mountainproject.com/route/112512624/kerfuffle",
+        "https://www.mountainproject.com/route/112512616/banana-stand-money"
+      ]
+    },
+    "112512638": {
+      "sum": {
+        "zh": "从南边的棱坐着起步，往左绕过转角，再翻顶。",
+        "en": "Sit start on the south arête, go left around the corner and top out."
+      },
+      "loc": {
+        "zh": "在南边的棱上。有人觉得它就是 Donald Trump for President，那条在紧挨着 Jabberwock 的石头上。",
+        "en": "On the south arête. One climber thinks this is really Donald Trump for President, which is on the boulder right beside Jabberwock."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/112512638/bandersnatcher",
+        "https://www.mountainproject.com/route/123444693/donald-trump-for-president"
+      ]
+    },
+    "112512616": {
+      "sum": {
+        "zh": "直接坐在岩台上起步，往上够到一个好抓的凹窝。左手插洞点，再换到一道横边，它没有看上去那么好抓。琢磨完几个古怪的动作，就到顶上的大把手。",
+        "en": "Sit on the rock ledge itself to start and reach up to a good scoop. A pocket for the left hand takes you to a rail of crimps that is a bit of a letdown. A few odd moves later you are on the jugs at the top."
+      },
+      "loc": {
+        "zh": "在紧挨着 Jabberwock 的那块石头上，南面的正中间。Kerfuffle 在它左边，Squareeye 在最右边。",
+        "en": "In the middle of the south face of the boulder right beside Jabberwock, with Kerfuffle to the left and Squareeye at the far right."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/112512616/banana-stand-money",
+        "https://www.mountainproject.com/route/112512624/kerfuffle",
+        "https://www.mountainproject.com/route/112512601/squareeye"
+      ]
+    },
+    "112512597": {
+      "sum": {
+        "zh": "坐着起步，应该是沿一道细缝上的斜面点往上爬。",
+        "en": "Sit start, then climb what are most likely slopers on a seam."
+      },
+      "loc": {
+        "zh": "在东面，挨着棱起步。是 Jabberwock 还是旁边那块石头，没人说清。",
+        "en": "On the east face, starting beside the arête. Nobody says whether that means Jabberwock itself or the boulder next to it."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/112512597/jaber-v3"
+      ]
+    },
+    "112512624": {
+      "sum": {
+        "zh": "难在起步，要在两个鞋子大小的岩洞上摆出古怪的姿势。之后沿裂缝抠着好边和岩漆小边往上，就轻松了，翻顶全是大把手。",
+        "en": "The crux is the odd start on two shoe-size huecos. After that it gets easier along a crack, on positive edges and varnished crimps, and the top-out is all jugs."
+      },
+      "loc": {
+        "zh": "在紧挨着 Jabberwock 的那块石头上，南面的左端。",
+        "en": "At the left end of the south face of the boulder right beside Jabberwock."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/112512624/kerfuffle",
+        "https://www.mountainproject.com/route/112512616/banana-stand-money"
+      ]
+    },
+    "112512601": {
+      "sum": {
+        "zh": "站着起步，抓斜岩台右侧的几个好手点。踩着好脚点往左倒几把，再一大把够到倾斜的凹窝，把脚收上来，抓着好边翻顶。",
+        "en": "Stand start on good holds at the right side of the sloping ledge. Move left for a few hand moves on good feet, make one big move up to a sloping scoop, then get your feet up and finish on positive edges."
+      },
+      "loc": {
+        "zh": "在紧挨着 Jabberwock 的那块石头上，南面的最右端，旁边就是 The Fridge's Big Brother。",
+        "en": "At the far right of the south face of the boulder right beside Jabberwock, next to The Fridge's Big Brother."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/112512601/squareeye",
+        "https://www.mountainproject.com/route/120205606/the-fridges-big-brother-unknown"
+      ]
+    },
+    "120772354": {
+      "sum": {
+        "zh": "从屋檐裂缝的最里面起步，沿裂缝往外爬，再很别扭地翻上一个像座位的石台，顺着裂缝到顶。有人说裂缝那几步很牢靠，大约 5.11 偏难，最后一截只有 4 级。",
+        "en": "Start at the very back of the roof crack and work your way out, then make a very awkward pull onto a seat-shaped ledge and follow the crack to the top. One climber calls the roof crack secure, maybe hard 5.11, with only 4th class at the end."
+      },
+      "loc": {
+        "zh": "裂缝离地不高，就在那个像座位的石台底下，旁边是 Force of Nature 和 Tiger Moon。",
+        "en": "The crack is close to the ground, underneath the seat-shaped ledge, right beside Force of Nature and Tiger Moon."
+      },
+      "warn": {
+        "zh": "裂缝后段石头松碎。屋檐很低，屁股几乎拖着地，有人说真正难的是别蹭到地。",
+        "en": "The rock in the upper crack is choss. The roof is so low that your backside almost drags, and one climber says the real challenge is not dabbing."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120772354/seagull",
+        "https://www.mountainproject.com/area/120772340/seagull"
+      ]
+    },
+    "123827841": {
+      "sum": {
+        "zh": "从那个明显的岩洞起步，一个较大的动作够到顶沿上的好边，再抓着大把手直接翻出去。",
+        "en": "Start in the obvious hueco. One fairly big move reaches a good edge on the lip, then jugs take you straight over."
+      },
+      "loc": {
+        "zh": "在 Bellafonte 那块石头的最右边。从有线的那面看，石头的轮廓像条鲨鱼。有人说，这里的 Jacqueline Deep Search 说的就是它。",
+        "en": "At the far right of the Bellafonte boulder, which looks like a shark from the side with the problems. One climber says the line called Jacqueline Deep Search on this map is really this one."
+      },
+      "warn": {
+        "zh": "带 1 到 2 块垫子。",
+        "en": "Bring 1–2 pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/123827841/baby-shark",
+        "https://www.mountainproject.com/route/112524649/jacqueline-deep-search"
+      ]
+    },
+    "121948601": {
+      "sum": {
+        "zh": "反提几个洞点起步，先往左横移，再沿几道边往上。",
+        "en": "Undercling the pockets to start, traverse left, then climb edges."
+      },
+      "loc": {
+        "zh": "在 Bellafonte 那块石头中间。石头就在小径左边，还没走到又大又显眼的 Big Boy。",
+        "en": "In the middle of the Bellafonte boulder, which is just left of the trail before you get to the big, obvious Big Boy boulder."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/121948601/bellafonte",
+        "https://www.mountainproject.com/route/112524624/jaguar-shark"
+      ]
+    },
+    "121948617": {
+      "sum": {
+        "zh": "和 Bellafonte 同一处反提起步，但不往左横移，直上够到一个浅窝。有人说起步就挺难。",
+        "en": "Same undercling start as Bellafonte, but go straight up to the dish instead of left. One climber found the start pretty hard."
+      },
+      "loc": {
+        "zh": "在 Bellafonte 那块石头中间，起步处和 Bellafonte 相同。",
+        "en": "In the middle of the Bellafonte boulder, at the same start as Bellafonte."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/121948617/bellafonte-direct",
+        "https://www.mountainproject.com/route/121948601/bellafonte"
+      ]
+    },
+    "112524657": {
+      "sum": {
+        "zh": "抓着好手点沿外沿往左横移，赶在手点变成小边之前往上走。要是一直往左横到底，大约是 V5 到 V6。",
+        "en": "Traverse left along the lip on good holds and head up before they shrink to small crimps. Going left as far as you can makes it about V5–6."
+      },
+      "loc": {
+        "zh": "在 Big Boy 那块石头的北面。应该就是背面那条横移，和 Green Heart 同一处起步。",
+        "en": "On the north side of the Big Boy boulder. It should be the traverse on the back that starts at the same spot as Green Heart."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/112524657/big-boy",
+        "https://www.mountainproject.com/route/123827725/green-heart",
+        "https://www.mountainproject.com/route/123827780/unknown-v3"
+      ]
+    },
+    "112524649": {
+      "sum": {
+        "zh": "抓洞点坐着起步，手点不错，脚点很差，要在顶沿上稳住不容易。之后都是好手点，翻顶轻松。",
+        "en": "Sit start in a pocket. The hold is good but the feet are bad, so getting set on the lip is a fight. After that come good holds and an easy top-out."
+      },
+      "loc": {
+        "zh": "在 Bellafonte 那块石头右边的棱上，Jaguar Shark 往右数第二条。有人说它就是 Baby Shark，新版指南书上这个名字指的是另一条线。",
+        "en": "Up the right arête of the Bellafonte boulder, two lines right of Jaguar Shark. One climber says it is the same problem as Baby Shark. In the newest guidebook this name belongs to a different line."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/112524649/jacqueline-deep-search",
+        "https://www.mountainproject.com/route/112524624/jaguar-shark",
+        "https://www.mountainproject.com/route/123827841/baby-shark"
+      ]
+    },
+    "112524624": {
+      "sum": {
+        "zh": "坐着起步，沿左边的棱抠着边往上。岩面很陡，手点很多，就是没有一个像你想的那么大。",
+        "en": "Sit start and climb the steep left arête on edges. There are holds everywhere, but none is as big as you would expect."
+      },
+      "loc": {
+        "zh": "在 Bellafonte 那块石头西北角的棱上。石头就在小径左边，还没走到又大又显眼的 Big Boy。",
+        "en": "Up the northwest arête of the Bellafonte boulder. The boulder is just left of the trail, short of the big, obvious Big Boy."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/112524624/jaguar-shark"
+      ]
+    },
+    "112524684": {
+      "sum": {
+        "zh": "从仰角右侧的低处起步，沿那片鳍状岩片的右侧往上爬。",
+        "en": "Start low on the right side of the steep section and climb the right side of the fin."
+      },
+      "loc": {
+        "zh": "在 Big Boy 东北边那块石头的右侧，紧挨着 Lobehole V3 的左边。",
+        "en": "On the right side of the boulder just northeast of Big Boy, directly left of Lobehole V3."
+      },
+      "warn": {
+        "zh": "右边紧挨着的 Lobehole V3，岩阶和顶沿都会碎，正下方还有块石头，绝不能摔。这条是不是也这样，没人说过。",
+        "en": "On Lobehole V3, right beside it, the ledges and the lip crumble and there is a rock directly below, so you must not fall there. Nobody has said whether this line is the same."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/112524684/lobehole-v3",
+        "https://www.mountainproject.com/route/112524677/lobehole-v3"
+      ]
+    },
+    "121948239": {
+      "sum": {
+        "zh": "站着起步，沿左边的棱往上爬。",
+        "en": "Stand start and climb the left arête."
+      },
+      "loc": {
+        "zh": "在 Escape Artist 那块石头上，就是它左边那道棱。石头在 The Worm 上方一点。",
+        "en": "On the Escape Artist boulder, up the arête just left of Escape Artist itself. The boulder is a little above The Worm."
+      },
+      "warn": {
+        "zh": "带一块垫子，找个人在下面保护。",
+        "en": "Bring a pad and a spotter."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/121948239/princess-consuela-banana-hammock",
+        "https://www.mountainproject.com/route/118244965/escape-artist",
+        "https://www.mountainproject.com/route/121948638/the-worm"
+      ]
+    },
+    "122035236": {
+      "sum": {
+        "zh": "右手插斜口洞点、左手抠小边坐着起步，一把冲到大把手洞点。两手叠着抓它，大交叉去够小边会轻松很多。最后挪到棱左边一点，跳起来抓顶沿。",
+        "en": "Sit start with the right hand in a sloping pocket and the left on a crimp, then fire up to a jug pocket. Stack your hands on it to make the big cross to the next crimp much easier. Edge slightly left of the arête and jump for the lip."
+      },
+      "loc": {
+        "zh": "在石头东面，从主径上就看得到。Altitude Right 同一处起步，往右走。",
+        "en": "On the east face, which you can see from the main trail. Altitude Right starts the same way but heads right."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/122035236/altitude-stasis",
+        "https://www.mountainproject.com/route/122035257/altitude-right"
+      ]
+    },
+    "122035257": {
+      "sum": {
+        "zh": "和 Altitude Stasis 一样坐着起步，右手斜口洞点，左手小边。冲到大把手洞点后往右抠小边，抓住棱上的手点，再一大把够到顶沿。",
+        "en": "Same sit start as Altitude Stasis, with the right hand in a sloping pocket and the left on a crimp. From the jug pocket, crimp right to a hold on the arête, then make a big move to the lip."
+      },
+      "loc": {
+        "zh": "在石头东面，从主径上就看得到。Altitude Stasis 同一处起步，往棱的左边走。",
+        "en": "On the east face, which you can see from the main trail. Altitude Stasis starts the same way but stays left of the arête."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/122035257/altitude-right",
+        "https://www.mountainproject.com/route/122035236/altitude-stasis"
+      ]
+    },
+    "118590931": {
+      "sum": {
+        "zh": "沿棱往上爬，再转到岩面上。要坐着起步。",
+        "en": "Sit start, climb the arête, then move onto the face."
+      },
+      "warn": {
+        "zh": "很高，约 7.6 米。怎么下来没人说过，上去之前先看好。",
+        "en": "It is tall, about 7.6 m (25 ft). Nobody has said how to get down, so work that out before you climb."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118590931/the-bear-jew"
+      ]
+    },
+    "118590891": {
+      "sum": {
+        "zh": "从头到尾都是好手点。",
+        "en": "Good holds from start to finish."
+      },
+      "loc": {
+        "zh": "从小径走过来在左手边，紧挨着 Puppet Strangler。",
+        "en": "On the left as you come along the trail, right beside Puppet Strangler."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118590891/dollhouse",
+        "https://www.mountainproject.com/route/123907344/puppet-strangler"
+      ]
+    },
+    "118590869": {
+      "sum": {
+        "zh": "沿岩面直着往上，手点都很好抓。",
+        "en": "Straight up the face on positive holds."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118590869/flank"
+      ]
+    },
+    "118590946": {
+      "sum": {
+        "zh": "在很陡的那一截坐着起步，最后从一片岩漆面爬出去。",
+        "en": "Sit start where it is steep and finish up the varnished face."
+      },
+      "warn": {
+        "zh": "约 6 米高。怎么下来没人说过，上去之前先看好。",
+        "en": "It is about 6 m (20 ft) tall. Nobody has said how to get down, so work that out before you climb."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118590946/flip-flop-shenanigans"
+      ]
+    },
+    "118590797": {
+      "sum": {
+        "zh": "抠着小点做几个很难的动作，从一道小外沿底下翻出来。要坐着起步。",
+        "en": "Sit start. Hard moves between small holds get you out from under a little lip."
+      },
+      "warn": {
+        "zh": "起步时身体特别容易蹭到别处。",
+        "en": "It is very easy to dab at the start."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118590797/lhotel-chevalier"
+      ]
+    },
+    "118590817": {
+      "sum": {
+        "zh": "抠着好抓的小边，沿岩面往上爬。",
+        "en": "Pull up the face on positive crimps."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118590817/patty-two-dot"
+      ]
+    },
+    "118590785": {
+      "sum": {
+        "zh": "在小洞里抓着斜面点起步，直着爬出来，一直到顶。",
+        "en": "Start on a sloper inside the small cave, then climb straight out to the top."
+      },
+      "loc": {
+        "zh": "和 Puppet Strangler 在同一块石头上，从小径走过来在左手边。",
+        "en": "On the same boulder as Puppet Strangler, on the left as you come along the trail."
+      },
+      "warn": {
+        "zh": "Puppet Strangler 旁边有块爪子形的岩石，非常脆，别碰。",
+        "en": "There is a very fragile claw-shaped feature beside Puppet Strangler. Do not touch it."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118590785/prada",
+        "https://www.mountainproject.com/route/123907344/puppet-strangler",
+        "https://www.mountainproject.com/route/118590853/crabjaw"
+      ]
+    },
+    "118590884": {
+      "sum": {
+        "zh": "从一个小洞里往外爬，好手点很明显，顺着一直抓到外沿。",
+        "en": "Climb out of a small hole and follow the obvious good holds to the lip."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118590884/starry-night"
+      ]
+    },
+    "118590903": {
+      "sum": {
+        "zh": "先沿好抓的斜面点往上，最后是一段要小心踩的缓板。",
+        "en": "Climb good slopers to a delicate stretch of slab."
+      },
+      "warn": {
+        "zh": "约 6 米高。怎么下来没人说过，上去之前先看好。",
+        "en": "It is about 6 m (20 ft) tall. Nobody has said how to get down, so work that out before you climb."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118590903/the-swiss-kiss"
+      ]
+    },
+    "118590680": {
+      "sum": {
+        "zh": "抠着小点沿岩面往上爬，越靠近顶越难。",
+        "en": "Climb the face on small holds. It gets harder near the top."
+      },
+      "loc": {
+        "zh": "挨着 Dragonfly，应该在它左边。这张地图上没有 Dragonfly，它右边那条是 3301。",
+        "en": "Next to Dragonfly and probably on its left. Dragonfly is not on this map. The line to its right is 3301."
+      },
+      "warn": {
+        "zh": "约 6 米高，难点靠近顶。怎么下来没人说过，上去之前先看好。",
+        "en": "It is about 6 m (20 ft) tall and hardest near the top. Nobody has said how to get down, so work that out before you climb."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118590680/lintels",
+        "https://www.mountainproject.com/route/200798865/3301"
+      ]
+    },
+    "118590647": {
+      "sum": {
+        "zh": "双手并在齐头高的一道边上起步，再往上手点很稀。",
+        "en": "Match hands on a head-high edge to start. Holds are few and far between."
+      },
+      "loc": {
+        "zh": "在空地上那块大石头的背面，Moonrise Kingdom 的左边。",
+        "en": "On the back of the big boulder in the open, left of Moonrise Kingdom."
+      },
+      "warn": {
+        "zh": "标的是 PG13，哪一截危险没人说过。旁边的 Moonrise Kingdom 标 R，高约 9 米。上去之前先看好怎么下来。",
+        "en": "Marked PG13, though nobody has said which part is dangerous. Moonrise Kingdom next to it is rated R and about 9 m (30 ft) tall. Work out the way down before you climb."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118590647/jones",
+        "https://www.mountainproject.com/route/118590610/moonrise-kingdom",
+        "https://www.mountainproject.com/route/118590576/tails-dont-grow-back"
+      ]
+    },
+    "108638656": {
+      "sum": {
+        "zh": "和 X Chromosome 一样，从洞底那块很显眼的大石片起步。爬到半路的大把手，就直接往左出去翻顶。",
+        "en": "Start on the same obvious big flake as X Chromosome, at the bottom of the cave. When you reach the big jug halfway, head directly left and top out."
+      },
+      "loc": {
+        "zh": "过了 The Swan 和 Spider Drum 再往上走，和 X Chromosome 同一块石头，在 Magic Touch 那块石头下方一段距离。",
+        "en": "Up past The Swan and Spider Drum, on the same boulder as X Chromosome, well below the Magic Touch boulder."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/108638656/y-chromosome",
+        "https://www.mountainproject.com/route/108638645/x-chromosome"
+      ]
+    },
+    "122035119": {
+      "sum": {
+        "zh": "双手并在洞点里坐着起步，也可以一手洞点、一手斜边。沿洞点、斜边和窄槽往左爬向棱，脚点很差，最后抓大把手翻顶。",
+        "en": "Sit start with both hands in a pocket, or with one on a slopey edge instead. Go left toward the arête through more pockets, sloping edges and slots. The feet are bad, but the top-out is on jugs."
+      },
+      "loc": {
+        "zh": "在 X Chromosome 那块石头的背面。面朝石头，从它和 Spiral Helix 的终点往右绕过转角就是。",
+        "en": "On the back of the X Chromosome boulder. Facing the rock, turn the corner to the right of where X Chromosome and Spiral Helix finish."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/122035119/blackjack",
+        "https://www.mountainproject.com/route/116385631/spiral-helix",
+        "https://www.mountainproject.com/route/108638645/x-chromosome"
+      ]
+    },
+    "116385642": {
+      "sum": {
+        "zh": "坐在土里起步，双手抠一道边，往左上一把甩到顶沿，那里有个内扣却很滑的点，再撑上去。线只有约 1.5 米高。",
+        "en": "Sit in the dirt with both hands on one edge. Throw up and left to an incut but oddly slick hold on the lip, then mantle. The whole thing is only about 1.5 m (5 ft) tall."
+      },
+      "loc": {
+        "zh": "在正面打了挂片的那块巨大石头的背面。有人说，站在石头靠上坡的那头往下看，它在左边。",
+        "en": "On the back of the huge boulder that has bolts on its front. One climber says it is on the left as you look down from the boulder's upper end."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116385642/dirt-cheap"
+      ]
+    },
+    "116385645": {
+      "sum": {
+        "zh": "两手张得很开起步，左手插进一个要把手指分成两组的洞点，右手抓棱，再靠棱和岩面上的手点往上爬。",
+        "en": "Start with your arms spread wide, the left hand in a pocket that splits the fingers into pairs and the right on the arête. Climb the arête, using face holds too."
+      },
+      "loc": {
+        "zh": "在山坡上，正面打了挂片的那块巨大石头下方。有人照着找过，没认出来。",
+        "en": "On the hillside below the giant boulder with bolts. One climber went looking and could not work out where it goes."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116385645/next-gen",
+        "https://www.mountainproject.com/route/116385642/dirt-cheap"
+      ]
+    }
+  }
+}

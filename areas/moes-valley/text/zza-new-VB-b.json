@@ -1,0 +1,202 @@
+{
+  "routes": {
+    "112200889": {
+      "warn": {
+        "zh": "很看臂展：够得着就直接去抓横条，够不着得抠两个又小又利的小边，有人说那样比这里别的 V5 还难，指南书也给 V5。上方那几个大把手是片状的，使劲之前先试试牢不牢。",
+        "en": "Arm span matters. With a long reach you can go directly to the rail. Otherwise you are on two tiny, sharp crimps, which one climber found harder than other V5s here. The guidebook also says V5. The jugs above are flaky, so test them before you pull hard."
+      }
+    },
+    "112524527": {
+      "sum": {
+        "zh": "躺着起步，抓大把手，再够几道斜斜的小边，接着有一把又远又难，翻顶的手点也别扭。有人说，直接够到最高那道斜小边多半更容易。",
+        "en": "Start lying down on jugs and move to sloping crimps. Next is a big, hard bump, then an awkward top-out. One climber thinks bumping directly to the highest sloping rail is easier than using the lower crimps."
+      }
+    },
+    "116696372": {
+      "warn": {
+        "zh": "2023 年 3 月有人说，左手抓的一个点雨后断了，断下来的也没找到，不过线还能爬。带一块垫子。",
+        "en": "In March 2023 one climber said a left-hand hold had broken off after rain and could not be found, though the problem still goes. Bring one pad."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/116696372/hypnotoad",
+        "https://www.mountainproject.com/route/114079866/jacks-arete",
+        "https://www.mountainproject.com/route/108561805/lindners-roof",
+        "https://www.mountainproject.com/route/112524390/underwhere"
+      ]
+    },
+    "123735474": {
+      "warn": {
+        "zh": "2023 年 3 月有人说，Hypnotoad 左手有个点雨后断了。这条的起步可能就用它，上手前先看清还在不在。",
+        "en": "In March 2023 one climber said a left-hand hold on Hypnotoad had broken off after rain. This start may use that hold, so see what is left before you pull on."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/123735474/toad-roof",
+        "https://www.mountainproject.com/route/116696372/hypnotoad",
+        "https://www.mountainproject.com/route/123714011/lindner-roof-right",
+        "https://www.mountainproject.com/route/108561805/lindners-roof",
+        "https://www.mountainproject.com/route/112524390/underwhere"
+      ]
+    },
+    "114079866": {
+      "loc": {
+        "zh": "在石头朝干河床的那一面，应该是东面，Lindner's Roof 左边一点。",
+        "en": "On the side facing the dry streambed, most likely the east face, a little left of Lindner's Roof."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/114079866/jacks-arete",
+        "https://www.mountainproject.com/route/108561805/lindners-roof",
+        "https://www.mountainproject.com/route/112524390/underwhere"
+      ]
+    },
+    "123714018": {
+      "loc": {
+        "zh": "和 Lindner's Roof 同一处起步，应该在石头东北角，也就是 Underwhere 的对角。",
+        "en": "Same start as Lindner's Roof, most likely on the northeast corner, diagonally opposite Underwhere."
+      },
+      "warn": {
+        "zh": "起步怎么抓有争议，先看 Lindner's Roof 的提醒。后面接的 Hypnotoad，2023 年 3 月有人说左手一个点雨后断了，那条线还能爬。",
+        "en": "Climbers disagree about how to start, so read the warning on Lindner's Roof first. This finishes on Hypnotoad, where one climber said in March 2023 that a left-hand hold had broken off after rain. That line still goes."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/123714018/hypnolindner",
+        "https://www.mountainproject.com/route/108561805/lindners-roof",
+        "https://www.mountainproject.com/route/116696372/hypnotoad",
+        "https://www.mountainproject.com/route/112524390/underwhere"
+      ]
+    },
+    "123714011": {
+      "loc": {
+        "zh": "和 Lindner's Roof 同一处起步，应该在石头东北角，也就是 Underwhere 的对角，从那里往右走。",
+        "en": "Same start as Lindner's Roof, most likely on the northeast corner, diagonally opposite Underwhere. It goes right from there."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/123714011/lindner-roof-right",
+        "https://www.mountainproject.com/route/108561805/lindners-roof",
+        "https://www.mountainproject.com/route/112524390/underwhere"
+      ]
+    },
+    "106676131": {
+      "loc": {
+        "zh": "大仰角右边那道棱。再往右 1.5 到 1.8 米，就是东面 Spark Plug 的竖裂缝。有人叫它北棱，可石头最北端的尖角其实是 Molotov，别走过头。",
+        "en": "The arête at the right of the big overhang. The vertical crack of Spark Plug, on the east face, is 1.5–1.8 m (5–6 ft) farther right. One climber calls this the north arête, but the boulder's actual north point is Molotov, so do not walk that far around."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106676131/device-igniter-right",
+        "https://www.mountainproject.com/route/112260929/spark-plug",
+        "https://www.mountainproject.com/route/106676121/device-igniter-middle",
+        "https://www.mountainproject.com/route/112261049/molotov"
+      ]
+    },
+    "125772556": {
+      "loc": {
+        "zh": "起步在石头最左边，靠近 Device Ignitor，到石头中间翻顶。照片里绿线是这条，紫线是 Moe's Before Hoes。",
+        "en": "Starts at the far left, close to Device Ignitor, and tops out in the middle of the boulder. In the photo this is the green line and Moe's Before Hoes is the purple one."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/125772556/moes-without-hoes",
+        "https://www.mountainproject.com/route/122080917/moes-with-the-hoes",
+        "https://www.mountainproject.com/route/112499396/backhoe-middle",
+        "https://www.mountainproject.com/route/125772543/moes-before-hoes"
+      ]
+    },
+    "125772543": {
+      "loc": {
+        "zh": "起步在石头最左边，靠近 Device Ignitor，一路横到右侧翻顶。照片里紫线是这条，标红的就是不能用的那个大把手。",
+        "en": "Starts at the far left, close to Device Ignitor, and crosses to the right side to top out. In the photo this is the purple line, and the jug you cannot use is marked in red."
+      }
+    },
+    "123566409": {
+      "sum": {
+        "zh": "双手并在明显的三角形手点上坐着起步。第一下很吃肩膀，往左够进 Trackhoe Traverse 的起步点，再照它横移，从 Backhoe Left 翻顶。",
+        "en": "Sit start matched on an obvious triangular hold. One very powerful shoulder move left reaches the Trackhoe Traverse start. Follow that line and mantle out on Backhoe Left."
+      }
+    },
+    "121983763": {
+      "loc": {
+        "zh": "在石头西面，和 Pompon Flower 同一面。石头的照片上画了线，可以对照。",
+        "en": "On the west side, the same side as Pompon Flower. The photo of the boulder has lines drawn on it, so compare it with what you see."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/121983763/piranha-plant",
+        "https://www.mountainproject.com/route/121983768/pompon-flower",
+        "https://www.mountainproject.com/area/121983753/chai-kingdom"
+      ]
+    },
+    "121983768": {
+      "loc": {
+        "zh": "在石头西面，和 Piranha Plant 同一面。石头的照片上画了线，可以对照。",
+        "en": "On the west side, the same side as Piranha Plant. The photo of the boulder has lines drawn on it, so compare it with what you see."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/121983768/pompon-flower",
+        "https://www.mountainproject.com/route/121983763/piranha-plant",
+        "https://www.mountainproject.com/area/121983753/chai-kingdom"
+      ]
+    },
+    "122057399": {
+      "loc": {
+        "zh": "在 Pipe Warp 那块石头上，从 Turtle Boulder 往南或西南一点。哪一面没人说过，照片里画了线，对着认。",
+        "en": "On the Pipe Warp boulder, just south or southwest of Turtle Boulder. Nobody has said which side, so match the line drawn on the photo."
+      }
+    },
+    "112517420": {
+      "sum": {
+        "zh": "从最低处的大把手坐着起步，先沿棱底下的大把手往上，左手往高处够一道斜小边，右手再上到一道好小边，后面手点好抓，直接翻顶。",
+        "en": "Sit start on the lowest jugs and climb jugs at the base of the arête. Reach high with the left hand to a sloping crimp, bring the right hand up to a good one and top out on good holds."
+      }
+    },
+    "119728256": {
+      "warn": {
+        "zh": "岩面上最要紧的那个大把手，多半就是那块大岩片，有道大裂缝穿过去。2022 年有人说它抓着会晃，迟早会断。",
+        "en": "A large crack runs through the main jug on the face, most likely the big flake. In 2022 one climber noticed it flexing and thinks it will break sooner or later."
+      }
+    },
+    "125368397": {
+      "loc": {
+        "zh": "从 Silver Surfer 左边起步，在那条起步点的正上方翻顶。在石头哪一面没人说过，照片里画了线，对着认。",
+        "en": "Starts left of Silver Surfer and tops out directly above where that one starts. Nobody has said which side of the boulder this is, so match the line drawn on the photo."
+      }
+    },
+    "125368412": {
+      "loc": {
+        "zh": "和 Ancient Ocean 同一处起步，在 Silver Surfer 左边。照片里画了线，对着认。",
+        "en": "Same start as Ancient Ocean, left of Silver Surfer. The line is drawn on the photo."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/125368412/ancient-ocean-traverse",
+        "https://www.mountainproject.com/route/125368397/ancient-ocean",
+        "https://www.mountainproject.com/route/125368479/silver-surfer"
+      ]
+    },
+    "125368479": {
+      "loc": {
+        "zh": "起步处在 Ancient Ocean 翻顶处的正下方。照片里画了线，对着认。",
+        "en": "Starts directly below the top-out of Ancient Ocean. The line is drawn on the photo."
+      }
+    },
+    "120162141": {
+      "loc": {
+        "zh": "在石头西面。从 Toadstool 的西南角往南或往右看，就是这块石头，照片里它在 Toadstool 右边。有人管这条叫 Petrified Waves。",
+        "en": "On the west face. From the southwest corner of Toadstool, look south or to the right for this boulder. In the photo it is on the right, with Toadstool on the left. One climber calls the line Petrified Waves."
+      }
+    },
+    "112524335": {
+      "sum": {
+        "zh": "和 Dizzy Wizzard 同一处起步，到岩片后直接往上甩，抠住顶沿下面一道锋利的小边，再翻顶。原来该怎么爬没人说得准，这是有人试出来的走法，照片里画了线。",
+        "en": "Same start as Dizzy Wizzard, but from the flake throw straight up to a sharp crimp below the lip, then top out. Nobody is sure of the intended sequence. This is the way one climber worked out, and it is drawn on the photo."
+      }
+    },
+    "120322592": {
+      "loc": {
+        "zh": "紧挨着 Inverted Churro。在这组石头的哪一块、哪一面没人说过，对着卡片里的照片认。",
+        "en": "Right next to Inverted Churro. Nobody has said which boulder or which side, so match it to the photo on this card."
+      }
+    },
+    "120322477": {
+      "loc": {
+        "zh": "紧挨着 SBG，另一边是一条叫 Scoot and Push 的 V0。照片里黄色标的是起步手点，红色是起步脚点。",
+        "en": "Next to SBG. On the other side is a V0 called Scoot and Push. In one photo the starting handholds are marked yellow and the footholds red."
+      }
+    }
+  }
+}

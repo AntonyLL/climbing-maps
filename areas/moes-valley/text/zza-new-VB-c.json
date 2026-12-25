@@ -1,0 +1,62 @@
+{
+  "routes": {
+    "125368397": {
+      "loc": {
+        "zh": "在石头西面，和标 unknown 的那条（Petrified Waves）从同一处大把手起步，在 Silver Surfer 左边。翻顶处在 Silver Surfer 起步点的正上方。照片里画了线，对着认。",
+        "en": "On the west face, left of Silver Surfer. It shares its starting jug with the line listed as unknown (Petrified Waves) and tops out directly above where Silver Surfer starts. The line is drawn on the photo."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/125368397/ancient-ocean",
+        "https://www.mountainproject.com/route/125368479/silver-surfer",
+        "https://www.mountainproject.com/route/120162141/unknown",
+        "https://www.mountainproject.com/area/125368372/wave-boulder"
+      ]
+    },
+    "125368412": {
+      "loc": {
+        "zh": "在石头西面，和 Ancient Ocean 同一处起步，在 Silver Surfer 左边。照片里画了线，对着认。",
+        "en": "On the west face, with the same start as Ancient Ocean, left of Silver Surfer. The line is drawn on the photo."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/125368412/ancient-ocean-traverse",
+        "https://www.mountainproject.com/route/125368397/ancient-ocean",
+        "https://www.mountainproject.com/route/125368479/silver-surfer",
+        "https://www.mountainproject.com/area/125368372/wave-boulder"
+      ]
+    },
+    "125368479": {
+      "loc": {
+        "zh": "在石头西面，起步处在 Ancient Ocean 翻顶处的正下方。照片里画了线，对着认。",
+        "en": "On the west face, starting directly below the top-out of Ancient Ocean. The line is drawn on the photo."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/125368479/silver-surfer",
+        "https://www.mountainproject.com/route/125368397/ancient-ocean",
+        "https://www.mountainproject.com/area/125368372/wave-boulder"
+      ]
+    },
+    "120162141": {
+      "loc": {
+        "zh": "在石头西面，和 Ancient Ocean 同一处起步。从 Toadstool 的西南角往南或往右看，就是这块石头，照片里它在 Toadstool 右边。有人管这条叫 Petrified Waves，石头的照片里标的就是这个名字。",
+        "en": "On the west face, with the same start as Ancient Ocean. From the southwest corner of Toadstool, look south or to the right for this boulder. In the photo it is on the right, with Toadstool on the left. The line also goes by Petrified Waves, the name written on the photo of the boulder."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120162141/unknown",
+        "https://www.mountainproject.com/route/125368397/ancient-ocean",
+        "https://www.mountainproject.com/area/125368372/wave-boulder"
+      ]
+    },
+    "121983763": {
+      "loc": {
+        "zh": "在石头西面，和 Pompon Flower 同一面。石头的照片上画了线，还标着线名，可以对照。",
+        "en": "On the west side, the same side as Pompon Flower. The photo of the boulder has each line drawn and named, so compare it with what you see."
+      }
+    },
+    "121983768": {
+      "loc": {
+        "zh": "在石头西面，和 Piranha Plant 同一面。石头的照片上画了线，还标着线名，可以对照。",
+        "en": "On the west side, the same side as Piranha Plant. The photo of the boulder has each line drawn and named, so compare it with what you see."
+      }
+    }
+  }
+}

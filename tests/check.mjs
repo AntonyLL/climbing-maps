@@ -197,9 +197,9 @@ function checkStepNumbersGuard() {
 }
 checkStepNumbersGuard();
 
-// Every entry in src must be a non-empty HTTPS URL so route, crag, info, and drive references never break.
-function badSourceUrls(id,{crags,info,drive}) {
-  const found = [];
+// Every entry in src must be a non-empty HTTPS URL so route, crag, zone, info, and drive references never break.
+function badSourceUrls(id,data) {
+  const found = [], checked = new Set();
   const valid = value => {
     if (typeof value !== 'string' || !value.startsWith('https://') || /\s/.test(value)) return false;
     try {
@@ -207,44 +207,75 @@ function badSourceUrls(id,{crags,info,drive}) {
       return url.protocol === 'https:' && Boolean(url.hostname);
     } catch { return false; }
   };
-  const scan = (where,obj) => {
-    if (!obj || typeof obj !== 'object' || !('src' in obj)) return;
+  const label = value => typeof value === 'string' ? value : value?.zh || value?.en || '';
+  const list = value => Array.isArray(value) ? value : [];
+  const scan = (where,obj,path) => {
+    if (!obj || typeof obj !== 'object' || !Object.hasOwn(obj,'src')) return;
+    checked.add(path);
     if (!Array.isArray(obj.src)) { found.push(`${where} src 不是数组（${JSON.stringify(obj.src)}）`); return; }
     for (const [i,item] of obj.src.entries())
       if (!valid(item)) found.push(`${where} src 第 ${i+1} 项（${JSON.stringify(item)}）`);
   };
-  for (const crag of crags) {
-    scan(`${id} 岩壁 ${crag.key} ${crag.name}`,crag);
-    for (const sector of crag.sectors) {
-      scan(`${id} 分区 ${sector.id} ${sector.name}`,sector.note);
-      for (const r of sector.routes) scan(`${id} 线路 ${r.id} ${r.n}`,r.note);
+  for (const [i,crag] of list(data?.crags).entries()) {
+    scan(`${id} 岩壁 ${crag?.key} ${crag?.name}`,crag,`crags[${i}].src`);
+    for (const [j,sector] of list(crag?.sectors).entries()) {
+      scan(`${id} 分区 ${sector?.id} ${sector?.name}`,sector?.note,`crags[${i}].sectors[${j}].note.src`);
+      for (const [k,r] of list(sector?.routes).entries())
+        scan(`${id} 线路 ${r?.id} ${r?.n}`,r?.note,`crags[${i}].sectors[${j}].routes[${k}].note.src`);
     }
   }
-  for (const [i,section] of (info?.sections ?? []).entries()) {
-    scan(`${id} 须知 第 ${i+1} 节`,section);
-    for (const [j,item] of (section?.items ?? []).entries())
-      scan(`${id} 须知 第 ${i+1} 节 第 ${j+1} 项`,item);
+  for (const [i,zone] of list(data?.zones).entries()) {
+    const name = label(zone?.name);
+    scan(`${id} 停车点 ${zone?.key ?? zone?.id}${name ? ' ' + name : ''}`,zone,`zones[${i}].src`);
   }
-  for (const [i,card] of (drive?.card ?? []).entries())
-    scan(`${id} 行车卡片 第 ${i+1} 项`,card);
+  for (const [i,section] of list(data?.info?.sections).entries()) {
+    scan(`${id} 须知 第 ${i+1} 节`,section,`info.sections[${i}].src`);
+    for (const [j,item] of list(section?.items).entries())
+      scan(`${id} 须知 第 ${i+1} 节 第 ${j+1} 项`,item,`info.sections[${i}].items[${j}].src`);
+  }
+  for (const [i,card] of list(data?.drive?.card).entries())
+    scan(`${id} 行车卡片 第 ${i+1} 项`,card,`drive.card[${i}].src`);
+  // Every src field in data.js holds source URLs (photos use u, tile sources use url), so any unvisited src is a missed category.
+  const walk = (value,path) => {
+    if (Array.isArray(value)) {
+      for (const [i,item] of value.entries()) walk(item,`${path}[${i}]`);
+    } else if (value && typeof value === 'object') {
+      for (const [key,item] of Object.entries(value)) {
+        const next = path ? `${path}.${key}` : key;
+        if (key === 'src' && !checked.has(next))
+          found.push(`${id} ${next} 未被检查，请把这一类加进 badSourceUrls`);
+        walk(item,next);
+      }
+    }
+  };
+  walk(data,'');
   return found;
 }
 function checkSourceUrls(found) {
-  assert.ok(!found.length,`来源网址无效：${found.join('、')}。说明里的 src 每一项都必须是 https:// 开头的非空网址，请修改说明文件后重新生成`);
+  assert.ok(!found.length,`来源网址检查未通过：${found.join('、')}。说明里的 src 每一项都必须是 https:// 开头的非空网址，请修改说明文件后重新生成`);
 }
 function checkSourceUrlsGuard() {
   const sample = () => ({
     crags:[{key:'wall',name:'Wall',src:['https://example.org/wall'],
       sectors:[{id:'1',name:'Left',note:{src:['https://example.org/sector']},
         routes:[{id:'2',n:'Route',note:{src:['https://example.org/route']}}]}]}],
+    zones:[
+      {key:'lot',name:{zh:'峡谷停车点',en:'Canyon lot'},src:['https://example.org/zone']},
+      {key:'plain',name:'Plain lot',src:['https://example.org/plain']},
+      {id:'z1',name:{en:'North lot'},src:['https://example.org/z1']},
+      {key:'empty',name:{zh:'空来源停车点',en:'Empty lot'},src:[]},
+      {key:'none',name:{zh:'无来源停车点',en:'No source lot'}},
+    ],
     info:{sections:[{title:'须知',src:['https://example.org/section'],
       items:[{t:'条目',src:['https://example.org/item']},'纯文本',{t:'无来源',src:[]}]}]},
     drive:{card:[{style:'way',text:'路线',src:['https://example.org/card']},{style:'warn',text:'无来源',src:[]}]},
   });
   checkSourceUrls(badSourceUrls('test',sample()));
   for (const [where,pick] of [['岩壁 wall Wall',d=>d.crags[0]],['分区 1 Left',d=>d.crags[0].sectors[0].note],
-    ['线路 2 Route',d=>d.crags[0].sectors[0].routes[0].note],['须知 第 1 节',d=>d.info.sections[0]],
-    ['须知 第 1 节 第 1 项',d=>d.info.sections[0].items[0]],['行车卡片 第 1 项',d=>d.drive.card[0]]]) {
+    ['线路 2 Route',d=>d.crags[0].sectors[0].routes[0].note],['停车点 lot 峡谷停车点',d=>d.zones[0]],
+    ['停车点 plain Plain lot',d=>d.zones[1]],['停车点 z1 North lot',d=>d.zones[2]],
+    ['须知 第 1 节',d=>d.info.sections[0]],['须知 第 1 节 第 1 项',d=>d.info.sections[0].items[0]],
+    ['行车卡片 第 1 项',d=>d.drive.card[0]]]) {
     const empty = sample();
     pick(empty).src = [];
     checkSourceUrls(badSourceUrls('test',empty));
@@ -253,12 +284,26 @@ function checkSourceUrlsGuard() {
       pick(data).src.push(bad);
       assert.throws(()=>checkSourceUrls(badSourceUrls('test',data)),error=>
         error.message.includes(`test ${where} src 第 2 项（${JSON.stringify(bad)}）`) &&
-        error.message.includes('https://'),`${where} ${bad}`);
+        error.message.includes('https://') && !error.message.includes('请把这一类加进 badSourceUrls'),`${where} ${bad}`);
     }
     const nonArray = sample();
     pick(nonArray).src = 'https://example.org/';
     assert.throws(()=>checkSourceUrls(badSourceUrls('test',nonArray)),error=>
-      error.message.includes(`test ${where} src 不是数组`),where);
+      error.message.includes(`test ${where} src 不是数组`) &&
+      !error.message.includes('请把这一类加进 badSourceUrls'),where);
+  }
+  for (const [path,inject] of [
+    ['marks[0].src',d=>{ d.marks = [{key:'gate',src:['https://example.org/mark']}]; }],
+    ['zones[0].note.src',d=>{ d.zones[0].note = {src:['https://example.org/zone-note']}; }],
+    ['crags[0].sectors[0].src',d=>{ d.crags[0].sectors[0].src = ['https://example.org/sector-direct']; }],
+    ['extra.src',d=>{ d.extra = {src:[]}; }],
+    ['src',d=>{ d.src = ['https://example.org/root']; }],
+  ]) {
+    const data = sample();
+    inject(data);
+    assert.throws(()=>checkSourceUrls(badSourceUrls('test',data)),error=>
+      error.message.includes(`test ${path}`) &&
+      error.message.includes('请把这一类加进 badSourceUrls'),path);
   }
 }
 checkSourceUrlsGuard();

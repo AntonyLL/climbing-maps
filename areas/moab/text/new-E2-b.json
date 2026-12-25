@@ -1,0 +1,59 @@
+{
+  "crags": {
+    "invert-offwidth-boulder-circuit": {
+      "way": {
+        "zh": "到 Hurrah Pass 岔口走右边那条路，路往右一拐，左手第一处停车带就是。从那里进主冲沟，顺沟往东。到石堆路标处右转去 Plan B，左转去 Rat Trap 和 Mighty Mouse。其他石块要沿公路往 Moab 方向分段找，一直分布到 Moab Rim 步道一带。",
+        "en": "At the Hurrah Pass junction take the right-hand road. Just after it bends right, the first pullout on the left is the one. Follow the main wash east from there. At the cairn turn right for Plan B or left for Rat Trap and Mighty Mouse. For the rest, backtrack toward Moab. The circuit extends all the way to the Moab Rim trail."
+      }
+    }
+  },
+  "routes": {
+    "112776241": {
+      "warn": {
+        "zh": "起步的岩面有沙。过第 1 枚挂片那几步，个子矮的人会觉得更长也更吓人。去够第 8 枚挂片时离上一枚有点远，让人紧张，不过那是整条烟囱里最容易的一截。有人说挂的时候站得很稳，身高不到约 1.75 米的要多费点劲。",
+        "en": "Silty start. Shorter climbers find the crux past bolt one longer and bolder. The reach to bolt eight feels committing, though it is the easiest part of the chimney. One climber says you clip it from a solid stance, but anyone under about 1.75 m (5 ft 9 in) has to work a bit harder there."
+      }
+    },
+    "114115031": {
+      "sun": {
+        "zh": "有人说这面墙冬天晒得到太阳，适合冬天来。",
+        "en": "One climber calls this a sunny wall in winter, so it suits cold-season days."
+      }
+    },
+    "115189015": {
+      "sun": {
+        "zh": "有人说这条几乎整天都在阴里，和整面墙不一样。",
+        "en": "One climber says this route is in the shade nearly all day, unlike the rest of the wall."
+      }
+    },
+    "120218647": {
+      "pitches": [
+        {
+          "t": {
+            "zh": "从最左边横移过来，做几步细缝和岩面动作，接上薄手缝，有人说这一截好爬。保护站在裂缝尽头上面一点的斜平台上，是左边那两枚挂片。也许能更直接地上去，但那边的石头看着更不可靠。",
+            "en": "Traverse in from the left and climb thin cracks and face to a thin-hands splitter, which one climber calls easy. Belay at two bolts on the left, on a sloping ledge just past where the crack ends. A more direct start looks possible, but on worse rock."
+          }
+        }
+      ]
+    },
+    "116221575": {
+      "loc": {
+        "zh": "从第一处停车带进主冲沟，顺着沟往东，到石堆路标那里右转。沟往下凹的一截会看不见巨石，别急着出来，一直留在沟里，到了好走的出口再爬出来，巨石就在跟前。",
+        "en": "Follow the main wash east from the first pullout and turn right at the cairn. The boulder drops out of sight as the wash dips. Stay in the wash until an easy exit leads to its base."
+      }
+    },
+    "109035181": {
+      "pitches": [
+        {},
+        {},
+        {},
+        {
+          "t": {
+            "zh": "就是 Fine Jade 的最后一段，沿挂片爬方解石岩面到顶。不想爬 5.11，也可以从大平台往左横切走老线，只标 5.7，但脚没处踩，下面很空，保护也少，先看 Fine Jade 第 5 段。起步的大平台上已经没有挂片站，怎么搭站、为什么保护员要站在平台上，看 Fine Jade 第 4 段和它的提醒。",
+            "en": "Same as the last pitch of Fine Jade: bolted calcite face to the top. To avoid the 5.11, traverse left from the big ledge and take the old finish. It is only graded 5.7, but the traverse has no footholds, big exposure and very little gear. Read pitch 5 of Fine Jade first. The big ledge no longer has a bolted belay. See pitch 4 of Fine Jade for how to build one, and its warning for why your belayer should stand on that ledge."
+          }
+        }
+      ]
+    }
+  }
+}

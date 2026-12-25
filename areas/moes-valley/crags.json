@@ -21,7 +21,8 @@
     "zone": "south",
     "kind": "boulder",
     "zh": "Beach/Meatbag",
-    "group": "Beach/Meatbag"
+    "group": "Beach/Meatbag",
+    "ordered": false
   },
   {
     "key": "big-boy-area",
@@ -105,7 +106,8 @@
     "kind": "boulder",
     "zh": "Hot Dog Boulder",
     "group": "Mario Land",
-    "offOk": true
+    "offOk": true,
+    "ordered": false
   },
   {
     "key": "lemonberry",
@@ -186,7 +188,14 @@
     "kind": "boulder",
     "zh": "Turtle Boulder",
     "group": "Mario Land",
-    "offOk": true
+    "offOk": true,
+    "lr": {
+      "112517444": 8,
+      "112517432": 9,
+      "112517420": 10,
+      "112517410": 11
+    },
+    "ordered": false
   },
   {
     "key": "wave-boulder",
@@ -284,7 +293,8 @@
     "zone": "south",
     "kind": "boulder",
     "zh": "Fool's Gold",
-    "group": "Sentinel Area"
+    "group": "Sentinel Area",
+    "ordered": false
   },
   {
     "key": "guns-and-peanut-butter-boulder",
@@ -349,7 +359,8 @@
     "zone": "south",
     "kind": "boulder",
     "zh": "South End",
-    "group": "South End"
+    "group": "South End",
+    "ordered": false
   },
   {
     "key": "south-west-end-pink-lady-area",
@@ -358,7 +369,13 @@
     "kind": "boulder",
     "zh": "South-West End/Pink Lady Area",
     "group": "South-West End/Pink Lady Area",
-    "famous": true
+    "famous": true,
+    "lr": {
+      "118356010": 51,
+      "118043939": 52,
+      "118043986": 53
+    },
+    "ordered": false
   },
   {
     "key": "stone-loner",
@@ -382,7 +399,10 @@
     "zone": "south",
     "kind": "boulder",
     "zh": "Tee Pee Boulder",
-    "group": "Tee Pee Area"
+    "group": "Tee Pee Area",
+    "lr": {
+      "106322243": 25
+    }
   },
   {
     "key": "the-crackity-project",
@@ -390,7 +410,8 @@
     "zone": "south",
     "kind": "boulder",
     "zh": "The Crackity Project",
-    "group": "Upper Jones Valley"
+    "group": "Upper Jones Valley",
+    "ordered": false
   },
   {
     "key": "loose-boulders",
