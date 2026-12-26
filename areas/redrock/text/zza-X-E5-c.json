@@ -1,0 +1,40 @@
+{
+  "crags": {
+    "magic-mountain-north": {
+      "way": {
+        "zh": "从 Pine Creek Canyon 停车场沿主步道向西。过旧宅遗址后，步道分成南北两支，围成一个长圈，走哪支都行，一直走到长圈最西头。那里立着一根步道标牌，从标牌处离开步道，跟着攀岩小径往西南走不到 100 米，到一块大石板处左转上坡，直上到北壁脚下。找 Community Pillar 底部房子般大的卡石，右边是灌木塞满的大烟囱。",
+        "en": "Head west from Pine Creek Canyon parking on the main trail. Past the old homestead it splits into a north and a south branch that form a long loop. Take either one to the loop’s far west end, where a trail marker stands. Leave the trail there, follow a climbers’ path southwest for less than 100 m (330 ft), and at a big slab turn left uphill to the foot of the north face. Look for the house-sized chockstone below Community Pillar and a brush-filled chimney to its right."
+      },
+      "warn": {
+        "zh": "离开步道以后的走法，是照 2023 年有人画在卫星图上的线写的，到了现场多对照。长线下撤要经过松石多的冲沟，还有脚下很空的横切。环线 11 月至次年 2 月 17:00 关门（感恩节和圣诞节 12:00），长多段或预计晚归提前在 Recreation.gov 办 Backcountry Late Exit Pass。",
+        "en": "The part after you leave the trail follows a line someone drew on a satellite image in 2023, so check it as you go. Long descents can involve loose gullies and exposed traverses. The loop closes at 17:00 Nov–Feb (12:00 on Thanksgiving and Christmas); get a Backcountry Late Exit Pass in advance at Recreation.gov for long routes or a late exit."
+      }
+    },
+    "windy-east": {
+      "way": {
+        "zh": "开车从去 Black Velvet 的土路在 Windy Peak 岔口左转，到东壁正下方找地方停，再往西爬上陡坡。也可以停在去南壁的停车处：2009 年有人就建议这样停，2025 年有人本来要去南壁，从那里跟着石堆却走向了东壁。坡上有条踩出来的小路，碎石和沙子多：沿两道沟中间的山脊上去，通到岩壁左端的下撤沟口，2023 年有人在照片上画的也是这样走。沟口右边是东壁的线，左边是下撤沟里的线，到了墙脚再分头走。找不到路，就朝坡顶那排朝东的岩壁走。",
+        "en": "On the Black Velvet dirt road go left at the Windy Peak fork, stop at a turnout right below the east face and climb the steep hillside west. You can also park where you would for the south face. A climber in 2009 advised that, and in 2025 a party bound for the south face followed cairns from there and ended up heading for the east face. A worn path of loose rock and sand goes up the slope. It follows the ridge between two gullies to the mouth of the descent gully at the left end of the wall, and a photo marked up in 2023 shows the same line. The East Face routes are right of the gully mouth and the descent gully routes are left of it, so split there. If you lose it, aim for the east-facing cliff band at the top."
+      }
+    },
+    "brass-wall": {
+      "way": {
+        "zh": "从 Pine Creek Canyon 停车场沿主步道向西，往 Mescalito 北侧走。看见右方红色碎岩带上方的深沟 Beer and Ice Gully 后，在岔口走右边那条带台阶、上红土坡的小路，从岩带右端绕上去。沿岩带顶部向西横切，走到深沟左边的深色墙正下方，再穿过灌木坡上到墙脚。沟右边是 Straight Shooter。2024 年有人说，去 Varnishing Point 那样靠右的线，走这条路省事得多。\n只去左半边的 Birdland 一带，不用绕岩带。沿主步道走到略过这面墙、开始走之字坡的地方，在带深色斑点的浅色巨石旁右转，跟石堆折回来。",
+        "en": "Head west from Pine Creek Canyon parking on the main trail toward the north side of Mescalito. Look right for Beer and Ice Gully above a band of broken red rock. At the fork take the path on the right, which climbs the red slope on steps, and skirt the right end of the band. Head west along its top. Below the dark wall left of the gully, climb the brushy slope to the base. Straight Shooter is across the gully on the right. In 2024 a climber found this much the easier way to lines on the right, such as Varnishing Point.\nFor Birdland and its neighbors on the left half, skip the red band. Stay on the main trail until you are just past the wall and it begins to switchback, turn right by huge pale boulders with dark spots, and follow cairns back."
+      }
+    },
+    "southeast-buttress": {
+      "way": {
+        "zh": "从 Pine Creek Canyon 停车场沿主步道向西到 Mescalito 脚下两沟汇合处。步道在那里有个大三角形的路口，走左边进南岔，沿北岸绕过突出的山嘴，再右转上灌木茂密的宽沟。找朝西南、往左上延伸的裂缝，停车场看不见起步。",
+        "en": "Follow the main trail west from Pine Creek Canyon parking to the fork below Mescalito. The trail splits there at a big triangular junction. Go left into the south fork and stay on its north bank past a prominent buttress. Turn right up a broad brushy gully. Look for a left-trending crack on the southwest face, hidden from the lot."
+      }
+    }
+  },
+  "routes": {
+    "106814083": {
+      "descent": {
+        "zh": "爬完就在主壁脚下的平台上，其他线都从这里起步。想直接下去也可以绳降，有人说线顶右边那组站很好降。约 2011 年的照片里，那是两枚挂片，各套着一个环或锁，绳子直接穿过去，用之前先看还在不在。",
+        "en": "You finish on the ledge at the foot of the main wall, where the other routes start. You can also rappel. One climber says the anchor at the top right is good for it. In a photo from about 2011 it is two bolts, each with a ring or link the rope runs straight through, so make sure they are still there."
+      }
+    }
+  }
+}

@@ -313,6 +313,358 @@ function checkRouteTypes(crags,mp,write,build,rejected) {
   assert.deepEqual(build(),before,'恢复原始小区域后生成结果应与最初一致');
 }
 
+function evaluateFilters(data,values = {}) {
+  const app = readFileSync('engine/app.js','utf8');
+  const win = {DATA:structuredClone(data),navigator:{language:'zh-CN'}};
+  new Function('window','localStorage',
+    app.slice(0,app.indexOf('/* ---------------- tiles ---------------- */')) +
+    'window.result = { D, classify, filters, defaults }; })();'
+  )(win,{getItem:key => values[key] ?? null});
+  return win.result;
+}
+
+function checkRouteGrades(crags,mp,write,build,rejected) {
+  const before = build();
+  const factual = structuredClone(mp);
+  factual.wall.routes.forEach((r,i) => { r.lr = i + 1; });
+  factual.wall.routes.find(r=>r.id==='457').grade = '4th';
+  Object.assign(factual.wall.routes.find(r=>r.id==='458'),{grade:'5.9 A2',safety:''});
+  write('data-src/mp',factual);
+  const plain = build();
+  assert.deepEqual(build(),plain,'未写 grade 时同一份小区域两次生成应一致');
+
+  const routeOf = (data,cragKey,routeId) =>
+    data.crags.find(c=>c.key===cragKey).sectors.flatMap(s=>s.routes).find(r=>r.id===routeId);
+  const pick = (data,cragKey,routeId) => {
+    const r = routeOf(data,cragKey,routeId);
+    return [r.g,r.k,r.gn,r.vn];
+  };
+  const tierOf = (data,cragKey,routeId,values = {}) => {
+    const r = routeOf(evaluateFilters(data,values).D,cragKey,routeId);
+    return {tier:r.tier,why:r.why};
+  };
+
+  assert.deepEqual(pick(plain,'wall','457'),['4th','trad',null,null]);
+  assert.deepEqual(tierOf(plain,'wall','457',{'cm-cap-trad':'6'}),{tier:'out',why:'难度不明'});
+  assert.deepEqual(pick(plain,'wall','458'),['5.9 A2','aid',9,null]);
+  assert.deepEqual(tierOf(plain,'wall','458',{'cm-cap-trad':'6'}),{tier:'out',why:'器械攀登'});
+  assert.deepEqual(pick(plain,'wall','461'),['5.8','sport',8,null]);
+  assert.deepEqual(tierOf(plain,'wall','461'),{tier:'pick',why:''});
+  assert.deepEqual(pick(plain,'east','464'),['V2','boulder',null,2]);
+  assert.deepEqual(tierOf(plain,'east','464'),{tier:'pick',why:''});
+
+  const withWall = extra => write('crags',[{...crags[0],...extra},...crags.slice(1)]);
+  const withEast = extra => write('crags',[crags[0],{...crags[1],...extra},...crags.slice(2)]);
+
+  write('crags',[
+    {...crags[0],grade:{457:'5.8 A6',458:'5.10c',459:'C2',461:' 5.11b '}},
+    {...crags[1],grade:{464:'V4-5'}},
+    ...crags.slice(2),
+  ]);
+  const graded = build();
+  const wall = graded.crags.find(c=>c.key==='wall'), east = graded.crags.find(c=>c.key==='east');
+  assert.ok(!('grade' in wall) && !('grade' in east),'生成的岩壁对象不应保留 grade');
+  assert.deepEqual(pick(graded,'wall','457'),['5.8 A6','aid',8,null]);
+  assert.deepEqual(tierOf(graded,'wall','457',{'cm-cap-trad':'6'}),{tier:'out',why:'器械攀登'});
+  assert.deepEqual(pick(graded,'wall','458'),['5.10c','trad',10.5,null]);
+  assert.deepEqual(tierOf(graded,'wall','458',{'cm-cap-trad':'4'}),{tier:'out',why:'超出 5.10b'});
+  assert.deepEqual(tierOf(graded,'wall','458',{'cm-cap-trad':'5'}),{tier:'pick',why:''});
+  assert.deepEqual(pick(graded,'wall','459'),['C2','aid',null,null]);
+  assert.deepEqual(tierOf(graded,'wall','459',{'cm-types':'tr'}),{tier:'out',why:'器械攀登'});
+  assert.deepEqual(pick(graded,'wall','461'),['5.11b','sport',11.25,null]);
+  assert.deepEqual(tierOf(graded,'wall','461'),{tier:'out',why:'超出 5.10d'});
+  assert.deepEqual(tierOf(graded,'wall','461',{'cm-cap-sport':'8'}),{tier:'pick',why:''});
+  assert.deepEqual(routeOf(graded,'wall','462'),routeOf(plain,'wall','462'),'未在 grade 中列出的线路不应受影响');
+  assert.deepEqual(pick(graded,'east','464'),['V4-5','boulder',null,5]);
+  assert.deepEqual(tierOf(graded,'east','464'),{tier:'out',why:'超出 V4'});
+  assert.deepEqual(tierOf(graded,'east','464',{'cm-cap-boulder':'5'}),{tier:'pick',why:''});
+
+  withEast({grade:{464:'V-easy'}});
+  const vEasy = build();
+  assert.deepEqual(pick(vEasy,'east','464'),['V-easy','boulder',null,0]);
+  assert.deepEqual(tierOf(vEasy,'east','464',{'cm-cap-boulder':'0'}),{tier:'pick',why:''});
+
+  const combinedInput = structuredClone(factual);
+  Object.assign(combinedInput.wall.routes.find(r=>r.id==='461'),{type:', 65 ft',grade:'4th'});
+  write('data-src/mp',combinedInput);
+  withWall({lr:{456:10,461:0},alone:['457','461'],type:{461:'Trad'},grade:{461:'5.10b'}});
+  const combined = build(), cWall = combined.crags.find(c=>c.key==='wall'), cRoutes = cWall.sectors[0].routes;
+  assert.equal(cRoutes[0].id,'461');
+  assert.equal(cRoutes.at(-1).id,'456');
+  assert.deepEqual(
+    [cRoutes[0].type,cRoutes[0].t,cRoutes[0].g,cRoutes[0].k,cRoutes[0].gn,cRoutes[0].vn,cRoutes[0].ft,cRoutes[0].ns,cRoutes[0].alone],
+    ['Trad, 65 ft','Trad','5.10b','trad',10.25,null,65,'传统攀',true]
+  );
+  assert.deepEqual(tierOf(combined,'wall','461',{'cm-cap-trad':'3'}),{tier:'out',why:'超出 5.10a'});
+  assert.deepEqual(tierOf(combined,'wall','461',{'cm-cap-trad':'4'}),{tier:'pick',why:''});
+  for (const field of ['lr','alone','type','grade']) assert.ok(!(field in cWall),'生成的岩壁对象不应保留 '+field);
+
+  withWall({lr:{456:10,461:0},alone:['461'],type:{461:'Trad'},grade:{461:'5.8 A6'}});
+  const combinedAid = build(), caRoute = combinedAid.crags.find(c=>c.key==='wall').sectors[0].routes[0];
+  assert.deepEqual(
+    [caRoute.id,caRoute.type,caRoute.t,caRoute.g,caRoute.k,caRoute.gn,caRoute.vn,caRoute.ft,caRoute.ns,caRoute.alone],
+    ['461','Trad, 65 ft','Trad','5.8 A6','aid',8,null,65,'传统攀',true]
+  );
+  assert.deepEqual(tierOf(combinedAid,'wall','461',{'cm-cap-trad':'6'}),{tier:'out',why:'器械攀登'});
+
+  write('data-src/mp',factual);
+  for (const bad of [['5.8'],'5.8',1,true,null]) {
+    withWall({grade:bad});
+    rejected(/tiny-area crags\.json wall grade 请写成线路编号到难度的对象/);
+  }
+  withWall({grade:{464:'5.8'}});
+  rejected(/tiny-area crags\.json wall grade 线路 464 不在这面墙，请核对线路编号或移到所属岩壁/);
+  for (const bad of ['','   ',5.8,true,null,['5.8'],{}]) {
+    withWall({grade:{461:bad}});
+    rejected(/tiny-area crags\.json wall 线路 461 First Light 的 grade 为 .*，请改成非空的难度字符串/);
+  }
+  for (const bad of ['<b>5.8</b>','https://example.org/5.8']) {
+    withWall({grade:{461:bad}});
+    rejected(/tiny-area crags\.json wall 线路 461 First Light grade 必须为不带标签或网址的单行文本/);
+  }
+  for (const bad of ['4th','V3','ungraded']) {
+    withWall({grade:{461:bad}});
+    rejected(/tiny-area crags\.json wall 线路 461 First Light 的 grade 为 .*，无法识别难度，请核对线路类型和难度写法/);
+  }
+  for (const bad of ['5.9','4th','ungraded']) {
+    withEast({grade:{464:bad}});
+    rejected(/tiny-area crags\.json east 线路 464 Cone 的 grade 为 .*，无法识别难度，请核对线路类型和难度写法/);
+  }
+  for (const same of ['5.8',' 5.8 ']) {
+    withWall({grade:{461:same}});
+    rejected(/tiny-area crags\.json wall 线路 461 First Light 抓来的难度已经是 5\.8，请删掉 grade 中的这一条/);
+  }
+  for (const same of ['V2',' V2 ']) {
+    withEast({grade:{464:same}});
+    rejected(/tiny-area crags\.json east 线路 464 Cone 抓来的难度已经是 V2，请删掉 grade 中的这一条/);
+  }
+
+  write('crags',crags);
+  assert.deepEqual(build(),plain,'去掉 grade 后生成结果应与未写时一致');
+  write('data-src/mp',mp);
+  assert.deepEqual(build(),before,'恢复原始小区域后生成结果应与最初一致');
+}
+
+function checkNoPhoto(crags,mp,write,build,rejected,dir) {
+  const before = build();
+  const photo = (id,suffix = 'smallMed_1') => ({img:`https://mountainproject.com/assets/photos/climb/${id}_${suffix}.jpg?cache=1`});
+  const pictured = structuredClone(mp);
+  const [left,right] = [pictured.wall.routes.slice(0,4),pictured.wall.routes.slice(4)];
+  left[0].photos = [photo(300001),photo(127351606,'large_3'),photo(300002),photo(1273516060,'smallMed_4')];
+  left[1].photos = [photo(300003)];
+  pictured.wall = {
+    ...pictured.wall,
+    photos:[photo(100001),photo(127351606,'smallMed_1'),photo(100002),photo(100003)],
+    routes:[],
+    children:[
+      {id:'1231',name:'Left Wall',lat:pictured.wall.lat,lng:pictured.wall.lng,children:[],
+        photos:[photo(200001),photo(127351606,'medium_2'),photo(200002)],routes:left},
+      {id:'1232',name:'Right Wall',lat:pictured.wall.lat,lng:pictured.wall.lng,children:[],
+        photos:[photo(200003)],routes:right},
+    ],
+  };
+  pictured.east.photos = [photo(127351606,'smallMed_5'),photo(400001)];
+  write('data-src/mp',pictured);
+  const plain = build();
+  assert.deepEqual(build(),plain,'未写 nophoto 时同一份小区域两次生成应一致');
+
+  const withWall = extra => write('crags',[{...crags[0],...extra},...crags.slice(1)]);
+
+  withWall({nophoto:['127351606']});
+  const filtered = build();
+  const wall = filtered.crags.find(c=>c.key==='wall'), east = filtered.crags.find(c=>c.key==='east');
+  assert.ok(!('nophoto' in wall),'生成的岩壁对象不应保留 nophoto');
+  assert.ok(!readFileSync(join(dir,'data.js'),'utf8').includes('"nophoto"'),'data.js 不应写入 nophoto 字段');
+  assert.deepEqual(wall.ph.map(p=>p.u),[photo(100001).img,photo(100002).img,photo(100003).img]);
+  assert.deepEqual(wall.sectors[0].ph.map(p=>p.u),[photo(200001).img,photo(200002).img]);
+  assert.deepEqual(wall.sectors[1].ph.map(p=>p.u),[photo(200003).img]);
+  assert.deepEqual(wall.sectors[0].routes[0].ph.map(p=>p.u),
+    [photo(300001).img,photo(300002).img,photo(1273516060,'smallMed_4').img]);
+  assert.deepEqual(wall.sectors[0].routes[1].ph.map(p=>p.u),[photo(300003).img]);
+  assert.deepEqual(east.ph.map(p=>p.u),[photo(127351606,'smallMed_5').img,photo(400001).img]);
+  assert.equal(filtered.offline.counts.photos,plain.offline.counts.photos - 3);
+
+  write('crags',[
+    {...crags[0],nophoto:['127351606']},
+    {...crags[1],nophoto:['127351606']},
+    ...crags.slice(2),
+  ]);
+  build();
+  const raw = readFileSync(join(dir,'data.js'),'utf8');
+  assert.ok(!raw.includes('"nophoto"') && !/\/climb\/127351606_/.test(raw),'data.js 不应写入 nophoto 或被撤掉的照片');
+
+  for (const bad of ['127351606',{127351606:true},127351606,true,null]) {
+    withWall({nophoto:bad});
+    rejected(/tiny-area crags\.json wall nophoto 请写成照片编号字符串数组/);
+  }
+  withWall({nophoto:[127351606]});
+  rejected(/tiny-area crags\.json wall nophoto 照片编号 127351606 请改成字符串/);
+  for (const bad of [true,null]) {
+    withWall({nophoto:[bad]});
+    rejected(/tiny-area crags\.json wall nophoto 照片编号 .* 请改成字符串/);
+  }
+  withWall({nophoto:['127351606','127351606']});
+  rejected(/tiny-area crags\.json wall nophoto 照片 127351606 重复，请只列一次/);
+  for (const missing of ['999999999','400001','']) {
+    withWall({nophoto:[missing]});
+    rejected(new RegExp(`tiny-area crags\\.json wall nophoto '${missing}' 这面墙已经没有这张照片，请删掉 nophoto 中的这一条`));
+  }
+
+  write('crags',crags);
+  assert.deepEqual(build(),plain,'去掉 nophoto 后生成结果应与未写时一致');
+  write('data-src/mp',mp);
+  assert.deepEqual(build(),before,'恢复原始小区域后生成结果应与最初一致');
+}
+
+function checkSplit(crags,mp,write,build,rejected,dir) {
+  const beforeRaw = readFileSync(join(dir,'data.js'));
+  const before = build();
+  const wallPh = {img:'https://mountainproject.com/assets/photos/climb/500001_smallMed_1.jpg'};
+  const leafPh = {img:'https://mountainproject.com/assets/photos/climb/500002_smallMed_1.jpg'};
+  const factual = structuredClone(mp);
+  factual.wall.photos = [wallPh];
+  factual.wall.routes.forEach((r,i) => { r.lr = i + 1; });
+  factual.wall.routes.find(r=>r.id==='461').type = ', 65 ft';
+  factual.wall.routes.find(r=>r.id==='457').grade = '4th';
+  write('data-src/mp',factual);
+
+  const baseWall = {
+    ...crags[0],
+    lr:{456:999998,458:0},
+    alone:['457','461'],
+    type:{461:'Trad'},
+    grade:{457:'5.9'},
+  };
+  const withWall = extra => write('crags',[{...baseWall,...extra},...crags.slice(1)]);
+  withWall({});
+  const unsplit = build();
+  const unsplitRaw = readFileSync(join(dir,'data.js'));
+  const origWall = unsplit.crags.find(c=>c.key==='wall');
+  const origSec = origWall.sectors[0];
+  assert.deepEqual(origSec.routes.map(r=>r.id),['458','457','459','460','461','462','463','456']);
+
+  const parts = [
+    {name:bi('左段','Left'),first:'458',note:bi('从左端起。','From the left end.')},
+    {name:bi('中段','Middle'),first:'459',note:bi('中间墙面。','Middle face.')},
+    {name:bi('右段','Right'),first:'462',note:bi('右侧收尾。','Right finish.')},
+  ];
+  withWall({split:parts});
+  const splitData = build();
+  const splitWall = splitData.crags.find(c=>c.key==='wall');
+  assert.ok(!('split' in splitWall),'生成的岩壁对象不应保留 split');
+  assert.ok(!readFileSync(join(dir,'data.js'),'utf8').includes('"split"'),'data.js 不应写入 split 字段');
+  assert.equal(splitWall.sectors.length,3);
+  assert.deepEqual(splitWall.sectors.map(s=>s.routes.map(r=>r.id)),
+    [['458','457'],['459','460','461'],['462','463','456']]);
+  assert.deepEqual(splitWall.sectors.flatMap(s=>s.routes),origSec.routes,
+    '切开后各段首尾相接、一条不少、次序和线路属性不变');
+  for (const [i,sec] of splitWall.sectors.entries()) {
+    assert.equal(sec.id,origSec.id);
+    assert.equal(sec.url,origSec.url);
+    assert.equal(sec.lat,origSec.lat);
+    assert.equal(sec.lng,origSec.lng);
+    assert.equal(sec.ordered,true);
+    assert.deepEqual(sec.ph,[],'切段后各段不应继承整墙照片');
+    assert.deepEqual(sec.name,parts[i].name);
+    assert.deepEqual(sec.note.note,parts[i].note);
+  }
+  assert.deepEqual(splitWall.ph,origWall.ph);
+  assert.equal(splitData.offline.counts.photos,unsplit.offline.counts.photos);
+  assert.equal(
+    JSON.stringify(splitData.crags.filter(c=>c.key!=='wall')),
+    JSON.stringify(unsplit.crags.filter(c=>c.key!=='wall')),
+    '未写 split 的岩壁生成结果应逐字节一致'
+  );
+
+  // When a wall wraps a single child leaf sector, the unsplit sector's photos move to wall.ph without duplicates.
+  const wrapped = structuredClone(factual);
+  wrapped.wall = {
+    ...wrapped.wall,
+    photos:[wallPh],
+    routes:[],
+    children:[{id:'1231',name:'Only Leaf',lat:wrapped.wall.lat,lng:wrapped.wall.lng,
+      photos:[wallPh,leafPh],children:[],routes:factual.wall.routes}],
+  };
+  write('data-src/mp',wrapped);
+  withWall({split:parts});
+  const wrappedWall = build().crags.find(c=>c.key==='wall');
+  assert.deepEqual(wrappedWall.sectors.map(s=>s.id),['1231','1231','1231']);
+  assert.ok(wrappedWall.sectors.every(s=>s.ph.length===0));
+  assert.deepEqual(wrappedWall.ph.map(p=>p.u),[wallPh.img,leafPh.img]);
+
+  // Error 1: scraped more than one leaf sector.
+  const multi = structuredClone(factual);
+  multi.wall = {
+    ...multi.wall,
+    routes:[],
+    children:[
+      {id:'1231',name:'Left Wall',lat:multi.wall.lat,lng:multi.wall.lng,children:[],routes:factual.wall.routes.slice(0,4)},
+      {id:'1232',name:'Right Wall',lat:multi.wall.lat,lng:multi.wall.lng,children:[],routes:factual.wall.routes.slice(4)},
+    ],
+  };
+  write('data-src/mp',multi);
+  withWall({split:parts});
+  rejected(/tiny-area crags\.json wall split 只适用于一个原分区，抓到 2 个分区/);
+
+  // Error 2: no reliable left-to-right order (ordered: false, missing lr, duplicate lr).
+  write('data-src/mp',factual);
+  withWall({ordered:false,split:parts});
+  rejected(/tiny-area crags\.json wall split 需要可靠的左右次序.*ordered: false/);
+  for (const miss of [null,999999]) {
+    const partial = structuredClone(factual);
+    partial.wall.routes.find(r=>r.id==='457').lr = miss;
+    write('data-src/mp',partial);
+    write('crags',[{...crags[0],split:[{...parts[0],first:'456'},parts[1]]},...crags.slice(1)]);
+    rejected(/tiny-area crags\.json wall 分区 123.*split 需要可靠的左右次序，有线路缺号.*457/);
+  }
+  const dupLr = structuredClone(factual);
+  dupLr.wall.routes.find(r=>r.id==='457').lr = 1;
+  write('data-src/mp',dupLr);
+  write('crags',[{...crags[0],split:[{...parts[0],first:'456'},parts[1]]},...crags.slice(1)]);
+  rejected(/tiny-area crags\.json wall 分区 123.*lr 重复/);
+
+  // Error 3: first segment does not start from the first route after sorting.
+  write('data-src/mp',factual);
+  withWall({split:[{...parts[0],first:'457'},parts[1]]});
+  rejected(/tiny-area crags\.json wall split 第 1 段 first 请改成排好次序后的第一条线路 458/);
+
+  // Error 4: route id not on this crag (or not a string).
+  for (const bad of ['464','999999',459]) {
+    withWall({split:[parts[0],{...parts[1],first:bad}]});
+    rejected(/tiny-area crags\.json wall split 第 2 段 first .* 不在这面墙/);
+  }
+
+  // Error 5: reversed order or duplicate first.
+  withWall({split:[parts[0],parts[2],parts[1]]});
+  rejected(/tiny-area crags\.json wall split 第 3 段 first 459 次序倒了或重复/);
+  withWall({split:[parts[0],{...parts[1],first:'458'}]});
+  rejected(/tiny-area crags\.json wall split 第 2 段 first 458 次序倒了或重复/);
+
+  // Error 6: missing English / Chinese / blank / non-bilingual name or note.
+  for (const field of ['name','note']) {
+    for (const bad of [{zh:'只有中文'},{zh:'中文',en:'   '},{en:'English only'},'纯字符串',null]) {
+      withWall({split:[{...parts[0],[field]:bad},parts[1]]});
+      rejected(new RegExp(`tiny-area crags\\.json wall split 第 1 段 ${field} 请同时填写非空的中文 zh 和英文 en`));
+    }
+  }
+
+  // Error 7: fewer than 2 segments or non-object item.
+  for (const bad of [[parts[0]],[],{}]) {
+    withWall({split:bad});
+    rejected(/tiny-area crags\.json wall split 请写成至少 2 段的数组/);
+  }
+  withWall({split:[parts[0],'459']});
+  rejected(/tiny-area crags\.json wall split 第 2 段 请写成含 name、first 和 note 的对象/);
+
+  withWall({});
+  assert.deepEqual(build(),unsplit,'去掉 split 后生成结果应与未写时一致');
+  assert.ok(readFileSync(join(dir,'data.js')).equals(unsplitRaw),'去掉 split 后 data.js 应逐字节一致');
+  write('crags',crags);
+  write('data-src/mp',mp);
+  assert.deepEqual(build(),before,'恢复原始小区域后生成结果应与最初一致');
+  assert.ok(readFileSync(join(dir,'data.js')).equals(beforeRaw),'恢复原始小区域后 data.js 应逐字节一致');
+}
+
 // Exercise changes to a second copy so screenshots always use the documented sample.
 async function checkInputs(tmp,check) {
   const [id,root,site] = createFixture(tmp);
@@ -409,6 +761,9 @@ async function checkInputs(tmp,check) {
   write('data-src/osm',osm);
   checkRouteOrder(crags,mp,write,build,rejected);
   checkRouteTypes(crags,mp,write,build,rejected);
+  checkRouteGrades(crags,mp,write,build,rejected);
+  checkNoPhoto(crags,mp,write,build,rejected,dir);
+  checkSplit(crags,mp,write,build,rejected,dir);
   crags[0].at = [37.001,-110.005]; // close to a disconnected trail
   write('crags',crags);
   rejected(/tiny-area wall .*步道 \d+ 米，离路 458 米.*400 米/);

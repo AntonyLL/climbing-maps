@@ -196,9 +196,12 @@ def classify(r):
     else: ns = ''
     return ns, pitches, grade_num(r.get('grade'))
 
+AID_GRADE = re.compile(r"\b[AC]\d")
+
+
 def route_kind(t, grade):
     kinds = {k.strip() for k in (t or "").split(",")}
-    if "Aid" in kinds or re.search(r"\b[AC]\d", grade or ""):
+    if "Aid" in kinds or AID_GRADE.search(grade or ""):
         return "aid"
     if "Sport" in kinds and "Trad" in kinds:
         return "mixed"
@@ -228,6 +231,38 @@ def photo_list(obj, category, use_legacy):
     if use_legacy:
         return [{"u": photo_url(p["u"])} for p in photos[category][str(obj["id"])]]
     return [{"u": photo_url(p if isinstance(p, str) else p["img"])} for p in obj.get("photos", [])]
+
+
+def omit_photos(cfg, crag):
+    if "nophoto" not in cfg:
+        return
+    label = f"{args.id} crags.json {cfg['key']} nophoto"
+    ids = cfg["nophoto"]
+    if not isinstance(ids, list):
+        raise ValueError(f"{label} 请写成照片编号字符串数组")
+    hidden = set()
+    for ident in ids:
+        if not isinstance(ident, str):
+            raise ValueError(f"{label} 照片编号 {ident!r} 请改成字符串")
+        if ident in hidden:
+            raise ValueError(f"{label} 照片 {ident} 重复，请只列一次")
+        hidden.add(ident)
+    found = set()
+    albums = [crag, *crag["sectors"]]
+    for sector in crag["sectors"]:
+        albums.extend(sector["routes"])
+    for album in albums:
+        kept = []
+        for photo in album["ph"]:
+            match = re.search(r"/climb/([0-9]+)_", urlsplit(photo["u"]).path)
+            if match and match[1] in hidden:
+                found.add(match[1])
+            else:
+                kept.append(photo)
+        album["ph"] = kept
+    for ident in ids:
+        if ident not in found:
+            raise ValueError(f"{label} {ident!r} 这面墙已经没有这张照片，请删掉 nophoto 中的这一条")
 
 
 def area_url(a):
@@ -303,6 +338,26 @@ def check_route_types(cfg, sectors):
             raise ValueError(f"{label} 线路 {ident} 的 type 为 {value!r}，请改成 {'、'.join(allowed)} 之一")
 
 
+def check_route_grades(cfg, sectors):
+    if "grade" not in cfg:
+        return
+    label = f"{args.id} crags.json {cfg['key']}"
+    grades = cfg["grade"]
+    if not isinstance(grades, dict):
+        raise ValueError(f"{label} grade 请写成线路编号到难度的对象")
+    routes = {r["id"]: r for s in sectors for r in s["routes"]}
+    for ident, value in grades.items():
+        if ident not in routes:
+            raise ValueError(f"{label} grade 线路 {ident} 不在这面墙，请核对线路编号或移到所属岩壁")
+        route = routes[ident]
+        line = f"{label} 线路 {ident} {route['name']}"
+        if not isinstance(value, str) or not value.strip():
+            raise ValueError(f"{line} 的 grade 为 {value!r}，请改成非空的难度字符串")
+        check_text("grade", value, line)
+        if value.strip() == route.get("grade", "").strip():
+            raise ValueError(f"{line} 抓来的难度已经是 {value.strip()}，请删掉 grade 中的这一条")
+
+
 def build_sector(a, use_legacy, cfg):
     rs = []
     routes = a['routes']
@@ -311,11 +366,12 @@ def build_sector(a, use_legacy, cfg):
     if has_override:
         routes = [dict(r, lr=lr[r["id"]]) if r["id"] in lr else r for r in routes]
     missing = [r for r in routes if r.get("lr") is None or r["lr"] >= 999999]
-    if has_override:
+    if has_override or "split" in cfg:
         if missing:
             names = "、".join(f"{r['id']} {r['name']}" for r in missing)
+            reason = "split 需要可靠的左右次序，" if "split" in cfg else "校正 lr 后仍"
             raise ValueError(f"{args.id} crags.json {cfg['key']} 分区 {a['id']}（{a['name']}）"
-                             f"校正 lr 后仍有线路缺号（{names}），请在 lr 中也给这些线路写上次序")
+                             f"{reason}有线路缺号（{names}），请在 lr 中也给这些线路写上次序")
         positions = {}
         for r in routes:
             pos = r["lr"]
@@ -337,6 +393,7 @@ def build_sector(a, use_legacy, cfg):
     if ordered:
         routes = sorted(routes, key=lambda r: r['lr'])
     types = cfg.get("type", {})
+    grades = cfg.get("grade", {})
     for r in routes:
         if r["id"] in types:
             original = r["type"].lstrip()
@@ -344,6 +401,8 @@ def build_sector(a, use_legacy, cfg):
                 raise ValueError(f"{args.id} crags.json {cfg['key']} 线路 {r['id']} {r['name']} 抓来的类型不为空"
                                  f"（{r['type']!r}），请删掉 type 中的这一条")
             r = dict(r, type=types[r["id"]] + original)
+        if r["id"] in grades:
+            r = dict(r, grade=grades[r["id"]].strip())
         k = route_kind(r.get('type'), r.get('grade'))
         grade = (r.get('grade') or '').strip() if k == 'boulder' else r['grade']
         vn = v_num(grade) if k == 'boulder' else None
@@ -353,6 +412,9 @@ def build_sector(a, use_legacy, cfg):
             ns, pitches, gn = '', 1, None
         else:
             ns, pitches, gn = classify(r)
+        if r["id"] in grades and gn is None and vn is None and not AID_GRADE.search(grade):
+            raise ValueError(f"{args.id} crags.json {cfg['key']} 线路 {r['id']} {r['name']} 的 grade 为 {r['grade']!r}，"
+                             "无法识别难度，请核对线路类型和难度写法")
         label = f"{r['id']} {r['name']}"
         number(pitches, label + " pitches", 1, integer=True)
         ft = feet(r["type"])
@@ -382,6 +444,41 @@ def build_sector(a, use_legacy, cfg):
     return {'id': a['id'], 'name': a['name'], 'lat': a['lat'], 'lng': a['lng'],
             'url': area_url(a), 'ordered': ordered and cfg.get("ordered", True),
             'ph': photo_list(a, 'areas', use_legacy), **annotation('sectors', a), 'routes': rs}
+
+
+def split_sector(cfg, sector):
+    label = f"{args.id} crags.json {cfg['key']} split"
+    parts = cfg["split"]
+    if not isinstance(parts, list) or len(parts) < 2:
+        raise ValueError(f"{label} 请写成至少 2 段的数组，不分段请删掉 split")
+    if not sector["ordered"]:
+        raise ValueError(f"{label} 需要可靠的左右次序，请核实次序并删掉 ordered: false，或删掉 split")
+    routes = sector["routes"]
+    positions = {r["id"]: i for i, r in enumerate(routes)}
+    starts = []
+    for i, part in enumerate(parts, 1):
+        where = f"{label} 第 {i} 段"
+        if not isinstance(part, dict):
+            raise ValueError(f"{where} 请写成含 name、first 和 note 的对象")
+        for field in ("name", "note"):
+            value = part.get(field)
+            if not isinstance(value, dict) or not all(
+                    isinstance(value.get(k), str) and value[k].strip() for k in ("zh", "en")):
+                raise ValueError(f"{where} {field} 请同时填写非空的中文 zh 和英文 en")
+        first = part.get("first")
+        if not isinstance(first, str) or first not in positions:
+            raise ValueError(f"{where} first {first!r} 不在这面墙，请用本岩壁的线路编号字符串")
+        start = positions[first]
+        if i == 1 and start != 0:
+            raise ValueError(f"{where} first 请改成排好次序后的第一条线路 {routes[0]['id']}")
+        if starts and start <= starts[-1]:
+            raise ValueError(f"{where} first {first} 次序倒了或重复，请按校正后的左右次序填写不同的起点")
+        starts.append(start)
+    starts.append(len(routes))
+    return [dict(sector, name=part["name"], ph=[], routes=routes[starts[i]:starts[i+1]],
+                 note={**sector.get("note", {}), "note": part["note"]})
+            for i, part in enumerate(parts)]
+
 
 def leaves(a):
     point([a['lng'], a['lat']], str(a['id']))
@@ -483,8 +580,12 @@ for cfg in crags:
     kind = cfg["kind"]
     if kind not in ("rope", "boulder") or cfg["zone"] not in zones:
         raise ValueError(f"wrong kind for {cfg['key']}")
+    original = list(leaves(a))
+    if "split" in cfg and len(original) != 1:
+        raise ValueError(f"{args.id} crags.json {cfg['key']} split 只适用于一个原分区，"
+                         f"抓到 {len(original)} 个分区，请删掉 split 或核对 mp")
     parts = []
-    for x in leaves(a):
+    for x in original:
         if x["id"] not in claimed:
             parts.append(x)
             claimed.add(x["id"])
@@ -492,6 +593,7 @@ for cfg in crags:
         raise ValueError(f"no unique sectors for {cfg['key']}")
     check_route_order(cfg, parts)
     check_route_types(cfg, parts)
+    check_route_grades(cfg, parts)
     sectors = [build_sector(x, use_legacy, cfg) for x in parts]
     if "at" in cfg:
         point(cfg["at"][::-1], cfg["key"])
@@ -505,7 +607,7 @@ for cfg in crags:
             or ap["trail_m"] + ap["off_m"] >= max_total):
         raise ValueError(f"{args.id} {cfg['key']} ({a['name']}) 步道 {ap['trail_m']} 米，离路 {ap['off_m']} 米，"
                          f"请核对路网和坐标（离路上限 {max_off} 米，总距离须小于 {max_total} 米）")
-    c = {k: v for k, v in cfg.items() if k not in ("at", "mp", "lr", "ordered", "alone", "type")}
+    c = {k: v for k, v in cfg.items() if k not in ("at", "mp", "lr", "ordered", "alone", "type", "grade", "nophoto", "split")}
     c.setdefault("walk", walk_text(ap))
     times = c["walk"].values() if isinstance(c["walk"], dict) else [c["walk"]]
     if not any(times) or any(not re.match(r"^(?:(?:约 )?\d+(?:–\d+)? 分钟|(?:about )?\d+(?:–\d+)? min\b)", t) for t in times if t):
@@ -513,6 +615,12 @@ for cfg in crags:
     c.setdefault("famous", False)
     c.update(name=a["name"], lat=lat, lng=lng, url=area_url(a),
              ph=photo_list(a, "areas", use_legacy), sectors=sectors, approach=ap)
+    omit_photos(cfg, c)
+    if "split" in cfg:
+        original_sector = sectors[0]
+        c["sectors"] = split_sector(cfg, original_sector)
+        # Photos of the unsplit sector cover the wall, not any one part.
+        c["ph"].extend(p for p in original_sector["ph"] if p not in c["ph"])
     out_crags.append(c)
 
 for (category, ident), file in references.items():
@@ -748,16 +856,14 @@ for key, name, first, last in plan:
         x1, y1 = tile_xy(s, e, z)
         tiles[key].update((z, x, y) for x in range(x0, x1 + 1) for y in range(y0, y1 + 1))
 counts = {key: len(items) for key, items in tiles.items()}
-# Roped route photos depend on the filters saved on the device.
-fixed_photos = set()
+photo_urls = set()
 for c in out_crags:
-    fixed_photos.update(p["u"] for p in c["ph"])
+    photo_urls.update(p["u"] for p in c["ph"])
     for sector in c["sectors"]:
-        fixed_photos.update(p["u"] for p in sector["ph"])
+        photo_urls.update(p["u"] for p in sector["ph"])
         for r in sector["routes"]:
-            if r["k"] == "boulder":
-                fixed_photos.update(p["u"] for p in r["ph"])
-counts["photos"] = len(fixed_photos)
+            photo_urls.update(p["u"] for p in r["ph"])
+counts["photos"] = len(photo_urls)
 info = dict(sections=visitor.get("sections", []), footer="")
 reminder = area.get("home", {}).get("warn", area.get("reminder", visitor.get("home", {}).get("warn", "")))
 info.update(area.get("info", {}))

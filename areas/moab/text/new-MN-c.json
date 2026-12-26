@@ -1,0 +1,50 @@
+{
+  "routes": {
+    "125341784": {
+      "loc": {
+        "zh": "在上面那层岩台上，从停车场看是三座塔里最左边那座，往右是 Igor，再往右是 Nefertiti。\n上到这一层有两种说法：\n① 爬下层一条线的第 1 段上去。哪条没说清，听着像靠右的一条，有个这么说的人自己没走过。\n② 走 U-Turn Canyon 峡谷路线绕上去，开头多半就是去 The Hamburger 的那条沟，塔在它第 3 次和第 4 次绳降之间。前面那几降，有人说敢倒攀陡斜的石坡就可以省掉，每降多长没人说过。走峡谷要先办公园的峡谷穿越许可：游客中心外的自助亭当天免费办，也可以提前一天在 Recreation.gov 上办，一张 6 美元。峡谷每队最多 10 人，攀岩每组最多 5 人，两样都做就按 5 人算。",
+        "en": "On the upper tier, the leftmost of three towers as seen from the parking lot, with Igor and then Nefertiti to its right.\nThere are said to be two ways up to this tier:\n① Climb the first pitch of a lower-tier route. Nobody says clearly which one, though it sounds like one toward the right, and one climber who suggests it had not tried it.\n② Go around by the U-Turn Canyon canyoneering route. It probably starts up the same gully as The Hamburger, and the towers sit between its third and fourth rappels. One climber says you can skip the earlier rappels if you are happy to downclimb steep, sloping sandstone. Nobody gives their length. Going by the canyon needs the park’s canyoneering permit. It is free at the self-register kiosk outside the visitor center, or $6 on Recreation.gov from the day before. Canyoneering groups are limited to 10 and climbing groups to 5, so keep to 5 if you do both."
+      },
+      "gear": {
+        "zh": "长挂杆、缓冲扁带、8 到 9 把快挂，要挂的有挂片、岩钉和薄岩钉。有人没带锤子，说有一把会更好，可公园规定不许用锤子打保护点，别带。\n最好三个人来，带一条拖绳：登顶那几步之前把它抛过塔顶，由塔另一侧地上的人固定住，拉着它上去。塔顶已经磨出很深的绳槽，所以绳子要固定，别来回放。",
+        "en": "A long stick clip, screamers and 8 or 9 draws for a mix of bolts, pins and knifeblades. One climber had no hammer and wished for one, but park rules ban placing protection with a hammer, so leave it behind.\nBest with three people and a tag line: before the last moves throw it over the summit, have someone on the ground on the far side fix it, and pull on it to top out. The summit already has a deep rope groove, so fix the line instead of running it back and forth."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/125341784/the-corndog-aka-wile-e-coyote",
+        "https://www.mountainproject.com/area/125395298/upper-tier",
+        "https://www.mountainproject.com/route/125447933/nefertiti",
+        "https://www.mountainproject.com/area/125395252/cleopatras-rock-south-west",
+        "https://www.mountainproject.com/route/108260206/the-hamburger",
+        "https://www.mountainproject.com/route/106674255/standard-west-fins",
+        "https://www.mountainproject.com/area/105716757/arches-national-park",
+        "https://www.nps.gov/arch/planyourvisit/canyoneer.htm",
+        "https://www.nps.gov/arch/planyourvisit/rockclimbing.htm"
+      ]
+    },
+    "108260206": {
+      "descent": {
+        "zh": "石头顶上没有站，顺着挂在上面的那条绳子绳降回去，再照来路倒着走回停车场。\n也可以改走旁边的峡谷路线下去，几降、多长、要几条绳都没人说过，先核实。走峡谷要先办公园的峡谷穿越许可：游客中心外的自助亭当天免费办，也可以提前一天在 Recreation.gov 上办，一张 6 美元。峡谷每队最多 10 人，攀岩每组最多 5 人，两样都做就按 5 人算。",
+        "en": "There is no anchor on top. Rappel the same rope you jugged, then reverse the approach to the parking lot.\nYou could also go down one of the canyoneering routes nearby. Nobody gives the number of rappels, their length or the ropes needed, so check first. Going by the canyon needs the park’s canyoneering permit. It is free at the self-register kiosk outside the visitor center, or $6 on Recreation.gov from the day before. Canyoneering groups are limited to 10 and climbing groups to 5, so keep to 5 if you do both."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/108260206/the-hamburger",
+        "https://www.mountainproject.com/route/106674255/standard-west-fins",
+        "https://www.nps.gov/arch/planyourvisit/canyoneer.htm"
+      ]
+    },
+    "105956626": {
+      "warn": {
+        "zh": "一离地就要挂岩钩，钩子一脱，人可能直接落地。想避开，就先爬 5.9 的 Cinnamon Rose，到同一个站再接上面两段。公园规定不许用锤子打保护点，标的虽是 A3，也只能不敲钉爬，过不去就别勉强。",
+        "en": "The hooking starts right off the ground, so a popped hook could deck you. To skip it, climb Cinnamon Rose (5.9) to the same belay and carry on from there. Park rules ban placing protection with a hammer, so even at A3 it has to go clean. If you cannot get up it that way, leave it."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105956626/tilting-at-windmills",
+        "https://www.mountainproject.com/route/105956629/cinnamon-rose",
+        "https://www.mountainproject.com/area/125395252/cleopatras-rock-south-west",
+        "https://www.mountainproject.com/area/105717116/park-avenue",
+        "https://www.mountainproject.com/area/105716757/arches-national-park",
+        "https://www.nps.gov/arch/planyourvisit/rockclimbing.htm"
+      ]
+    }
+  }
+}

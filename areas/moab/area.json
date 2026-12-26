@@ -44,8 +44,8 @@
     "en": "Belays are on the road shoulder. Watch for passing traffic."
    },
    "note": {
-    "zh": "距 Moab 市中心 {wall-street} 公里。沿公路一英里多都是线路，按线路就近找停车带，图上只标中段。",
-    "en": "{wall-street} km from downtown Moab. Climbs line over a mile of highway. Use a designated pullout near your route. The pin marks only the middle of the stretch."
+    "zh": "距 Moab 市中心 {wall-street} 公里。线路沿公路分成 12 个分区，先在名单里挑好分区，再按它写的地标停车。图钉只标了其中一处。",
+    "en": "{wall-street} km from downtown Moab. Climbs line the highway in 12 sectors. Pick one from the list, then park by the landmarks given for it. The pin marks only one spot."
    },
    "src": [
     "https://www.mountainproject.com/area/105716961/wall-street",
@@ -72,7 +72,7 @@
     "en": "The Scar / Mars"
    },
    "note": {
-    "zh": "距 Moab 市中心 {scar} 公里。从 191 号公路转入 279 号公路后，开约 2.5–3 英里到 The Scar 下方。",
+    "zh": "距 Moab 市中心 {scar} 公里。从 191 号公路转入 279 号公路后，开约 4–4.8 公里到 The Scar 下方。",
     "en": "{scar} km from downtown Moab. Look for The Scar 2.5–3 miles along SR 279 from US 191."
    },
    "src": [
@@ -196,8 +196,8 @@
     "zh": "Day Canyon 路段",
     "en": "Day Canyon access"
    },
-   "lat": 38.5708743,
-   "lng": -109.6559449,
+   "lat": 38.571438,
+   "lng": -109.655401,
    "group": {
     "zh": "Potash Road（279 号公路）",
     "en": "Potash Road (Hwy 279)"
@@ -207,10 +207,11 @@
     "en": "Day Canyon"
    },
    "note": {
-    "zh": "距 Moab 市中心 {day-canyon} 公里。在公路靠河一侧找停车带，铁路涵洞通往峡谷。",
-    "en": "{day-canyon} km from downtown Moab. Look for a riverside pullout opposite the railroad culvert into the canyon."
+    "zh": "距 Moab 市中心 {day-canyon} 公里。公路靠河一侧有片土停车带，对面铁轨边有道小铁门。跨过铁轨，从小铁门进峡谷。",
+    "en": "{day-canyon} km from downtown Moab. There is a dirt pullout on the river side of the road, across from a small metal gate by the tracks. Cross the tracks and go in by the gate."
    },
    "src": [
+    "https://www.mountainproject.com/area/105884155/day-canyon",
     "https://www.mountainproject.com/area/119968282/boulder-house",
     "https://www.mountainproject.com/area/201062697/field-day-boulders",
     "https://www.mountainproject.com/area/200290427/left-side-cragging",
@@ -223,12 +224,11 @@
     "https://www.mountainproject.com/area/105717241/wall-street-south",
     "https://www.openstreetmap.org/way/141562379"
    ],
-   "checked": "2026-12-12",
-   "status": "unverified",
-   "unverified": true,
+   "checked": "2026-12-26",
+   "status": "verified",
    "warn": {
-    "zh": "Wall Street South 的线路散布在公路沿线。请逐条确认停车带，不要沿图上的直线走。",
-    "en": "Wall Street South climbs are spread along the highway. Check the pullout for each route and ignore the straight line."
+    "zh": "2023 年有人说，小路就在铁轨边土堆上那截旧铁丝网栅栏后面。2024 年 4 月那里有一堆扯倒的带刺铁丝，人和狗都当心划伤。2024 年夏天的大雨往沟里冲下来一大片沙，下大雨时别进沟。Wall Street South 的线路散布在公路沿线。请逐条确认停车带，不要沿图上的直线走。",
+    "en": "In 2023 a climber said the trail is right behind what is left of a chain-link fence, on the dirt mound by the tracks. In April 2024 torn-down barbed wire lay there, so watch that neither you nor your dog gets cut. Heavy rain in summer 2024 dumped a great spread of sand in the wash, so stay out of it in a storm. Wall Street South climbs are spread along the highway. Check the pullout for each route and ignore the straight line."
    }
   },
   {
@@ -282,7 +282,7 @@
     "en": "Physics Department"
    },
    "note": {
-    "zh": "距 Moab 市中心 {physics} 公里。沿 279 号公路往南开，过 Long Canyon 路口约半英里找河侧停车带。",
+    "zh": "距 Moab 市中心 {physics} 公里。沿 279 号公路往南开，过 Long Canyon 路口约 800 米找河侧停车带。",
     "en": "{physics} km from downtown Moab. Continue south on SR 279 about half a mile past Long Canyon to a riverside pullout."
    },
    "src": [
@@ -320,14 +320,16 @@
    "src": [
     "https://www.mountainproject.com/area/105716916/deadmans-buttress",
     "https://www.mountainproject.com/area/105716928/the-shipyard",
-    "https://www.openstreetmap.org/way/337626156"
+    "https://www.openstreetmap.org/way/337626156",
+    "https://www.mountainproject.com/area/105716796/long-canyon",
+    "https://www.govinfo.gov/content/pkg/FR-2001-01-22/pdf/01-1595.pdf"
    ],
    "checked": "2026-12-12",
    "status": "unverified",
    "unverified": true,
    "warn": {
-    "zh": "去 Deadman’s Buttress 可继续开过第一处营地，在土路约 1.3 公里处找冲沟。",
-    "en": "For Deadman’s Buttress, you can continue past the first campsite to the drainage about 0.8 miles up the dirt road."
+    "zh": "去 Deadman’s Buttress 可继续开过第一处营地，在土路约 1.3 公里处找冲沟。那处营地在这里只当地标用。要过夜的话，Long Canyon 路两旁约 800 米以内，全年只许在划定的营位扎营，看清营位牌子，拿不准先问土地管理局。",
+    "en": "For Deadman’s Buttress, you can continue past the first campsite to the drainage about 0.8 miles up the dirt road. The campsite serves here only as a landmark. Within half a mile of Long Canyon Road, camping is limited to designated sites all year, so look for the site marker and ask the BLM if in doubt."
    }
   },
   {
@@ -347,7 +349,7 @@
     "en": "Long Canyon / Gin & Tonic"
    },
    "note": {
-    "zh": "距 Moab 市中心 {gin} 公里。从 279 号公路转入峡谷，约 1.1–1.3 英里后留意左侧停车带。",
+    "zh": "距 Moab 市中心 {gin} 公里。从 279 号公路转入峡谷，约 1.8–2.1 公里后留意左侧停车带。",
     "en": "{gin} km from downtown Moab. Look for pullouts on the left 1.1–1.3 miles up the canyon from SR 279."
    },
    "src": [
@@ -420,14 +422,15 @@
     "https://www.mountainproject.com/area/121705630/first-switchback",
     "https://www.mountainproject.com/area/110499345/forming-arch",
     "https://www.mountainproject.com/area/105717256/reptilian-wall",
-    "https://www.openstreetmap.org/way/337626156"
+    "https://www.openstreetmap.org/way/337626156",
+    "https://www.mountainproject.com/area/105716796/long-canyon"
    ],
    "checked": "2026-12-12",
    "status": "unverified",
    "unverified": true,
    "warn": {
-    "zh": "去 Forming Arch 在土路开始爬坡处找停车带。去 Reptilian Wall 先找双沟，具体下车处未核实，别照直线走。",
-    "en": "For Forming Arch, look for a pullout where the road starts to climb. For Reptilian Wall, locate the two gullies first. The pullout is unconfirmed. Do not follow the straight line."
+    "zh": "去 Forming Arch 在土路开始爬坡处找停车带。去 Reptilian Wall 先找双沟，具体下车处未核实，别照直线走。下过大雨土路特别滑，急弯上刹车像踩在冰上。",
+    "en": "For Forming Arch, look for a pullout where the road starts to climb. For Reptilian Wall, locate the two gullies first. The pullout is unconfirmed. Do not follow the straight line. After a good soaking the dirt is extremely slick, and braking on the bends is like being on ice."
    }
   },
   {
@@ -455,14 +458,15 @@
     "https://www.mountainproject.com/area/106169718/longs-canyon-tower",
     "https://www.mountainproject.com/area/105716985/maverick-buttress",
     "https://www.mountainproject.com/area/121796352/pucker-pass",
-    "https://www.openstreetmap.org/way/337626156"
+    "https://www.openstreetmap.org/way/337626156",
+    "https://www.mountainproject.com/area/105716796/long-canyon"
    ],
    "checked": "2026-12-12",
    "status": "unverified",
    "unverified": true,
    "warn": {
-    "zh": "",
-    "en": ""
+    "zh": "下过大雨，土路会特别滑。2007 年有人下山开到 Maverick 下面第一个急弯，时速才 8 公里，刹车也像踩在冰上。这条路也封过：2015 年 11 月翻修，2023 年 2 月谷口停车场过去不远立着封路牌。看到牌子就别往里开。",
+    "en": "After a good soaking the dirt road is extremely slick. In 2007 someone driving down through the first bend below Maverick at about 8 km/h (5 mph) said braking was like being on ice. The road has also been closed at times: for rebuilding in November 2015, and in February 2023, when a closure sign stood not far past the lot at the bottom. If you see a sign, do not drive in."
    }
   },
   {
@@ -513,7 +517,7 @@
     "en": "South bank Mile 1"
    },
    "note": {
-    "zh": "距 Moab 市中心 {mile-one} 公里。图钉在 128 号公路 1 英里处。去 Mile 0 从 191 与 128 号公路交叉口起步。",
+    "zh": "距 Moab 市中心 {mile-one} 公里。图钉在 128 号公路 1 英里里程处。去 Mile 0 从 191 与 128 号公路交叉口起步。",
     "en": "{mile-one} km from downtown Moab. The pin marks Mile 1 on SR 128. For Mile 0 start at the US 191 junction."
    },
    "src": [
@@ -552,14 +556,15 @@
    "src": [
     "https://www.mountainproject.com/area/105717209/anasazi-buttress",
     "https://www.mountainproject.com/area/105716994/river-road-dihedrals",
-    "https://www.openstreetmap.org/way/1451109570"
+    "https://www.openstreetmap.org/way/1451109570",
+    "https://moabsunnews.com/2026/11/27/river-road-bike-path-construction-yawa/"
    ],
    "checked": "2026-12-12",
    "status": "unverified",
    "unverified": true,
    "warn": {
-    "zh": "留意车流。去 Anasazi Buttress 请按线路找停车带。",
-    "en": "Watch for traffic. For Anasazi Buttress, check the pullout for your route."
+    "zh": "留意车流。2026 年 3 月起，内角到 Grandstaff 这一段在修步道，公路只剩一条车道轮流放行，10 月底有人说路肩不能停车，建议停到 Grandstaff 步道口，再走约 800 米过来。州交通厅 11 月说 2027 年 1 月 6 日前恢复双向通行，出发前先核实。去 Anasazi Buttress 请按线路找停车带。",
+    "en": "Watch for traffic. Since March 2026 a trail has been under construction between the dihedrals and Grandstaff, leaving one lane with alternating traffic. In late October a climber found no parking on the shoulder and suggested the Grandstaff trailhead and a walk of about 800 m (0.5 mi). In November the state transportation department expected both lanes back by January 6, 2027, so check before you go. For Anasazi Buttress, check the pullout for your route."
    }
   },
   {
@@ -673,13 +678,16 @@
     "https://www.mountainproject.com/area/107920436/trail-boulder",
     "https://www.mountainproject.com/area/106631345/various-areas",
     "https://www.mountainproject.com/area/106631319/the-wash-boulder",
-    "https://www.openstreetmap.org/way/1227636511"
+    "https://www.openstreetmap.org/way/1227636511",
+    "https://www.mountainproject.com/area/105716862/big-bend-bouldering-area",
+    "https://www.mountainproject.com/area/202593222/grand-county",
+    "https://www.mountainproject.com/route/105717433/circus-trick"
    ],
    "checked": "2026-12-12",
    "status": "verified",
    "warn": {
-    "zh": "",
-    "en": ""
+    "zh": "雨后至少等 24 小时，等石头干透再爬。",
+    "en": "Wait at least 24 hours after rain."
    }
   },
   {
@@ -699,7 +707,7 @@
     "en": "Utopia"
    },
    "note": {
-    "zh": "距 Moab 市中心 {utopia} 公里。从 Big Bend 抱石区往上游开约半英里，在限速牌旁找河侧停车带。",
+    "zh": "距 Moab 市中心 {utopia} 公里。从 Big Bend 抱石区往上游开约 800 米，在限速牌旁找河侧停车带。",
     "en": "{utopia} km from downtown Moab. About half a mile upriver from Big Bend’s boulders, look for a riverside pullout by the speed limit signs."
    },
    "src": [
@@ -741,13 +749,14 @@
     "https://www.mountainproject.com/area/201145846/peanut-gallery",
     "https://www.mountainproject.com/area/120002714/the-stage",
     "https://www.mountainproject.com/area/112542422/the-theater",
-    "https://www.openstreetmap.org/way/1115221090"
+    "https://www.openstreetmap.org/way/1115221090",
+    "https://www.mountainproject.com/area/112542402/take-out-beach"
    ],
    "checked": "2026-12-12",
    "status": "verified",
    "warn": {
-    "zh": "",
-    "en": ""
+    "zh": "去上层的 The Stage、The Theater、The Marquee、The Cinema，从停车场上游那头的路对面上小路，一直靠左走。别进冲沟，也别上那些像是直通上面的土坡。要是得爬大石头，就是走到旧路上了，往左找新小路的牌子。土很脆弱，别另踩新路，留意毒漆藤（poison ivy）。到岩带要翻一道岩坎，顶上有石头可以架绳，保护新手和小孩。不想倒攀下来，2024 年有人说，从岩坎顶上往右绕很远有两组下降环，上面那组装在一块大石头上，用它一条 50 米绳就能下去，先核实。固定绳和顶站五金被偷过不止一次，开爬前先看清顶站。",
+    "en": "For The Stage, The Theater, The Marquee and The Cinema on the upper tier, take the trail across the road from the upriver end of the lot and keep left the whole way. Stay out of the wash and off the dirt slopes that seem to go straight up. If you find yourself climbing big boulders you are on the old path, so look left for the sign of the new one. The soil is fragile, so do not make new paths, and watch for poison ivy. At the cliff band there is a scramble, with boulders on top where you can anchor a rope for beginners and kids. If you would rather not reverse it, a climber said in 2024 that there are two sets of rappel rings a long way around to the right from the top of the scramble, and that the upper set, on a boulder, gets you down with one 50 m rope. Check first. Fixed ropes and anchor hardware have been stolen here more than once, so look the anchor over before you climb."
    }
   },
   {
@@ -900,7 +909,7 @@
     "en": "Ice Cream Parlor"
    },
    "note": {
-    "zh": "距 Moab 市中心 {ice-cream} 公里。铺装路结束后还要开约 3.6 英里土路，沿途全地形车多，扬尘大。",
+    "zh": "距 Moab 市中心 {ice-cream} 公里。铺装路结束后还要开约 5.8 公里土路，沿途全地形车多，扬尘大。",
     "en": "{ice-cream} km from downtown Moab. Allow 3.6 miles of dusty dirt road with heavy ATV traffic after the pavement ends."
    },
    "src": [
@@ -934,7 +943,7 @@
     "en": "Kane Creek / Cattle Guard"
    },
    "note": {
-    "zh": "距 Moab 市中心 {kiosk} 公里。过 Ice Cream Parlor 约半英里，在防牲畜栅格旁找停车带。",
+    "zh": "距 Moab 市中心 {kiosk} 公里。过 Ice Cream Parlor 约 800 米，在防牲畜栅格旁找停车带。",
     "en": "{kiosk} km from downtown Moab. Look for pullouts by the cattle guard about half a mile past Ice Cream Parlor."
    },
    "src": [
@@ -1105,12 +1114,12 @@
     "en": "Fisher Towers parking"
    },
    "warn": {
-    "zh": "步道遮阴少，营地无饮用水。",
-    "en": "Little shade on the trail. No drinking water at camp."
+    "zh": "步道遮阴少，营地无饮用水。主步道白天好认，天黑以后不容易跟。",
+    "en": "Little shade on the trail. No drinking water at camp. The main trail is easy to follow by day but hard to stay on after dark."
    },
    "note": {
-    "zh": "距 Moab 市中心 {fisher} 公里。从 128 号公路转入砂石路，再开约 2.2 英里。",
-    "en": "{fisher} km from downtown Moab. Turn off SR 128 and follow the gravel road for about 2.2 miles."
+    "zh": "距 Moab 市中心 {fisher} 公里。岔口在 128 号公路 21 号里程牌附近，转入砂石路，再开约 3.5 公里。",
+    "en": "{fisher} km from downtown Moab. The turnoff is near milepost 21 on SR 128. Follow the gravel road for about 3.5 km (2.2 miles)."
    },
    "src": [
     "https://www.blm.gov/visit/fisher-towers-national-recreation-trail",
@@ -1131,7 +1140,8 @@
     "https://www.mountainproject.com/area/106447578/sundial",
     "https://www.mountainproject.com/area/105717006/the-titan",
     "https://www.mountainproject.com/area/121799403/the-voodoo-hoodoo",
-    "https://www.openstreetmap.org/way/364635106"
+    "https://www.openstreetmap.org/way/364635106",
+    "https://www.mountainproject.com/area/105716787/fisher-towers"
    ],
    "checked": "2026-12-12",
    "status": "verified"
@@ -1153,7 +1163,7 @@
     "en": "Three Penguins"
    },
    "warn": {
-    "zh": "禁止攀爬开口大于 3 英尺的天然拱门，也不得走上拱门、绕绳或从上面绳降。Balanced Rock 全年禁爬。禁用白色镁粉。出发前核对猛禽季节性封闭范围。",
+    "zh": "禁止攀爬开口超过 3 英尺（约 0.9 米）的天然拱门，也不得走上拱门、绕绳或从上面绳降。Balanced Rock 全年禁爬。禁用白色镁粉。出发前核对猛禽季节性封闭范围。",
     "en": "Do not climb, walk on, wrap ropes around or rappel from natural arches with openings over 3 ft. Balanced Rock is closed year-round. No white chalk. Check seasonal raptor closures before visiting."
    },
    "note": {
@@ -1186,11 +1196,11 @@
     "en": "Main Park Road / Zippy"
    },
    "warn": {
-    "zh": "禁止攀爬开口大于 3 英尺的天然拱门，也不得走上拱门、绕绳或从上面绳降。Balanced Rock 全年禁爬。禁用白色镁粉。出发前核对猛禽季节性封闭范围。",
+    "zh": "禁止攀爬开口超过 3 英尺（约 0.9 米）的天然拱门，也不得走上拱门、绕绳或从上面绳降。Balanced Rock 全年禁爬。禁用白色镁粉。出发前核对猛禽季节性封闭范围。",
     "en": "Do not climb, walk on, wrap ropes around or rappel from natural arches with openings over 3 ft. Balanced Rock is closed year-round. No white chalk. Check seasonal raptor closures before visiting."
    },
    "note": {
-    "zh": "距 Moab 市中心 {arches-bend} 公里。从游客中心沿弯曲的园路开约 1.7–1.8 英里。",
+    "zh": "距 Moab 市中心 {arches-bend} 公里。从游客中心沿弯曲的园路开约 2.7–2.9 公里。",
     "en": "{arches-bend} km from downtown Moab. Follow the winding park road about 1.7–1.8 miles from the visitor center."
    },
    "src": [
@@ -1220,7 +1230,7 @@
     "en": "Park Avenue"
    },
    "warn": {
-    "zh": "禁止攀爬开口大于 3 英尺的天然拱门，也不得走上拱门、绕绳或从上面绳降。Balanced Rock 全年禁爬。禁用白色镁粉。出发前核对猛禽季节性封闭范围。",
+    "zh": "禁止攀爬开口超过 3 英尺（约 0.9 米）的天然拱门，也不得走上拱门、绕绳或从上面绳降。Balanced Rock 全年禁爬。禁用白色镁粉。出发前核对猛禽季节性封闭范围。",
     "en": "Do not climb, walk on, wrap ropes around or rappel from natural arches with openings over 3 ft. Balanced Rock is closed year-round. No white chalk. Check seasonal raptor closures before visiting."
    },
    "note": {
@@ -1291,7 +1301,7 @@
     "en": "Courthouse Towers"
    },
    "warn": {
-    "zh": "禁止攀爬开口大于 3 英尺的天然拱门，也不得走上拱门、绕绳或从上面绳降。Balanced Rock 全年禁爬。禁用白色镁粉。出发前核对猛禽季节性封闭范围。",
+    "zh": "禁止攀爬开口超过 3 英尺（约 0.9 米）的天然拱门，也不得走上拱门、绕绳或从上面绳降。Balanced Rock 全年禁爬。禁用白色镁粉。出发前核对猛禽季节性封闭范围。",
     "en": "Do not climb, walk on, wrap ropes around or rappel from natural arches with openings over 3 ft. Balanced Rock is closed year-round. No white chalk. Check seasonal raptor closures before visiting."
    },
    "note": {
@@ -1328,7 +1338,7 @@
     "en": "Garden of Eden"
    },
    "warn": {
-    "zh": "禁止攀爬开口大于 3 英尺的天然拱门，也不得走上拱门、绕绳或从上面绳降。Balanced Rock 全年禁爬。禁用白色镁粉。出发前核对猛禽季节性封闭范围。",
+    "zh": "禁止攀爬开口超过 3 英尺（约 0.9 米）的天然拱门，也不得走上拱门、绕绳或从上面绳降。Balanced Rock 全年禁爬。禁用白色镁粉。出发前核对猛禽季节性封闭范围。",
     "en": "Do not climb, walk on, wrap ropes around or rappel from natural arches with openings over 3 ft. Balanced Rock is closed year-round. No white chalk. Check seasonal raptor closures before visiting."
    },
    "note": {
@@ -1367,8 +1377,8 @@
     "en": "Sand Dune Arch"
    },
    "warn": {
-    "zh": "禁止攀爬开口大于 3 英尺的天然拱门，也不得走上拱门、绕绳或从上面绳降。Balanced Rock 全年禁爬。禁用白色镁粉。出发前核对猛禽季节性封闭范围。",
-    "en": "Do not climb, walk on, wrap ropes around or rappel from natural arches with openings over 3 ft. Balanced Rock is closed year-round. No white chalk. Check seasonal raptor closures before visiting."
+    "zh": "禁止攀爬开口超过 3 英尺（约 0.9 米）的天然拱门，也不得走上拱门、绕绳或从上面绳降，Sand Dune Arch 也在内。Balanced Rock 全年禁爬。禁用白色镁粉。出发前核对猛禽季节性封闭范围。",
+    "en": "Do not climb, walk on, wrap ropes around or rappel from natural arches with openings over 3 ft. That includes Sand Dune Arch. Balanced Rock is closed year-round. No white chalk. Check seasonal raptor closures before visiting."
    },
    "note": {
     "zh": "距 Moab 市中心 {sand-dune} 公里。沿园路到 Sand Dune Arch 步道口停车场。",
@@ -1381,7 +1391,8 @@
     "https://www.mountainproject.com/area/126371167/broken-arch",
     "https://www.mountainproject.com/area/114938310/red-sand-wall",
     "https://www.mountainproject.com/area/114938282/sand-dune-wall",
-    "https://www.openstreetmap.org/way/1149254729"
+    "https://www.openstreetmap.org/way/1149254729",
+    "https://www.mountainproject.com/area/114938274/sand-dune-arch-area-bouldering"
    ],
    "checked": "2026-12-12",
    "status": "verified"
@@ -1437,8 +1448,8 @@
     "en": "Weathertop"
    },
    "note": {
-    "zh": "距 Moab 市中心 {weathertop} 公里。转入 313 号公路后开约 2.7 英里，留意右侧的碎石停车场。",
-    "en": "{weathertop} km from downtown Moab. About 2.7 miles along SR 313, look for a small gravel lot on the right."
+    "zh": "距 Moab 市中心 {weathertop} 公里。转入 313 号公路后开约 5.1 公里，在发卡弯前右侧的碎石停车场停。",
+    "en": "{weathertop} km from downtown Moab. About 5.1 km (3.2 miles) along SR 313, park in the small gravel lot on the right, just before the switchbacks."
    },
    "src": [
     "https://www.mountainproject.com/area/120517886/beggars-bargain",

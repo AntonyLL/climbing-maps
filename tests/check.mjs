@@ -9,7 +9,7 @@ import { areaIds, buildHome, buildShell, inspectShell, legacyDirectory, packedPa
 import { checkWorker } from './shell-worker.mjs';
 import { checkLayout } from './layout.mjs';
 import { checkMoabParking } from './moab.mjs';
-import { checkMapInteractions, checkMoabInteractions, mount } from './interactions.mjs';
+import { checkMapInteractions, checkMoabInteractions, checkOfflineStorage, mount } from './interactions.mjs';
 import { withFixture } from './fixture.mjs';
 
 function checkNames(dir) {
@@ -88,9 +88,10 @@ checkWorkerSize('sw.js',6553600);
 const copiedFields = ['desc','loc','pro','get'];
 function checkCopiedText(id,data,sources) {
   const fix = `。这是照搬来的整段原文，不入库也不进页面。请从来源里删掉这个字段，只留事实，说明用自己的话写进 areas/${id}/text/，再运行 python3 tools/build_area.py ${id}`;
+  const label = value => typeof value === 'string' ? value : value?.zh || value?.en || '';
   for (const c of data.crags) for (const item of [c,...c.sectors,...c.sectors.flatMap(s=>s.routes)]) {
     const field = copiedFields.find(key=>key in item);
-    if (field) assert.fail(`areas/${id}/data.js 中 ${item.id ?? c.key} ${item.name ?? item.n} 带有 ${field}${fix}`);
+    if (field) assert.fail(`areas/${id}/data.js 中 ${item.id ?? c.key} ${label(item.name ?? item.n)} 带有 ${field}${fix}`);
   }
   for (const [file,text] of sources) {
     const at = text.search(/"sections"\s*:/);
@@ -106,6 +107,15 @@ function checkCopiedTextGuard() {
     const data = sample();
     pick(data)[key] = '';
     assert.throws(()=>checkCopiedText('test',data,[]),new RegExp(`data.js 中 ${name} 带有 ${key}。.*areas/test/text/`));
+  }
+  for (const [sectorName,expected] of [[{zh:'左段',en:'Left'},'左段'],[{en:'Right Only'},'Right Only']]) {
+    const data = sample();
+    data.crags[0].sectors[0].name = sectorName;
+    data.crags[0].sectors[0].desc = '';
+    assert.throws(()=>checkCopiedText('test',data,[]),error=>
+      error.message.includes(`data.js 中 1 ${expected} 带有 desc。`) &&
+      !error.message.includes('[object Object]') &&
+      error.message.includes('areas/test/text/'));
   }
   assert.throws(()=>checkCopiedText('test',sample(),[['mp.json','{\n "sections" : {}}']]),/mp\.json 第 2 行带有 sections。/);
 }
@@ -169,7 +179,8 @@ function inlineSteps(id,{crags,zones,info,reminder,drive}) {
   for (const {sectors,...crag} of crags) {
     scan(`${id} 岩壁 ${crag.key} ${crag.name}`,crag);
     for (const {routes,...sector} of sectors) {
-      scan(`${id} 分区 ${sector.id} ${sector.name}`,sector.note);
+      const sectorName = typeof sector.name === 'string' ? sector.name : sector.name?.zh || sector.name?.en || '';
+      scan(`${id} 分区 ${sector.id} ${sectorName}`,sector.note);
       for (const r of routes) scan(`${id} 线路 ${r.id} ${r.n}`,r.note);
     }
   }
@@ -212,14 +223,14 @@ function badSourceUrls(id,data) {
   const scan = (where,obj,path) => {
     if (!obj || typeof obj !== 'object' || !Object.hasOwn(obj,'src')) return;
     checked.add(path);
-    if (!Array.isArray(obj.src)) { found.push(`${where} src 不是数组（${JSON.stringify(obj.src)}）`); return; }
+    if (!Array.isArray(obj.src)) { found.push({kind:'invalid',text:`${where} src 不是数组（${JSON.stringify(obj.src)}）`}); return; }
     for (const [i,item] of obj.src.entries())
-      if (!valid(item)) found.push(`${where} src 第 ${i+1} 项（${JSON.stringify(item)}）`);
+      if (!valid(item)) found.push({kind:'invalid',text:`${where} src 第 ${i+1} 项（${JSON.stringify(item)}）`});
   };
   for (const [i,crag] of list(data?.crags).entries()) {
     scan(`${id} 岩壁 ${crag?.key} ${crag?.name}`,crag,`crags[${i}].src`);
     for (const [j,sector] of list(crag?.sectors).entries()) {
-      scan(`${id} 分区 ${sector?.id} ${sector?.name}`,sector?.note,`crags[${i}].sectors[${j}].note.src`);
+      scan(`${id} 分区 ${sector?.id} ${label(sector?.name)}`,sector?.note,`crags[${i}].sectors[${j}].note.src`);
       for (const [k,r] of list(sector?.routes).entries())
         scan(`${id} 线路 ${r?.id} ${r?.n}`,r?.note,`crags[${i}].sectors[${j}].routes[${k}].note.src`);
     }
@@ -243,7 +254,7 @@ function badSourceUrls(id,data) {
       for (const [key,item] of Object.entries(value)) {
         const next = path ? `${path}.${key}` : key;
         if (key === 'src' && !checked.has(next))
-          found.push(`${id} ${next} 未被检查，请把这一类加进 badSourceUrls`);
+          found.push({kind:'unchecked',text:`${id} ${next}`});
         walk(item,next);
       }
     }
@@ -252,7 +263,14 @@ function badSourceUrls(id,data) {
   return found;
 }
 function checkSourceUrls(found) {
-  assert.ok(!found.length,`来源网址检查未通过：${found.join('、')}。说明里的 src 每一项都必须是 https:// 开头的非空网址，请修改说明文件后重新生成`);
+  const invalid = found.filter(item=>item.kind==='invalid').map(item=>item.text);
+  const unchecked = found.filter(item=>item.kind==='unchecked').map(item=>item.text);
+  const lines = [];
+  if (invalid.length)
+    lines.push(`来源网址无效：${invalid.join('、')}。src 每一项都必须是 https:// 开头的非空网址，请修改后重新生成`);
+  if (unchecked.length)
+    lines.push(`来源网址位置未被检查：${unchecked.join('、')}。请把这一类加进 badSourceUrls`);
+  assert.ok(!lines.length,lines.join('\n'));
 }
 function checkSourceUrlsGuard() {
   const sample = () => ({
@@ -284,13 +302,17 @@ function checkSourceUrlsGuard() {
       pick(data).src.push(bad);
       assert.throws(()=>checkSourceUrls(badSourceUrls('test',data)),error=>
         error.message.includes(`test ${where} src 第 2 项（${JSON.stringify(bad)}）`) &&
-        error.message.includes('https://') && !error.message.includes('请把这一类加进 badSourceUrls'),`${where} ${bad}`);
+        error.message.includes('src 每一项都必须是 https:// 开头的非空网址，请修改后重新生成') &&
+        !error.message.includes('请把这一类加进 badSourceUrls') &&
+        !error.message.includes('说明文件'),`${where} ${bad}`);
     }
     const nonArray = sample();
     pick(nonArray).src = 'https://example.org/';
     assert.throws(()=>checkSourceUrls(badSourceUrls('test',nonArray)),error=>
       error.message.includes(`test ${where} src 不是数组`) &&
-      !error.message.includes('请把这一类加进 badSourceUrls'),where);
+      error.message.includes('src 每一项都必须是 https:// 开头的非空网址，请修改后重新生成') &&
+      !error.message.includes('请把这一类加进 badSourceUrls') &&
+      !error.message.includes('说明文件'),where);
   }
   for (const [path,inject] of [
     ['marks[0].src',d=>{ d.marks = [{key:'gate',src:['https://example.org/mark']}]; }],
@@ -303,8 +325,27 @@ function checkSourceUrlsGuard() {
     inject(data);
     assert.throws(()=>checkSourceUrls(badSourceUrls('test',data)),error=>
       error.message.includes(`test ${path}`) &&
-      error.message.includes('请把这一类加进 badSourceUrls'),path);
+      error.message.includes('请把这一类加进 badSourceUrls') &&
+      !error.message.includes('https://') &&
+      !error.message.includes('请修改后重新生成') &&
+      !error.message.includes('说明文件'),path);
   }
+  const both = sample();
+  both.zones[0].src.push('http://example.org/');
+  both.marks = [{key:'gate',src:['https://example.org/mark']}];
+  assert.throws(()=>checkSourceUrls(badSourceUrls('test',both)),error=>{
+    const parts = error.message.split('\n');
+    return parts.length === 2 &&
+      parts[0].includes('test 停车点 lot 峡谷停车点 src 第 2 项（"http://example.org/"）') &&
+      parts[0].includes('src 每一项都必须是 https:// 开头的非空网址，请修改后重新生成') &&
+      !parts[0].includes('请把这一类加进 badSourceUrls') &&
+      !parts[0].includes('说明文件') &&
+      parts[1].includes('test marks[0].src') &&
+      parts[1].includes('请把这一类加进 badSourceUrls') &&
+      !parts[1].includes('https://') &&
+      !parts[1].includes('请修改后重新生成') &&
+      !parts[1].includes('说明文件');
+  },'both invalid and unchecked');
 }
 checkSourceUrlsGuard();
 
@@ -439,7 +480,8 @@ async function checkArea(id, root, site) {
   assert.deepEqual(D, data);
   checkGeneratedUrls(D);
   assert.equal(D.id, id);
-  assert.equal(D.crags.length, JSON.parse(readFileSync(root + '/' + id + '/crags.json')).length);
+  const cragConfigs = new Map(JSON.parse(readFileSync(root + '/' + id + '/crags.json')).map(c => [c.key, c]));
+  assert.equal(D.crags.length, cragConfigs.size);
   assert.deepEqual(D.name, cfg.name);
   assert.equal(D.order,cfg.order);
   assert.deepEqual(D.place,cfg.place);
@@ -454,8 +496,19 @@ async function checkArea(id, root, site) {
     if (checks[k] != null) assert.equal(count, checks[k], k + ' 数量不对');
   }
   assert.equal(new Set(D.crags.map(c => c.key)).size, D.crags.length, '岩壁 key 重复');
-  const secIds = D.crags.flatMap(c => c.sectors.map(s => s.id));
-  assert.equal(new Set(secIds).size, secIds.length, '同一个分区出现在两个岩壁下（比如 The Rift 和 Upper Rift）');
+  const cragSecIds = D.crags.flatMap(c => {
+    const ids = c.sectors.map(s => s.id), unique = [...new Set(ids)];
+    const split = cragConfigs.get(c.key)?.split;
+    assert.ok(!('split' in c), c.key + ' 生成数据不应保留 split');
+    if (split) {
+      assert.equal(ids.length, split.length, c.key + ' 切段数与 split 不一致');
+      assert.equal(unique.length, 1, c.key + ' 切段后各段应共用原分区编号');
+    } else {
+      assert.equal(unique.length, ids.length, c.key + ' 同一岩壁下分区编号重复');
+    }
+    return unique;
+  });
+  assert.equal(new Set(cragSecIds).size, cragSecIds.length, '同一个分区出现在两个岩壁下（比如 The Rift 和 Upper Rift）');
   assert.equal(D.zones.length, checks.zones ?? cfg.zones.length);
   const zones = new Map(D.zones.map(z => [z.key, z]));
   assert.equal(zones.size, D.zones.length);
@@ -605,6 +658,9 @@ async function checkArea(id, root, site) {
   assert.equal(en.unsetSummary,'Trad not set');
   assert.doesNotMatch(JSON.stringify(I18N),/其它|） · |\. · /);
   assert.equal(zh.wallLink,'在 Mountain Project 上看这面岩壁 ↗（需联网）');
+  assert.equal(zh.photoRule,'预存全部照片。');
+  assert.equal(en.photoRule,'Includes all photos.');
+  assert.ok(!('bPhotos' in zh) && !('rPhotos' in zh) && !('bPhotos' in en) && !('rPhotos' in en));
   for (const k of ['sport','boulder']) {
     const rs=Array.from({length:7},()=>({k,tier:'out'}));
     assert.ok(load({'cm-lang':'en'}).moreRoutes(rs).includes('Show all 7 '+(k==='sport'?'routes':'problems')));
@@ -673,9 +729,12 @@ async function checkArea(id, root, site) {
     const bySource = load({}, {...D,offline:{...D.offline,plan}});
     assert.equal(counts[src],bySource.tileUrls().length,src+' 离线数量与实际下载不符');
   }
-  assert.equal(counts.photos,load({'cm-types':'none'}).photoUrls().length);
-  const kb = counts.sat*25+counts.topo*30+counts.dem*60+ui.photoUrls().length*120;
+  const allPhotoUrls = ui.photoUrls();
+  assert.equal(counts.photos,allPhotoUrls.length);
+  assert.deepEqual(load({'cm-types':'none','cm-boulder':'off','cm-cap-sport':'0','cm-cap-trad':'-1','cm-cap-boulder':'0','cm-mp':'only','cm-cf':'pick'}).photoUrls(),allPhotoUrls);
+  const kb = counts.sat*25+counts.topo*30+counts.dem*60+allPhotoUrls.length*35;
   assert.equal(ui.offlineSize(),'约 '+Math.round(kb/10000)*10+' MB');
+  assert.equal(load({'cm-types':'none','cm-cf':'all'}).offlineSize(),ui.offlineSize());
   if (id==='tiny-area' && D.zones.length===11) {
     assert.equal(missing,1);
     assert.equal(problems,50);
@@ -713,15 +772,19 @@ async function checkArea(id, root, site) {
   for (const show of ['pick','can','all']) {
     const {moreRoutes} = load({'cm-cf':show});
     assert.equal(moreRoutes([pick,out]).includes('另有 1 条在当前筛选之外'),show!=='all');
+    assert.equal(moreRoutes([pick,out],true).includes('本分区另有 1 条在当前筛选之外'),show!=='all');
     assert.equal(moreRoutes([]),'');
     assert.equal(moreRoutes([out]).includes('show:all'),show!=='all');
     assert.equal(moreRoutes([pick,out,out]).includes('另有 2 条在当前筛选之外</span><b>查看全部 ›'),show!=='all');
+    assert.equal(moreRoutes([pick,out,out],true).includes('本分区另有 2 条在当前筛选之外</span><b>查看全部 ›'),show!=='all');
     for (const k of ['sport','boulder']) {
       const empty = moreRoutes([{k,tier:'out'}]);
       assert.equal(empty.includes('primary routeMore'),show!=='all');
       assert.equal(empty.includes('查看全部 1 条'),show!=='all');
     }
   }
+  assert.ok(load({'cm-lang':'en','cm-cf':'pick'}).moreRoutes([pick,out],true).includes('1 more route in this sector outside your filters'));
+  assert.ok(load({'cm-lang':'en','cm-cf':'pick'}).moreRoutes([pick,out,out],true).includes('2 more routes in this sector outside your filters'));
   ui.S.crag = D.crags[0].key;
   const sample = {...base,id:'1',n:'test',k:'trad',why:zh.tradUnset,desc:'Copied',loc:'Copied',pro:'Copied',
     ph:[{u:'https://example.org/p.jpg',c:'Copied'}],note:{status:'unverified'}};
@@ -779,13 +842,43 @@ async function checkArea(id, root, site) {
   }
   const urls = names => names.map(u=>'https://example.org/'+u);
   const ph = (...names) => urls(names).map(u=>({u}));
-  const wall = (kind,routes) => ({kind,ph:[],sectors:[{ph:[],routes}]});
-  const photos = {...D,crags:[wall('rope',[{...base,ph:ph('a','b','c')},
-    {...base,k:'trad',ph:ph('d')},{...base,gn:11,ph:ph('e')},{...base,p:2,v:0,ph:ph('f')}]),
-    wall('boulder',[{k:'boulder',vn:9,ph:ph('x','y','z')}])]};
-  assert.deepEqual(load({},photos).photoUrls(),urls(['a','b','x','y','z']));
-  assert.deepEqual(load({'cm-cf':'all','cm-cap-trad':'1'},photos).photoUrls(),urls(['a','b','d','f','x','y','z']));
-  assert.deepEqual(load({'cm-cf':'can','cm-mp':'only'},photos).photoUrls(),urls(['f','x','y','z']));
+  const wall = (kind,routes,wallPh = [],secPh = []) => ({kind,ph:wallPh,sectors:[{ph:secPh,routes}]});
+  const photos = {...D,crags:[
+    wall('rope',[
+      {...base,ph:[...ph('a','b','c','c2','c3'),{u:'https://EXAMPLE.ORG:443/a#dup'},{u:'https://%zz/bad'},{u:'file:///local.jpg'}]},
+      {...base,k:'trad',ph:ph('d','b')},
+      {...base,gn:11,ph:ph('e')},
+      {...base,p:2,v:0,ph:ph('f')},
+      {...base,k:'tr',ph:ph('g')},
+      {...base,k:'aid',ph:ph('h')},
+    ],ph('w1','a'),ph('s1','s1')),
+    wall('boulder',[{k:'boulder',vn:9,ph:ph('x','y','z','s1')}]),
+  ]};
+  const expectedPhotos = urls(['w1','a','s1','b','c','c2','c3','d','e','f','g','h','x','y','z']);
+  for (const prefs of [
+    {},
+    {'cm-cf':'all','cm-cap-trad':'1'},
+    {'cm-cf':'can','cm-mp':'only'},
+    {'cm-cf':'pick','cm-types':'none','cm-boulder':'off','cm-cap-sport':'0','cm-cap-trad':'-1','cm-cap-boulder':'0','cm-mp':'off'},
+    {'cm-cf':'pick','cm-types':'sport,trad,tr','cm-cap-sport':'14','cm-cap-trad':'12','cm-cap-boulder':'10'},
+  ]) {
+    const page = load(prefs,photos);
+    assert.deepEqual(page.photoUrls(),expectedPhotos,'换筛选或难度上限不应改变预存照片清单 '+JSON.stringify(prefs));
+  }
+  const photoModel = load({},photos);
+  const cachedTiles = photoModel.tileUrls();
+  const cachedFirstTwo = urls(['a','b']);
+  const partialProgress = photoModel.progress(new Set([...cachedTiles,...cachedFirstTwo]));
+  assert.deepEqual(partialProgress.counts.photos,[2,expectedPhotos.length]);
+  assert.equal(partialProgress.missing,expectedPhotos.length - 2);
+  const todoPhotos = partialProgress.todo.filter(([k])=>k==='photos').map(([,u])=>u);
+  assert.equal(todoPhotos.length,expectedPhotos.length - 2);
+  for (const u of cachedFirstTwo) assert.ok(!todoPhotos.includes(u),'已存照片不应出现在待下载里 '+u);
+  for (const u of urls(['c','c2','c3','d','e','f','g','h','x','y','z'])) assert.ok(todoPhotos.includes(u),'缺少照片应在待下载里 '+u);
+  const sized = load({},{...photos,offline:{...D.offline,plan:[]},
+    crags:[wall('rope',[{...base,ph:Array.from({length:1000},(_,i)=>({u:`https://example.org/p${i}.jpg`}))}])]});
+  assert.equal(sized.photoUrls().length,1000);
+  assert.equal(sized.offlineSize(),'约 40 MB','照片估算大小应按每张 35 KB 计算');
   const noncanonical = load({}, {...photos,offline:{...D.offline,plan:[['sat','big',10,10]]},
     sources:{...D.sources,sat:{url:'https://EXAMPLE.org:443/a b#1'}},
     crags:[wall('boulder',[{k:'boulder',vn:2,ph:['a%20b','c d','c%20d#1'].map(path=>({u:'https://EXAMPLE.ORG:443/'+path}))}])]});
@@ -910,7 +1003,25 @@ async function checkArea(id, root, site) {
   // 多段线筛选（都显示/不要/只看）要算进分档，岩壁的★数和显示与否才会跟着变
   assert.match(app,/if \(visible\(r\)\) c\.count\.visible\+\+/);
   assert.match(app,/choices\('pitch',\['on','off','only'\]/);
-  if (id==='moab') checkMoabInteractions(app,D,css);
+  if (id==='moab') {
+    const titan = D.crags.find(c=>c.key==='the-titan');
+    assert.ok(titan,'moab 缺少 the-titan');
+    assert.ok(!('grade' in titan),'the-titan 生成数据不应保留 grade');
+    const loneWolf = titan.sectors.flatMap(s=>s.routes).find(r=>r.id==='111574669');
+    assert.ok(loneWolf,'moab 缺少 Lone Wolf（111574669）');
+    assert.deepEqual([loneWolf.g,loneWolf.k,loneWolf.gn,loneWolf.vn],['5.8 A6','aid',8,null]);
+    assert.deepEqual(classify(loneWolf,{...defaults(),t:6}),{tier:'out',why:'器械攀登'});
+    const dockRock = D.crags.find(c=>c.key==='dock-rock');
+    assert.ok(dockRock,'moab 缺少 dock-rock');
+    assert.ok(!('nophoto' in dockRock),'dock-rock 生成数据不应保留 nophoto');
+    const dockPhotos = [dockRock,...dockRock.sectors,...dockRock.sectors.flatMap(s=>s.routes)]
+      .flatMap(item=>item.ph).map(p=>p.u);
+    assert.ok(dockPhotos.length > 0,'dock-rock 应保留其余照片');
+    assert.ok(dockPhotos.every(u=>!/\/climb\/127351606_/.test(u) && !u.includes('127351606')),
+      'dock-rock 的岩壁、分区和各条线都不应出现照片 127351606');
+    checkMoabInteractions(app,D,css);
+    await checkOfflineStorage(app,D,css);
+  }
   if (id==='tiny-area' && D.zones.length===40) checkMapInteractions(app,D,css);
   if (root==='areas') checkTitle(app,D,css);
   checkReadingState(app);

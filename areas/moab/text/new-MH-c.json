@@ -1,0 +1,58 @@
+{
+  "crags": {
+    "mars": {
+      "warn": {
+        "zh": "停车带的位置是 2010 年的说法。2024 年有人提到这里有一片碎石停车场，是不是同一处、能不能停都没有核实。",
+        "en": "The pullout comes from a 2010 account. In 2024 a climber mentioned a gravel parking area here. Nobody has checked whether it is the same spot or whether you may park there."
+      }
+    },
+    "the-stage": {
+      "warn": {
+        "zh": "过路留意车流。提防落石和松动手点，有些挂片偏离攀爬线，可带一两条长扁带延长。顶站的五金被偷过，2024 年 Frito Bandito 的下降钩就不见了，上去之前先看清顶站。",
+        "en": "Watch for traffic and loose holds or falling rock. A long sling or two helps extend bolts set off to the side. Anchor hardware has been stolen here. In 2024 the lowering hooks on Frito Bandito were gone, so look the anchor over before you head up."
+      }
+    },
+    "peanut-gallery": {
+      "warn": {
+        "zh": "去下层不用翻上通往 The Stage 的岩坎。2026 年有人说 Birds of a feather 的顶站被偷过好几次，爬这里的线之前，先从下面看清楚顶站在不在。",
+        "en": "Stay below the scramble to The Stage for these climbs. In 2026 a climber said the anchor on Birds of a feather had been stolen several times, so before any climb here look up and make sure the anchor is there."
+      }
+    }
+  },
+  "routes": {
+    "120042588": {
+      "loc": {
+        "zh": "从 The Stage 左端那块斜靠着的大石头左边一点起步。再往左的小凹处里是 Curtain Call 和 The Exhibitionist。Super Rad Trad 的照片是线路图，最左边那条就是它。",
+        "en": "Find the big leaning boulder at the left end of The Stage and start just left of it. Curtain Call and The Exhibitionist are in the grotto farther left. The photo on the Super Rad Trad card is a topo, and this is the line farthest left."
+      },
+      "descent": {
+        "zh": "线路图在它顶上标着自己的顶站，2 枚挂片，和右边 Break A Leg 的不是同一个。顶站什么样没人细说，看清楚再放绳。",
+        "en": "The topo marks its own two-bolt anchor at the top, separate from the one on Break A Leg just to the right. Nobody describes the hardware, so look it over before you lower."
+      }
+    },
+    "120042606": {
+      "loc": {
+        "zh": "紧挨在 The Stage 左端那块大石头右边。再往右的裂缝是 Super Rad Trad，它的照片是线路图，从左数第二条就是 Break A Leg。",
+        "en": "Immediately right of the big boulder at the left end of The Stage. The crack farther right is Super Rad Trad. The photo on that card is a topo, and Break A Leg is the second line from the left."
+      }
+    },
+    "120002818": {
+      "descent": {
+        "zh": "线路图在裂缝顶上标着一个 2 枚挂片的顶站。顶站什么样没人细说，看清楚再放绳。",
+        "en": "The topo marks a two-bolt anchor at the top of the crack. Nobody describes the hardware, so look it over before you lower."
+      }
+    },
+    "120002850": {
+      "gear": {
+        "zh": "5 枚挂片。照线路图，右边的 Acting Out 到顶也并到它的顶站。",
+        "en": "5 bolts. On the topo, Acting Out joins this anchor from the right at the top."
+      }
+    },
+    "120002891": {
+      "gear": {
+        "zh": "5 枚挂片。照线路图，它到顶往左斜过去，用的是 Soliloquy 的顶站。",
+        "en": "5 bolts. On the topo it angles left at the top to the Soliloquy anchor."
+      }
+    }
+  }
+}

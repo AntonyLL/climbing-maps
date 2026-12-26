@@ -17,6 +17,8 @@ export async function checkLayout() {
     await assert.rejects(checkFont(home,"monospace"),/Liberation Sans.*安装/);
     await checkFont(home);
     await checkStep11(browser,errors);
+    await checkDirectoryLayout(browser,errors);
+    await checkOfflineStorageLayout(browser,errors);
     for (const [width,height] of [[375,667],[390,844]]) {
       await home.setViewport({width,height,isMobile:true,hasTouch:true,deviceScaleFactor:2});
       for (const lang of ['zh','en']) {
@@ -291,7 +293,7 @@ async function measure(key,lang) {
   check(all('.rt summary small .series').length>0,'route stats');
   await orderStrip();
   if(key==='sentinel-boulder') check(!$('.topo i'),'boulder lengths');
-  const short=DATA.crags.find(c=>c.sectors[0].routes.length>=2&&c.sectors[0].routes.length<=5);
+  const short=DATA.crags.find(c=>c.sectors.length<=5&&c.sectors[0].routes.length>=2&&c.sectors[0].routes.length<=5);
   if(short) {
     selectCrag(short.key);openPanel(short.key);
     check($('.topo').scrollWidth===$('.topo').clientWidth,'short strip'); await orderStrip();
@@ -305,14 +307,21 @@ async function measure(key,lang) {
   check(rows.length>0,'recommendations');
   let previous;
   const crags=new Map(DATA.crags.map(c=>[c.key,c]));
+  const zones=new Map(DATA.zones.map(z=>[z.key,z]));
+  const localText=v=>v&&typeof v==='object'?v[lang]||v.zh||v.en||'':v||'';
   for(const row of rows) {
     const [,k,j,i]=row.dataset.action.split(':'), c=crags.get(k), r=c.sectors[j].routes[i];
     const rank=r=>r.tier==='out'?2:r.tier==='pick'?0:1;
     if(previous)check((rank(r)-rank(previous) || (previous.v && previous.s!=null?previous.s:-1)-(r.v && r.s!=null?r.s:-1) || previous.v-r.v || 0)>=0,'sort',r.n);
     const lines=row.querySelectorAll('small');
+    const wallName=nameOf(c), lotName=localText(zones.get(c.zone).short);
+    const expectedLoc=[wallName,...(c.sectors.length>1?[localText(c.sectors[j].name)]:[]),...(lotName!==wallName?[lotName]:[])]
+      .filter(Boolean).join(' · ').replace(/） · /g,'）· ').split(' · ');
+    const actualLoc=[...(lines[1]?.querySelectorAll('.series>span')||[])].map(e=>e.textContent);
     check(row.querySelector('.heading strong').textContent===r.n && row.querySelector('.heading strong+strong').textContent===(r.g||'?') &&
-      lines.length===2 && lines[1].textContent.includes(nameOf(c).replaceAll(' · ','')) &&
-      (r.tier!=='out'||row.querySelector('.alert')?.textContent===r.why),'recommendation',k,r.n);
+      lines.length===2 && lines[0].textContent.trim().length>0 &&
+      JSON.stringify(actualLoc)===JSON.stringify(expectedLoc) &&
+      (r.tier!=='out'||row.querySelector('.alert')?.textContent===r.why),'recommendation',k,r.n,JSON.stringify([actualLoc,expectedLoc]));
     previous=r;
   }
   $('#infoBack').click();__rr.changeFilters(__rr.defaults());
@@ -1167,4 +1176,1155 @@ async function checkRecovery(page,id,key){
   assert.deepEqual(await inventory(),initial);
   assert.ok(await page.evaluate(()=>__rr.S.crag==='the-crd' && document.querySelector('#mapNotice').hidden &&
     __rr.map.queryRenderedFeatures({layers:['ap-c']}).some(f=>f.properties.key==='the-crd')),'automatic recovery');
+}
+
+async function checkDirectoryLayout(browser,errors) {
+  const {createServer}=await import('node:http');
+  const moabHtml=readFileSync('site/moab/index.html','utf8').replace('window.__rr = {',
+    'window.__rr = {get resizing(){return !!resizeTimer},get landscape(){return landscape},changeLanguage,recommended,changeFilters,defaults,nameOf,');
+  const redrockHtml=readFileSync('site/redrock/index.html','utf8').replace('window.__rr = {',
+    'window.__rr = {changeLanguage,recommended,changeFilters,defaults,nameOf,');
+  const tile=readFileSync('areas/moab/icon-180.png');
+  const server=createServer((req,res)=>{
+    const path=req.url.split('?')[0];
+    if(path==='/moab/'||path==='/moab/index.html'){
+      res.setHeader('content-type','text/html; charset=utf-8');
+      return res.end(moabHtml);
+    }
+    if(path==='/redrock/'||path==='/redrock/index.html'){
+      res.setHeader('content-type','text/html; charset=utf-8');
+      return res.end(redrockHtml);
+    }
+    res.writeHead(404).end();
+  });
+  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+  const origin='http://127.0.0.1:'+server.address().port;
+  const page=await browser.newPage();
+  page.on('pageerror',e=>errors.push('directory '+e.message));
+  await page.setRequestInterception(true);
+  page.on('request',r=>r.url().startsWith('https:')
+    ? r.respond({contentType:'image/png',body:tile,headers:{'access-control-allow-origin':'*'}})
+    : r.continue());
+  const waitCond = async (fn, what, ...args) => {
+    try {
+      await page.waitForFunction(fn, {polling:'raf', timeout:10000}, ...args);
+    } catch (e) {
+      throw new Error(`等待超时（10s）：${what}（${e.message}）`);
+    }
+  };
+  const waitScroll = async (selector, target, what) => {
+    await page.evaluate((sel, top) => {
+      window.__scrollLast = null;
+      document.querySelector(sel).scrollTop = top;
+    }, selector, target);
+    await waitCond((sel, top) => {
+      const el = document.querySelector(sel);
+      if (!el) return false;
+      const expected = Math.min(top, Math.max(0, el.scrollHeight - el.clientHeight));
+      if (Math.abs(el.scrollTop - expected) > 1) { window.__scrollLast = null; return false; }
+      const hdr = document.querySelector('#panel header')?.getBoundingClientRect().top ?? 0;
+      const snap = `${el.scrollTop}|${hdr}`;
+      const ok = snap === window.__scrollLast;
+      window.__scrollLast = snap;
+      return ok;
+    }, what, selector, target);
+  };
+  const waitOverlay = async (selector, wantOpen, what) => {
+    await waitCond((sel, open) => {
+      const el = document.querySelector(sel);
+      if (!el) return false;
+      const isOpen = sel === '#drawer' ? el.open : !el.hidden;
+      if (isOpen !== open) return false;
+      return !el.getAnimations || el.getAnimations().every(a => a.playState === 'finished');
+    }, what, selector, wantOpen);
+  };
+  const waitVisitedRowVisible = async (secIdx, what) => {
+    await page.evaluate(() => { window.__rowStable = null; });
+    await waitCond(idx => {
+      const panel = document.querySelector('#panel');
+      const body = document.querySelector('#panelBody');
+      const row = document.querySelector(`[data-action="sector:${idx}"]`);
+      if (!panel || panel.hidden || __rr.S.sector !== null || !body || !row) {
+        window.__rowStable = null;
+        return false;
+      }
+      const br = body.getBoundingClientRect(), rr = row.getBoundingClientRect();
+      if (rr.top < br.top - 1 || rr.bottom > br.bottom + 1) {
+        window.__rowStable = null;
+        return false;
+      }
+      const snap = `${body.scrollTop}|${rr.top.toFixed(1)}|${rr.bottom.toFixed(1)}`;
+      const ok = snap === window.__rowStable;
+      window.__rowStable = snap;
+      return ok;
+    }, what, secIdx);
+  };
+  const waitRouteExpanded = async (expectedIdx, what) => {
+    await page.evaluate(() => { window.__routeStable = null; });
+    await waitCond(idx => {
+      const d = document.querySelector('.rt[open]');
+      const body = document.querySelector('#panelBody');
+      if (!d || !d.querySelector('.body') || !body) { window.__routeStable = null; return false; }
+      if (idx != null && +d.dataset.index !== idx) { window.__routeStable = null; return false; }
+      const snap = `${d.id}|${body.scrollTop}`;
+      const ok = snap === window.__routeStable;
+      window.__routeStable = snap;
+      return ok;
+    }, what, expectedIdx);
+  };
+  const setViewportAndWait = async (width, height) => {
+    const changed = await page.evaluate((w, h) => {
+      window.__rotStable = null;
+      const diff = innerWidth !== w || innerHeight !== h;
+      window.__resizeSeen = !diff;
+      if (diff) window.addEventListener('resize', () => { window.__resizeSeen = true; }, {once:true});
+      return diff;
+    }, width, height);
+    await page.setViewport({width, height, isMobile:true, hasTouch:true, deviceScaleFactor:2});
+    await waitCond((w, h, needResize) => {
+      if (innerWidth !== w || innerHeight !== h) { window.__rotStable = null; return false; }
+      if (needResize && !window.__resizeSeen) { window.__rotStable = null; return false; }
+      if (__rr.landscape !== (w > h) || __rr.resizing || __rr.map.isMoving()) {
+        window.__rotStable = null;
+        return false;
+      }
+      const panel = document.querySelector('#panel');
+      const body = document.querySelector('#panelBody');
+      const hdr = document.querySelector('#panel header');
+      const snap = JSON.stringify([
+        innerWidth, innerHeight, panel.hidden, body.scrollWidth, body.clientWidth,
+        hdr.getBoundingClientRect().top,
+        ...['#card', '#map', '#handle', '#tools'].map(s => {
+          const r = document.querySelector(s).getBoundingClientRect();
+          return [r.left, r.top, r.width, r.height];
+        }),
+      ]);
+      const ok = snap === window.__rotStable;
+      window.__rotStable = snap;
+      return ok;
+    }, `视口切换到 ${width}x${height} 并完成重排`, width, height, changed);
+  };
+  try {
+    // 1. 5-sector crag (redrock black-corridor) keeps tabs, not directory.
+    await page.setViewport({width:375,height:667,isMobile:true,hasTouch:true,deviceScaleFactor:2});
+    await page.emulateMediaFeatures([{name:'prefers-reduced-motion',value:'reduce'}]);
+    await page.goto(origin+'/redrock/');
+    await page.addStyleTag({content:testFont});
+    await waitCond(()=>Boolean(window.__rr && !document.querySelector('#card').hidden),'Red Rock 首页卡片显示');
+    const fiveIssues=await page.evaluate(()=>{
+      const $=s=>document.querySelector(s), issues=[];
+      const c=DATA.crags.find(c=>c.sectors.length===5);
+      if(!c)return ['no 5-sector crag in redrock'];
+      for(const lang of ['zh','en']){
+        __rr.changeLanguage(lang);
+        __rr.selectCrag(c.key);
+        __rr.openPanel(c.key);
+        if(!$('.sectabs')||document.querySelectorAll('.sectabs button').length!==5)issues.push('5-sector tabs '+lang);
+        if($('.sectors'))issues.push('5-sector opened directory '+lang);
+        if(!$('#panelSubtitle').hidden)issues.push('5-sector subtitle visible '+lang);
+        if($('#panelBack').textContent!==(lang==='zh'?'‹ 地图':'‹ Map'))issues.push('5-sector back '+lang);
+        $('#panelBack').click();
+      }
+      return issues;
+    });
+    errors.push(...fiveIssues.map(e=>'directory '+e));
+
+    // 2. Moab directory layout & behavior across viewports, languages, and color schemes.
+    await page.goto(origin+'/moab/');
+    await page.addStyleTag({content:testFont});
+    await waitCond(()=>Boolean(window.__rr?.map && !document.querySelector('#card').hidden && !__rr.resizing && !__rr.map.isMoving()),'Moab 地图与卡片就绪');
+    const wsInfo=await page.evaluate(()=>{
+      const ws=DATA.crags.find(c=>c.key==='wall-street');
+      return ws && {sectors:ws.sectors.length,routes:ws.sectors.reduce((n,s)=>n+s.routes.length,0)};
+    });
+    assert.deepEqual(wsInfo,{sectors:12,routes:155},'Moab 的 wall-street 必须正好 12 段、合计 155 条');
+    const startHref=page.url();
+    const startHistoryLen=await page.evaluate(()=>history.length);
+    assert.ok(startHistoryLen>=2,'进入 /moab/ 前应有上一页历史，用于验证连点返回不会离开页面');
+    const unexpectedNavs=[];
+    const onNav=frame=>{ if(frame===page.mainFrame()) unexpectedNavs.push(frame.url()); };
+    page.on('framenavigated',onNav);
+
+    // Exact 5 vs 6 threshold check in real Chrome on the same crag.
+    {
+      const out=[];
+      await page.evaluate(()=>{
+        const ws=DATA.crags.find(c=>c.key==='wall-street');
+        window.__origWsSectors=ws.sectors;
+      });
+      try {
+        await page.evaluate(()=>{
+          const ws=DATA.crags.find(c=>c.key==='wall-street');
+          ws.sectors=window.__origWsSectors.slice(0,5);
+          __rr.selectCrag('wall-street'); __rr.openPanel('wall-street');
+        });
+        await waitCond(()=>!document.querySelector('#panel').hidden && !__rr.map.isMoving(),'5 分区阈值打开面板');
+        out.push(...await page.evaluate(()=>{
+          const $=s=>document.querySelector(s), res=[];
+          if(!$('.sectabs')||document.querySelectorAll('.sectabs button').length!==5||$('.sectors'))
+            res.push('5 sectors should use tabs');
+          $('#panelBack').click();
+          return res;
+        }));
+        await waitCond(()=>document.querySelector('#panel').hidden,'5 分区阈值返回地图');
+        await page.evaluate(()=>{
+          const ws=DATA.crags.find(c=>c.key==='wall-street');
+          ws.sectors=window.__origWsSectors.slice(0,6);
+          __rr.selectCrag('wall-street'); __rr.openPanel('wall-street');
+        });
+        await waitCond(()=>!document.querySelector('#panel').hidden && !__rr.map.isMoving(),'6 分区阈值打开目录');
+        out.push(...await page.evaluate(len=>{
+          const $=s=>document.querySelector(s), res=[];
+          if(!$('.sectors')||document.querySelectorAll('.sectors .listRow').length!==6||$('.sectabs'))
+            res.push('6 sectors should use directory');
+          $('#panelBack').click();
+          if(history.length!==len)res.push('threshold changed history.length '+history.length);
+          return res;
+        },startHistoryLen));
+        await waitCond(()=>document.querySelector('#panel').hidden,'6 分区阈值返回地图');
+      } finally {
+        await page.evaluate(()=>{
+          const ws=DATA.crags.find(c=>c.key==='wall-street');
+          if(window.__origWsSectors) ws.sectors=window.__origWsSectors;
+          delete window.__origWsSectors;
+        });
+      }
+      errors.push(...out.map(e=>'directory '+e));
+    }
+    for(const [width,height] of [[375,667],[390,844]]){
+      await setViewportAndWait(width,height);
+      for(const scheme of ['light','dark']){
+        await page.emulateMediaFeatures([
+          {name:'prefers-reduced-motion',value:'reduce'},
+          {name:'prefers-color-scheme',value:scheme},
+        ]);
+        for(const lang of ['zh','en']){
+          const out=[];
+          const check=(ok,...msg)=>{if(!ok)out.push([width,scheme,lang,...msg].join(' '));};
+          await page.evaluate(lang=>{
+            __rr.changeFilters(__rr.defaults());
+            __rr.changeLanguage(lang);
+            __rr.selectCrag('wall-street');
+            __rr.openPanel('wall-street');
+          },lang);
+          await waitCond(()=>!document.querySelector('#panel').hidden && __rr.S.sector===null && Boolean(document.querySelector('.sectors')) && !__rr.resizing && !__rr.map.isMoving(),
+            `打开目录页（${width} ${scheme} ${lang}）`);
+          out.push(...await page.evaluate((lang,width,scheme)=>{
+            const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+            const rect=e=>e.getBoundingClientRect();
+            const res=[], check=(ok,...msg)=>{if(!ok)res.push([width,scheme,lang,...msg].join(' '));};
+            const ws=DATA.crags.find(c=>c.key==='wall-street');
+            check(ws && ws.sectors.length===12 && ws.sectors.reduce((n,s)=>n+s.routes.length,0)===155,'ws 12/155');
+            check(!$('#panel').hidden && __rr.S.sector===null,'open dir');
+            check(!$('.toolbar') && !$('.sectabs') && !!$('.sectors'),'dir structure');
+            const rows=all('.sectors .listRow');
+            check(rows.length===12,'dir row count',rows.length);
+            // Light palette preserved under both light and dark OS preference.
+            check(getComputedStyle($('#panel')).backgroundColor==='rgb(255, 250, 242)','panel bg');
+            const noStyle=getComputedStyle($('.sectors .no'));
+            check(noStyle.backgroundColor==='rgb(241, 233, 221)' && noStyle.color==='rgb(29, 26, 23)','sector no colors',noStyle.backgroundColor,noStyle.color);
+            // No horizontal overflow & >=44px buttons on directory.
+            check($('#panel').scrollWidth<=$('#panel').clientWidth+1,'panel overflow dir');
+            check($('#panelBody').scrollWidth<=$('#panelBody').clientWidth+1,'body overflow dir');
+            for(const btn of all('#panel header button,#panelBody button').filter(e=>e.offsetWidth)){
+              const r=rect(btn);
+              check(r.height>=43.9,'dir button height',btn.className||btn.id,r.height);
+              check(btn.scrollWidth<=btn.clientWidth+1,'dir button overflow',btn.innerText.slice(0,30));
+            }
+            for(const title of all('.sectors .listRow .heading strong')){
+              const cs=getComputedStyle(title);
+              check(cs.whiteSpace!=='nowrap' && cs.textOverflow!=='ellipsis' && title.scrollWidth<=title.clientWidth+1,'dir title wrap',title.textContent);
+            }
+            return res;
+          },lang,width,scheme));
+          // Header stays fixed when body scrolls.
+          await waitScroll('#panelBody',200,`目录页滚动到 200（${width} ${scheme} ${lang}）`);
+          check(await page.evaluate(()=>Math.abs(document.querySelector('#panel header').getBoundingClientRect().top)<1),'dir header fixed');
+
+          // Enter sector 6 (30 Seconds Over Potash) and verify detail layout.
+          const secIdx=6;
+          await page.evaluate(i=>{ document.querySelector('[data-action="sector:'+i+'"]').click(); },secIdx);
+          await waitCond(i=>__rr.S.sector===i && !document.querySelector('#panelSubtitle').hidden && Boolean(document.querySelector('.topo .num')),
+            `进入第 7 分区（${width} ${scheme} ${lang}）`,secIdx);
+          out.push(...await page.evaluate((lang,width,scheme,secIdx)=>{
+            const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+            const rect=e=>e.getBoundingClientRect();
+            const res=[], check=(ok,...msg)=>{if(!ok)res.push([width,scheme,lang,...msg].join(' '));};
+            const ws=DATA.crags.find(c=>c.key==='wall-street');
+            check(__rr.S.sector===secIdx,'entered sector');
+            check($('#panelBack').textContent===(lang==='zh'?'‹ 全部分区':'‹ All sectors'),'sector back label');
+            check(!$('#panelSubtitle').hidden,'sector subtitle visible');
+            check(!$('.sectabs'),'no sectabs in dir detail');
+            const noteEl=$('.toolbar')?.nextElementSibling;
+            const seqEl=$('.sequence');
+            if(ws.sectors[secIdx].note?.note) check(noteEl && noteEl.tagName==='P' && noteEl.nextElementSibling===seqEl,'note placement');
+            check($('.topo .num')?.textContent==='1','topo starts at 1');
+            check($('#panel').scrollWidth<=$('#panel').clientWidth+1,'panel overflow sec');
+            check($('#panelBody').scrollWidth<=$('#panelBody').clientWidth+1,'body overflow sec');
+            for(const el of all('#panel header button,.toolbar button,.rt>summary,.routeMore').filter(e=>e.offsetWidth)){
+              check(rect(el).height>=43.9,'sec button height',el.className||el.id,rect(el).height);
+            }
+            const titleEl=$('#panelTitle');
+            check(titleEl.scrollWidth<=titleEl.clientWidth+1 && getComputedStyle(titleEl).textOverflow!=='ellipsis','sec title wrap');
+            return res;
+          },lang,width,scheme,secIdx));
+          await waitScroll('#panelBody',180,`分段页滚动到 180（${width} ${scheme} ${lang}）`);
+          check(await page.evaluate(()=>Math.abs(document.querySelector('#panel header').getBoundingClientRect().top)<1),'sec header fixed');
+
+          // Back to directory: visited sector row is scrolled into visible viewport.
+          await page.evaluate(()=>{ document.querySelector('#panelBack').click(); });
+          await waitVisitedRowVisible(secIdx,`返回目录后第 7 分区滚入可视区（${width} ${scheme} ${lang}）`);
+          out.push(...await page.evaluate((lang,width,scheme,secIdx)=>{
+            const $=s=>document.querySelector(s), rect=e=>e.getBoundingClientRect();
+            const res=[], check=(ok,...msg)=>{if(!ok)res.push([width,scheme,lang,...msg].join(' '));};
+            check(__rr.S.sector===null && !$('#panel').hidden,'back to dir');
+            const bodyRect=rect($('#panelBody')), visitedRect=rect($('[data-action="sector:'+secIdx+'"]'));
+            check(visitedRect.top>=bodyRect.top-1 && visitedRect.bottom<=bodyRect.bottom+1,'visited row visible',JSON.stringify([visitedRect.top,visitedRect.bottom,bodyRect.top,bodyRect.bottom]));
+            return res;
+          },lang,width,scheme,secIdx));
+          // Back to map.
+          await page.evaluate(()=>{ document.querySelector('#panelBack').click(); });
+          await waitCond(()=>document.querySelector('#panel').hidden,`从目录返回地图（${width} ${scheme} ${lang}）`);
+          const histLen=await page.evaluate(()=>history.length);
+          check(histLen===startHistoryLen,'history length unchanged',histLen,startHistoryLen);
+          errors.push(...out.map(e=>'directory '+e));
+        }
+      }
+    }
+
+    // 3. Long sector name wrapping check (mutate one Wall Street sector name temporarily in memory).
+    {
+      for(const [width,height] of [[375,667],[390,844]]){
+        await setViewportAndWait(width,height);
+        await page.emulateMediaFeatures([{name:'prefers-reduced-motion',value:'reduce'}]);
+        for(const lang of ['zh','en']){
+          const out=[];
+          await page.evaluate(()=>{
+            const ws=DATA.crags.find(c=>c.key==='wall-street');
+            window.__origSec0Name=ws.sectors[0].name;
+            ws.sectors[0].name={
+              zh:'很长的中文分区名称用来验证在窄屏目录页和分段页头里能够自然折行而不被截断',
+              en:'Very Long Sandstone Buttress Sector Name To Verify Wrapping Without Clipping',
+            };
+          });
+          try {
+            await page.evaluate(lang=>{
+              __rr.changeLanguage(lang);
+              __rr.selectCrag('wall-street');
+              __rr.openPanel('wall-street');
+            },lang);
+            await waitCond(()=>!document.querySelector('#panel').hidden && __rr.S.sector===null && Boolean(document.querySelector('[data-action="sector:0"] .heading strong')),
+              `长名称目录打开（${width} ${lang}）`);
+            out.push(...await page.evaluate((lang,width)=>{
+              const $=s=>document.querySelector(s), rect=e=>e.getBoundingClientRect(), res=[];
+              const rowStrong=$('[data-action="sector:0"] .heading strong');
+              const cs=getComputedStyle(rowStrong);
+              if(rect(rowStrong).height <= parseFloat(cs.lineHeight)*1.3) res.push('dir long name did not wrap '+width+' '+lang);
+              if(rowStrong.scrollWidth > rowStrong.clientWidth+1) res.push('dir long name overflow '+width+' '+lang);
+              if($('#panelBody').scrollWidth > $('#panelBody').clientWidth+1) res.push('dir body overflow with long name '+width+' '+lang);
+              $('[data-action="sector:0"]').click();
+              return res;
+            },lang,width));
+            await waitCond(()=>__rr.S.sector===0 && !document.querySelector('#panelSubtitle').hidden,
+              `长名称分段页打开（${width} ${lang}）`);
+            out.push(...await page.evaluate((lang,width)=>{
+              const $=s=>document.querySelector(s), rect=e=>e.getBoundingClientRect(), res=[];
+              const title=$('#panelTitle'), tcs=getComputedStyle(title);
+              if(rect(title).height <= parseFloat(tcs.lineHeight)*1.3) res.push('sec long title did not wrap '+width+' '+lang);
+              if(title.scrollWidth > title.clientWidth+1) res.push('sec long title overflow '+width+' '+lang);
+              if($('#panel').scrollWidth > $('#panel').clientWidth+1) res.push('sec panel overflow with long title '+width+' '+lang);
+              $('#panelBack').click();
+              return res;
+            },lang,width));
+            await waitCond(()=>!document.querySelector('#panel').hidden && __rr.S.sector===null,
+              `长名称分段返回目录（${width} ${lang}）`);
+            await page.evaluate(()=>{ document.querySelector('#panelBack').click(); });
+            await waitCond(()=>document.querySelector('#panel').hidden,`长名称目录返回地图（${width} ${lang}）`);
+          } finally {
+            await page.evaluate(()=>{
+              const ws=DATA.crags.find(c=>c.key==='wall-street');
+              if(window.__origSec0Name) ws.sectors[0].name=window.__origSec0Name;
+              delete window.__origSec0Name;
+            });
+          }
+          errors.push(...out.map(e=>'directory '+e));
+        }
+      }
+
+      // 4. Real Wall Street 0-match sector -> emptySector + "查看全部 N 条" -> lists all N routes (zh & en).
+      await setViewportAndWait(390,844);
+      {
+        const out=[], check=(ok,...m)=>{if(!ok)out.push(m.join(' '));};
+        const emptyIdx=4;
+        const totalN=await page.evaluate(i=>DATA.crags.find(c=>c.key==='wall-street').sectors[i].routes.length,emptyIdx);
+        check(totalN===9,'wall-street sector 4 count',totalN);
+        for(const lang of ['zh','en']){
+          await page.evaluate(lang=>{
+            __rr.changeFilters(__rr.defaults());
+            __rr.changeLanguage(lang);
+            __rr.selectCrag('wall-street');
+            __rr.openPanel('wall-street');
+          },lang);
+          await waitCond(i=>!document.querySelector('#panel').hidden && __rr.S.sector===null && Boolean(document.querySelector('[data-action="sector:'+i+'"]')),
+            `空分区测试打开目录（${lang}）`,emptyIdx);
+          await page.evaluate(i=>{ document.querySelector('[data-action="sector:'+i+'"]').click(); },emptyIdx);
+          await waitCond(i=>__rr.S.sector===i && Boolean(document.querySelector('.primary.routeMore')),
+            `进入 0 符合分区（${lang}）`,emptyIdx);
+          out.push(...await page.evaluate((lang,emptyIdx,totalN)=>{
+            const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+            const res=[], check=(ok,...m)=>{if(!ok)res.push(m.join(' '));};
+            check(__rr.S.sector===emptyIdx,'empty sec entered',lang);
+            check(all('.rt').length===0,'empty sec 0 routes',lang);
+            const btn=$('.primary.routeMore');
+            const expectedEmpty=lang==='zh'?'本分区没有符合当前筛选的线路':'No routes in this sector match these filters';
+            const expectedBtn=lang==='zh'?`查看全部 ${totalN} 条`:`Show all ${totalN} routes`;
+            check(btn && btn.previousElementSibling?.textContent===expectedEmpty,'empty wording',lang,btn?.previousElementSibling?.textContent);
+            check(btn?.textContent===expectedBtn,'show all N wording',lang,btn?.textContent);
+            btn.click();
+            return res;
+          },lang,emptyIdx,totalN));
+          await waitCond((i,n)=>__rr.S.sector===i && document.querySelectorAll('.rt').length===n && !document.querySelector('.primary.routeMore'),
+            `展开 0 符合分区全部线路（${lang}）`,emptyIdx,totalN);
+          out.push(...await page.evaluate((lang,emptyIdx,totalN)=>{
+            const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+            const res=[], check=(ok,...m)=>{if(!ok)res.push(m.join(' '));};
+            const expectedEmpty=lang==='zh'?'本分区没有符合当前筛选的线路':'No routes in this sector match these filters';
+            check(__rr.S.sector===emptyIdx,'show all kept sector',lang);
+            check(all('.rt').length===totalN,'show all listed all N',lang,all('.rt').length,totalN);
+            check(!$('.primary.routeMore') && !$('#panelBody').innerText.includes(expectedEmpty),'empty cleared',lang);
+            $('#panelBack').click(); $('#panelBack').click();
+            return res;
+          },lang,emptyIdx,totalN));
+          await waitCond(()=>document.querySelector('#panel').hidden,`空分区测试关闭面板（${lang}）`);
+        }
+        const histLen=await page.evaluate(()=>{
+          __rr.changeFilters(__rr.defaults());
+          __rr.changeLanguage('zh');
+          return history.length;
+        });
+        check(histLen===startHistoryLen,'empty check history len',histLen,startHistoryLen);
+        errors.push(...out.map(e=>'directory '+e));
+      }
+
+      // 5. Double-click back from sector & from directory: stops on map, never leaves page, history.length unchanged.
+      {
+        const out=[], check=(ok,...m)=>{if(!ok)out.push(m.join(' '));};
+        await page.evaluate(()=>{
+          window.__doubleBackPops=0;
+          window.__onDoubleBackPop=()=>{ window.__doubleBackPops++; };
+          window.addEventListener('popstate',window.__onDoubleBackPop);
+          __rr.changeFilters(__rr.defaults());
+          __rr.changeLanguage('zh');
+          __rr.selectCrag('wall-street');
+          __rr.openPanel('wall-street');
+          document.querySelector('[data-action="sector:6"]').click();
+        });
+        try {
+          await waitCond(()=>!document.querySelector('#panel').hidden && __rr.S.sector===6,'连点返回前进入第 7 分区');
+          await page.evaluate(()=>{
+            window.__doubleBackStable=null;
+            document.querySelector('#panelBack').click();
+            document.querySelector('#panelBack').click();
+          });
+          await waitCond(()=>{
+            const ok=document.querySelector('#panel').hidden && __rr.S.sector===null &&
+              !document.querySelector('#card').hidden && !__rr.resizing && !__rr.map.isMoving();
+            if(!ok){ window.__doubleBackStable=null; return false; }
+            const snap=`${location.href}|${history.length}|${window.__doubleBackPops}`;
+            const settled=snap===window.__doubleBackStable;
+            window.__doubleBackStable=snap;
+            return settled;
+          },'从分区连点两次返回停在地图');
+          const secRes=await page.evaluate((href,len)=>({
+            stopped:document.querySelector('#panel').hidden && __rr.S.sector===null && !document.querySelector('#card').hidden,
+            href:location.href,len:history.length,pops:window.__doubleBackPops,
+            samePage:location.href===href && history.length===len && window.__doubleBackPops===0,
+          }),startHref,startHistoryLen);
+          check(secRes.stopped,'double-back from sector stopped on map');
+          check(secRes.samePage,'double-back from sector kept page & history',secRes.href,secRes.len,secRes.pops);
+          // Same from directory: double-click back stays on map without leaving page.
+          await page.evaluate(()=>{ __rr.openPanel('wall-street'); });
+          await waitCond(()=>!document.querySelector('#panel').hidden && __rr.S.sector===null,'连点返回前打开分区目录');
+          await page.evaluate(()=>{
+            window.__doubleBackStable=null;
+            document.querySelector('#panelBack').click();
+            document.querySelector('#panelBack').click();
+          });
+          await waitCond(()=>{
+            const ok=document.querySelector('#panel').hidden && __rr.S.sector===null &&
+              !document.querySelector('#card').hidden && !__rr.resizing && !__rr.map.isMoving();
+            if(!ok){ window.__doubleBackStable=null; return false; }
+            const snap=`${location.href}|${history.length}|${window.__doubleBackPops}`;
+            const settled=snap===window.__doubleBackStable;
+            window.__doubleBackStable=snap;
+            return settled;
+          },'从目录连点两次返回停在地图');
+          const dirRes=await page.evaluate((href,len)=>({
+            stopped:document.querySelector('#panel').hidden && __rr.S.sector===null && !document.querySelector('#card').hidden,
+            href:location.href,len:history.length,pops:window.__doubleBackPops,
+            samePage:location.href===href && history.length===len && window.__doubleBackPops===0,
+          }),startHref,startHistoryLen);
+          check(dirRes.stopped,'double-back from dir stopped on map');
+          check(dirRes.samePage,'double-back from dir kept page & history',dirRes.href,dirRes.len,dirRes.pops);
+        } finally {
+          await page.evaluate(()=>{
+            if(window.__onDoubleBackPop) window.removeEventListener('popstate',window.__onDoubleBackPop);
+            delete window.__onDoubleBackPop;
+          });
+        }
+        errors.push(...out.map(e=>'directory '+e));
+      }
+      assert.equal(page.url(),startHref,'连点两次返回不能离开当前页面');
+      assert.deepEqual(unexpectedNavs,[],'连点两次返回不应触发页面跳转');
+
+      // 6. Photo lightbox & filter drawer open/close preserve underlying directory and sector state & scroll position.
+      {
+        const out=[], check=(ok,...m)=>{if(!ok)out.push(m.join(' '));};
+        await page.evaluate(()=>{
+          __rr.changeFilters(__rr.defaults());
+          __rr.changeLanguage('zh');
+          __rr.selectCrag('wall-street');
+          __rr.openPanel('wall-street');
+        });
+        await waitCond(()=>!document.querySelector('#panel').hidden && __rr.S.sector===null && Boolean(document.querySelector('.sectors')),'弹层测试打开分区目录');
+        await waitScroll('#panelBody',140,'弹层测试目录页滚到 140');
+        const dirScroll=await page.evaluate(()=>document.querySelector('#panelBody').scrollTop);
+        check(dirScroll>0,'dir scroll positive',dirScroll);
+        // Lightbox on directory wall photos.
+        const hasDirPhoto=await page.evaluate(()=>{
+          const btn=document.querySelector('#panelBody .phs button');
+          if(!btn)return false;
+          btn.click();
+          return true;
+        });
+        check(hasDirPhoto,'dir has wall photo');
+        await waitOverlay('#light',true,'目录页打开照片放大层');
+        check(await page.evaluate(s=>!document.querySelector('#light').hidden && !document.querySelector('#panel').hidden &&
+          __rr.S.sector===null && Boolean(document.querySelector('.sectors')) && document.querySelector('#panelBody').scrollTop===s,dirScroll),'dir intact while light open');
+        await page.evaluate(()=>{ document.querySelector('#lightClose').click(); });
+        await waitOverlay('#light',false,'目录页关闭照片放大层');
+        check(await page.evaluate(s=>document.querySelector('#light').hidden && !document.querySelector('#panel').hidden &&
+          __rr.S.sector===null && Boolean(document.querySelector('.sectors')) && document.querySelector('#panelBody').scrollTop===s,dirScroll),'dir intact after light close');
+        // Filter drawer on directory.
+        await page.evaluate(()=>{ document.querySelector('#panelBody .summary').click(); });
+        await waitOverlay('#drawer',true,'目录页打开筛选抽屉');
+        check(await page.evaluate(s=>document.querySelector('#drawer').open && !document.querySelector('#panel').hidden &&
+          __rr.S.sector===null && Boolean(document.querySelector('.sectors')) && document.querySelector('#panelBody').scrollTop===s,dirScroll),'dir intact while drawer open');
+        await page.evaluate(()=>{ document.querySelector('#cancel').click(); });
+        await waitOverlay('#drawer',false,'目录页关闭筛选抽屉');
+        check(await page.evaluate(s=>!document.querySelector('#drawer').open && !document.querySelector('#panel').hidden &&
+          __rr.S.sector===null && Boolean(document.querySelector('.sectors')) && document.querySelector('#panelBody').scrollTop===s,dirScroll),'dir intact after drawer cancel');
+        // Enter sector 6, expand Nervous in Suburbia (has 12 photos), scroll, test both overlays.
+        await page.evaluate(()=>{ document.querySelector('[data-action="sector:6"]').click(); });
+        await waitCond(()=>__rr.S.sector===6 && Boolean(document.querySelector('.rt')),'弹层测试进入第 7 分区');
+        const hasRoute=await page.evaluate(()=>{
+          const d=document.querySelector('.rt');
+          if(!d)return false;
+          d.querySelector('summary').click();
+          return true;
+        });
+        check(hasRoute,'sector 6 has visible pick route');
+        await waitRouteExpanded(null,'弹层测试展开第 7 分区线路');
+        const expandedId=await page.evaluate(()=>document.querySelector('.rt[open]')?.id || '');
+        check(Boolean(expandedId) && await page.evaluate(id=>{
+          const d=document.getElementById(id);
+          return Boolean(d && d.open && d.querySelector('.body'));
+        },expandedId),'sector 6 route expanded');
+        await waitScroll('#panelBody',120,'弹层测试分段页滚到 120');
+        const secScroll=await page.evaluate(()=>document.querySelector('#panelBody').scrollTop);
+        check(secScroll>0,'sector 6 scroll positive',secScroll);
+        const hasSecPhoto=await page.evaluate(id=>{
+          const btn=document.getElementById(id)?.querySelector('.phs button');
+          if(!btn)return false;
+          btn.click();
+          return true;
+        },expandedId);
+        check(hasSecPhoto,'sector 6 expanded route has photo');
+        await waitOverlay('#light',true,'分段页打开照片放大层');
+        check(await page.evaluate((id,s)=>!document.querySelector('#light').hidden && !document.querySelector('#panel').hidden &&
+          __rr.S.sector===6 && Boolean(document.getElementById(id)?.open) && document.querySelector('#panelBody').scrollTop===s,expandedId,secScroll),'sector intact while light open');
+        await page.evaluate(()=>{ document.querySelector('#lightClose').click(); });
+        await waitOverlay('#light',false,'分段页关闭照片放大层');
+        check(await page.evaluate((id,s)=>document.querySelector('#light').hidden && !document.querySelector('#panel').hidden &&
+          __rr.S.sector===6 && Boolean(document.getElementById(id)?.open) && document.querySelector('#panelBody').scrollTop===s,expandedId,secScroll),'sector intact after light close');
+        await page.evaluate(()=>{ document.querySelector('.toolbar [data-action="filter"]').click(); });
+        await waitOverlay('#drawer',true,'分段页打开筛选抽屉');
+        check(await page.evaluate((id,s)=>document.querySelector('#drawer').open && !document.querySelector('#panel').hidden &&
+          __rr.S.sector===6 && Boolean(document.getElementById(id)?.open) && document.querySelector('#panelBody').scrollTop===s,expandedId,secScroll),'sector intact while drawer open');
+        await page.evaluate(()=>{ document.querySelector('#cancel').click(); });
+        await waitOverlay('#drawer',false,'分段页关闭筛选抽屉');
+        check(await page.evaluate((id,s)=>!document.querySelector('#drawer').open && !document.querySelector('#panel').hidden &&
+          __rr.S.sector===6 && Boolean(document.getElementById(id)?.open) && document.querySelector('#panelBody').scrollTop===s,expandedId,secScroll),'sector intact after drawer cancel');
+        await page.evaluate(()=>{ document.querySelector('#panelBack').click(); document.querySelector('#panelBack').click(); });
+        await waitCond(()=>document.querySelector('#panel').hidden,'弹层测试关闭找线面板');
+        check(await page.evaluate(len=>document.querySelector('#panel').hidden && history.length===len,startHistoryLen),'overlays cleaned up & history unchanged');
+        errors.push(...out.map(e=>'directory '+e));
+      }
+
+      // 7. Real-Chrome recommendation entry (default pick & bottom sector): back -> directory with row visible -> back -> map.
+      {
+        const out=[], check=(ok,...m)=>{if(!ok)out.push(m.join(' '));};
+        for(const [show,wantSector] of [['pick',6],['all',11]]){
+          await page.evaluate(show=>{
+            __rr.changeFilters({...__rr.defaults(),show});
+            __rr.changeLanguage('zh');
+            __rr.recommended('sport');
+          },show);
+          await waitCond(s=>!document.querySelector('#info').hidden && Boolean(document.querySelector(`#infoBody [data-action^="pick:wall-street:${s}:"]`)),
+            `推荐页列出 wall-street 第 ${wantSector+1} 分区（${show}）`,wantSector);
+          const pickInfo=await page.evaluate(s=>{
+            const wsPick=document.querySelector(`#infoBody [data-action^="pick:wall-street:${s}:"]`);
+            if(!wsPick)return null;
+            const [,crag,sec,idx]=wsPick.dataset.action.split(':');
+            wsPick.click();
+            return {crag,sec:+sec,idx:+idx};
+          },wantSector);
+          check(Boolean(pickInfo),'missing wall-street sport pick for sector',wantSector,show);
+          if(!pickInfo)continue;
+          const {crag,sec,idx}=pickInfo;
+          await waitCond((c,s)=>document.querySelector('#info').hidden && !document.querySelector('#panel').hidden &&
+            __rr.S.crag===c && __rr.S.sector===s && !__rr.map.isMoving(),
+            `从推荐进入 wall-street 第 ${sec+1} 分区（${show}）`,crag,sec);
+          await waitRouteExpanded(idx,`从推荐展开对应线路（${show}）`);
+          const pickCheck=await page.evaluate((c,s,i)=>{
+            const opened=document.querySelector('.rt[open]');
+            return {
+              panelOpen:document.querySelector('#info').hidden && !document.querySelector('#panel').hidden,
+              exactSector:__rr.S.crag===c && __rr.S.sector===s,
+              exactRoute:Boolean(opened && +opened.dataset.index===i),
+            };
+          },crag,sec,idx);
+          check(pickCheck.panelOpen,'pick opened panel',show);
+          check(pickCheck.exactSector,'pick entered exact sector',show);
+          check(pickCheck.exactRoute,'pick expanded exact route',show);
+          if(show==='all'){
+            // Language switch and filter change inside sector keep exact sector.
+            await page.evaluate(()=>{ __rr.changeLanguage('en'); });
+            await waitCond(s=>!document.querySelector('#panel').hidden && __rr.S.sector===s && document.querySelector('#panelBack').textContent==='‹ All sectors',
+              '推荐进入分段后切换英文',sec);
+            check(await page.evaluate(s=>!document.querySelector('#panel').hidden && __rr.S.sector===s && document.querySelector('#panelBack').textContent==='‹ All sectors',sec),'lang switch kept sector');
+            await page.evaluate(()=>{ __rr.changeLanguage('zh'); });
+            await waitCond(s=>!document.querySelector('#panel').hidden && __rr.S.sector===s && document.querySelector('#panelBack').textContent==='‹ 全部分区',
+              '推荐进入分段后切回中文',sec);
+            await page.evaluate(()=>{ document.querySelector('.toolbar [data-action="filter"]').click(); });
+            await waitOverlay('#drawer',true,'分段页打开筛选抽屉');
+            await page.evaluate(()=>{
+              document.querySelector('[data-action="display:all"]').click();
+              document.querySelector('#apply').click();
+            });
+            await waitOverlay('#drawer',false,'分段页应用筛选并关闭抽屉');
+            check(await page.evaluate(s=>!document.querySelector('#panel').hidden && __rr.S.sector===s,sec),'filter change kept sector');
+          }
+          // Back to directory: visited sector row must be visible inside #panelBody.
+          await page.evaluate(()=>{ document.querySelector('#panelBack').click(); });
+          await waitVisitedRowVisible(sec,`从推荐返回目录并滚到第 ${sec+1} 分区（${show}）`);
+          const backRes=await page.evaluate(s=>{
+            const bodyRect=document.querySelector('#panelBody').getBoundingClientRect();
+            const visitedRect=document.querySelector(`[data-action="sector:${s}"]`).getBoundingClientRect();
+            return {
+              inDir:!document.querySelector('#panel').hidden && __rr.S.sector===null,
+              visible:visitedRect.top>=bodyRect.top-1 && visitedRect.bottom<=bodyRect.bottom+1,
+              rects:[visitedRect.top,visitedRect.bottom,bodyRect.top,bodyRect.bottom],
+            };
+          },sec);
+          check(backRes.inDir,'pick back to directory',show);
+          check(backRes.visible,'pick back row visible',show,sec,JSON.stringify(backRes.rects));
+          if(show==='all'){
+            // Language switch and filter change on directory keep directory.
+            await page.evaluate(()=>{ __rr.changeLanguage('en'); });
+            await waitCond(()=>!document.querySelector('#panel').hidden && __rr.S.sector===null && document.querySelector('#panelBack').textContent==='‹ Map',
+              '目录页切换英文');
+            check(await page.evaluate(()=>!document.querySelector('#panel').hidden && __rr.S.sector===null),'lang switch kept directory');
+            await page.evaluate(()=>{ __rr.changeLanguage('zh'); });
+            await waitCond(()=>!document.querySelector('#panel').hidden && __rr.S.sector===null && document.querySelector('#panelBack').textContent==='‹ 地图',
+              '目录页切回中文');
+            await page.evaluate(()=>{ document.querySelector('#panelBody .summary').click(); });
+            await waitOverlay('#drawer',true,'目录页打开筛选抽屉（推荐流程）');
+            await page.evaluate(()=>{ document.querySelector('#apply').click(); });
+            await waitOverlay('#drawer',false,'目录页应用筛选并关闭抽屉（推荐流程）');
+            check(await page.evaluate(()=>!document.querySelector('#panel').hidden && __rr.S.sector===null),'filter kept directory');
+          }
+          // Back to map.
+          await page.evaluate(()=>{ document.querySelector('#panelBack').click(); });
+          await waitCond(()=>document.querySelector('#panel').hidden,`推荐流程从目录返回地图（${show}）`);
+          check(await page.evaluate(()=>document.querySelector('#panel').hidden),'dir back to map',show);
+        }
+        const flowEnd=await page.evaluate((href,len)=>{
+          __rr.changeFilters(__rr.defaults());
+          return {same:location.href===href && history.length===len,len:history.length};
+        },startHref,startHistoryLen);
+        check(flowEnd.same,'pick flow kept page & history',flowEnd.len,startHistoryLen);
+        errors.push(...out.map(e=>'directory '+e));
+      }
+
+      // 8. Real viewport rotation (390×844 -> 844×390 -> 390×844) with directory open and with sector + expanded route open.
+      // 8a. Rotate while directory is open.
+      await setViewportAndWait(390,844);
+      await page.evaluate(()=>{
+        __rr.changeFilters(__rr.defaults());
+        __rr.changeLanguage('zh');
+        __rr.selectCrag('wall-street');
+        __rr.openPanel('wall-street');
+      });
+      await waitCond(()=>!document.querySelector('#panel').hidden && __rr.S.sector===null && Boolean(document.querySelector('.sectors')) && !__rr.map.isMoving(),
+        '转屏前打开分区目录');
+      for(const [w,h] of [[844,390],[390,844]]){
+        await setViewportAndWait(w,h);
+        const dirRotIssues=await page.evaluate((w,h)=>{
+          const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+          const out=[], check=(ok,...m)=>{if(!ok)out.push(['rot-dir',w,h,...m].join(' '));};
+          check(!$('#panel').hidden && __rr.S.crag==='wall-street' && __rr.S.sector===null,'dir stayed open');
+          check(all('.sectors .listRow').length===12,'dir rows kept');
+          check($('#panel').scrollWidth<=$('#panel').clientWidth+1,'panel overflow');
+          check($('#panelBody').scrollWidth<=$('#panelBody').clientWidth+1,'body overflow');
+          check(document.documentElement.scrollWidth<=innerWidth+1,'doc overflow');
+          for(const btn of all('.sectors .listRow'))
+            check(btn.scrollWidth<=btn.clientWidth+1,'row overflow',btn.innerText.slice(0,25));
+          check(Math.abs($('#panel header').getBoundingClientRect().top)<1,'header fixed');
+          return out;
+        },w,h);
+        errors.push(...dirRotIssues.map(e=>'directory '+e));
+      }
+      // 8b. Rotate while sector 6 is open with an expanded route.
+      await page.evaluate(()=>{ document.querySelector('[data-action="sector:6"]').click(); });
+      await waitCond(()=>__rr.S.sector===6 && Boolean(document.querySelector('.rt')),'转屏前进入第 7 分区');
+      await page.evaluate(()=>{ document.querySelector('.rt summary').click(); });
+      await waitRouteExpanded(null,'转屏前展开第 7 分区线路');
+      const expandedRouteId=await page.evaluate(()=>document.querySelector('.rt[open]')?.id || '');
+      assert.ok(expandedRouteId,'sector 6 应展开一条线路');
+      for(const [w,h] of [[844,390],[390,844]]){
+        await setViewportAndWait(w,h);
+        const secRotIssues=await page.evaluate((w,h,id)=>{
+          const $=s=>document.querySelector(s);
+          const out=[], check=(ok,...m)=>{if(!ok)out.push(['rot-sec',w,h,...m].join(' '));};
+          const d=document.getElementById(id);
+          check(!$('#panel').hidden && __rr.S.crag==='wall-street' && __rr.S.sector===6,'sec stayed open');
+          check(d && d.open && !!d.querySelector('.body'),'expanded route stayed open');
+          check($('#panelBack').textContent==='‹ 全部分区' && !$('#panelSubtitle').hidden,'sec header intact');
+          check($('#panel').scrollWidth<=$('#panel').clientWidth+1,'panel overflow');
+          check($('#panelBody').scrollWidth<=$('#panelBody').clientWidth+1,'body overflow');
+          check(document.documentElement.scrollWidth<=innerWidth+1,'doc overflow');
+          check(d && d.scrollWidth<=d.clientWidth+1,'expanded route overflow');
+          check(Boolean($('#range')?.textContent.trim()),'range caption present');
+          check(Math.abs($('#panel header').getBoundingClientRect().top)<1,'header fixed');
+          return out;
+        },w,h,expandedRouteId);
+        errors.push(...secRotIssues.map(e=>'directory '+e));
+      }
+      await page.evaluate(()=>{ document.querySelector('#panelBack').click(); document.querySelector('#panelBack').click(); });
+      await waitCond(()=>document.querySelector('#panel').hidden,'转屏测试后关闭面板');
+      assert.equal(await page.evaluate(()=>history.length),startHistoryLen,'整个目录流程历史条数不应变化');
+      assert.deepEqual(unexpectedNavs,[],'整个目录流程不应触发跳转');
+      page.off('framenavigated',onNav);
+
+      // 9. Reload while on directory and while inside a sector: starts on map, re-enter dir -> 1 back returns to map, history unchanged.
+      for(const enterSector of [false,true]){
+        await page.evaluate(enterSector=>{
+          __rr.selectCrag('wall-street');
+          __rr.openPanel('wall-street');
+          if(enterSector)document.querySelector('[data-action="sector:3"]').click();
+        },enterSector);
+        await waitCond(sec=>!document.querySelector('#panel').hidden && (sec ? __rr.S.sector===3 : __rr.S.sector===null),
+          `刷新前打开${enterSector?'分段':'目录'}`,enterSector);
+        await page.reload();
+        await page.addStyleTag({content:testFont});
+        await waitCond(()=>Boolean(window.__rr?.map && !document.querySelector('#card').hidden && !__rr.resizing && !__rr.map.isMoving()),
+          `刷新后地图就绪（enterSector=${enterSector}）`);
+        const reloadIssues=[];
+        reloadIssues.push(...await page.evaluate((enterSector,startHistoryLen)=>{
+          const $=s=>document.querySelector(s), out=[];
+          if(!$('#panel').hidden)out.push('reload did not start on map '+enterSector);
+          if(history.state!==null)out.push('reload left history.state '+enterSector);
+          if(history.length!==startHistoryLen)out.push('reload changed history.length '+enterSector);
+          __rr.selectCrag('wall-street');
+          __rr.openPanel('wall-street');
+          return out;
+        },enterSector,startHistoryLen));
+        await waitCond(()=>!document.querySelector('#panel').hidden && __rr.S.sector===null,`刷新后重进目录（enterSector=${enterSector}）`);
+        reloadIssues.push(...await page.evaluate(enterSector=>{
+          const $=s=>document.querySelector(s), out=[];
+          if($('#panel').hidden || __rr.S.sector!==null)out.push('re-enter dir failed '+enterSector);
+          $('#panelBack').click();
+          return out;
+        },enterSector));
+        await waitCond(()=>document.querySelector('#panel').hidden,`刷新后重进目录一次返回地图（enterSector=${enterSector}）`);
+        reloadIssues.push(...await page.evaluate((enterSector,startHistoryLen)=>{
+          const $=s=>document.querySelector(s), out=[];
+          if(!$('#panel').hidden)out.push('one back after reload did not return to map '+enterSector);
+          if(history.length!==startHistoryLen)out.push('back after reload changed history.length '+enterSector);
+          return out;
+        },enterSector,startHistoryLen));
+        errors.push(...reloadIssues.map(e=>'directory '+e));
+      }
+
+      // 10. Pre-existing stale directory history entries from older versions are untouched and ignored on reload & browser Back.
+      await page.evaluate(()=>{
+        history.pushState({directory:'wall-street',sector:null},'');
+        history.pushState({directory:'wall-street',sector:2},'');
+      });
+      await page.reload();
+      await page.addStyleTag({content:testFont});
+      await waitCond(()=>Boolean(window.__rr?.map && !document.querySelector('#card').hidden && !__rr.resizing && !__rr.map.isMoving()),
+        '旧历史条目刷新后地图就绪');
+      {
+        const staleIssues=[];
+        staleIssues.push(...await page.evaluate(()=>{
+          const $=s=>document.querySelector(s), out=[];
+          if(!$('#panel').hidden)out.push('stale reload opened panel');
+          if(history.state?.directory!=='wall-street' || history.state?.sector!==2)out.push('stale reload mutated history.state');
+          __rr.selectCrag('wall-street');
+          __rr.openPanel('wall-street');
+          return out;
+        }));
+        await waitCond(()=>!document.querySelector('#panel').hidden && __rr.S.sector===null,'旧历史条目场景重进目录');
+        await page.evaluate(()=>{ document.querySelector('#panelBack').click(); });
+        await waitCond(()=>document.querySelector('#panel').hidden,'旧历史条目场景一次返回地图');
+        staleIssues.push(...await page.evaluate(()=>{
+          const $=s=>document.querySelector(s), out=[];
+          if(!$('#panel').hidden)out.push('stale reload one back failed');
+          if(history.state?.sector!==2)out.push('stale back touched history');
+          window.__stalePopped=false;
+          window.__staleStable=null;
+          window.addEventListener('popstate',()=>{ window.__stalePopped=true; },{once:true});
+          history.back();
+          return out;
+        }));
+        await waitCond(()=>{
+          if(!window.__stalePopped)return false;
+          const snap=`${document.querySelector('#panel').hidden}|${history.state?.directory}|${history.state?.sector}`;
+          const ok=snap===window.__staleStable;
+          window.__staleStable=snap;
+          return ok;
+        },'旧历史条目浏览器后退完成');
+        staleIssues.push(...await page.evaluate(()=>{
+          const $=s=>document.querySelector(s), out=[];
+          if(!$('#panel').hidden)out.push('stale browser back opened panel');
+          if(history.state?.directory!=='wall-street' || history.state?.sector!==null)out.push('stale browser back mutated history.state');
+          return out;
+        }));
+        errors.push(...staleIssues.map(e=>'directory '+e));
+      }
+    }
+  } finally {
+    await page.close();
+    server.close();
+  }
+}
+
+async function checkOfflineStorageLayout(browser,errors) {
+  const {createServer}=await import('node:http');
+  const rawHtml=readFileSync('site/moab/index.html','utf8');
+  const html=rawHtml.replace('<script data-shell="app.js">',`<script>
+    DATA.crags = [DATA.crags[0]];
+    DATA.crags[0].sectors = [DATA.crags[0].sectors[0]];
+    DATA.crags[0].sectors[0].routes = [DATA.crags[0].sectors[0].routes[0]];
+    DATA.crags[0].sectors[0].ph = [];
+    DATA.crags[0].sectors[0].routes[0].ph = [];
+    DATA.crags[0].ph = Array.from({length:17},(_,i)=>({u:'https://example.org/chrome-p'+(i+1)+'.jpg'}));
+    DATA.offline = {
+      boxes:{big:[38.5,-109.6,38.51,-109.59]},
+      plan:[['sat','big',10,10],['topo','big',10,10],['dem','big',10,10]],
+      counts:{sat:1,topo:1,dem:1,photos:17},
+    };
+  </script><script data-shell="app.js">`).replace('window.__rr = {',
+    'window.__rr = {get downloading(){return downloading},get offline(){return offline},changeLanguage,');
+  const server=createServer((req,res)=>{
+    const path=req.url.split('?')[0];
+    if(path==='/moab/'||path==='/moab/index.html'){
+      res.setHeader('content-type','text/html; charset=utf-8');
+      return res.end(html);
+    }
+    res.writeHead(404).end();
+  });
+  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+  const origin='http://127.0.0.1:'+server.address().port;
+  const page=await browser.newPage();
+  page.on('pageerror',e=>errors.push('storage '+e.message));
+  try {
+    await page.setViewport({width:390,height:844,isMobile:true,hasTouch:true,deviceScaleFactor:2});
+    await page.evaluateOnNewDocument(()=>{
+      localStorage.clear();
+      localStorage.setItem('cm-lang','zh');
+      // Disable WebGL so MapLibre makes no background tile fetches; only offline download uses fetch.
+      const get=HTMLCanvasElement.prototype.getContext;
+      HTMLCanvasElement.prototype.getContext=function(kind,...args){
+        return kind.includes('webgl')?null:get.call(this,kind,...args);
+      };
+      const stored=new Map(), activeWatchdogs=new Set();
+      const WATCHDOG_MS=10000;
+      const ctrl={
+        mode:'quota',failAt:5,putCalls:0,quotaHit:false,fetchSeq:0,
+        fetched:[],afterQuota:[],aborted:[],queued:[],
+        pendingChecks:0,receivedChecks:0,completedChecks:0,checkErrors:[],watchdogErrors:[],
+      };
+      const resetCtrl=(mode,failAt=0)=>{
+        for(const id of activeWatchdogs)clearTimeout(id);
+        activeWatchdogs.clear();
+        ctrl.mode=mode; ctrl.failAt=failAt; ctrl.putCalls=0; ctrl.quotaHit=false; ctrl.fetchSeq=0;
+        ctrl.fetched.length=0; ctrl.afterQuota.length=0; ctrl.aborted.length=0; ctrl.queued.length=0;
+        ctrl.watchdogErrors.length=0;
+      };
+      window.__offTest={ctrl,stored,activeWatchdogs,resetCtrl};
+      const OrigMC=window.MessageChannel;
+      window.MessageChannel=function MessageChannel(){
+        const ch=new OrigMC();
+        let finished=false, handler=null;
+        const done=()=>{
+          if(finished)return;
+          finished=true;
+          queueMicrotask(()=>queueMicrotask(()=>{
+            ctrl.completedChecks++;
+            ctrl.pendingChecks=Math.max(0,ctrl.pendingChecks-1);
+          }));
+        };
+        const port1={
+          set onmessage(fn){
+            handler=fn;
+            ch.port1.onmessage=fn?(ev=>{
+              try{return fn(ev);}
+              finally{done();}
+            }):null;
+          },
+          get onmessage(){return handler;},
+          close(){
+            ch.port1.close();
+            ch.port2.close();
+            done();
+          },
+        };
+        return {port1,port2:ch.port2};
+      };
+      const pump=()=>{
+        if(ctrl.mode!=='quota'||ctrl.quotaHit)return;
+        if(ctrl.queued.length && ctrl.queued[0].seq<ctrl.failAt){
+          const next=ctrl.queued.shift();
+          if(!next.aborted)next.deliver();
+        }
+      };
+      Object.defineProperty(window,'caches',{configurable:true,value:{
+        async open(){
+          if(!window.__rr?.downloading)ctrl.pendingChecks++;
+          return {
+            async keys(){ return [...stored.keys()].map(url=>({url})); },
+            async put(url,res){
+              ctrl.putCalls++;
+              if(ctrl.mode && ctrl.putCalls===ctrl.failAt){
+                if(ctrl.mode==='quota'){
+                  ctrl.quotaHit=true;
+                  throw new DOMException('Quota exceeded','QuotaExceededError');
+                }
+                throw new TypeError('write failed');
+              }
+              stored.set(url,res);
+              queueMicrotask(pump);
+            },
+          };
+        },
+      }});
+      Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:{
+        controller:{
+          postMessage(msg,[port]){
+            ctrl.receivedChecks++;
+            if(msg.type!==DATA.cachePrefix+'-check-shell')ctrl.checkErrors.push('unexpected '+msg.type);
+            queueMicrotask(()=>port.postMessage({type:DATA.cachePrefix+'-shell-status',ready:true}));
+          },
+        },
+        register:async()=>({}),
+        addEventListener(){},
+      }});
+      Object.defineProperty(navigator,'storage',{configurable:true,value:{persist:async()=>true}});
+      window.fetch=(url,opts={})=>{
+        const {signal}=opts;
+        if(ctrl.quotaHit)ctrl.afterQuota.push(url);
+        ctrl.fetched.push(url);
+        const seq=ctrl.fetchSeq++;
+        if(signal?.aborted)return Promise.reject(new DOMException('Aborted','AbortError'));
+        if(ctrl.watchdogErrors.length)return Promise.reject(new Error(ctrl.watchdogErrors[0]));
+        return new Promise((resolve,reject)=>{
+          let done=false, watchdog=null;
+          const finish=()=>{
+            if(watchdog){clearTimeout(watchdog);activeWatchdogs.delete(watchdog);watchdog=null;}
+            signal?.removeEventListener('abort',onAbort);
+          };
+          const deliver=()=>{if(done)return;done=true;finish();resolve(new Response('ok'));};
+          const onAbort=()=>{if(done)return;done=true;finish();ctrl.aborted.push(url);reject(new DOMException('Aborted','AbortError'));};
+          const armWatchdog=reason=>{
+            watchdog=setTimeout(()=>{
+              if(done)return;
+              done=true;finish();
+              const msg=`浏览器离线下载请求超时（${WATCHDOG_MS}ms），${reason}：seq=${seq} ${url}`;
+              ctrl.watchdogErrors.push(msg);
+              reject(new Error(msg));
+            },WATCHDOG_MS);
+            activeWatchdogs.add(watchdog);
+          };
+          signal?.addEventListener('abort',onAbort,{once:true});
+          if(ctrl.mode==='quota'){
+            if(seq===0){queueMicrotask(deliver);return;}
+            if(seq<ctrl.failAt){
+              armWatchdog('等待前一项写入后放行或中止');
+              ctrl.queued.push({seq,deliver,get aborted(){return done;}});
+              return;
+            }
+            // Stay parked until AbortSignal aborts; 10s watchdog only prevents hanging forever and fails the test.
+            armWatchdog('等待写满后被中止');
+            return;
+          }
+          queueMicrotask(deliver);
+        });
+      };
+    });
+    await page.goto(origin+'/moab/');
+    await page.addStyleTag({content:testFont});
+    await page.waitForFunction(()=>Boolean(window.__rr && !document.querySelector('#card').hidden),{timeout:10000});
+    const waitOffline = async (expectedText, expectedDisabled, what) => {
+      try {
+        await page.waitForFunction((text, disabled) => {
+          const {ctrl} = window.__offTest;
+          if (ctrl.checkErrors.length || ctrl.watchdogErrors.length) return true;
+          const btn = document.querySelector('#offGo');
+          return !__rr.downloading && Boolean(__rr.offline) &&
+            ctrl.pendingChecks === 0 && ctrl.completedChecks >= ctrl.receivedChecks &&
+            Boolean(btn) && btn.disabled === disabled && btn.textContent === text;
+        }, {timeout:10000}, expectedText, expectedDisabled);
+      } catch (e) {
+        const snap = await page.evaluate(() => {
+          const {ctrl} = window.__offTest, btn = document.querySelector('#offGo');
+          return {
+            downloading: __rr.downloading, offline: Boolean(__rr.offline),
+            pending: ctrl.pendingChecks, received: ctrl.receivedChecks, completed: ctrl.completedChecks,
+            offGo: btn?.textContent, disabled: btn?.disabled,
+            checkErrors: ctrl.checkErrors, watchdogErrors: ctrl.watchdogErrors,
+          };
+        });
+        throw new Error(`等待超时（10s）：${what}（${JSON.stringify(snap)}，${e.message}）`);
+      }
+      const errSnap = await page.evaluate(() => {
+        const {ctrl, activeWatchdogs} = window.__offTest;
+        return {checkErrors:[...ctrl.checkErrors], watchdogErrors:[...ctrl.watchdogErrors], timers:activeWatchdogs.size};
+      });
+      if (errSnap.checkErrors.length) throw new Error(`浏览器离线检查消息异常：${errSnap.checkErrors.join('; ')}`);
+      if (errSnap.watchdogErrors.length) throw new Error(errSnap.watchdogErrors.join('\n'));
+      if (errSnap.timers !== 0) throw new Error(`离线下载结束后残留 ${errSnap.timers} 个未清理的兜底计时器（${what}）`);
+    };
+
+    const out=[], check=(ok,...m)=>{if(!ok)out.push(m.join(' '));};
+    const allUrls=await page.evaluate(()=>[...__rr.tileUrls(),...__rr.photoUrls()]);
+    check(allUrls.length===20,'total items 20',allUrls.length);
+    await page.evaluate(()=>{ document.querySelector('#openInfo').click(); });
+    await waitOffline('下载离线地图',false,'打开离线页等待初始状态检查完成');
+
+    // 1a. QuotaExceededError on 5th put -> 4 stored, 16 missing (plural).
+    await page.evaluate(()=>{ document.querySelector('#offGo').click(); });
+    await waitOffline('重试',false,'写满 4/20 后停下并切为重试');
+    {
+      const r=await page.evaluate(()=>{
+        const $=s=>document.querySelector(s), {ctrl,stored}=window.__offTest;
+        return {
+          afterQuota:ctrl.afterQuota.length, fetched:ctrl.fetched.length, aborted:ctrl.aborted.length,
+          stored:stored.size, offState:$('#offState').textContent, toast:$('#toast').textContent,
+        };
+      });
+      check(r.afterQuota===0,'chrome no fetch after quota',r.afterQuota);
+      check(r.fetched<allUrls.length,'chrome stopped early',r.fetched);
+      check(r.aborted>0,'chrome aborted inflight',r.aborted);
+      check(r.stored===4,'chrome preserved 4 stored',r.stored);
+      const zhMsg='手机存储空间不够，还缺 16 项。清出空间后再点重试。';
+      check(r.offState===zhMsg,'chrome zh offState',r.offState);
+      check(r.toast===zhMsg,'chrome zh toast',r.toast);
+    }
+    // Switch to en and verify plural storageFull wording.
+    await page.evaluate(()=>{ __rr.changeLanguage('en'); });
+    await waitOffline('Retry',false,'存储不足（16 项）切英文后状态检查完成');
+    {
+      const offState=await page.evaluate(()=>document.querySelector('#offState').textContent);
+      check(offState==='Not enough storage on this phone. 16 items still missing. Free up space, then tap Retry.',
+        'chrome en offState',offState);
+    }
+    // Retry -> only fetches the 16 missing items and finishes.
+    const missing16=await page.evaluate(urls=>{
+      const {stored,resetCtrl}=window.__offTest;
+      const before=new Set(stored.keys());
+      resetCtrl(null,0);
+      document.querySelector('#offGo').click();
+      return urls.filter(u=>!before.has(u));
+    },allUrls);
+    await waitOffline('Available offline',true,'补齐缺少的 16 项并完成离线');
+    {
+      const r=await page.evaluate(()=>{
+        const $=s=>document.querySelector(s), {ctrl,stored}=window.__offTest;
+        return {fetched:[...ctrl.fetched],stored:stored.size,offState:$('#offState').textContent,toast:$('#toast').textContent};
+      });
+      check(JSON.stringify([...r.fetched].sort())===JSON.stringify([...missing16].sort()),'chrome retry fetched only missing');
+      check(r.stored===20 && r.offState==='' && r.toast==='Available offline','chrome retry completed');
+    }
+
+    // 1b. QuotaExceededError on 20th put -> 19 stored, 1 missing (singular).
+    await page.evaluate(()=>{
+      const {stored,resetCtrl}=window.__offTest;
+      stored.clear();
+      resetCtrl('quota',20);
+      __rr.changeLanguage('en');
+    });
+    await waitOffline('Download 20 missing items',false,'单数场景重置后状态检查完成');
+    await page.evaluate(()=>{ document.querySelector('#offGo').click(); });
+    await waitOffline('Retry',false,'写满 19/20 后停下并切为 Retry');
+    {
+      const r=await page.evaluate(()=>{
+        const $=s=>document.querySelector(s), {ctrl,stored}=window.__offTest;
+        return {afterQuota:ctrl.afterQuota.length,stored:stored.size,offState:$('#offState').textContent,toast:$('#toast').textContent};
+      });
+      check(r.afterQuota===0,'chrome singular no fetch after quota',r.afterQuota);
+      check(r.stored===19,'chrome singular preserved 19 stored',r.stored);
+      const enSingular='Not enough storage on this phone. 1 item still missing. Free up space, then tap Retry.';
+      check(r.offState===enSingular && r.toast===enSingular,'chrome en singular',r.offState,r.toast);
+    }
+    await page.evaluate(()=>{ __rr.changeLanguage('zh'); });
+    await waitOffline('重试',false,'单数场景切中文后状态检查完成');
+    {
+      const offState=await page.evaluate(()=>document.querySelector('#offState').textContent);
+      check(offState==='手机存储空间不够，还缺 1 项。清出空间后再点重试。','chrome zh singular',offState);
+    }
+    const missingOne=await page.evaluate(urls=>{
+      const {stored,resetCtrl}=window.__offTest;
+      const miss=urls.filter(u=>!stored.has(u));
+      resetCtrl(null,0);
+      document.querySelector('#offGo').click();
+      return miss;
+    },allUrls);
+    await waitOffline('已离线',true,'单数场景补齐最后 1 项并完成离线');
+    {
+      const r=await page.evaluate(()=>{
+        const $=s=>document.querySelector(s), {ctrl,stored}=window.__offTest;
+        return {fetched:[...ctrl.fetched],stored:stored.size,offState:$('#offState').textContent,toast:$('#toast').textContent};
+      });
+      check(JSON.stringify(r.fetched)===JSON.stringify(missingOne),'chrome singular retry fetched only missing 1');
+      check(r.stored===20 && r.offState==='' && r.toast==='已离线','chrome singular retry completed');
+    }
+
+    // 2. Non-quota write error keeps original unavailable prompt and does not abort.
+    await page.evaluate(()=>{
+      const {stored,resetCtrl}=window.__offTest;
+      stored.clear();
+      resetCtrl('other',4);
+      __rr.changeLanguage('zh');
+    });
+    await waitOffline('补齐缺少的 20 项',false,'非配额错误场景重置后状态检查完成');
+    await page.evaluate(()=>{ document.querySelector('#offGo').click(); });
+    await waitOffline('重试',false,'非配额错误下载结束后切为重试');
+    {
+      const r=await page.evaluate(()=>{
+        const $=s=>document.querySelector(s), {ctrl,stored}=window.__offTest;
+        return {aborted:ctrl.aborted.length,fetched:ctrl.fetched.length,stored:stored.size,offState:$('#offState').textContent,toast:$('#toast').textContent};
+      });
+      check(r.aborted===0,'chrome other error did not abort',r.aborted);
+      check(r.fetched===20 && r.stored===19,'chrome other error continued all',r.fetched,r.stored);
+      const unavail='离线地图还没准备好，请联网后重试。';
+      check(r.offState===unavail && r.toast===unavail,'chrome other error kept original prompt',r.offState,r.toast);
+    }
+    errors.push(...out.map(e=>'storage '+e));
+  } finally {
+    await page.close();
+    server.close();
+  }
 }

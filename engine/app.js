@@ -93,8 +93,6 @@ const I18N = {
     "noneMatch": "当前筛选下 0 条 · 共 {0} 条",
     "solo": "其他",
     "bRules": "上限内指难度不超过抱石上限。超出上限或难度不明的线路归入范围外。上限内达到 2.75 星且至少 5 票的线路和编辑推荐列为高评分，保护评级 R、X 除外。",
-    "bPhotos": "预存全部抱石和分区照片。",
-    "rPhotos": "预存岩壁和分区照片，以及当前筛选范围内每条线路的前两张照片。",
     "order": "按步行路程从近到远编号",
     "matches": "上限内 {0} 条",
     "starCount": "★ {0} 条",
@@ -156,10 +154,11 @@ const I18N = {
     "checking": "正在检查…",
     "downloading": "下载中…",
     "unavailable": "离线地图还没准备好，请联网后重试。",
+    "storageFull": "手机存储空间不够，还缺 {0} 项。清出空间后再点重试。",
     "unsupported": "此浏览器无法保存离线地图。",
     "install": "先在 Safari 点分享，添加到主屏幕，从主屏幕打开后再下载。",
     "verify": "下完后开飞行模式再打开一次确认。",
-    "photoRule": "预存岩壁和分区照片、当前筛选范围内每条绳攀线前两张照片，以及全部抱石照片。",
+    "photoRule": "预存全部照片。",
     "three": "3D",
     "two": "2D",
     "loading": "加载",
@@ -200,6 +199,11 @@ const I18N = {
     "uncertain": "资料之间有出入或缺项，未能核实",
     "references": "依据：",
     "moreRoutes": "另有 {0} 条在当前筛选之外",
+    "moreInSector": "本分区另有 {0} 条在当前筛选之外",
+    "emptySector": "本分区没有符合当前筛选的线路",
+    "allSectors": "‹ 全部分区",
+    "sectorOrder": "面向岩壁从左到右 · 共 {0} 个分区 · {1} 条线",
+    "sectorPosition": "第 {0} / {1} 分区",
     "estimate": "约 {0} MB"
   },
   "en": {
@@ -282,8 +286,6 @@ const I18N = {
     "noneMatch": "0 match these filters · {0} total",
     "solo": "Other",
     "bRules": "Problems above your limit or with unknown grades are out of range. Among problems within your limit, editor’s picks and those with at least 2.75 stars and 5 votes are top rated, except R and X.",
-    "bPhotos": "Includes all boulder, sector and problem photos.",
-    "rPhotos": "Includes crag and sector photos and the first two photos of each in-range route shown by your filters.",
     "order": "Numbered by walking distance, nearest first",
     "matches": "{0} within your limit",
     "starCount": "★ {0} top rated",
@@ -345,10 +347,11 @@ const I18N = {
     "checking": "Checking…",
     "downloading": "Downloading…",
     "unavailable": "Offline maps are not ready. Connect and try again.",
+    "storageFull": "Not enough storage on this phone. {0} item{0:|s} still missing. Free up space, then tap Retry.",
     "unsupported": "This browser cannot save offline maps.",
     "install": "In Safari, tap Share, then Add to Home Screen. Open from the Home Screen before downloading.",
     "verify": "After downloading, reopen in airplane mode to check.",
-    "photoRule": "Includes crag and sector photos, the first two photos of each in-range roped route shown by your filters, and all bouldering photos.",
+    "photoRule": "Includes all photos.",
     "three": "3D",
     "two": "2D",
     "loading": "Loading",
@@ -389,6 +392,11 @@ const I18N = {
     "oneSource": "These notes come from a single source and have not been cross-checked.",
     "references": "Sources: ",
     "moreRoutes": "{0} more route{0:|s} outside your filters",
+    "moreInSector": "{0} more route{0:|s} in this sector outside your filters",
+    "emptySector": "No routes in this sector match these filters",
+    "allSectors": "‹ All sectors",
+    "sectorOrder": "Facing the wall · Left to right · {0} sectors · {1} routes",
+    "sectorPosition": "Sector {0} of {1}",
     "estimate": "About {0} MB"
   }
 };
@@ -534,30 +542,27 @@ function tileManifest() {
   return tileList = out;
 }
 const tileUrls = () => [...tileManifest().keys()];
+let photoList;
 function photoUrls() {
-  const out = new Set();
-  function add(list, limit = Infinity) {
+  if (photoList) return photoList;
+  const out = new Set(), tiles = tileManifest();
+  function add(list) {
     for (const p of list) {
       const url = canonical(p?.u);
-      if (!url) continue;
-      if (!tileManifest().has(url)) out.add(url);
-      if (!--limit) break;
+      if (url && !tiles.has(url)) out.add(url);
     }
   }
   for (const c of D.crags) {
     add(c.ph);
     for (const s of c.sectors) {
       add(s.ph);
-      for (const r of s.routes) {
-        if (r.k === 'boulder') add(r.ph);
-        else if (r.tier !== 'out' && visible(r)) add(r.ph,2);
-      }
+      for (const r of s.routes) add(r.ph);
     }
   }
-  return [...out];
+  return photoList = [...out];
 }
 function offlineSize() {
-  const kb = [...tileManifest().values()].reduce((a,b) => a+b,0) + photoUrls().length * 120;
+  const kb = [...tileManifest().values()].reduce((a,b) => a+b,0) + photoUrls().length * 35;
   return t('estimate', Math.round(kb / 10000) * 10);
 }
 const TILE_CACHE = D.cachePrefix + '-data-v1';
@@ -1238,9 +1243,9 @@ function filterScope(p) {
   return p.kind === 'rope' && here().some(c => routes(c).some(r => r.k === 'boulder')) ? 'mixed' : p.kind;
 }
 function matchCount(c, full = false) {
-  const {matches,total} = c.count;
+  const {matches,total} = c.count || {matches:c.routes.filter(r => r.tier !== 'out').length,total:c.routes.length};
   if (matches) return t(full ? 'counts' : 'matches',matches,total);
-  const rs = routes(c);
+  const rs = c.routes || routes(c);
   const canSet = filters.t < 0 && rs.every(trad) && rs.some(r => classify(r,{...filters,t:limits.t}).tier !== 'out');
   return t(canSet ? 'tradCount' : 'noneMatch',total);
 }
@@ -1384,8 +1389,7 @@ function changeFilters(next) {
     const body = $('#infoBody'), scroll = body.scrollTop;
     recommended(S.tab);
     body.scrollTop = scroll;
-  } else if (!$('#panel').hidden) openPanel(S.crag,true);
-  checkOffline(false,true);
+  } else if (!$('#panel').hidden) renderPanel(true);
 }
 function openFilters(focusTrad) {
   draft = { ...filters, types: [...filters.types] };
@@ -1433,7 +1437,8 @@ function renderOptions() {
     }).filter(Boolean).join('<br>')}</small>`;
   const matches = r => visible(classify(r,f),f);
   if (!$('#panel').hidden) {
-    const wall = CRAG[S.crag], count = wall.sectors[S.sector].routes.filter(matches).length;
+    const wall = CRAG[S.crag], rs = S.sector === null ? routes(wall) : wall.sectors[S.sector].routes;
+    const count = rs.filter(matches).length;
     $('#apply').textContent = t(isB(wall) ? 'problemResults' : 'routeResults',count);
     return;
   }
@@ -1512,11 +1517,11 @@ function routeBody(sec,i) {
     ${refs ? '<small>'+t('references')+refs+'</small>' : ''}
     ${r.fa?.trim() && !/^(unknown|n\/?a|\?)$/i.test(r.fa.trim()) ? '<small>'+t('fa')+esc(r.fa)+'</small>' : ''}</div></div>`;
 }
-function moreRoutes(rs) {
+function moreRoutes(rs, multi) {
   const hidden = rs.filter(r => !visible(r)).length;
   if (!hidden) return '';
   if (hidden === rs.length) return button('show:all',t(rs.every(r => r.k === 'boulder') ? 'allProblems' : 'allRoutes',hidden),'primary routeMore');
-  return entry('show:all',t('moreRoutes',hidden),'showAll','routeMore');
+  return entry('show:all',t(multi ? 'moreInSector' : 'moreRoutes',hidden),'showAll','routeMore');
 }
 function showRoute(i) {
   const c = CRAG[S.crag], sec = c.sectors[S.sector], r = scopedRoute(sec.routes[i],effectiveFilters(filters,isB(c) && 'boulder'));
@@ -1559,7 +1564,7 @@ function layoutOrder() {
 }
 function measureText() {
   measureSummary(document);
-  if (!$('#panel').hidden) layoutOrder();
+  if (!$('#panel').hidden && S.sector !== null) layoutOrder();
 }
 document.fonts?.ready.then(measureText);
 let landscape = innerWidth > innerHeight, resizeTimer;
@@ -1578,26 +1583,64 @@ window.addEventListener('resize', () => {
     queueRelabel();
   }, 100);
 });
-function openPanel(key, restore = false) {
-  const c = CRAG[key], sec = c.sectors[S.sector], f = effectiveFilters(filters,isB(c) && 'boulder');
+function openPanel(key, sector) {
+  const directory = hasDirectory(CRAG[key]);
+  if (sector === undefined) sector = directory ? null : S.sector;
+  if (directory && sector !== null) S.directoryScroll = $('#panel').hidden ? 0 : $('#panelBody').scrollTop;
+  S.sector = sector;
+  renderPanel();
+}
+const SECTOR_TAB_LIMIT = 5;
+const hasDirectory = c => c.sectors.length > SECTOR_TAB_LIMIT;
+function panelPhotos(c,ph) {
+  return ph.length ? '<small>'+t(isB(c) ? 'rockPhoto' : 'wallPhoto')+'</small>'+photos(ph) : '';
+}
+function routeSources(c,url) {
+  return `<small id="routeSources">${t('credits')} ${esc(D.built)} ${source(url,t(isB(c) ? 'boulderLink' : 'wallLink'))}</small>`;
+}
+function sectorDirectory(c,f) {
+  const groups = c.sectors.map(s => s.routes.map(r => scopedRoute(r,f)));
+  const rs = groups.flat();
+  return summary(isB(c),filterKind() === 'mixed',f) +
+    `<small>${t('sectorOrder',groups.length,rs.length)}</small>
+    <div class="list box sectors">${groups.map((routes,i) =>
+      row('sector:'+i,esc(local(c.sectors[i].name)),esc(matchCount({routes},true)),
+        routes.filter(r => r.tier === 'pick').length,`<span class="no">${i+1}</span>`)).join('')}</div>
+    ${filterNotice(rs)}${panelPhotos(c,validPhotos(c.ph))}${routeSources(c,c.url)}`;
+}
+function renderPanel(restore = false) {
+  const c = CRAG[S.crag], f = effectiveFilters(filters,isB(c) && 'boulder');
+  const sec = S.sector === null ? null : c.sectors[S.sector];
+  const multi = c.sectors.length > 1, detail = hasDirectory(c) && sec !== null;
+  const body = $('#panelBody'), scroll = body.scrollTop;
+  $('#panelBack').textContent = t(detail ? 'allSectors' : 'map');
+  $('#panelTitle').textContent = detail ? local(sec.name) : nameOf(c);
+  $('#panelSubtitle').hidden = !detail;
+  $('#panelSubtitle').textContent = detail ? join([nameOf(c),t('sectorPosition',S.sector+1,c.sectors.length)]) : '';
+  $('#panel').hidden = false;
+  if (sec === null) {
+    body.innerHTML = sectorDirectory(c,f);
+    measureSummary(body);
+    body.scrollTop = restore ? scroll : 0;
+    return;
+  }
   const rs = sec.routes.map(r => scopedRoute(r,f));
   const sectorPhotos = validPhotos(sec.ph);
-  const ph = sectorPhotos.length ? sectorPhotos : validPhotos(c.ph);
-  $('#panelTitle').textContent = nameOf(c);
-  const body = $('#panelBody'), scroll = body.scrollTop;
+  const ph = detail || sectorPhotos.length ? sectorPhotos : validPhotos(c.ph);
+  const note = textBlock('',sec.note?.note);
   const expanded = restore ? [...body.querySelectorAll('.rt[open]')].map(d => d.id) : [];
-  body.innerHTML = (c.sectors.length > 1 ? '<div class="sectabs">'+c.sectors.map((s,i) =>
-    button('sector:'+i,esc(s.name),'',S.sector === i)).join('')+'</div>' : '') +
+  body.innerHTML = (multi && !detail ? '<div class="sectabs">'+c.sectors.map((s,i) =>
+    button('sector:'+i,esc(local(s.name)),'',S.sector === i)).join('')+'</div>' : '') +
     `<div class="toolbar">${choices('show',displayChoices(true),[filters.show])}${button('filter',t('filters'))}</div>
+    ${detail ? note : ''}
     <div class="sequence"><small>${t(!sec.ordered ? 'sourceOrder' : isB(c) ? 'around' : 'sequence')} · <span id="range"></span></small>${sequence(rs)}</div>
-    ${ph.length ? '<small>'+t(isB(c) ? 'rockPhoto' : 'wallPhoto')+'</small>'+photos(ph) : ''}
-    ${textBlock('',sec.note?.note)}
+    ${panelPhotos(c,ph)}
+    ${detail ? '' : note}
     ${filterNotice(rs)}
-    ${rs.some(r=>visible(r)) ? '' : '<p>'+t('empty')+'</p>'}
+    ${rs.some(r=>visible(r)) ? '' : '<p>'+t(multi ? 'emptySector' : 'empty')+'</p>'}
     ${rs.map((r,i) => visible(r) ? routeCard(r,i) : '').join('')}
-    ${moreRoutes(rs)}
-    <small id="routeSources">${t('credits')} ${esc(D.built)} ${source(sec.url,t(isB(c) ? 'boulderLink' : 'wallLink'))}</small>`;
-  $('#panel').hidden = false;
+    ${moreRoutes(rs,multi)}
+    ${routeSources(c,sec.url)}`;
   body.scrollTop = 0;
   $('button.on', $('.sectabs') || $('.toolbar')).scrollIntoView({inline:'nearest',block:'nearest'});
   layoutOrder();
@@ -1609,7 +1652,17 @@ function openPanel(key, restore = false) {
   }
   if (restore) body.scrollTop = scroll;
 }
-$('#panelBack').onclick = () => { $('#panel').hidden = true; };
+$('#panelBack').onclick = () => {
+  if (S.sector === null || !hasDirectory(CRAG[S.crag])) {
+    $('#panel').hidden = true;
+    return;
+  }
+  const previous = S.sector;
+  S.sector = null;
+  renderPanel();
+  $('#panelBody').scrollTop = S.directoryScroll;
+  $('#panelBody [data-action="sector:'+previous+'"]').scrollIntoView({block:'nearest'});
+};
 document.addEventListener('click', e => {
   const photo = e.target.closest('.phs button');
   if (photo) {
@@ -1653,10 +1706,10 @@ document.addEventListener('click', e => {
     case 'picks': recommended(v); break;
     case 'pick': {
       const [,crag,sector,index] = action.split(':');
-      $('#info').hidden = true; selectCrag(crag); S.sector = +sector; openPanel(crag); showRoute(+index);
+      $('#info').hidden = true; selectCrag(crag); openPanel(crag,+sector); showRoute(+index);
       break;
     }
-    case 'sector': S.sector = +v; openPanel(S.crag); break;
+    case 'sector': openPanel(S.crag,+v); break;
     case 'route': showRoute(+v); break;
     case 'filter': case 'trad': openFilters(key === 'trad'); break;
     case 'all': case 'show': changeFilters({...filters, show:v || 'all'}); break;
@@ -1693,6 +1746,12 @@ function recommendationTab(tab,f) {
   const tabs = ['sport','trad','boulder'].filter(k => allRoutes.some(r => category(r,f) === k));
   return {tabs,current:tabs.includes(tab) ? tab : tabs[0]};
 }
+function recommendationDetails(c,j,r) {
+  const wall = nameOf(c), lot = local(ZONE[c.zone].short);
+  const stats = join([description(r),rating(r)]);
+  const location = join([wall,c.sectors.length > 1 && local(c.sectors[j].name),lot !== wall && lot]);
+  return [stats,location].map(line => '<small>'+series(esc(line))+'</small>').join('');
+}
 function recommended(tab) {
   const {tabs,current} = recommendationTab(tab,filters);
   S.tab = current;
@@ -1720,8 +1779,7 @@ function recommended(tab) {
       <h3>${t('routes')}</h3><div class="list box">${rows.map(({c,j,r,i}) =>
         button(['pick',c.key,j,i].join(':'),`<span class="item">
           <span class="heading"><strong>${esc(r.n)}</strong><strong>${esc(r.g || '?')}</strong></span>
-          <small>${series(esc(join([description(r),rating(r)])))}</small>
-          <small>${series(esc(join([nameOf(c),local(ZONE[c.zone].short)])))}</small>
+          ${recommendationDetails(c,j,r)}
           ${[r.why,r.x && t('rating',r.x)].filter(Boolean).map(alertTag).join('')}
         </span><b>›</b>`,'listRow')).join('')}</div>`
       : '<p>'+t('empty')+'</p>'));
@@ -1739,8 +1797,6 @@ const isStandalone = navigator.standalone === true || matchMedia('(display-mode:
 const isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent);
 function openInfo() {
   const sections = [...D.info.sections], invalid = invalidPhotoCount();
-  const photoRule = allRoutes.every(r => r.k === 'boulder') ? 'bPhotos'
-    : allRoutes.some(r => r.k === 'boulder') ? 'photoRule' : 'rPhotos';
   if (D.drive.card.length) sections.unshift({when:'before',title:D.drive.title,items:D.drive.card.map(({text,...meta})=>({...meta,t:text}))});
   showPage('info','offline',`<div class="box">
     ${['tiles','photos'].map(k=>`<div class="progress"><b>${t(k)}</b><span id="${k}Count"></span></div><progress id="${k}Bar"></progress>`).join('')}
@@ -1748,7 +1804,7 @@ function openInfo() {
     <small id="offState"></small><button class="primary" id="offGo"></button>
     ${isIOS && !isStandalone ? warn(t('install')) : ''}
     <small>${esc(join([offlineSize(),t('verify')]))}</small>
-    <small>${t(photoRule)} ${lines(local(D.info.offline))}</small></div>` +
+    <small>${t('photoRule')} ${lines(local(D.info.offline))}</small></div>` +
     ['before','onsite'].map(when => {
       const html = sections.filter(s=>s.when === when).map(sectionHTML).join('');
       return html ? '<h3>'+t(when)+'</h3>'+html : '';
@@ -1771,6 +1827,7 @@ function shellReady(controller, repair) {
 }
 
 let downloading = false, offlineCheck = 0, offline = null;
+const offlineError = o => o.storageFull ? t('storageFull',o.missing) : t('unavailable');
 function paintOffline() {
   const o = offline;
   $('#openInfo').classList.toggle('missing', !o?.ready);
@@ -1780,7 +1837,7 @@ function paintOffline() {
   btn.disabled = downloading || !o || o.ready || o.unsupported;
   btn.textContent = !o ? t('checking') : downloading ? t('downloading') : o.ready ? t('saved') :
     o.error ? t('retry') : o.partial ? t('complete',o.missing) : t('download');
-  $('#offState').textContent = !o ? '' : o.unsupported ? t('unsupported') : o.error ? t('unavailable') :
+  $('#offState').textContent = !o ? '' : o.unsupported ? t('unsupported') : o.error ? offlineError(o) :
     o.missing ? t('missing',o.missing) : '';
   if (o?.counts) for (const [key,[done,total]] of Object.entries(o.counts)) {
     $('#'+key+'Count').textContent = done+' / '+total;
@@ -1797,9 +1854,9 @@ function progress(have) {
   }
   return { counts, todo, missing:todo.length, partial:!!preference(D.cachePrefix+'-download') || counts.tiles[0] === groups.tiles.length };
 }
-async function checkOffline(repair = false, notify = false) {
+async function checkOffline(repair = false) {
   if (downloading) return;
-  const check = ++offlineCheck, previous = offline;
+  const check = ++offlineCheck;
   if (!('caches' in window) || !('serviceWorker' in navigator)) {
     offline = {error:true,unsupported:true}; paintOffline(); return;
   }
@@ -1810,9 +1867,9 @@ async function checkOffline(repair = false, notify = false) {
     const shell = await shellReady(controller, repair);
     if (check !== offlineCheck) return;
     state.ready = controller === navigator.serviceWorker.controller && shell && !state.missing;
-    state.error = !state.ready && (!state.missing || repair);
+    state.storageFull = !!state.missing && offline?.storageFull;
+    state.error = !state.ready && (!state.missing || repair || state.storageFull);
     offline = state;
-    if (notify && state.missing && previous?.partial) toast(t('missing',state.missing));
   } catch {
     if (check !== offlineCheck) return;
     offline = {error:true};
@@ -1831,28 +1888,36 @@ async function download() {
     try { await navigator.storage?.persist?.(); } catch {}
     const cache = await caches.open(TILE_CACHE);
     offline = progress(new Set((await cache.keys()).map(r => canonical(r.url))));
+    paintOffline();
+    const controller = new AbortController();
+    const { signal } = controller;
     let i = 0;
     const worker = async () => {
-      while (i < offline.todo.length) {
+      while (!signal.aborted && i < offline.todo.length) {
         const [key,url] = offline.todo[i++];
+        let r;
+        try { r = await fetch(url, { mode:'cors', credentials:'omit', signal }); }
+        catch { continue; }
+        if (!r.ok || signal.aborted) continue;
         try {
-          const r = await fetch(url, { mode:'cors', credentials:'omit' });
-          if (r.ok) {
-            await cache.put(url,r);
-            offline.counts[key][0]++;
-            offline.missing--;
-            paintOffline();
-          }
-        } catch { /* Recount from Cache Storage after all workers finish. */ }
+          await cache.put(url,r);
+        } catch (e) {
+          if (e?.name === 'QuotaExceededError') controller.abort();
+          continue;
+        }
+        offline.counts[key][0]++;
+        offline.missing--;
+        paintOffline();
       }
     };
     await Promise.all(Array.from({length:8},worker));
+    offline.storageFull = signal.aborted;
   } catch {
     offline = {error:true};
   } finally {
     downloading = false;
     const ready = await checkOffline(true);
-    if (ready !== undefined) toast(t(ready ? 'saved' : 'unavailable'));
+    if (ready !== undefined) toast(ready ? t('saved') : offlineError(offline));
   }
 }
 function toast(t) { const e = $('#toast'); e.textContent = t; e.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => { e.hidden = true; }, 3500); }
@@ -1949,7 +2014,7 @@ function changeLanguage(value) {
   for (const id of ['panelBack','infoBack']) $('#'+id).textContent = t('map');
   $('#lightClose').textContent = t('close');
   toolLabels(); localizeMap(); applyCap(); refreshCard(); syncMap(!S.d3);
-  if (!$('#panel').hidden) openPanel(S.crag,true);
+  if (!$('#panel').hidden) renderPanel(true);
   if (!$('#info').hidden) {
     if (inPicks()) recommended(S.tab); else openInfo();
     body.querySelectorAll('details').forEach((d,i) => d.open = expanded[i]);

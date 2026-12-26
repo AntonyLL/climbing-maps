@@ -1,0 +1,800 @@
+{
+  "crags": {
+    "ice-cream-parlor": {
+      "warn": {
+        "zh": "路上全地形车很多，又吵又扬灰，最好挑工作日来。有人说不少挂片线的第 1 枚很高。石板区上方的 Space Ghost 有松石，上面有人爬时留意落石。石板区左端墙脚有响尾蛇，2014 年有人从坐的石头底下翻出一条。雨后等砂岩彻底干透再爬。",
+        "en": "ATV traffic on the road is heavy, noisy and dusty, so pick a weekday if you can. One climber warns that many of the bolted routes have a very high first bolt. Space Ghost runs above the slabs and has loose rock, so watch for rockfall when someone is on it. Rattlesnakes turn up at the base of the left slabs, and in 2014 a party found one under the rock they had been sitting on. After rain, wait until the sandstone is completely dry."
+      }
+    }
+  },
+  "routes": {
+    "120049213": {
+      "sum": {
+        "zh": "离地靠细缝里的小塞子，挂第 1 枚挂片不太顺手。接着猛地发力，抓准那道棱，刚稳住身子又是一道 V3 到 V4 的抱石难点。再过几枚挂片，沿指缝爬到顶站。",
+        "en": "Small cams protect the opening seam, and the first clip is awkward. Then comes a powerful deadpoint to the arête and, the moment you have steadied yourself, a V3 to V4 boulder problem. A few more bolts bring you to a closing finger crack."
+      },
+      "loc": {
+        "zh": "在最左端，Pandemic 的左边，和 Climate Refugee 从同一道细缝起步。那条线旁边带挂片的棱，多半就是它。",
+        "en": "At the far left end of the crag, left of Pandemic, starting up the same seam as Climate Refugee. The bolted arête beside that route is most likely this one."
+      },
+      "gear": {
+        "zh": "机械塞 0.1 到 1 号各一个，0.3 号带三个。起步细缝放 0.1、0.2 和两个 0.3 号，收尾的指缝放 0.3 到 1 号。中间有几枚挂片没人说过，快挂多带几把。",
+        "en": "One set of cams from #0.1 to #1, with three #0.3s. The opening seam takes a #0.1, a #0.2 and two #0.3s, and the finger crack at the top takes #0.3 to #1. Nobody gives a bolt count, so carry a few spare draws."
+      },
+      "descent": {
+        "zh": "顶上有站，怎么下来没人说过，先核实。",
+        "en": "There is an anchor at the top, but nobody says how to get down. Check first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/120049213/doghead-fish",
+        "https://www.mountainproject.com/route/119815523/climate-refugee"
+      ],
+      "status": "unverified"
+    },
+    "105884216": {
+      "sum": {
+        "zh": "从裂缝往右横出去，翻过屋檐和鼓包，抓着小边过中段的难点。走左走右差得多，有人说一边像 V5，一边像 V7，太靠左多半是难的。过去能歇一下，再爬一段讲技术的棱。",
+        "en": "Start in a crack, traverse out right, then pull a roof and a bulge onto small edges and a hard crux at mid-height. Left or right makes a big difference there, about V5 one way and V7 the other, and too far left is most likely the hard way. A rest follows, then technical arête moves."
+      },
+      "loc": {
+        "zh": "Ice Cream Parlor 左端的仰角墙上，在 Pandemic 右边，和 Rattler 同一处起步。顶站在高处那个平台上。",
+        "en": "On the overhanging wall at the left end of the crag, right of Pandemic. It starts in the same place as Rattler, and the anchor is on the upper ledge."
+      },
+      "gear": {
+        "zh": "快挂 12 把，路线拐弯那里用一把长的，绳子才不涩。第 1 枚挂片离地约 4.6 米，爬到那里约 5.9，不放心就预挂。",
+        "en": "12 draws, with a long one where the line bends to keep the rope running. The first bolt is about 4.6 m (15 ft) up, reached by 5.9 climbing, so stick-clip it if you prefer."
+      },
+      "warn": {
+        "zh": "60 米绳不够，70 米绳也只是勉强够，见下撤。",
+        "en": "A 60 m rope is not enough, and a 70 m only barely is. See the descent."
+      },
+      "descent": {
+        "zh": "标的约 33.5 米，60 米绳对折不够。70 米绳也只多出约 1.5 米，未必够，有人用它下来时，绳子快用到头了。绳尾一定打结。",
+        "en": "At the listed 33.5 m (110 ft), half of a 60 m rope falls short. A 70 m rope has only about 1.5 m (5 ft) to spare and may not reach. One party came down on theirs close to the ends. Always knot the rope."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105884216/kura-buran",
+        "https://www.mountainproject.com/area/105716967/ice-cream-parlor"
+      ],
+      "status": "unverified"
+    },
+    "105884223": {
+      "sum": {
+        "zh": "沿一道裂缝爬到屋檐底下，靠岩面上的点翻过去，再顺着细缝到顶站。",
+        "en": "A crack leads up to a roof, face holds get you through it, and a thin crack finishes at the anchor."
+      },
+      "loc": {
+        "zh": "在 Ice Cream Parlor 左端，和左边的 Kura Buran 同一处起步。",
+        "en": "At the left end of the crag. It shares its start with Kura Buran, the line to its left."
+      },
+      "gear": {
+        "zh": "几个窄手缝大小的塞子，一个 3.5 号 Friend，再带很多小号机械塞，蓝色和绿色 Alien 最合用。",
+        "en": "A few tight-hands pieces, a #3.5 Friend and plenty of small cams. Blue and green Aliens fit best."
+      },
+      "descent": {
+        "zh": "顶上有站，怎么下来没人说过，先核实。抽绳时盯紧了，那道裂缝把绳子卡死过一两回。",
+        "en": "There is an anchor on top, but nobody says how to get down. Check first. Keep an eye on the rope as it comes down, because the crack has swallowed one or two."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105884223/rattler"
+      ],
+      "status": "unverified"
+    },
+    "113794541": {
+      "sum": {
+        "zh": "从小岩架跨一步过去，沿窄台一点点挪到棱边，再顺着棱往上。过了难点，脚下一下子就空了。",
+        "en": "Step across from a small ledge, shuffle over to the arête and climb it. The drop opens up beneath you right after the crux."
+      },
+      "loc": {
+        "zh": "走小路去石板区，头顶那道显眼的棱就是它。起步的小岩架在 Critical Mass 左边，地势稍低。也有人叫它 War Elephant。",
+        "en": "The prominent arête above the trail to the easy slabs. Start from a small ledge slightly lower than Critical Mass and to its left. Some people call it War Elephant."
+      },
+      "gear": {
+        "zh": "6 枚挂片，第 1 枚护的就是跨过去那一步。顶站是链条。",
+        "en": "6 bolts to a chain anchor. The first one covers the step across."
+      },
+      "warn": {
+        "zh": "标的是 PG13，有两处千万别掉：挂上第 2 枚挂片之前，掉了会摔到地；过了第 4 枚挂片，棱可能把绳子割断。",
+        "en": "Rated PG13. There are two places where you must not fall: before clipping bolt 2, when you would hit the ground, and above bolt 4, where the arête could cut the rope."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/113794541/earth-muffin-express"
+      ],
+      "status": "unverified"
+    },
+    "107920861": {
+      "sum": {
+        "zh": "在内角里撑开往上，换到左墙一道宽窄不定的裂缝，再沿斜坡和内角爬。最难的在约四分之三高处，快到顶站那截有沙。个子矮的有几步够着费劲。",
+        "en": "Stem up the corner to a crack of varying width on the left wall, then follow a ramp and a dihedral. The crux is about three quarters of the way up, and the rock turns sandy near the top. Short climbers may find a few moves reachy."
+      },
+      "loc": {
+        "zh": "石板区左端，就在 5.6 Corner 那道内角的左边。再往左的 Plush 也会挂它的第 1 枚挂片。",
+        "en": "At the left end of the slabs, immediately left of 5.6 Corner. Plush, the next line left, also clips its first bolt."
+      },
+      "gear": {
+        "zh": "机械塞 0.5 到 3 号各一个，另有 5 枚挂片。第 1 枚挂片以下要自己放，好几个人用 0.75 号和 3 号，离地约 3 米的左墙上还能放一个大号六角塞。顶站是两枚挂片。",
+        "en": "One set of cams from #0.5 to #3, plus 5 bolts. You need your own gear below the first bolt: several climbers used a #0.75 and a #3, and a large hex fits in the left wall about 3 m (10 ft) up. The anchor is two bolts."
+      },
+      "descent": {
+        "zh": "顶站带链条，怎么下来没人说过，先核实。当地攀岩者请大家架顶绳用自己的装备，别让绳子直接穿链条。\n有人没爬最后约 4.6 米，往右横到了 5.6 Corner 的站。",
+        "en": "The anchor has chains, but nobody says how to get down. Check first. Local climbers ask you not to run a top-rope straight through the chains, so rig your own gear.\nOne climber skipped the last 4.6 m (15 ft) and traversed right to the 5.6 Corner anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107920861/brush-your-teeth",
+        "https://www.mountainproject.com/route/111381997/plush"
+      ],
+      "status": "unverified"
+    },
+    "105936677": {
+      "sum": {
+        "zh": "短短一道内角，手缝到拳缝，卡手牢靠，宽的地方岩面上也有把手。大多数人只爬这一段，标的长度也只算它。往上还有两段，走的就是 Space Ghost 那条路。",
+        "en": "A short corner with good hand and fist jams, plus face holds wherever it gets wide. Most people stop here, and the listed length covers only this part. Two more pitches continue above, on the same ground as Space Ghost."
+      },
+      "loc": {
+        "zh": "石板区最左边那道内角，从 Crack 3 往左约 23 米。翻上最后一块大石头，顶站就在右边，从地面也看得到。",
+        "en": "The corner at the far left of the slabs, about 23 m (75 ft) left of Crack 3. The anchor is on your right once you top out on the last block, and you can see it from the ground."
+      },
+      "gear": {
+        "zh": "这一段有人只用了 0.5 到 2 号机械塞，2 号最好两个，也有人带到 4 号 Friend。再往上先是一截挂片，偶尔放个中号，到大岩片的宽缝要 4 号和两三个 3 号，开头能放 5 号。",
+        "en": "For this pitch some climbers used only #0.5 to #2 cams, doubling the #2, while another carried up to a #4 Friend. Above it comes mostly bolted ground with the odd medium cam, then the wide crack behind the big flake, which needs a #4 and two or three #3s. A #5 fits near its start."
+      },
+      "warn": {
+        "zh": "名字写 5.6，好几个人觉得更难，有人说离地踩进裂缝那一步就接近 5.8。墙脚有响尾蛇，2014 年有人从坐的石头底下翻出一条，听说常有。再往上石头碎，从岩片顶往右横去站时，胸口高有块岩片极松（2011 年），别抓。",
+        "en": "Despite the name, several climbers find it harder than 5.6, and one says getting your feet into the crack off the ground is close to 5.8. Rattlesnakes turn up at the base: in 2014 a party found one under the rock they had been sitting on and heard they are common there. The rock above pitch 1 is crumbly, and on the traverse right from the top of the flake to the station there was a very loose flake at chest height in 2011. Do not pull on it."
+      },
+      "descent": {
+        "zh": "只爬第 1 段：从顶站的绳降环下来，标的约 15 米。\n爬到大岩片顶上再下来，有人用一条 70 米绳降两次到了地：\n① 下降站在岩片顶上往右约 6 米。从那里下来，多半先停在岩片底下的站，2015 年那里有一枚挂片松了，后来紧没紧没人说过。\n② 再降到地。这个站离地约 35 米，有人用 70 米绳下来过，可对折正好就这么长，没有余量，绳尾打结。",
+        "en": "Pitch 1 only: come down from the rap rings, listed at 15 m (50 ft).\nFrom the top of the big flake, one party reached the ground in two rappels on a single 70 m rope:\n① The rap station is about 6 m (20 ft) right along the top of the flake. The first rappel most likely ends at the belay below the flake. In 2015 there was one loose bolt at that lower belay, and nobody says whether it was fixed.\n② Then to the ground. The belay is about 35 m (115 ft) up. A 70 m rope has worked from here, but doubled it is exactly that long, with nothing to spare, so knot the ends."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105936677/56-corner",
+        "https://www.mountainproject.com/route/107835785/space-ghost"
+      ],
+      "status": "unverified"
+    },
+    "109421340": {
+      "sum": {
+        "zh": "岩面上先有些洞点，越往上点越小，全靠平衡。有人说挂片打的位置好，掉下来也安全。",
+        "en": "Face climbing that begins on pockets, then thins out and turns into a balance exercise. One climber found the bolts well placed and the falls safe."
+      },
+      "loc": {
+        "zh": "紧挨着 5.6 Corner 的右边，再往右约 4.6 米就是 10 TR。",
+        "en": "Directly right of 5.6 Corner, with 10 TR about 4.6 m (15 ft) farther right."
+      },
+      "gear": {
+        "zh": "6 枚挂片，顶站是两枚挂片带链条。架顶绳用自己的装备，别直接穿顶站。",
+        "en": "6 bolts. The anchor is two bolts with chains. Top-rope on your own gear, not through the anchor itself."
+      },
+      "warn": {
+        "zh": "天热又晒着太阳的时候别爬，有一处手上很难抓得住。",
+        "en": "Leave it alone when it is hot and in the sun. There is one spot where your fingers will hardly hold."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/109421340/sticky-fingers",
+        "https://www.mountainproject.com/route/107606540/10-tr"
+      ],
+      "status": "unverified"
+    },
+    "113807907": {
+      "sum": {
+        "zh": "讲究技术的石板，岩质从头到尾都结实。从前没有挂片，只能架顶绳，名字就叫 5.10 TR，地图上的 10 TR 多半是同一条。",
+        "en": "Technical slab on rock that is solid from bottom to top. It used to be an unbolted top-rope known as the 5.10 TR, and the 10 TR on this map is most likely the same line."
+      },
+      "loc": {
+        "zh": "最左边那片石板的中间，还没到 5.6 Corner 那道内角。左边约 4.6 米是 Sticky Fingers，右边是 Parlor Game。",
+        "en": "In the middle of the leftmost slab, before you reach 5.6 Corner. Sticky Fingers is about 4.6 m (15 ft) to the left, and Parlor Game is to the right."
+      },
+      "gear": {
+        "zh": "5 枚挂片，顶上有站。",
+        "en": "5 bolts, with an anchor on top."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/113807907/susie-cream-cheese-aka-510tr",
+        "https://www.mountainproject.com/route/107606540/10-tr"
+      ],
+      "status": "unverified"
+    },
+    "107606540": {
+      "sum": {
+        "zh": "角度不大的岩面，讲究技术，点都很薄。原先完全没有保护，只能架顶绳，现在打了挂片，可以领攀。",
+        "en": "A technical, low-angle face on thin holds. It once had no protection at all and was top-rope only, but it is now bolted and can be led."
+      },
+      "loc": {
+        "zh": "最左边那片缓石板的中间，Sticky Fingers 往右约 4.6 米，Parlor Game 的左边。多半就是 Susie Cream Cheese。",
+        "en": "In the middle of the leftmost low-angle slab, about 4.6 m (15 ft) right of Sticky Fingers and left of Parlor Game. Most likely the same line as Susie Cream Cheese."
+      },
+      "gear": {
+        "zh": "Susie Cream Cheese 那边说是 5 枚挂片，这里有人数到 6 枚挂片，快挂带 6 把。顶站是两枚挂片。想架顶绳，先爬右边的 Parlor Game，再往左横过来。",
+        "en": "Susie Cream Cheese is said to have 5 bolts, and someone counted 6 bolts here, so bring 6 draws. The anchor is two bolts. To top-rope it, climb Parlor Game on the right and traverse left."
+      },
+      "warn": {
+        "zh": "有人说难点那里脚踩得心虚，手上只有左边一个小边，挂片又已经在脚下，挺吓人。说的也可能是左边的 Sticky Fingers。",
+        "en": "One climber found the crux scary, with poor feet, a single left-hand crimp and the last bolt already below. That may have been on Sticky Fingers, next to the left."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107606540/10-tr",
+        "https://www.mountainproject.com/route/113807907/susie-cream-cheese-aka-510tr"
+      ],
+      "status": "unverified"
+    },
+    "105949903": {
+      "sum": {
+        "zh": "离地一两步要在石板上找平衡，之后一路轻松。过了第 3 枚挂片又难起来，脚蹭着岩漆往上，撑过去就有好点到顶站。",
+        "en": "One or two balance moves off the ground, then easy climbing until bolt 3. Above it you smear on varnish until better holds lead to the anchor."
+      },
+      "loc": {
+        "zh": "在石板区左半边，左边是 10 TR，右边是 Left Slab。爬 Space Ghost 也可以从这条上去。",
+        "en": "On the left half of the slabs, with 10 TR to its left and Left Slab to its right. It also works as a start to Space Ghost."
+      },
+      "gear": {
+        "zh": "一共只有 3 枚挂片，2016 年还有人专门确认过。顶站是带圆环的挂片。",
+        "en": "Just 3 bolts, confirmed again in 2016. The anchor has hangers and rings."
+      },
+      "warn": {
+        "zh": "第 3 枚挂片到顶站隔得远，最难的偏偏就在这一截。有人说掉下来至少 6 米，也有人滑了约 7.6 米，一路磕磕碰碰，说该算 PG13。挂上第 1 枚挂片之前，最好也有人在下面护着。",
+        "en": "The gap from bolt 3 to the anchor is long, and the crux is in it. One climber expects a fall of at least 6 m (20 ft), and another describes a bumpy slide of about 7.6 m (25 ft) and calls it PG13. Have a spotter until you make the first clip, too."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105949903/parlor-game",
+        "https://www.mountainproject.com/route/107835785/space-ghost",
+        "https://www.mountainproject.com/route/107606540/10-tr"
+      ],
+      "status": "unverified"
+    },
+    "105949876": {
+      "sum": {
+        "zh": "很平缓的石板，把手多，没有明显的难点，头两枚挂片附近稍难一点。下面是没有岩漆的砂岩，从约一半高起岩漆越来越多。",
+        "en": "A gentle slab with lots of handholds and no obvious crux, though a move or two near the first two bolts is a bit harder. The lower rock is bare sandstone, and varnish builds up from about halfway."
+      },
+      "loc": {
+        "zh": "在 Parlor Game 右边。再往右是石板中间那道破碎的浅沟，沟里是 Brewed Awakenings。",
+        "en": "Right of Parlor Game and just left of the broken gully in the middle of the slabs, which holds Brewed Awakenings."
+      },
+      "gear": {
+        "zh": "5 枚挂片，也有人只数到 4 枚，快挂带 5 把。2016 年 8 月，顶站已经有下降钩。",
+        "en": "5 bolts, though one climber counted only 4, so bring 5 draws. By August 2016 the anchor had lowering hooks."
+      },
+      "warn": {
+        "zh": "上到第 1 枚挂片之前会有点紧张，好在把手都有。有几块地方敲着发空，靠右更多，手上轻一点。去挂顶站还要往上踩一步，有人说那一步比 5.7 难，个子矮的尤其吃力。",
+        "en": "Getting to the first bolt can feel heady, though the holds are there. Some spots sound hollow, more of them to the right, so pull gently. Reaching the anchor takes one more step up, which one climber found harder than 5.7, especially if you are short."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105949876/left-slab",
+        "https://www.mountainproject.com/route/105949903/parlor-game",
+        "https://www.mountainproject.com/route/106513977/brewed-awakenings"
+      ],
+      "status": "unverified"
+    },
+    "106513977": {
+      "sum": {
+        "zh": "从沟里起步，往陡墙脚下的链条站爬，最后几步往右出去。塞子好放，该放哪里一眼就看得见，好几个人说适合头一回自己放保护领攀。",
+        "en": "Start in the gully and head for the chains at the foot of the steep wall above, moving right for the last few moves. Gear is easy to spot and place, and several climbers recommend it as a first trad lead."
+      },
+      "loc": {
+        "zh": "左右两片石板中间的那道沟，左边是 Left Slab，右边是 Black Slab。",
+        "en": "The gully that splits the slabs, with Left Slab to the left and Black Slab to the right."
+      },
+      "gear": {
+        "zh": "中号机械塞加岩塞，12、13 号岩塞放得特别牢。往右出去之前有人放了蓝色 Master Cam，靠近顶上有人用 2 号的。",
+        "en": "Medium cams and nuts, with #12 and #13 nuts fitting especially well. One climber placed a blue Master Cam just before moving right, another a #2 near the top."
+      },
+      "warn": {
+        "zh": "有人说这里很多石头是空心的，放塞子时当心。",
+        "en": "One climber found a lot of the rock hollow, so place gear with care."
+      },
+      "descent": {
+        "zh": "顶上是链条站。右边挂片接一条单肩长的扁带，左边挂快挂，受力才均匀，后来补没补链条没人说过。\n怎么下来没人说过，先核实。",
+        "en": "The anchor has chains. Extend the right bolt with a shoulder-length sling and clip a draw to the left one so they share the load. Nobody says whether chain was added later.\nNobody says how to get down either. Check first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106513977/brewed-awakenings",
+        "https://www.mountainproject.com/route/105949876/left-slab",
+        "https://www.mountainproject.com/route/106618148/black-slab"
+      ],
+      "status": "unverified"
+    },
+    "106618148": {
+      "sum": {
+        "zh": "角度很缓的石板，到处能站稳歇脚，适合热身，有人说头一回领攀也行。最难的在顶上。从沟右边一点起步最容易，直着上要难一截。",
+        "en": "A low-angle slab with good stances and plenty of rests, good for warming up and, one climber says, for a first lead. The crux is at the top. Starting a little right of the gully is easiest, and going straight up is harder."
+      },
+      "loc": {
+        "zh": "石板中间那道小沟的右边，沟里是 Brewed Awakenings，再往右是 Slab Route。",
+        "en": "Right of the small gully in the middle of the slabs. Brewed Awakenings is in the gully, and Slab Route is next to the right."
+      },
+      "gear": {
+        "zh": "6 枚挂片，比旁边的线多一两枚，顶上有站。",
+        "en": "6 bolts, one or two more than its neighbors, with an anchor on top."
+      },
+      "warn": {
+        "zh": "直着上的起步，指南书写 5.7，有人觉得有 5.8+，甚至 5.9。上面一直在挂片正下方爬，也有人觉得是 5.7 到 5.8。",
+        "en": "One guidebook gives the direct start 5.7, but a climber thought it 5.8+ or even 5.9. Higher up, staying directly under the bolts felt like 5.7 to 5.8 to someone else."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106618148/black-slab"
+      ],
+      "status": "unverified"
+    },
+    "105954561": {
+      "sum": {
+        "zh": "石板上站不站得住，全看你信不信自己的脚。好几个人都说，按 5.7 来说有点刺激。",
+        "en": "A slab that comes down to trusting your feet. Several climbers call it exciting for 5.7."
+      },
+      "loc": {
+        "zh": "三道并排裂缝的左边，紧挨着最左边那道 Crack 3，再往左是 Black Slab。也有人叫它 Black and Tan Slab。",
+        "en": "Left of the three parallel cracks, right beside Crack 3, the leftmost one. Black Slab is next to the left. Also known as Black and Tan Slab."
+      },
+      "gear": {
+        "zh": "原来是 4 枚挂片，2026 年 10 月有人说现在多了不少，几枚没说，快挂多带几把。顶站是两枚挂片，也有人用过偏左的另一个站。",
+        "en": "It used to have 4 bolts. In October 2026 a climber said there are lots now, without giving a number, so bring spare draws. The anchor is two bolts, though someone used a different one off to the left."
+      },
+      "warn": {
+        "zh": "有几处掉下来会滑很长一截，没什么可撞的，但会擦掉皮。后来加的挂片护没护到这些地方，没人说过。",
+        "en": "A slip in a few spots means a long slide. There is little to hit, but it would cost you some skin. Nobody says whether the added bolts cover those spots."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105954561/slab-route"
+      ],
+      "status": "unverified"
+    },
+    "105717457": {
+      "sum": {
+        "zh": "下半截是有挂片的岩面，直上的话，开头约 4.6 米陡一些。往上才接上裂缝，从指缝到薄手缝，时有时无。岩漆剥落的地方留下小坑，脚踩得比另外两道稳。",
+        "en": "Bolted face climbing below, with a steeper first 4.6 m (15 ft) if you go straight up, then a crack from fingers to thin hands that comes and goes. Where the varnish has flaked off, the pockets underneath give better footing than on the other two cracks."
+      },
+      "loc": {
+        "zh": "三道并排裂缝里最左边的一道，底下有 3 枚挂片。可以直上，也可以从 Crack 1 底下的大石块往左横过下面的石板。有的指南倒着数，把它叫 Crack 1。",
+        "en": "The leftmost of the three parallel cracks, with 3 bolts at the bottom. Start straight up, or traverse left across the low slab from the blocks under Crack 1. One guidebook counts the other way and calls this Crack 1."
+      },
+      "gear": {
+        "zh": "挂片只护到裂缝底下，往上带岩塞和小号机械塞，最大到 1 号。上半截有人用的是 Metolius 1 到 3 号，也有人放一个岩塞加一个 0 号就觉得很稳。",
+        "en": "The bolts stop where the crack starts. Above them bring nuts and small cams to #1. One climber used #1 to #3 Metolius cams on the upper half, and another felt very secure with one nut and a #0."
+      },
+      "warn": {
+        "zh": "别当成运动线。有人只带快挂上去，到第 3 枚挂片才发现上面没有了，下来拿的塞子又不够大，来回几趟才爬完最后约 4.6 米。两个人都觉得比 5.8 略难。",
+        "en": "This is not a sport route. One party started up with draws only, found nothing above the third bolt, came down for gear, and then found it too small. It took several trips to finish the last 4.6 m (15 ft) or so. Both thought it stiff for 5.8."
+      },
+      "descent": {
+        "zh": "有人说它有自己的顶站。也可以往右横约 4.6 米，用 Crack 1 的站，从那里绳降或放人约 23 米。架顶绳也用 Crack 1 的站。这条没标长度，绳尾打结。",
+        "en": "One climber says it has its own anchor. You can also traverse about 4.6 m (15 ft) right to the Crack 1 anchor, where it is about 23 m (75 ft) to rap or lower. Top-rope from the Crack 1 anchor as well. No length is given for this route, so knot the ends."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105717457/crack-3",
+        "https://www.mountainproject.com/route/105717451/crack-1"
+      ],
+      "status": "unverified"
+    },
+    "105717454": {
+      "sum": {
+        "zh": "三道裂缝里最细的一道，从头到尾都是指缝，也没有 Crack 1 那么碎。下面没有岩漆，鞋底粘得住，往上就得一脚一脚踩准。",
+        "en": "The thinnest of the three cracks and less broken than Crack 1, with finger jams all the way. Your shoes stick on the bare rock down low, and higher up every foot placement takes care."
+      },
+      "loc": {
+        "zh": "夹在 Crack 1 和 Crack 3 中间。可以直上，也可以从 Crack 1 底下的大石块爬上去，再踩着小疙瘩往左横，那些疙瘩比看着大。",
+        "en": "Between Crack 1 and Crack 3. Start straight up, or climb the blocks of Crack 1 and move left on nubbins that are bigger than they look."
+      },
+      "gear": {
+        "zh": "全是小号：岩塞、RP（微型铜岩塞），机械塞最大到 1 号。",
+        "en": "Small gear only: wires, RPs and cams up to #1."
+      },
+      "warn": {
+        "zh": "领攀几乎没有保护。有人评 5.8 X，说这条只该架顶绳，也有人评 R。",
+        "en": "There is almost no protection on lead. One climber rates it 5.8 X and says to top-rope it only, and another gives it R."
+      },
+      "descent": {
+        "zh": "爬到顶，沿石板上沿往右横约 3 米到 Crack 1 的站，从那里绳降或放人约 23 米。架顶绳也用那个站，先爬 Crack 1 上去。",
+        "en": "At the top, traverse about 3 m (10 ft) right along the upper edge of the slab to the Crack 1 anchor, then rap or lower about 23 m (75 ft). Use the same anchor for a top-rope, climbing Crack 1 first to reach it."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105717454/crack-2",
+        "https://www.mountainproject.com/route/105717451/crack-1",
+        "https://www.mountainproject.com/area/105716967/ice-cream-parlor"
+      ],
+      "status": "unverified"
+    },
+    "105936665": {
+      "sum": {
+        "zh": "石板上先翻一个鼓包，再沿朝右的内角往上。越高点越小，全靠平衡，最难的在靠近顶上，好在挂片也跟着密起来。低处还有一处难点，个子高的会省力些。",
+        "en": "Pull a bulge on the slab, then follow a right-facing corner. Holds shrink and balance matters more the higher you go, with the main crux near the top, where the bolts also get closer. There is a lower crux too, easier if you are tall."
+      },
+      "loc": {
+        "zh": "从 Crack 1 往右，石板上那排挂片就是。右边紧挨着 Rain。",
+        "en": "The bolted slab right of Crack 1. Rain is next to the right."
+      },
+      "gear": {
+        "zh": "9 枚挂片，顶站带绳降环。2015 年有人说顶站该修一修，后来修没修没人说过。",
+        "en": "9 bolts to an anchor with rap rings. In 2015 a climber said the anchor needed some work, and nobody has said whether it was done."
+      },
+      "descent": {
+        "zh": "标的约 27.4 米，60 米绳对折只多出约 2.6 米，绳尾打结。",
+        "en": "At the listed 27.4 m (90 ft) a doubled 60 m rope has only about 2.6 m (9 ft) to spare, so knot the end."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105936665/hot-karl-sunday",
+        "https://www.mountainproject.com/route/107565318/rain"
+      ],
+      "status": "unverified"
+    },
+    "107565318": {
+      "sum": {
+        "zh": "第 1 枚挂片以下是一截松石，往上挂片就密了，只有一截好爬的隔得开些。难点在第 4 枚和最后一枚附近。",
+        "en": "Climb loose rock to reach bolt 1. After that the bolts are close together except for one easy stretch. The hard moves come near bolt 4 and again at the last one."
+      },
+      "loc": {
+        "zh": "紧挨着 Hot Karl Sunday 的右边，再往右是 Wasteland。",
+        "en": "Immediately right of Hot Karl Sunday, with Wasteland next to the right."
+      },
+      "gear": {
+        "zh": "7 枚挂片加顶站。第 4 枚 2022 年 12 月往左挪过，迁就多数人的走法。从那里往右横过凹处、抓着薄边走，也还能爬。",
+        "en": "7 bolts plus the anchor. The fourth was moved left in December 2022 to suit the way most people climb it. Going right across the bowl to the thin rail still works."
+      },
+      "warn": {
+        "zh": "第 1 枚挂片以下有松石。顶上也有，2023 年有人说几块大的一碰就可能掉。最后一枚挂片那里，左边看着容易，其实不然。",
+        "en": "There is loose rock below the first bolt and more at the top, where in 2023 a climber saw big chunks that looked ready to go at a touch. At the last bolt the left side looks easier but is not."
+      },
+      "descent": {
+        "zh": "标的约 29 米，60 米绳对折只多出约 1 米，未必够。有人从这个站放下来，整条 60 米绳刚好用完。带 70 米绳，绳尾打结。",
+        "en": "At the listed 29 m (95 ft) a doubled 60 m rope has only about 1 m (3 ft) to spare and may not reach. One climber who lowered from this anchor used up a 60 m rope exactly. Bring a 70 m and knot the end."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107565318/rain",
+        "https://www.mountainproject.com/route/106096516/rp-city",
+        "https://www.mountainproject.com/route/125386717/wasteland"
+      ],
+      "status": "unverified"
+    },
+    "106258086": {
+      "sum": {
+        "zh": "起步是大块石头间一道好爬的裂缝，然后往右进有挂片的朝左内角。难的只有内角上半截一两步，在下面看着不像能爬，到了跟前就明白了。",
+        "en": "Climb an easy blocky crack, then cut right into a bolted left-facing corner. There is only a move or two of real difficulty, in its upper half. From below it looks unlikely, but it makes sense once you are in the corner."
+      },
+      "loc": {
+        "zh": "从 Crack 1 往右约 18 米，和 RP City、Wasteland 同一处起步。往左上那道极细的缝是 RP City，往右进内角才是这条。",
+        "en": "About 18 m (60 ft) right of Crack 1, with the same start as RP City and Wasteland. The very thin seam up and left is RP City. This one goes right into the corner."
+      },
+      "gear": {
+        "zh": "4 枚挂片，顶站带环。起步那截能放 2.5 厘米以内的塞子，有人说好爬，不放也行。",
+        "en": "4 bolts to an anchor with rings. The start takes gear up to 2.5 cm (1 in), though some climbers found it easy enough to skip."
+      },
+      "descent": {
+        "zh": "从顶站绳降，有人说一条 60 米绳就行。可 Nightlight 也收在这个站，标的约 27.4 米，按它算，60 米绳对折只多出约 2.6 米，绳尾打结。",
+        "en": "Rappel from the anchor. One 60 m rope is said to do. But Nightlight ends at the same anchor and is listed at 27.4 m (90 ft), and by that figure a doubled 60 m has only about 2.6 m (9 ft) to spare. Knot the ends."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106258086/vanilla-cream",
+        "https://www.mountainproject.com/route/106096516/rp-city",
+        "https://www.mountainproject.com/route/125386717/wasteland",
+        "https://www.mountainproject.com/route/106567193/nightlight"
+      ],
+      "status": "unverified"
+    },
+    "106567193": {
+      "sum": {
+        "zh": "从一块倒下来的大石头上翻上去，放好塞子，再跟着挂片沿棱爬。墙不陡，到最后两枚挂片点变得很薄，考的是脚法。",
+        "en": "Mantel off a fallen block, place a cam, then follow bolts up the arête. It is slabby, and the holds turn thin at the last two bolts, where footwork is everything."
+      },
+      "loc": {
+        "zh": "从 Vanilla Cream 往右约 6 米，认准墙脚那块倒下来的大石头。",
+        "en": "About 6 m (20 ft) right of Vanilla Cream. Look for the fallen block at the base."
+      },
+      "gear": {
+        "zh": "先放一个 3 号机械塞，往上是 7 枚挂片，收在 Vanilla Cream 的顶站。",
+        "en": "One #3 cam first, then 7 bolts. It ends at the Vanilla Cream anchor."
+      },
+      "warn": {
+        "zh": "上到第 1 枚挂片的路上别掉，有人说就算放了塞子也会摔得很惨。靠右边爬，或者干脆预挂。",
+        "en": "Do not fall on the way to the first bolt. One climber says it would be nasty even with the cam in. Keep right, or stick-clip it."
+      },
+      "descent": {
+        "zh": "有人从顶站绳降下来。标的约 27.4 米，60 米绳对折只多出约 2.6 米，绳尾打结。",
+        "en": "The anchor has been used for rappelling. At the listed 27.4 m (90 ft) a doubled 60 m rope has only about 2.6 m (9 ft) to spare, so knot the ends."
+      },
+      "sun": {
+        "zh": "冬天上午 10 点半到下午 2 点半晒得到太阳。",
+        "en": "In winter it gets sun from 10:30 am to 2:30 pm."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106567193/nightlight",
+        "https://www.mountainproject.com/route/106258086/vanilla-cream"
+      ],
+      "status": "unverified"
+    },
+    "127000684": {
+      "sum": {
+        "zh": "先在灌木上方过一截很脆的岩面，上到小岩架，再跟着挂片过一片薄点岩面，要琢磨一会儿。往上把手变好，最后到顶那截又酥又脆。",
+        "en": "Climb delicate rock above the bush to a small ledge, then follow bolts through a thin face that takes some working out. The holds improve higher up, but the very top is brittle."
+      },
+      "loc": {
+        "zh": "从 Nightlight 往右约 4.6 米，起步的地方有一丛灌木。",
+        "en": "About 4.6 m (15 ft) right of Nightlight, where there is a bush at the start."
+      },
+      "gear": {
+        "zh": "过了小岩架都是挂片，几枚没人说过，顶站是两枚挂片。另带一个 0.75 到 2 号的机械塞，放在第 1 枚挂片下面的小岩架上。",
+        "en": "Above the small ledge it is all bolts, though nobody gives a count, and the anchor is two bolts. Also bring one cam between #0.75 and #2 for the ledge below the first bolt."
+      },
+      "warn": {
+        "zh": "虽然算运动线，到小岩架以前没有保护，石头也脆。第 1 枚挂片很高，小岩架上不放塞子的话，到那里之前要按 PG13 算。",
+        "en": "It counts as a sport route, but there is no protection before the small ledge, and the rock there is fragile. The first bolt is high. If you skip the cam on the ledge, treat the climbing up to it as PG13."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/127000684/hard-shell"
+      ],
+      "status": "unverified"
+    },
+    "106279716": {
+      "sum": {
+        "zh": "短内角起步，头两枚挂片那几步要爆发力，过后缓一口气。翻上去再往右斜，进一道从宽缝收到指缝的裂缝。最后约 4.6 米要伸长手去卡手指，脚只能蹭着岩面。",
+        "en": "Start in a short corner, power past the first two bolts, then ease off. Mantel and angle right into a crack that narrows from wide to fingers. The last 4.6 m (15 ft) is reachy finger locks with your feet smearing."
+      },
+      "loc": {
+        "zh": "从 Vanilla Cream 沿那条往右斜上去的岩架走约 15 米，看到头两枚挂片就是起步。顶站在高处屋檐底下、一道细缝的尽头。",
+        "en": "From Vanilla Cream follow the shelf that rises to the right for about 15 m (50 ft), until you see the first two bolts. The anchor is at the end of a thin crack, below the high roof."
+      },
+      "gear": {
+        "zh": "机械塞带一套就能爬，有人最大只用到 1 号，想多放就从绿色 Alien 到 3 号带两套。上面的裂缝用中小号岩塞，留一个 6 号 HB 偏心岩塞给最后。中段要长扁带。",
+        "en": "One set of cams will do, and one climber used nothing bigger than a #1. For more protection double up from a green Alien to a #3. The upper crack takes small to medium nuts, and save a #6 HB offset for the end. Carry long slings for the middle."
+      },
+      "descent": {
+        "zh": "顶上有站。保护员要是站在岩架下面，绳子只是勉强够，绳尾一定打结。标的约 27.4 米，60 米绳对折只多出约 2.6 米，从地面算更紧，带 70 米绳。",
+        "en": "There is an anchor on top. If your belayer stands below the shelf the rope only just reaches, so always knot the end. At the listed 27.4 m (90 ft) a doubled 60 m rope has only about 2.6 m (9 ft) to spare, and less from the ground. Bring a 70 m."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106279716/freezer-burn",
+        "https://www.mountainproject.com/route/107565381/lindas-way"
+      ],
+      "status": "unverified"
+    },
+    "107565381": {
+      "sum": {
+        "zh": "跟着挂片往左上走，接几道细缝，最难的是上到棱上那一步，过后抓着大点到顶站。",
+        "en": "Follow bolts up and left into thin cracks. The crux is getting onto the arête, and after that big holds lead to the anchor."
+      },
+      "loc": {
+        "zh": "沿 Freezer Burn 那条岩架再往右约 15 米，从岩架右端起步，那里离地已有约 6 米。右边是 Pork Soda。2012 年底下有块牌子写着线名。",
+        "en": "Follow the Freezer Burn shelf about 15 m (50 ft) farther and start from its right end, already about 6 m (20 ft) off the ground. Pork Soda is next to the right. In 2012 there was a plaque at the base with the route name on it."
+      },
+      "gear": {
+        "zh": "说是 4 枚挂片，算没算 2012 年拆掉的最上面那枚，没人说清。拆的说不定就是最难那步旁边的，从那里往上准备自己放。机械塞从 00 号 TCU 到 1 号各一个，加几个岩塞。",
+        "en": "Said to have 4 bolts. Nobody makes clear whether that includes the top one, which was removed in 2012 and may be the one by the crux, so be ready to protect everything above there yourself. One each from a #00 TCU to a #1 cam, plus a few nuts."
+      },
+      "warn": {
+        "zh": "老起步从岩架右端出去，挂第 1 枚挂片前只有一处能放塞子，有人说掉下来能摔约 12 米到地，也有人让保护员留在下面的地上。2024 年下面新打了一段带挂片的直上起步，约 5.10a，安全得多。牌子上写的 5.9 偏低。",
+        "en": "The old start leaves the right end of the shelf with a single cam placement before the first bolt, and a fall there could mean about 12 m (40 ft) to the ground. One leader kept the belayer down on the ground for it. In 2024 a bolted direct start of about 5.10a was added below, and it is much safer. The 5.9 on the plaque is too low."
+      },
+      "descent": {
+        "zh": "顶站和 Pork Soda 共用。标的约 30.5 米多半从岩架算起，60 米绳对折连回岩架都差约 0.5 米。走新起步还要加约 9 米，从地面算约 40 米，70 米绳对折不够，80 米绳也几乎没有余量。\n中间能停在哪里没人说过，先核实，绳尾打结。",
+        "en": "The anchor is shared with Pork Soda. The listed 30.5 m (100 ft) is most likely measured from the shelf, and a doubled 60 m rope is about 0.5 m (2 ft) short of even getting back there. The new start adds about 9 m (30 ft), which makes about 40 m (130 ft) from the ground, too far for a doubled 70 m rope and nearly all of an 80 m.\nNobody says where you could stop partway. Check first and knot the ends."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107565381/lindas-way",
+        "https://www.mountainproject.com/route/107606557/pork-soda"
+      ],
+      "status": "unverified"
+    },
+    "121503756": {
+      "sum": {
+        "zh": "先把两只手叠着塞，或者反拉，沿越来越宽的裂缝往上，直到整个人能钻进去歇一会儿。再往上裂缝又收窄，那里最难。右边岩面上脚点很多，适合头一回练宽缝。",
+        "en": "Use hand stacks or lieback up a crack that keeps widening until you can crawl inside and rest. It then pinches down again for the crux. Plenty of footholds on the right face make it a kind first offwidth."
+      },
+      "loc": {
+        "zh": "小路碰到墙脚后往右一点，一道朝右的内角。头顶的大平台就是 A Good Day to Die 和 Ice Cream Parlor Crack 起步的地方。",
+        "en": "A right-facing corner slightly right of where the trail meets the wall. The big ledge above it is where Ice Cream Parlor Crack and A Good Day to Die start."
+      },
+      "gear": {
+        "zh": "机械塞 3 到 6 号。翻上平台的地方只有 1 枚挂片（2023 年），用来给绳子定方向，保护站用右边那两枚挂片。",
+        "en": "Cams from #3 to #6. There is just 1 bolt where you reach the ledge (as of 2023). Use it as a directional and belay from the two bolts to the right."
+      },
+      "warn": {
+        "zh": "翻上平台时当心松石。",
+        "en": "Watch for loose rock as you mantel onto the ledge."
+      },
+      "descent": {
+        "zh": "从平台往右走下来，多半就是上平台那条小路。也可以接着爬 A Good Day to Die。",
+        "en": "Walk off the ledge to the right, most likely down the same path that leads up to it. Or keep going up A Good Day to Die."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/121503756/unknown-ow",
+        "https://www.mountainproject.com/route/105718264/ice-cream-parlor-crack"
+      ],
+      "status": "unverified"
+    },
+    "204075091": {
+      "sum": {
+        "zh": "共用的第一步过后往左进一道手缝，穿过一个浅凹洞，翻过一块酥得掉砂的岩片，再从屋檐左边接上最后一道裂缝。那道缝从薄手缝一路宽到顶。",
+        "en": "After the shared first move go left into a hand crack, pass a shallow pod and climb over a sugary flake. Left of the roof you join the last crack, which goes from thin hands to wide at the top."
+      },
+      "loc": {
+        "zh": "在大平台上，和 A Good Day to Die、Unkown 5.10+ 的第一步完全一样。屋檐左边那道手缝，从路上就看得见。",
+        "en": "On the big ledge. The first move is exactly the same as for A Good Day to Die and Unkown 5.10+. The hand crack left of the roof is visible from the road."
+      },
+      "gear": {
+        "zh": "从指缝大小带到 4 号，上面那道裂缝多带几个宽手缝的。",
+        "en": "From finger size to #4, with extra big-hands pieces for the upper crack."
+      },
+      "warn": {
+        "zh": "有人觉得共用的第一步就是 A Good Day to Die 最难的地方，可起步处只有 1 枚挂片能拴保护员（2023 年），两枚挂片的站还在右边。",
+        "en": "One climber thought the shared first move was the crux of A Good Day to Die, yet there is only 1 bolt at the start to secure a belayer (as of 2023). The anchor with two bolts is farther right on the ledge."
+      },
+      "descent": {
+        "zh": "这条没有自己的顶站。爬到顶往右横约 3 米，用 Unkown 5.10+ 的双挂片站。从那里怎么下来没人说过，先核实。",
+        "en": "This route has no anchor of its own. From the top traverse about 3 m (10 ft) right to the two-bolt anchor of Unkown 5.10+. Nobody says how to get down from there, so check first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/204075091/no-country-for-old-men",
+        "https://www.mountainproject.com/route/204075129/unkown-510",
+        "https://www.mountainproject.com/route/121503756/unknown-ow"
+      ],
+      "status": "unverified"
+    },
+    "204075129": {
+      "sum": {
+        "zh": "起步那一步过后，直着奔头顶的屋檐，扭着身子钻过一道弯弯曲曲的烟囱。最难的是从那里伸手去够上面的岩片，够到了，里面有一道很深的指缝。",
+        "en": "After the first move go straight for the roof and squirm through a winding chimney. The crux is reaching the flake above, which hides a deep finger crack."
+      },
+      "loc": {
+        "zh": "在大平台上，和 A Good Day to Die 同一处起步：那条往右斜，No Country for Old Men 往左，这条直上屋檐。",
+        "en": "On the big ledge, sharing its start with A Good Day to Die. That route trends right, No Country for Old Men goes left, and this one heads straight up to the roof."
+      },
+      "gear": {
+        "zh": "各种大小到 4 号都带，岩片后面可能放得下岩塞，再加两条扁带。顶站是两枚挂片，链条上挂着主锁。",
+        "en": "All sizes to #4, possibly nuts behind the flake, and a couple of slings. The anchor is two bolts with chains and carabiners."
+      },
+      "warn": {
+        "zh": "有人把这里错当成 Pork Soda，过了屋檐只见一块又薄又滑、只能反拉的岩片，找不到地方放保护，掉了约 6 米。说的多半就是这条。起步处只有 1 枚挂片能拴保护员（2023 年），两枚挂片的站在右边。",
+        "en": "One climber who mistook this for Pork Soda got past the roof, found only an insecure layback on a thin, slick flake with no gear in sight, and fell about 6 m (20 ft). It was most likely on this line. There is only 1 bolt at the start to secure a belayer (as of 2023), and the anchor with two bolts is to the right."
+      },
+      "descent": {
+        "zh": "从顶站怎么下来没人说过，先核实。",
+        "en": "Nobody says how to get down from the anchor. Check first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/204075129/unkown-510",
+        "https://www.mountainproject.com/route/105718471/a-good-day-to-die",
+        "https://www.mountainproject.com/route/204075091/no-country-for-old-men",
+        "https://www.mountainproject.com/route/107606557/pork-soda",
+        "https://www.mountainproject.com/route/121503756/unknown-ow"
+      ],
+      "status": "unverified"
+    },
+    "106264292": {
+      "sum": {
+        "zh": "卡着拳头、抓着岩面上的点翻过低处的屋檐，再沿内角往上，最后挤进那道叫作“棺材”的窄烟囱。烟囱又高又紧，从头到尾都费力气。",
+        "en": "Fist jams and face holds take you over a low roof, then follow the corner and squeeze into the chimney known as the coffin. It is tall, tight and strenuous the whole way."
+      },
+      "loc": {
+        "zh": "Ice Cream Parlor Crack 右边、Possessed 左边。宽缝和窄烟囱都在那根石柱的左侧。",
+        "en": "Between Ice Cream Parlor Crack and Possessed. The offwidth and the squeeze are on the left side of the pillar."
+      },
+      "gear": {
+        "zh": "屋檐放 3 号或旧款 3.5 号，内角放小号机械塞和岩塞，进烟囱前有人放了旧款 4.5 号、5 号和 6 号。烟囱中段能撑一根 4 号 Big Bro 宽缝撑杆，很牢，也有人说该带一两根。",
+        "en": "#3 or old #3.5 cams for the roof, small cams and nuts for the corner. Before the squeeze one climber placed an old #4.5, a #5 and a #6. A #4 Big Bro halfway up the chimney was solid, and another climber would bring one or two."
+      },
+      "warn": {
+        "zh": "烟囱里几乎没有保护，有人按 PG13 算。最里面靠左的墙角有道缝能放小塞子，可是会碍着跟攀的人。有人爬进去怕掉下来卡住，放了两个小的就撤了。两个人建议别戴头盔，说在入口会绊住。",
+        "en": "There is almost no gear in the chimney, and one climber calls it PG13. A crack in the back left corner takes small pieces, but they get in your second’s way. One climber, afraid of falling and getting stuck, set two small pieces and bailed. Two advise against a helmet, because it catches at the entrance."
+      },
+      "descent": {
+        "zh": "顶站在石柱顶上，和 Possessed、Knee Grinder 共用。这条标约 24.4 米，可有人说从站的右边到地约 30.5 米，按这个算 60 米绳对折不够，带 70 米绳，绳尾打结。\n屋檐下的保护要接长，不然往上绳子很涩。最好从顶上把跟攀的人保护上来。",
+        "en": "The anchor is on top of the pillar, shared with Possessed and Knee Grinder. This route is listed at 24.4 m (80 ft), but one climber says it is 30.5 m (100 ft) to the ground from the right side of the anchor. By that figure a doubled 60 m rope is too short, so bring a 70 m and knot the ends.\nExtend the piece under the roof or the rope will drag badly higher up. It is best to belay your second from the top."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106264292/coffin-crack",
+        "https://www.mountainproject.com/route/105718474/knee-grinder"
+      ],
+      "status": "unverified"
+    },
+    "105934675": {
+      "sum": {
+        "zh": "起步先往左绕过棱，然后抓着一道道小边使劲往上，略偏左爬到石柱顶。越到上面墙越缓，沙子却更多，点也更薄。",
+        "en": "Go left around the arête, then pull hard on good edges, trending slightly left to the top of the pillar. Higher up the angle eases, but the rock is sandier and the holds are thinner."
+      },
+      "loc": {
+        "zh": "上大平台的斜坡右边，有一根和主墙分开的石柱，这条爬的是石柱正面。左边是 Coffin Crack，右边那道缝是 Knee Grinder。",
+        "en": "Right of the ramp up to the big ledge stands a detached pillar, and this route climbs its face. Coffin Crack is on the left, and the crack on the right is Knee Grinder."
+      },
+      "gear": {
+        "zh": "全是挂片，隔得远，几枚没人说过。",
+        "en": "Bolts only, spaced well apart. Nobody gives a count."
+      },
+      "warn": {
+        "zh": "标的是 PG13。有人觉得可能摔到地，具体哪一截没说。",
+        "en": "Rated PG13. One climber saw a chance of hitting the ground but did not say where."
+      },
+      "descent": {
+        "zh": "顶站在石柱顶上，和 Coffin Crack、Knee Grinder 共用。这条标约 27.4 米，可有人说从站的右边到地约 30.5 米，按这个算 60 米绳对折不够，带 70 米绳，绳尾打结。",
+        "en": "The anchor is on top of the pillar, shared with Coffin Crack and Knee Grinder. This route is listed at 27.4 m (90 ft), but one climber says it is 30.5 m (100 ft) to the ground from the right side of the anchor. By that figure a doubled 60 m rope is too short, so bring a 70 m and knot the ends."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105934675/possessed",
+        "https://www.mountainproject.com/route/105718474/knee-grinder",
+        "https://www.mountainproject.com/route/106264292/coffin-crack"
+      ],
+      "status": "unverified"
+    },
+    "105718474": {
+      "sum": {
+        "zh": "沿一道结实的朝右大内角往上，约 10 米后裂缝越来越宽，直到能挤进去。中途上一个平台，第二道内角口有块岩片挡着，要在外面别扭几步才能再钻进烟囱。",
+        "en": "Climb a big, solid right-facing corner. After about 10 m (33 ft) the crack widens until you can squeeze in. You come out on a ledge, where a flake guards the second corner and forces some awkward moves outside until the chimney lets you back in."
+      },
+      "loc": {
+        "zh": "大平台的右边，从 Possessed 那道有挂片的棱往右一点起步，先往右上过一小截碎石。爬的是石柱右侧那道裂缝。",
+        "en": "Right of the big ledge. Start a little right of the bolted arête of Possessed and move up right through a short stretch of broken rock. The crack it climbs runs up the pillar’s right side."
+      },
+      "gear": {
+        "zh": "机械塞从约 2.5 厘米带到你肯带的最大号，约 10 米处起要 4 号以上。最宽那截 6 号也嫌小，可以撑一根小号或中号 Big Bro 宽缝撑杆。高处那枚挂片约 1995 年手工打的，换没换没人说过。",
+        "en": "Cams from about 2.5 cm (1 in) up to the biggest you are willing to carry, with a #4 or larger from about 10 m (33 ft). The widest part is a little too big for a #6, but a small or medium Big Bro fits. The bolt up high was drilled by hand around 1995, and nobody says whether it has been replaced."
+      },
+      "warn": {
+        "zh": "标的是 R。上面的宽烟囱只有右墙上 1 枚挂片，再往上约 8 米没有保护。掉下来可能卡死在约 15 米下面的缝底，千万别掉。身材大的钻不进去，有人约 1.8 米高、不到 91 公斤，就只能在外面爬。",
+        "en": "Rated R. The wide upper chimney has only 1 bolt, on the right wall, then about 8 m (26 ft) with nothing. A fall could wedge you in the bottom of the crack some 15 m (50 ft) below, so do not fall. Bigger climbers cannot get inside: one about 1.8 m (5 ft 11 in) tall and just under 91 kg (200 lb) had to stay out."
+      },
+      "descent": {
+        "zh": "顶站在石柱顶上，和 Coffin Crack、Possessed 共用。这条标约 24.4 米，可有人说从站的右边到地约 30.5 米，按这个算 60 米绳对折不够，带 70 米绳，绳尾打结。",
+        "en": "The anchor is on top of the pillar, shared with Coffin Crack and Possessed. This route is listed at 24.4 m (80 ft), but one climber says it is 30.5 m (100 ft) to the ground from the right side of the anchor. By that figure a doubled 60 m rope is too short, so bring a 70 m and knot the ends."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105718474/knee-grinder",
+        "https://www.mountainproject.com/route/105934675/possessed",
+        "https://www.mountainproject.com/route/106264292/coffin-crack"
+      ],
+      "status": "unverified"
+    },
+    "106106669": {
+      "sum": {
+        "zh": "下面约 10.7 米是一道干净的手缝到拳缝，约 5.6，爬着很好。从第 1 枚挂片往上全变了，靠似有似无的内角和小边找平衡，石头又烂又沙。",
+        "en": "The first 10.7 m (35 ft) is a clean hand to fist crack at about 5.6, and it is good. From bolt 1 everything changes: balance moves on a vague corner and edges, on rotten, sandy rock."
+      },
+      "loc": {
+        "zh": "这面墙很靠右的地方，过了 Ice Cream Parlor Crack 再往右约 23 米，在那块大石头的东侧。",
+        "en": "Far right on the wall, about 23 m (75 ft) past Ice Cream Parlor Crack, on the east side of the boulder."
+      },
+      "gear": {
+        "zh": "下面的裂缝带机械塞到 3 号，往上是两枚挂片。顶站本来只有 1 枚挂片，2022 年 12 月补成了 2 枚，还留了一段辅绳。",
+        "en": "Cams to #3 for the lower crack, then two bolts. The anchor had only 1 bolt until December 2022, when a second was added and some cord was left."
+      },
+      "warn": {
+        "zh": "上半截好几个人都嫌危险，有人说不会再爬第二次，有人说这条该拆掉。有人碰过的点断了一半，还怕掀下一大块石头砸死保护员，两枚挂片之间只有一个还凑合的岩塞。第 1 枚挂片位置也不好。2022 年补顶站的人说，石头还是很碎。",
+        "en": "Several climbers call the upper part dangerous. One would not do it twice, and one wants the route removed. Half the holds one climber touched broke off, and they feared a huge block would come loose and kill the belayer, with a single fair nut between the two bolts. The first bolt is badly placed, too. The person who fixed the anchor in 2022 still called the rock chossy."
+      },
+      "descent": {
+        "zh": "从顶站怎么下来没人说过，先核实。2020 年有人爬到第 1 枚挂片，留下一把锁就撤了。",
+        "en": "Nobody says how to get down from the anchor. Check first. In 2020 a climber went as far as the first bolt, left a carabiner there and bailed."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106106669/bastardized-old-route"
+      ],
+      "status": "unverified"
+    },
+    "126921790": {
+      "sum": {
+        "zh": "开头要借着几块不牢靠又少不了的石头，爬出一个小内角，再过一块薄而脆的岩片。往上跟着挂片走，石板上的功夫全用得上。",
+        "en": "Early on you depend on some choss to get out of a small corner, then on a thin, delicate flake. After that follow the bolts and use every slab trick you know."
+      },
+      "loc": {
+        "zh": "从 Bastardized Old Route 往右约 6 米，起步在一块像恐龙头骨的石头右边。再往右隔着两条地图上没有的线，才是 In Bloom。",
+        "en": "About 6 m (20 ft) right of Bastardized Old Route. Start just right of a rock that looks like a dinosaur skull. Two lines that are missing from this map come before In Bloom on the right."
+      },
+      "gear": {
+        "zh": "全程挂片，几枚没人说过。顶站是两枚挂片。",
+        "en": "Bolts all the way, though nobody gives a count. The anchor is two bolts."
+      },
+      "warn": {
+        "zh": "开头那些石头和岩片都不结实，手脚放轻。",
+        "en": "The rock and the flake at the start are fragile, so go gently."
+      },
+      "descent": {
+        "zh": "标的约 29 米，60 米绳对折只多出约 1 米，未必够。带 70 米绳，绳尾打结。",
+        "en": "At the listed 29 m (95 ft) a doubled 60 m rope has only about 1 m (3 ft) to spare and may not reach. Bring a 70 m and knot the end."
+      },
+      "sun": {
+        "zh": "冬天这一片能晒很久的太阳。",
+        "en": "This part of the wall gets long hours of winter sun."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/126921790/shortest-day",
+        "https://www.mountainproject.com/route/126921844/in-bloom"
+      ],
+      "status": "unverified"
+    }
+  }
+}

@@ -1,0 +1,1656 @@
+{
+  "crags": {
+    "dock-rock": {
+      "warn": {
+        "zh": "塔顶下降站的扁带 2023 年 4 月有人换过。还是带几条新扁带和下降环上去，旧了就换。",
+        "en": "Someone replaced the webbing on the summit rappel anchors in April 2023. Still, carry some new webbing and rings and swap out anything worn."
+      }
+    },
+    "dunce-rock": {
+      "warn": {
+        "zh": "石头很差，2011 年有两个人各掰断了好几个手点。北面那排钻孔岩钉有人自由攀过，可 2016 年有一枚踩上去就拔了出来，后来补了 2 枚新挂片。塔顶下降站的挂片，2025 年 2 月有人说露出约 1 厘米，状况不好。",
+        "en": "The rock is poor: two climbers each snapped several holds in 2011. The ladder of drilled pins on the north side has been climbed free, but in 2016 one pin pulled out under body weight and 2 new bolts went in. In February 2025 someone found the rappel bolts on top sticking out about 1 cm and in poor shape."
+      }
+    },
+    "rocky-top": {
+      "way": {
+        "zh": "从停车场沿主步道往 Kingfisher 走，找它下方那座锤头状的小尖塔。塔脚在高处那层平台上，有人说走过去有两种走法，都要在带沙的石头上手脚并用，脚下很空。一种照去 Great Googly Moogly 的路走，绕到 Putterman's Pile，从它背后的沙脊爬上一层宽台，再结组爬一段才到。另一种沿步道一直往上，绕过 Kingfisher 和 The Dragon's Tail，再往下走到那层平台。",
+        "en": "Follow the main trail toward Kingfisher and pick out the small hammer-shaped spire below it. Its base is on an upper bench. One climber gives two ways there, both with scrambling over sandy rock above big drops. One starts as for Great Googly Moogly, goes around to Putterman's Pile, climbs the sandy ridge behind it to a wide bench and then needs a roped pitch. The other keeps going uphill around Kingfisher and The Dragon's Tail and drops down to the bench."
+      }
+    },
+    "cottontail-tower": {
+      "warn": {
+        "zh": "从塔顶下来走 Road Kill 那条线：往正西直着降，用两条绳，一共六次。第一站是几枚走高空扁带用的粗挂片，多半在塔顶：2013 年有人说塔顶有一组三枚，紧挨着原来的站，山脊肩膀上也有一组三枚。先找到它，第一降往下看不见要去的站。2026 年 5 月有人给其中三个站加了新的粗挂片，说摸黑降也不难。",
+        "en": "The way down from the summit is the Road Kill line: six rappels on two ropes, straight down to the west. The first station is a set of thick bolts used for a highline. It is most likely on the summit: in 2013 a climber described a set of three there, right beside the older anchor, and another three on the shoulder of the ridge. Find it first. On the first rappel you cannot see the station you are aiming for. In May 2026 three of the stations got new thick bolts, and the climbers found the way down easy even at night."
+      }
+    },
+    "carsons-tower": {
+      "warn": {
+        "zh": "认准远处那座孤塔走，别跟着坐标走：2019 年有人说流传的那组坐标差得很远，地图上这个点用的正是它。离路后没有核实过的连续路线，留足绕行时间。地图末段直线只示方向，不能照走。",
+        "en": "Aim for the lone tower you can see, not for the coordinates. In 2019 a climber said the coordinates in circulation are far off, and this map marker uses them. No continuous off-trail route is confirmed. Allow time for detours. The straight line at the end of the map track shows direction only. Do not follow it as a trail."
+      }
+    }
+  },
+  "routes": {
+    "105717379": {
+      "sum": {
+        "zh": "先沿裂缝和岩面爬约 7.6 米，5.7，到一片岩片。再往上略偏右，踩上塔顶下面那片大岩片的右端，抓着往外仰的大把手直上，最后翻上塔顶。",
+        "en": "About 7.6 m (25 ft) of 5.7 crack and face climbing reaches a flake. Go up and slightly right to stand on the right end of the big flake under the summit, then haul straight up steep jugs and mantle onto the top."
+      },
+      "loc": {
+        "zh": "塔朝停车场的那一面，也就是西南面。左边那道细裂缝是 Leapin' Lizards，两条在上面的大岩片会合。",
+        "en": "On the southwest side, facing the parking lot. The thin crack to the left is Leapin' Lizards, and the two join at the big flake up high."
+      },
+      "gear": {
+        "zh": "1、2、4 号机械塞各一个。4 号放头一片岩片那里，上面的大岩片里也行，不过有人觉得那里 6 号更合适。长扁带两条，套大岩片旁边和再往上的岩角。从右边绕的变线，要 0.5 号护翻台；从左边绕的，有一枚藏着的老挂片，不太可信。",
+        "en": "One each of cams #1, #2 and #4. The #4 goes in at the first flake and also fits behind the big upper one, though one climber thinks a #6 may be better there. Carry two long slings for the horns, one beside the big flake and one above it. The variation around the right side takes a #0.5 for the mantle. The one that follows the flake left has an old hidden bolt, not to be trusted much."
+      },
+      "warn": {
+        "zh": "标的是 R。好几处掉下来，塞子就算都拉得住，人也快到地了。也有人套住两个岩角，觉得没那么险。大岩片里面全是泥，有人担心塔顶那一截迟早会滑下去。从右边绕到塔背后登顶的变线，翻台时掉下来会绕着塔荡一大圈。",
+        "en": "Rated R. In many spots a fall would leave you almost on the ground even if every piece holds, though some climbers who slung two horns found it less serious. The big flake is packed with mud, and one climber expects the top of the tower to slide off sooner or later. On the variation that goes right and around the back, falling off the mantle would swing you around the tower."
+      },
+      "descent": {
+        "zh": "从顶站绳降到地，Leapin' Lizards 也从这里下。站上有三枚固定点，2009 年有人说带链条、很牢，2011 年有人说又细又旧，不敢往上摔。先检查再用。",
+        "en": "Rappel from the top anchor. Leapin' Lizards comes down the same way. It has three fixed pieces. In 2009 someone called them solid, with chains; in 2011 another climber found them small and old and would not risk a fall on them. Inspect them first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105717379/entry-fee",
+        "https://www.mountainproject.com/route/105717382/leapin-lizards",
+        "https://www.mountainproject.com/area/105716889/lizard-rock"
+      ],
+      "status": "unverified"
+    },
+    "105717382": {
+      "sum": {
+        "zh": "左边这道裂缝从窄手缝收到指缝。缝一断，就踩着小边和嵌在墙里的石子爬岩面，过一枚挂片，往右上并进 Entry Fee，抓着大把手到顶。",
+        "en": "This left-hand crack narrows from thin hands to fingers. Where it quits, step up on edges and embedded cobbles past a bolt, then angle up and right into Entry Fee and finish on its jugs."
+      },
+      "loc": {
+        "zh": "和 Entry Fee 在同一面，朝停车场，找左边那道细裂缝。",
+        "en": "On the parking-lot side, the same face as Entry Fee. Look for the thin crack on the left."
+      },
+      "gear": {
+        "zh": "中号岩塞几个，放在起步的裂缝里。再带两把快挂和几条长扁带，套岩角用。2020 年有人在塔顶屋檐底下看到第二枚挂片，在高处那个岩角的左边，比下面那枚好得多，挂上它能少冒些险。",
+        "en": "A few medium nuts for the starting crack, two quickdraws, and several long slings for the horns. In 2020 someone noticed a second bolt beneath the summit roof, to the left of the upper knob and in far better condition than the lower one. Clipping it should make the lead safer."
+      },
+      "warn": {
+        "zh": "标的是 R，哪一截最险没人明说。照走法看，裂缝断了以后，到大岩片之前只有一枚挂片。有人一路套了两个岩角，觉得降到了 PG13。",
+        "en": "Rated R, though nobody says exactly where it is serious. Going by the line, there is only one bolt between the end of the crack and the big flake. One climber slung two knobs on the way and felt that brought it down to about PG13."
+      },
+      "descent": {
+        "zh": "从顶站绳降到地，和 Entry Fee 是同一个站。",
+        "en": "Rappel from the top anchor, which it shares with Entry Fee."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105717382/leapin-lizards",
+        "https://www.mountainproject.com/route/105717379/entry-fee"
+      ],
+      "status": "unverified"
+    },
+    "105717565": {
+      "sum": {
+        "zh": "5.4，绕来绕去，大半像手脚并用，脚下不算太空。先爬一截碎石岩上到大平台，往右横上去，再绕到岩体背后，登上顶脊。",
+        "en": "A wandering 5.4 that is mostly scrambling and not very exposed. Broken rock leads to a big system of ledges. Head up and right from there, then around the back to reach the summit ridge."
+      },
+      "loc": {
+        "zh": "从停车场看 Dock Rock，沿它右边的天际线上，最后往右绕到背面。别认错：46 和 Look See 都有人当成这条爬了上去，那两条难得多。Dock Rock 那张画了线的照片，有人说上面的 Impish 画得不对，别照着走。",
+        "en": "It follows the right-hand skyline of Dock Rock as you look from the lot and ends by going around to the right. Do not confuse it with 46 or Look See. People have climbed both thinking they were on Impish, and both are much harder. One climber says the Dock Rock photo with lines drawn on it shows Impish in the wrong place, so do not follow it."
+      },
+      "gear": {
+        "zh": "2 号和 3 号机械塞各一个就够，有人说别的都放不出好位置。长扁带多带，不然绳子涩得拉不动。低处那组双挂片以下是 3 级，往上两个人可以同时爬，中间只留约 6 米绳。快到顶那座小塔的右侧还有一枚挂片。穿结实的接近鞋就行。",
+        "en": "One #2 and one #3 cam are enough; one climber found nowhere else good to place gear. Bring plenty of long slings or the rope drag is awful. Below the first pair of bolts it is class 3. Above them two people can simul-climb with about 6 m (20 ft) of rope between them. There is one more bolt on the right of the small tower just below the top. Sturdy approach shoes will do."
+      },
+      "warn": {
+        "zh": "顶脊上有个能穿扁带的石孔，别拿它当保护点：2013 年有人一只手就把那里的石头推得来回晃。",
+        "en": "Do not trust the natural thread on the summit ridge. In 2013 a climber could rock that whole piece to and fro one-handed."
+      },
+      "descent": {
+        "zh": "带一条 70 米绳，往北面，也就是朝停车场那一面，绳降一次到地。\n① 刚上顶脊就有一个下降站，2013 年是两枚钻孔岩钉加一枚较新的挂片，带快接环和下降环。塔顶站的扁带 2023 年 4 月换过。\n② 从这里降到地。有人用 70 米绳下来，还有富余。也有人说只有从最右边那个站下，60 米绳才刚刚够到，绳尾一定打结。\n岩面半腰还有一个双挂片站，绳子短可以停一下。顶脊再往前有两枚挨着的挂片，没有下降环，别从那里绳降。",
+        "en": "With one 70 m rope it is a single rappel down the north side, the side facing the parking lot.\n① Right where you reach the ridge there is a rappel station. In 2013 it was two drilled pins and a newer bolt, with a quicklink and a ring. The webbing on the summit anchors was replaced in April 2023.\n② Rappel to the ground. One party had rope to spare with a 70 m. Another climber says a 60 m rope only just makes it, and only from the anchor farthest right, so knot the ends.\nPartway down the face is another two-bolt anchor where you can stop if your rope is short. Farther along the ridge are two bolts side by side with no rings. Do not rappel from those."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105717565/impish",
+        "https://www.mountainproject.com/route/127351590/46",
+        "https://www.mountainproject.com/route/106570798/look-see",
+        "https://www.mountainproject.com/area/105716913/dock-rock"
+      ],
+      "status": "unverified"
+    },
+    "122840389": {
+      "sum": {
+        "zh": "沿塔西端那道明显的宽缝往上，到塔肩，头顶就是往外伸的塔顶。从这里踩着 3 枚挂片往左，越过一片烂石头和泥，翻上去就到顶。",
+        "en": "The obvious wide crack at the west end leads to a shoulder, right below the overhanging top. From there a ladder of 3 bolts goes left over bad rock and mud to the summit."
+      },
+      "loc": {
+        "zh": "塔的最西头，找那道明显的宽缝。",
+        "en": "At the far west end of the tower. Look for the obvious wide crack."
+      },
+      "gear": {
+        "zh": "常规一套就行。宽缝到底多宽、要不要更大的塞子，没人说过。",
+        "en": "A single standard rack. How wide the crack gets, and whether it needs bigger cams, nobody says."
+      },
+      "warn": {
+        "zh": "石头极烂，两个人都说是自己碰到过最差的。2022 年有人整条胳膊伸进泥里，一直穿到塔的另一面，说每动一下泥都在往下掉。",
+        "en": "The rock is terrible; two climbers call it about the worst they have met. In 2022 one of them pushed an entire arm through the mud and out the far side, with more crumbling away at every move."
+      },
+      "descent": {
+        "zh": "塔顶那块岩石下面有一个下降站。往哪一面降、绳子要多长没人说过。标的约 30.5 米，按这个长度 60 米绳对折差约 0.5 米，先核实，绳尾打结。",
+        "en": "There is a rappel station just under the summit block. Which side to go down and what rope you need are not known. The route is given as about 30.5 m (100 ft), so on paper a doubled 60 m rope is about 0.5 m (2 ft) short. Check first and knot the ends."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/122840389/jam-a-crack"
+      ],
+      "status": "unverified"
+    },
+    "106912249": {
+      "sum": {
+        "zh": "要敲钉，不过爬着不算紧张。第 1 段沿南面正中往右斜的泥缝，末尾靠鸟嘴钉和岩钩横到东脊的大平台。第 2 段绕到北面，踩一排钻孔岩钉上塔顶。",
+        "en": "A nailing route, but a fairly relaxed one. Pitch 1 takes the right-leaning mud crack up the middle of the south face, then beaks and hooks lead right to a big ledge on the east ridge. Pitch 2 moves around to the north face and up a ladder of drilled pins."
+      },
+      "loc": {
+        "zh": "塔的南面，朝停车场和营地那一面，正中间那道明显的裂缝，盖在上面的泥已经清掉了。",
+        "en": "On the south face, the side toward the parking lot and campground. Take the obvious crack in the center; the mud that covered it has been cleared."
+      },
+      "gear": {
+        "zh": "大、中、小号角钉，Leeper 的 Z 形岩钉，几枚大号鸟嘴钉，一个大岩钩，再加几个机械塞。一上来翻屋檐，就要用小号机械塞和角钉。",
+        "en": "Angles in small, medium and large sizes, Leeper Z pitons, a few large beaks, one big hook and a few cams. The small cams and angles come in right away, at the roof."
+      },
+      "warn": {
+        "zh": "第 1 段要在一大片会往外张的岩片上敲钉。第 2 段那排钻孔岩钉，多半就是北面 Unknown 用的那一排：2016 年有一枚踩上去就拔了出来，后来补了 2 枚新挂片，剩下的岩钉也有人说靠不住。",
+        "en": "Pitch 1 nails a large flake that opens up as you load it. The drilled pins on pitch 2 are most likely the ones used by Unknown on the north face. One of those pulled out under body weight in 2016 and 2 new bolts went in, and climbers do not trust the remaining pins."
+      },
+      "descent": {
+        "zh": "怎么下来没人说过，先核实。塔顶的站多半就是北面 Unknown 的那个，那条标约 18.3 米。2025 年 2 月有人说站上的挂片露出约 1 厘米，状况不好。步骤看那条线的下撤。",
+        "en": "Nobody says how to get down, so check first. The summit anchor is most likely the one on top of Unknown on the north face, a route of about 18.3 m (60 ft). In February 2025 someone found its bolts sticking out about 1 cm and in poor shape. See the descent for that route."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "先用小号机械塞和角钉翻过一道屋檐，进到往右斜的泥缝，再沿那片会往外张的大岩片往右上敲。裂缝没了以后，靠鸟嘴钉和岩钩往右，到东脊上宽敞的平台。",
+            "en": "Pull over a roof on small cams and angles into the right-leaning mud crack, then nail up and right along the big expanding flake. When the crack dies out, beaks and hooks take you right to a roomy ledge on the east ridge."
+          }
+        },
+        {
+          "t": {
+            "zh": "往右横到北面，踩上那排钻孔岩钉到塔顶。",
+            "en": "Traverse right onto the north face and follow the drilled pins to the summit."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/106912249/mudgumbis",
+        "https://www.mountainproject.com/route/106378303/unknown"
+      ],
+      "status": "unverified"
+    },
+    "106378303": {
+      "sum": {
+        "zh": "手脚并用爬一小段 4 级，上到大平台，再自由攀横过去，伸长手去够第一枚钻孔岩钉，这一下很悬。往上踩着岩钉和挂片到顶。有人全程自由攀过，约 5.10+。",
+        "en": "A short bit of fourth class gains a big ledge. A few free moves across end in a tense reach for the first drilled pin, then pins and bolts take you to the top. It has been climbed entirely free at about 5.10+."
+      },
+      "loc": {
+        "zh": "塔的北面，背对停车场和营地的那一面。靠右的宽缝上方另有两枚看着较新的挂片，多半是别的线，别跟过去。走过去的路上有生物土壤结皮，绕开走。",
+        "en": "On the north side, facing away from the parking lot and campground. Two newer-looking bolts above a wide crack farther right most likely belong to another route, so do not follow them. Walk around the living soil crust on the way in."
+      },
+      "gear": {
+        "zh": "快挂或扁带 6 把，再带几条短绳套，岩钉露出一大截，可以套着用。1 号机械塞一个，放在 4 级那截上面的裂缝里，往上的自由攀主要靠它，同一道缝低处还能补一个 3 号。0.4 号也放得下。",
+        "en": "Six draws or slings, plus a few tie-offs for pins that stick well out. A #1 cam in the crack above the fourth-class section is the main protection for the free moves, and you can back it up lower down in that crack with a dirty #3. There is also a spot for a #0.4."
+      },
+      "warn": {
+        "zh": "岩钉靠不住：2016 年第 3 枚踩上去就拔了出来，靠下面那枚接住，后来补了 2 枚新挂片。去第一枚岩钉要横过一片岩片，2019 年它左边崩掉一截，剩下的也迟早会掉。真掉的时候，保护的人先攥紧绳子，再往右后方跳开。",
+        "en": "Do not trust the pins. In 2016 the third one blew under a climber, the one below held, and 2 new bolts were added. The flake you cross to reach the first pin lost its left side in 2019, and the rest will go some day. If it breaks while you are belaying, lock off the rope and jump back and to the right."
+      },
+      "descent": {
+        "zh": "从塔顶的站绳降到地，标约 18.3 米。2025 年 2 月有人说站上的挂片露出约 1 厘米，状况不好，手边没工具换。先检查再用。",
+        "en": "Rappel from the anchor on top, about 18.3 m (60 ft) up. In February 2025 someone found its bolts sticking out about 1 cm and in poor shape, and had no drill to replace them. Inspect them before you commit."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106378303/unknown"
+      ],
+      "status": "unverified"
+    },
+    "105823647": {
+      "sum": {
+        "zh": "起步是别扭的拳缝，接着踩一道往右斜的泥坡，有点吓人。再爬一截往外仰的宽缝，上到能歇的平台，最后挤过几步窄缝到顶站。",
+        "en": "It starts with an awkward fist crack and a scary dirt ramp slanting right. An overhanging off-width comes next, up to a ledge where you can rest, and a few tight squeeze moves finish at the anchor."
+      },
+      "loc": {
+        "zh": "塔被一道宽缝从中间劈开，线就在这道缝里。走过来时，隔着那道大沟就能看见整条。",
+        "en": "A wide crack splits the tower down the middle, and the route follows it. On the way in you can see the whole line from across the big ravine."
+      },
+      "gear": {
+        "zh": "机械塞带到 6 号，有人带两套，放得很密。至少要手缝和拳缝大小的，加一个 5 号左右的。再带一套小号机械塞，和中号、大号岩塞。",
+        "en": "Cams to #6. One party took a double set and placed plenty; at the least bring hand and fist sizes plus something around #5. Add a set of small cams and some medium and large nuts."
+      },
+      "warn": {
+        "zh": "上面难的那截石头结实，下半截又软又脏。",
+        "en": "The rock is solid on the hard upper part, but the lower section is soft and dirty."
+      },
+      "descent": {
+        "zh": "从顶站绳降一次。有人用一条 70 米绳下来，刚刚到地：标约 33.5 米，按这个长度只多出约 1.5 米，绳尾一定打结。60 米绳不够。2013 年有人说站很牢，顺手换了新扁带。\n顶站比塔顶低一点，想上最高处，再手脚并用爬一小截，很容易。",
+        "en": "One rappel from the anchor. A single 70 m rope has worked but only just: at the given 33.5 m (110 ft) it leaves about 1.5 m (5 ft), so always knot the ends. A 60 m rope is too short. In 2013 a party found the anchor solid and added new webbing.\nIt sits a little below the top. The highest point is only a quick, easy scramble away."
+      },
+      "sun": {
+        "zh": "背阴。有人 10 月来爬，说冷。",
+        "en": "In the shade. A party in October found it cold."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105823647/great-googly-moogly",
+        "https://www.mountainproject.com/area/105823643/great-googly-moogly"
+      ],
+      "status": "unverified"
+    },
+    "116774251": {
+      "sum": {
+        "zh": "沿东南脊爬到一个副峰，下到豁口里，再踩两枚挂片和一枚岩钉上塔顶。难在第 1 段，有几步 5.8，踩的是靠不住的石头和泥。",
+        "en": "Climb the southeast ridge to a sub-summit, drop into a notch, then aid two bolts and a pin to the top. The hard part is pitch 1, with some 5.8 moves on rock and mud you cannot trust."
+      },
+      "loc": {
+        "zh": "从塔的东南脊脚下起步，这道脊很明显。",
+        "en": "Start at the foot of the obvious southeast ridge."
+      },
+      "gear": {
+        "zh": "机械塞 0.5 到 3 号一套，绳梯，再带一个铆钉挂耳或岩塞，套第 2 段那枚没有挂耳的挂片。副峰的岩钉上要留下一把锁扣，放人到豁口用。有本指南书标 5.8 A1，说要带岩钉，多半是开线时在难点附近敲过。",
+        "en": "One set of cams from #0.5 to #3, aiders, and a rivet hanger or a nut to loop over the hangerless bolt on pitch 2. You leave a carabiner on the sub-summit pin to lower into the notch. One guidebook calls it 5.8 A1 and asks for pitons, probably because the first party nailed near the crux."
+      },
+      "warn": {
+        "zh": "标的是 R。第 1 段沿山脊几乎放不了保护，在难点掉下来，会顺着塔侧荡过去，很可能撞到地。2019 年时，副峰的站是一枚好岩钉，加一枚露出一大截的老细挂片，第 2 段头一枚挂片也又老又细，没有挂耳。",
+        "en": "Rated R. There is almost no gear along the ridge on pitch 1. A fall at the crux would swing you across the side of the tower and could well end on the ground. In 2019 the belay on the sub-summit was one good pin and a thin old bolt sticking well out, and the first bolt on pitch 2 was old and thin too, with no hanger."
+      },
+      "descent": {
+        "zh": "塔顶下面一点有个双挂片站，往西面绳降一次，用一条绳。要多长没有写明：整条标约 30.5 米，按这个长度 60 米绳对折差约 0.5 米，先核实，绳尾打结。落地在塔的西侧，怎么绕回东南脊没人说过。",
+        "en": "A good two-bolt anchor sits a little below the top. Make one rappel down the west side on a single rope. The length needed is not stated: the whole route is given as about 30.5 m (100 ft), which is about 0.5 m (2 ft) more than a doubled 60 m rope, so check first and knot the ends. You land on the west side, and nobody describes the way back around to the southeast ridge."
+      },
+      "pitches": [
+        {
+          "g": "5.8",
+          "t": {
+            "zh": "头几步石头好，保护也好放，很快上到山脊。再沿山脊往副峰走，几乎没有保护，难点是几步 5.8。过了难点有一小截陡的，旁边有一枚好岩钉，最后拉着那枚露出一大截的老挂片翻上副峰。",
+            "en": "The first moves have good rock and gear and put you on the ridge. Follow it toward the sub-summit with next to no protection; the crux is a few 5.8 moves. Beyond is a short steep section with a good pin, then a pull on the protruding old bolt onto the sub-summit."
+          }
+        },
+        {
+          "g": "C0",
+          "t": {
+            "zh": "从副峰的岩钉放下来，或者绳降，到副峰和塔顶之间的小豁口，那里能用手缝大小的机械塞搭站。再踩着两枚挂片和一枚岩钉往上：头一枚又老又细、没有挂耳，岩钉还不错，最后一枚挂片很牢。",
+            "en": "Lower or rappel off the pin into the small notch before the main summit, where hand-size cams make an anchor. Then aid up two bolts and a pin: the first bolt is old, thin and hangerless, the pin is decent, and the last bolt is solid."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/116774251/beyond-the-valley-of-the-putterman"
+      ],
+      "status": "unverified"
+    },
+    "109721341": {
+      "sum": {
+        "zh": "大半踩着挂片往上。先在烟囱里上到鞍部，再沿窄山脊走到塔脚，快到顶有一截泥必须自由攀。有人说，刚学器械攀，或者想练一个人爬器械，可以拿它入门。",
+        "en": "Mostly standing on bolts. A chimney leads to the saddle, then you walk a narrow ridge to the tower itself. Near the top a stretch of mud has to go free. One climber recommends it for learning to aid or to aid solo."
+      },
+      "loc": {
+        "zh": "Kingfisher 的 Colorado Northeast Ridge 起步处往右约 12 米，里面有挂片的那道烟囱。上到鞍部，别跟第 1 站左边沿山脊往上的那排挂片走，那是去 Kingfisher 的变线。",
+        "en": "About 12 m (40 ft) right of the start of Colorado Northeast Ridge on Kingfisher, in a chimney with bolts. At the saddle, ignore the bolts running up the ridge left of belay 1; they are a variation to Kingfisher."
+      },
+      "gear": {
+        "zh": "机械塞 0.3 到 3 号一套，第 1 段上半截要用。第 2 段的挂片大多没有挂耳，带 12 到 15 个铆钉挂耳，或者两套小号岩塞。快挂多带，再加一条长辅绳，护翻上塔顶那一步。个子不高的带个小岩钩。",
+        "en": "One set of cams from #0.3 to #3 for the upper part of pitch 1. Most bolts on pitch 2 have no hangers, so bring 12 to 15 rivet hangers or two sets of small nuts. Add plenty of draws and a long cordelette to protect the mantle onto the summit. A small hook can help if you are short."
+      },
+      "warn": {
+        "zh": "第 2 段起步很光，2019 年掉了一枚挂片，2021 年 2 月有人说补上了。两段连着爬，70 米绳一点不剩。从塔顶降下来只到鞍部，离第 1 站还有一截，先看下撤。",
+        "en": "The start of pitch 2 is blank. A bolt fell out there in 2019, and by February 2021 it had been replaced. Linking the two pitches uses up a whole 70 m rope. The rappel from the top reaches the saddle but not belay 1, so read the descent first."
+      },
+      "descent": {
+        "zh": "带一条 70 米绳，沿这条线降两次。\n① 从塔顶的双挂片站降约 30.5 米，到鞍部。60 米绳对折 30 米，只是勉强够到。落脚的地方离第 1 站还有一截窄山脊，有人的 70 米绳也够不到站，得走过去。\n② 从第 1 站的两枚挂片降约 29 米到地。60 米绳只多出约 1 米，未必够，绳尾打结。\n也有人从塔顶的岩角直接降到第 1 站，要拉着绳子横过一道烟囱，再挂几把快挂，免得落进另一道烟囱。还有人宁可把第 2 段的站设在快到顶的豁口左边、小塔背后，说从那里下更顺。",
+        "en": "Two rappels down the route on one 70 m rope.\n① From the two-bolt anchor on top, about 30.5 m (100 ft) to the saddle. A doubled 60 m rope, 30 m (98 ft), only just gets there. You land some way along the narrow ridge from belay 1. One climber's 70 m rope did not reach that anchor either, so expect to walk across.\n② From the two bolts at belay 1, about 29 m (95 ft) to the ground. A 60 m rope has only about 1 m (3 ft) to spare and may not reach. Knot the ends.\nAnother way is to rappel from the summit horn straight to belay 1, pulling yourself across one chimney and clipping a few draws to stay out of another. One climber would rather end pitch 2 at an anchor behind the smaller tower, on the left as you come up to the notch near the top, because the rappel from there is more direct."
+      },
+      "pitches": [
+        {
+          "g": "5.6 C1",
+          "ft": 100,
+          "t": {
+            "zh": "跟着烟囱里的挂片上到鞍部。约四分之三高的地方挂片断了一截，要自己放机械塞或自由攀过去，有人把泥掏干净才找到塞位。快到站时还有一次，又脏又别扭。听说全程自由攀约 5.10+。",
+            "en": "Follow the bolts up the chimney to the saddle. About three quarters of the way there is a gap: place cams or free climb it. One climber had to dig the mud out of the crack to find the placement. Near the belay you do the same again, with some dirty, awkward moves. It is said to go free at about 5.10+."
+          }
+        },
+        {
+          "g": "5.6 C0",
+          "ft": 120,
+          "t": {
+            "zh": "沿窄山脊往东北走到塔脚，再踩着挂片往上，大多没有挂耳，有人说其实挺牢。快到顶有一截泥必须自由攀，过了它再挂 3 枚挂片到顶。",
+            "en": "Walk northeast along the narrow ridge to the foot of the tower, then step up the bolts. Most have no hangers, though one climber thinks they are pretty good. Near the top you must free climb a stretch of mud before the last 3 bolts."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/109721341/southeast-face",
+        "https://www.mountainproject.com/route/105717304/colorado-northeast-ridge"
+      ],
+      "status": "unverified"
+    },
+    "105967979": {
+      "sum": {
+        "zh": "开头是 5.7，边爬边把岩钉敲进泥里，再踩一排钻孔岩钉到顶。线很短，标 A1，可从进场到登顶都比看着费事。",
+        "en": "It opens with 5.7 climbing protected by pitons driven into mud, then a ladder of drilled pins leads to the top. It is short and rated A1, but everything from the approach to the summit takes more effort than it looks."
+      },
+      "loc": {
+        "zh": "塔的东北面，就是背对 Ancient Art 的那一侧。朝 Ancient Art 那面又悬又空，是另一条更难的线，有人认错爬了上去。",
+        "en": "On the northeast side, facing away from Ancient Art. The exposed side that looks toward Ancient Art is a different, harder route, and someone has climbed it by mistake."
+      },
+      "gear": {
+        "zh": "机械塞从小号到大号，岩钉约 10 枚，从箭形岩钉到角钉都要，再带几条短绳套。塔顶要自己套，另带约 6 米长的扁带。",
+        "en": "Cams from small to large, about 10 pitons from Lost Arrows to angles, and some tie-offs. You have to sling the summit to get down, so also carry about 6 m (20 ft) of webbing."
+      },
+      "warn": {
+        "zh": "那排岩钉的孔打得不够深，2007 年有人说岩钉露出一大截，踩着吓人，往后怎样没人说过。走到塔脚也不轻松，有队伍在岩坎上结组爬了一段 5.10 的裂缝，进场的两种走法见岩壁那一栏。",
+        "en": "The holes for the drilled pins are too shallow. In 2007 a climber said the pins stuck well out and were scary to stand on, and there has been no word since. Reaching the base is work too: one party roped up for a 5.10 crack through the cliff band. The two ways in are in the approach notes for Rocky Top."
+      },
+      "descent": {
+        "zh": "用带上去的扁带套住塔顶，往东北面绳降，有人就是从这一面下来的。从塔脚那层平台怎么退回步道没人说过，上去之前先想好。",
+        "en": "Sling the top with your webbing and rappel the northeast side, as another climber has done. Nobody says how to get from the bench at the base back to the trail, so work that out before you go up."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105967979/tuktoolong",
+        "https://www.mountainproject.com/area/105967976/rocky-top"
+      ],
+      "status": "unverified"
+    },
+    "105717304": {
+      "sum": {
+        "zh": "几座大塔里最容易的一条，大半踩着挂片和铆钉往上，中间有一截 5.8 的烟囱，最后是手缝和短烟囱。难在第 3 段，标 C2：旧塞位越磨越浅，掉下来会砸到平台。",
+        "en": "The easiest route up any of the big towers. Much of it is bolts and rivets, with a 5.8 chimney low down and a hand crack and short chimney to finish. The crux is pitch 3, C2, where the old placements are wearing out and a fall lands you on a ledge."
+      },
+      "loc": {
+        "zh": "从停车场看，是 Kingfisher 左边那道棱。过了 Ancient Art 往坡上走，经过 Death Of American Democracy，快到棱脚下，就能看见东面第 1 段的挂片。坡上有小路，别贴着岩壁脚走。",
+        "en": "The left-hand arête of Kingfisher as you see it from the parking lot. Past Ancient Art, head uphill by Death Of American Democracy. Just below the arête the bolts of pitch 1 come into view on the east side. There is a path up the slope, so stay away from the foot of the cliffs."
+      },
+      "gear": {
+        "zh": "不用敲钉，2005 年就有人这样爬完，C2，旧岩钉也别再砸。机械塞 0.3 到 3 号各一到两个，4 号一个，偏心的或 Totem 几个，小号 Tricam 两三个，第 2 段的烟囱还放得下 5、6 号。快挂和长扁带 25 到 30 把，铆钉挂耳、短绳套各 6 个，岩钩一个。\n长挂杆一定带，再带一枚 3 号或 4 号角钉，用手塞进第 3 段起步的空孔。除了第 1 段，每段都有几步自由攀，穿攀岩鞋。",
+        "en": "No nailing is needed. It was climbed that way in 2005, at C2, so do not pound the old pins either. Bring one or two each of cams #0.3 to #3, one #4, a few offsets or Totems and two or three small Tricams; the pitch 2 chimney also takes a #5 and #6. Add 25 to 30 draws and long slings, 6 rivet hangers, 6 tie-offs and a hook.\nA stick clip is a must, and so is one #3 or #4 angle to push by hand into the empty hole at the start of pitch 3. Every pitch but the first has some free moves, so wear climbing shoes."
+      },
+      "warn": {
+        "zh": "挂片和铆钉常断，每次去都可能不一样。2022 年 11 月第 1 段第 5 枚踩断，人摔到地，当月中旬又有人爬通了。2023 年 11 月第 3 段起步缺一枚岩钉，有人手塞的角钉太小，一受力就掉，只好撤退。第 3 段半路平台以上，有人两次摔回平台，伤了脚踝和肋骨。",
+        "en": "Bolts and rivets here often break, so expect changes. In November 2022 the fifth bolt on pitch 1 snapped under body weight and the climber hit the ground; by the middle of that month it went again. In November 2023 a pin was missing at the start of pitch 3, and a climber whose hand-placed angle was too small popped it and backed off. Above the ledge partway up pitch 3, one climber fell back onto that ledge twice, hurting an ankle and ribs."
+      },
+      "descent": {
+        "zh": "沿原路绳降四次，带两条绳，两条 60 米的就够长。有人说一条 70 米绳也行，可它对折只有 35 米，第 3、4 段都比这长，别只带一条。每一降绳尾都打结。下面的长度是一个人粗估的段长。\n① 先找到塔顶的站，具体在哪没人说过。从那里降过第 5 段，约 24 米，到屋檐上方的大平台，一条 60 米绳对折就够。\n② 往下都用两条绳。翻过屋檐，悬空降过第 4 段，约 50 米，到第 3 站。屋檐底下还有一个站，不用停。\n③ 降过第 3 段，约 37 米，到烟囱顶上的第 2 站。别和上一降并成一次，有人这样做过，绳子卡在铆钉上，只好把第 3 段重新领攀一遍。\n④ 降过第 2、1 段，加起来约 49 米，到地。烟囱里磨出了一道槽，很会卡绳：要翻到烟囱外面降，让绳子搭在烟囱顶的外侧边缘上，落地后走远一点再抽。也可以停在第 1 站抽绳，那是个悬空站。\n2019 年各站只有辅绳和扁带，没有链条，2022 年有人说都很好。带些新扁带、快接环和下降环，旧了就换。",
+        "en": "Four rappels down the route on two ropes. Two 60 m ropes are long enough. Some say one 70 m rope will do, but half of it is 35 m, and pitches 3 and 4 are both longer than that, so do not bring just one. Knot the ends every time. The lengths below are one climber's rough pitch estimates.\n① Find the summit station first; nobody says exactly where it is. From there go down pitch 5, about 24 m (80 ft), to the big ledge above the roof. One 60 m rope doubled is enough.\n② Use both ropes from here on. Go over the roof and hang free down pitch 4, about 50 m (165 ft), to belay 3. There is another station under the roof, but you need not stop.\n③ Go down pitch 3, about 37 m (120 ft), to belay 2 at the top of the chimney. Do not combine this with the previous drop. One party did, their rope caught on a rivet, and they had to lead pitch 3 all over again.\n④ Go down pitches 2 and 1, about 49 m (160 ft) together, to the ground. A groove worn into the chimney traps ropes. Swing outside it on the way down so the rope runs over the outer edge at its top, and walk well away before you pull. You can also stop at belay 1, a hanging belay, and pull from there.\nIn 2019 the stations had cord and webbing, no chains. In 2022 a climber found them all in good shape. Carry fresh webbing, quicklinks and rap rings and replace anything worn."
+      },
+      "time": {
+        "zh": "走进来约 40 分钟。快的队从起步到降回地面约 5 个半小时，好几队要 8 到 9 小时。",
+        "en": "The approach takes about 40 minutes. A fast party was up and back on the ground in about 5.5 hours; several others took 8 to 9."
+      },
+      "sun": {
+        "zh": "这条线很晒。有人 8 月来爬，热到脱水，在屋檐前撤了下来。",
+        "en": "Very sunny. One climber in August bailed at the roof, dehydrated from the heat."
+      },
+      "p": 5,
+      "pitches": [
+        {
+          "ft": 90,
+          "t": {
+            "zh": "踩着挂片和铆钉直上，到一个悬空站。底下几枚接上长扁带，就能和第 2 段连着爬。固定点断了又补，有一枚铆钉离得远，有人把几个岩塞连起来才套到，也有人用岩钩过了一步。长挂杆拿在手边。",
+            "en": "Step up bolts and rivets to a hanging belay. Extend the lower pieces and you can link it with pitch 2. Fixed gear here keeps breaking and being replaced. One rivet is a long reach: a climber got it by chaining several nuts together, and another used a hook move. Keep the stick clip handy."
+          }
+        },
+        {
+          "g": "5.8",
+          "ft": 70,
+          "t": {
+            "zh": "一截烟囱，踩脚的地方多，深处能放岩塞和机械塞，宽的地方 4 到 6 号都用得上。有几处泥一碰就掉，灰也大。绳梯和小器材先收好再钻。第 2 站在烟囱顶上。",
+            "en": "A chimney with plenty of footholds. Nuts and cams go in deep inside, and the wide parts take #4 to #6. Some of the mud crumbles at a touch, and it is very dusty. Put the aiders and small gear away before you squeeze in. The belay is at the top of the chimney."
+          }
+        },
+        {
+          "g": "C2",
+          "ft": 120,
+          "t": {
+            "zh": "一出站就别扭：头一枚岩钉离站约 3 米，再低的那枚常掉，要手塞一枚角钉、踩同伴的肩膀，或者用长挂杆。往上是磨浅了的塞位，夹着几步翻台的自由攀。半路有个大平台和中间站，再往上几步最难，塞子不牢。往左绕过棱有两枚粗挂片，挂上就能跳过最难的一步。好几个人觉得不止 C2，有一队说该算 C3-。沿绳升上来时留意棱角，有人在这里磨穿过绳皮。",
+            "en": "Awkward straight off the belay. The first pin you can count on is about 3 m (10 ft) up, and the one below it keeps falling out, so hand-place an angle, stand on your partner's shoulders or use the stick clip. Worn, shallow placements follow, broken up by free mantles. Halfway there is a big ledge with an intermediate anchor. The few moves above it are the hardest, on poor gear. Two thick bolts around the arête to the left let you skip the worst one. Several climbers found it harder than C2, and one party called it C3-. If you ascend the rope, watch for edges; one climber sawed through a sheath here."
+          }
+        },
+        {
+          "ft": 165,
+          "t": {
+            "zh": "先往左边的裂缝里放一个偏心机械塞，别扭地翻一步，再放一个 2 号，就接上一长排挂片。屋檐底下有固定站，有人在这里停，所以把整条算成六段。屋檐起步的岩钉 2019 年已经没了：踩着约 5.7 的岩棱往上，够到屋檐的裂缝，放 0.75 号，也可以先在旧钉孔里放一个小号 Tricam。翻过屋檐再踩一小排挂片，爬一截带土的 5.6，到很大的平台。",
+            "en": "Start with an offset cam in the crack on the left, an awkward mantle and a #2, which puts you on a long line of bolts. There is a fixed belay under the roof. Some parties stop there and count six pitches. The pins at the start of the roof were gone by 2019. Climb the 5.7 edges and reach up to place a #0.75 in the roof crack, or first set a small Tricam in the old pin hole. Over the roof, a short row of bolts and some dirty 5.6 lead to a huge ledge."
+          }
+        },
+        {
+          "g": "5.8",
+          "ft": 80,
+          "t": {
+            "zh": "先是一道短手缝，再钻一截 5.8 的短烟囱到顶。最高的那块石头还要再爬一小截，约 5 级，上去下来都能用 0.75 号护。",
+            "en": "A short hand crack, then a short 5.8 chimney to the top. The very highest block takes a few more fifth-class moves, and a #0.75 protects them both up and down."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/105717304/colorado-northeast-ridge"
+      ],
+      "status": "unverified"
+    },
+    "124391514": {
+      "sum": {
+        "zh": "沿 Kingfisher 南端一道很窄的山脊上去，全程要敲钉。最难的是第 4 段，标 A4-，一道很长的细缝，只吃得下小号岩钉，缝没了才有挂片。",
+        "en": "Nailing up the narrow ridge at the south end of Kingfisher. Pitch 4 is the crux at A4-: one long seam that takes only thin pins, with bolts once it fades out."
+      },
+      "loc": {
+        "zh": "塔朝停车场、背阴的那一面。先走到墙脚左端，再往右横，过了塔身，到 Kingfisher 和 Minotaur 之间的一小块岩体，找一道往右上斜的裂缝。",
+        "en": "On the shady side, facing the parking lot. Walk up to the left-hand foot of the wall, then go right until you are just past the tower. Start on the small lump between Kingfisher and the Minotaur, at a crack slanting up and right."
+      },
+      "gear": {
+        "zh": "岩钉要带很多，细缝用鸟嘴钉。机械塞和岩塞也要，最宽到 10 至 13 厘米就够。第 1 段各种大小都用得上，消耗很大。扁带多带，最好再带一套打挂片的工具。",
+        "en": "A big load of pitons, with beaks for the thin seams, plus cams and nuts up to about 10 to 13 cm (4 to 5 in) wide. Pitch 1 swallows every size. Bring lots of slings, and probably a bolt kit."
+      },
+      "warn": {
+        "zh": "标的是 PG13，第 2 段又悬又空，5.8 到 5.9 的自由攀保护一般。这里的走法和挂片，是 1993 年爬过的人隔了三十年凭记忆说的。第 6 段往上，说的人自己也没把握，别全信。",
+        "en": "Rated PG13. Pitch 2 is airy, with 5.8 to 5.9 free moves on so-so protection. What is said here about the moves and bolts comes from memory, thirty years after a 1993 ascent. From pitch 6 up even that climber was unsure, so do not rely on it."
+      },
+      "descent": {
+        "zh": "这条线怎么下来没人说过，先核实。塔顶和 Colorado Northeast Ridge 是同一个，多半沿那条线绳降四次，要带两条 60 米绳，步骤看那条线的下撤，最后一降的烟囱很会卡绳。落地在东北棱脚下，不在这条线的起点。",
+        "en": "Nobody describes the descent for this route, so check first. The summit is the same as for Colorado Northeast Ridge, so most likely you make the four rappels down that route on two 60 m ropes. See its descent; the chimney on the last drop likes to trap ropes. You land at the foot of the northeast ridge, not at the start of this route."
+      },
+      "pitches": [
+        {
+          "g": "A3+",
+          "ft": 170,
+          "t": {
+            "zh": "沿往右上斜的裂缝起步，一直打进一大片泥里。沿它约 12 米，再往左上穿过一截很细的地方，接上第二道裂缝。这道缝越往上越容易、越宽，直通山脊。",
+            "en": "Start up the crack as it slants right into a great expanse of mud. After about 12 m (40 ft), move up and left on thin placements to a second crack. That one gets easier and wider and runs directly to the ridge."
+          }
+        },
+        {
+          "g": "5.8/5.9 A1",
+          "ft": 130,
+          "t": {
+            "zh": "往左上走，翻台、半自由攀、一两枚挂片、几步器械交替着来，最后踩一小排挂片，到 Kingfisher 主塔上的平台。",
+            "en": "Work up and left through mantles, half-free moves, a bolt or two and bits of aid. A short row of bolts ends at a ledge on the main tower."
+          }
+        },
+        {
+          "g": "5.9 A3",
+          "ft": 140,
+          "t": {
+            "zh": "拉紧绳子往左荡进一道内角，自由攀和器械混着来，很考技巧，然后转入容易的地形，到棱上一个又大又斜的平台。",
+            "en": "Tension left into a corner and climb it with a tricky mix of free and aid until the ground eases. End on a huge sloping ledge right on the arête."
+          }
+        },
+        {
+          "g": "A4-",
+          "ft": 100,
+          "t": {
+            "zh": "再往左绕过棱，进一道连续的细缝，全用小号岩钉。缝没了就有挂片。第 4 站在一个小平台上。",
+            "en": "Go left around the arête again to a continuous crack that takes thin gear all the way. Bolts take over where the seam vanishes. Belay on a small ledge."
+          }
+        },
+        {
+          "g": "A3+",
+          "ft": 130,
+          "t": {
+            "zh": "沿一排挂片往上绕，中间夹几下器械，也许还有一两步自由攀，进到上面那层硬岩的屋檐里。",
+            "en": "Bolts wander upward, with a little aid between them and possibly a free move, into the overhangs of the harder rock above."
+          }
+        },
+        {
+          "g": "4th",
+          "ft": 70,
+          "t": {
+            "zh": "一道大烟囱把塔顶劈成两半，这一段爬到它的北口。应该大多是 4 级，不过说的人自己也没把握。",
+            "en": "A great chimney cuts the summit in two, and this pitch reaches its north end. It should be mostly fourth class, though the climber who described it was not sure."
+          }
+        },
+        {
+          "g": "5.6",
+          "ft": 70,
+          "t": {
+            "zh": "钻进这道宽烟囱，一直走，从塔的南侧出来，大概 5.6。",
+            "en": "Enter the wide chimney and keep going until you come out on the south side, roughly 5.6."
+          }
+        },
+        {
+          "g": "5.9",
+          "t": {
+            "zh": "沿塔的南侧横过去，找到一道通到塔顶的短手缝。",
+            "en": "Traverse along the south side and find the short hand crack to the summit."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/124391514/jagged-edge",
+        "https://www.mountainproject.com/route/105717304/colorado-northeast-ridge"
+      ],
+      "status": "unverified"
+    },
+    "108127877": {
+      "sum": {
+        "zh": "几乎全靠鸟嘴钉，光 Pecker 就要带 45 枚，别看只有五段，打起来很慢。前两段的细缝最难，A3，往上容易些，穿过塔顶那层硬岩，再爬一小段裂缝到顶。",
+        "en": "Nearly all beaks. The rack calls for 45 Peckers, so its five pitches go slowly. The thin cracks of the first two are the hardest at A3. It eases above, goes through the caprock and ends with a short crack to the summit."
+      },
+      "loc": {
+        "zh": "从 Dead Again 往右约 15 米，先踩一小排挂片，再进主裂缝。Dead Again 不在地图上，也没人说过它在塔的哪一面，先核实。这条再往右约 12 米是 Whipping Pussy Riot。",
+        "en": "About 15 m (50 ft) right of Dead Again, where a short bolt ladder leads into the main crack. Dead Again is not on this map and nobody says which side of the tower this is, so check first. Whipping Pussy Riot starts about 12 m (40 ft) farther right."
+      },
+      "gear": {
+        "zh": "Pecker 1 号 5 枚，2 号和 3 号各 20 枚，Spectre 6 枚。机械塞从小号到 4 号各两个，4.5 到 6 号各一个。挂片都带挂耳，是 2013 年开线时的说法。",
+        "en": "Peckers: 5 in size #1 and 20 each in #2 and #3, plus 6 Spectres. Two each of cams from small to #4, then one each from #4.5 to #6. Every bolt had a hanger when the route went up in 2013."
+      },
+      "descent": {
+        "zh": "带两条绳，沿这条线绳降，有人说抽绳很顺。\n① 从塔顶用一条绳降到第 4 站，在硬岩上面的大平台。\n② 从那里起用两条绳往下，降到地。降几次、每一降多长没有写明，先核实。最长的第 1 段约 52 米，按这个算，要两条 60 米绳。",
+        "en": "Bring two ropes and rappel the route. The ropes are said to pull easily.\n① From the summit, one rope to belay 4, on the big ledge above the caprock.\n② From there use both ropes down to the ground. The number and length of the drops are not stated, so check first. Pitch 1, the longest, is about 52 m (170 ft), which calls for two 60 m ropes."
+      },
+      "pitches": [
+        {
+          "g": "A3",
+          "ft": 170,
+          "t": {
+            "zh": "先踩一小排挂片，再进主裂缝，一直打到站，很长。",
+            "en": "A short bolt ladder, then the main crack system all the way to the belay. It is long."
+          }
+        },
+        {
+          "g": "A3-",
+          "t": {
+            "zh": "接着打细缝，中间靠两枚左右的挂片从一道缝换到另一道。",
+            "en": "More thin cracks, with a couple of bolts to get from one system to the next."
+          }
+        },
+        {
+          "g": "A2",
+          "t": {
+            "zh": "离站先有两枚左右的挂片，再接几道 A2 的裂缝。",
+            "en": "A couple of bolts leave the belay for a run of A2 cracks."
+          }
+        },
+        {
+          "g": "A1-",
+          "t": {
+            "zh": "过一枚挂片，穿过塔顶那层硬岩，沿容易的裂缝到一个大平台。",
+            "en": "Break through the caprock at a bolt, then easy cracks end on a big ledge."
+          }
+        },
+        {
+          "g": "A2",
+          "t": {
+            "zh": "一小段容易的裂缝到塔顶。",
+            "en": "A short, easy crack to the summit."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/108127877/the-return-of-mudzilla",
+        "https://www.mountainproject.com/route/108942805/whipping-pussy-riot"
+      ],
+      "status": "unverified"
+    },
+    "121242895": {
+      "sum": {
+        "zh": "从 Kingfisher 西脊的最低处起步，沿山脊一路爬到塔顶。中间要绳降、横切，还要在泥柱之间跳一次。最难的第 11 段是 A2+，靠鸟嘴钉打一道细缝。",
+        "en": "It follows the west ridge of Kingfisher from its lowest point all the way to the summit, with a rappel, traverses and one jump between hoodoos on the way. The hardest is pitch 11, A2+, a thin seam climbed on beaks."
+      },
+      "loc": {
+        "zh": "从西脊最低处起步，紧挨着 Ancient Art，往后大多走西南面。",
+        "en": "Start at the low point of the west ridge, next to Ancient Art. Most of the climbing after that is on the southwest side."
+      },
+      "gear": {
+        "zh": "机械塞 0.3 到 4 号两套，5、6 号各一个。鸟嘴钉 1 号 6 枚、2 号 10 枚、3 号 12 枚，Spectre 2 枚。再带缓冲扁带和很多护绳套。第 3、4 段的站要自己拿塞子搭，其余都是挂片站，2021 年打的。",
+        "en": "Double cams #0.3 to #4 and one each of #5 and #6. Beaks: 6 in size #1, 10 in #2 and 12 in #3, plus 2 Spectres. Add screamers and lots of rope protectors. You build belays 3 and 4 with gear; all the others were bolted in 2021."
+      },
+      "warn": {
+        "zh": "第 8 段要从一根泥柱跳到另一根，说是很险。第 11 段半路有一大片松岩片，正悬在保护员头顶，轻手轻脚过。天热别来：开线的人 8 月爬，热得头昏脑涨，段长也是那时估的，只是大概。",
+        "en": "Pitch 8 includes a dangerous jump from one hoodoo to the next. Halfway up pitch 11 a big loose flake hangs directly over the belayer, so go gently. Avoid the heat: the first party climbed it in August, half dazed by the sun, and the pitch lengths are their rough guesses from then."
+      },
+      "descent": {
+        "zh": "要带两条绳，每条多长没有写明，按 60 米的准备。\n① 从塔顶手脚并用退回第 13 站，用一条绳降到第 11 站。\n② 从第 11 站用两条绳降三次到地。中间停在哪里没有写明，先核实。第 10 站往下约 46 米的岩面上有个不属于这条线的站，多半就是给这几降用的。\n半路想退：爬完第 4 段，还能从第 4、3 站用两条绳往西南面降到地，那两个站要自己搭。到了第 8 站，用一条绳就能降到西南面的地面。",
+        "en": "Bring two ropes. Their length is not stated, so plan on 60 m.\n① Scramble back from the summit to belay 13, then rappel on one rope to belay 11.\n② From belay 11 make three double-rope rappels to the ground. Where you stop in between is not stated, so check first. About 46 m (150 ft) below belay 10 there is an anchor on the face that is not part of this route, most likely meant for these rappels.\nTo retreat partway: after pitch 4 you can still reach the ground on the southwest side from belays 4 and 3 with two ropes, but you have to build both. From belay 8, one rope gets you to the ground on that side."
+      },
+      "pitches": [
+        {
+          "g": "A1",
+          "ft": 150,
+          "t": {
+            "zh": "沿裂缝朝豁口爬，路上没有挂片。",
+            "en": "Cracks lead toward the notch. No bolts on the way."
+          }
+        },
+        {
+          "g": "A1",
+          "ft": 110,
+          "t": {
+            "zh": "还是一样的裂缝，没有挂片。",
+            "en": "More cracks of the same kind, again without bolts."
+          }
+        },
+        {
+          "g": "5.6 C1",
+          "ft": 50,
+          "t": {
+            "zh": "爬一小截宽缝，再趴低了往右爬过去。第 3 站自己搭。",
+            "en": "A little off-width, then a low crawl around to the right. Build the belay."
+          }
+        },
+        {
+          "g": "5.9+ A1+",
+          "ft": 180,
+          "t": {
+            "zh": "又长又好的一段，只有从前 Minotaur 那条线留下的一枚挂片。第 4 站自己搭。",
+            "en": "A long, enjoyable pitch with only one bolt, left from the older Minotaur route. Build the belay."
+          }
+        },
+        {
+          "g": "5.7 A1",
+          "ft": 100,
+          "t": {
+            "zh": "从 Minotaur 那座塔头底下横过去，有 2 枚挂片，得想办法把自己往下放一截。",
+            "en": "Traverse beneath the head of the Minotaur past 2 bolts. You have to lower off at one point, which takes some fiddling."
+          }
+        },
+        {
+          "g": "5.3",
+          "ft": 40,
+          "t": {
+            "zh": "往西南面绳降约 12 米，落到一层泥台上，再沿泥台往东走。",
+            "en": "Rappel about 12 m (40 ft) to a dirt ledge on the southwest face and follow it east on foot."
+          }
+        },
+        {
+          "g": "5.6 A1",
+          "ft": 90,
+          "t": {
+            "zh": "钻过一个通进 Kingfisher 里面的洞，再翻一道很难缠的屋檐，有 1 枚挂片。",
+            "en": "Go through a hole that leads into the middle of Kingfisher, then fight past a nasty roof. There is 1 bolt."
+          }
+        },
+        {
+          "g": "5.5",
+          "ft": 30,
+          "t": {
+            "zh": "在泥柱之间跳过去，很险，有 1 枚挂片。",
+            "en": "The dangerous jump between hoodoos, with 1 bolt."
+          }
+        },
+        {
+          "g": "5.6 A2",
+          "ft": 130,
+          "t": {
+            "zh": "平着往右横进一道打鸟嘴钉的细缝，再往右上，自由攀和器械交替，上到西南面。有 7 枚挂片。",
+            "en": "Traverse directly right to a seam for beaks, then climb up and right, switching between free and aid, onto the southwest face. There are 7 bolts."
+          }
+        },
+        {
+          "g": "A2",
+          "ft": 100,
+          "t": {
+            "zh": "接着往右上，有 2 枚挂片。",
+            "en": "Keep going up and right past 2 bolts."
+          }
+        },
+        {
+          "g": "A2+",
+          "ft": 130,
+          "t": {
+            "zh": "沿细缝直上，一路打鸟嘴钉，直到缝没了，有 10 枚挂片。那片松岩片就在半路。",
+            "en": "Beaks straight up the seam until it dies, with 10 bolts along the way. The loose flake is halfway up."
+          }
+        },
+        {
+          "g": "5.8 A1",
+          "ft": 75,
+          "t": {
+            "zh": "穿过塔顶那层硬岩的屋檐，往左进明显的内角，有 2 枚挂片。",
+            "en": "Up through the caprock roof, then left to the obvious corner. There are 2 bolts."
+          }
+        },
+        {
+          "g": "5.6 C1",
+          "ft": 35,
+          "t": {
+            "zh": "从站往右，沿裂缝爬到一截带土的地方，手脚并用上塔顶，再退回来。",
+            "en": "Cracks to the right of the belay lead to dirt you scramble up to the summit. Come back the same way."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/121242895/thermic-fever"
+      ],
+      "status": "unverified"
+    },
+    "108942805": {
+      "sum": {
+        "zh": "五段，标 A3+，说是一枚挂片也没有，全线只有 4 枚 Zamak 铆钉。每一段怎么走没人说过。",
+        "en": "Five pitches at A3+, said to have no bolts at all, just 4 Zamak rivets on the whole route. Nobody describes the individual pitches."
+      },
+      "loc": {
+        "zh": "从 The Return of Mudzilla 往右约 12 米。",
+        "en": "About 12 m (40 ft) right of The Return of Mudzilla."
+      },
+      "gear": {
+        "zh": "具体带什么没人说过，要按全靠岩钉的 A3+ 准备。开线的人自己说，Zamak 铆钉打得快，可也比较弱。",
+        "en": "Nobody says what to bring. Plan for A3+ entirely on pitons. The first climber has said that Zamak rivets are quick to place but weaker."
+      },
+      "warn": {
+        "zh": "没有挂片，站多半也要自己搭，先核实。",
+        "en": "With no bolts, you most likely have to build the belays too. Check first."
+      },
+      "descent": {
+        "zh": "怎么下来没人说过，先核实。线上没有挂片，别指望沿它绳降。上到塔顶的话，左边的 The Return of Mudzilla 有带挂耳的站，可以沿那条线降，要两条绳，步骤看那条线的下撤。",
+        "en": "Nobody says how to get down, so check first. With no bolts on the route, do not count on rappelling it. If you reach the summit, The Return of Mudzilla to the left has bolted stations with hangers, and you can go down that way on two ropes. See its descent."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/108942805/whipping-pussy-riot",
+        "https://www.mountainproject.com/route/108127877/the-return-of-mudzilla",
+        "https://www.mountainproject.com/route/105717394/intifada"
+      ],
+      "status": "unverified"
+    },
+    "121799419": {
+      "sum": {
+        "zh": "一根约 15 米高的小石柱，先钻一截烟囱，再进往外张的指缝，挂上岩面上的一枚挂片，翻上柱顶。线很脏。排队等 Ancient Art 时，可以拿它打发时间。",
+        "en": "A small pillar about 15 m (50 ft) high. A chimney leads to a flared finger crack, then you clip a face bolt and mantle onto the top. It is dirty, but a quick way to fill the wait when there is a line on Ancient Art."
+      },
+      "loc": {
+        "zh": "Ancient Art 底下，紧挨着主步道的独立小石柱。柱顶下约 1.8 米，外张的裂缝右边看得见一枚挂片。",
+        "en": "The small detached pillar right beside the main trail below Ancient Art. About 1.8 m (6 ft) from the top you can see one bolt to the right of a flared crack."
+      },
+      "gear": {
+        "zh": "小号机械塞、偏心岩塞、几把快挂。",
+        "en": "Small cams, offset nuts and a few draws."
+      },
+      "descent": {
+        "zh": "柱顶没有挂片，靠绕在石头上的扁带绳降。2025 年 6 月有人换成新扁带，加了一个下降环，用之前先检查。",
+        "en": "There are no bolts on top; you rappel from webbing wrapped around the rock. In June 2025 someone replaced it and added a rap ring. Inspect it before you use it."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/121799419/voodoo-hoodoo",
+        "https://www.mountainproject.com/area/121799403/the-voodoo-hoodoo"
+      ],
+      "status": "unverified"
+    },
+    "105717394": {
+      "sum": {
+        "zh": "Cottontail 南面很难的一条，前六段敲钉、敲铝头、用岩钩，第 4 段最难，标 A5。第 6 段末并进 Brer Rabbit，后三段自由攀和器械混着上塔顶。",
+        "en": "A very hard line on the south side of Cottontail. The first six pitches are pitons, aluminum heads and hooks, with the crux on pitch 4 at A5. It joins Brer Rabbit at the end of pitch 6, and the last three pitches mix free climbing and aid to the summit."
+      },
+      "loc": {
+        "zh": "塔的南面，就在步道边上，从一道往左上斜的细缝起步。",
+        "en": "On the south face, right beside the trail, at a thin seam slanting up and left."
+      },
+      "gear": {
+        "zh": "鸟嘴钉 7 枚，薄岩钉 10 枚，箭形岩钉 12 枚，小角钉 5 枚，约 1.9 厘米的角钉 3 枚，约 2.5 到 3.8 厘米的每种 2 枚。铝头 20 到 25 个，就是能砸进缝里的软金属头。机械塞到 4 号三到四套，岩塞两套，岩钩多带几种。搭站很费工夫。",
+        "en": "Beaks: 7. Knifeblades: 10. Lost Arrows: 12. Baby angles: 5, three 1.9 cm (3/4 in) angles and two of each size from 2.5 to 3.8 cm (1 to 1.5 in). Take 20 to 25 aluminum heads, the soft metal kind you pound into a seam, 3 or 4 sets of cams to #4, 2 sets of nuts and many hooks. Good belays take a lot of work to build."
+      },
+      "warn": {
+        "zh": "标的是 X，哪一截最险没人明说。第 1 站只有一枚固定岩钉，其余要自己搭。开线时在墙上钻了小孔、凿了槽来放铝头和岩钩，有些已经风化掉，有些被沙子堵死，后来又有人钻深过。到底多难，说法差很多：第二队说顶多 A4+，掉得再远也是悬空的；开线的人说约 A5。第 7 段起的老挂片，看 Brer Rabbit 的提醒。",
+        "en": "Rated X, though nobody says exactly where it is worst. Belay 1 has a single fixed pin, so you must build the rest. Small holes and slots were drilled for heads and hooks on the first ascent. Some have eroded away, some were packed with sand, and later climbers drilled some deeper. Opinions on the grade differ widely: the second party called it A4+ at most, with even the longest falls clean, while the first climber says about A5. For the old bolts from pitch 7 up, see the warning for Brer Rabbit."
+      },
+      "descent": {
+        "zh": "从塔顶走 Road Kill 那条线下来，要两条绳。有人说六到七降，也有人说六降。步骤看 Brer Rabbit 的下撤。",
+        "en": "From the summit go down the Road Kill line on two ropes. One climber counts six or seven rappels, another party six. See the descent for Brer Rabbit."
+      },
+      "pitches": [
+        {
+          "g": "A3+",
+          "t": {
+            "zh": "沿往左上斜的细缝打鸟嘴钉和铝头，接一道内角，再用岩钩踩着嵌在墙里的石子往左横。第 1 站在一道小屋檐下，有一枚固定岩钉。",
+            "en": "Beaks and aluminum heads up the thin seam as it slants left, then a corner, then hooks on cobbles leading left. Belay at a fixed pin under a small roof."
+          }
+        },
+        {
+          "g": "A3",
+          "t": {
+            "zh": "接着沿裂缝往上，路过一个可以设站的地方先别停，进朝左的内角，爬到一个小台子再设站。",
+            "en": "Carry on up the crack. Go past one possible belay into a left-facing corner and climb it to a small stance."
+          }
+        },
+        {
+          "g": "A4",
+          "t": {
+            "zh": "先从一截烂石头里爬上去，接一道横缝，靠薄岩钉和岩钩沿它往左，再爬一道 A1 的竖缝，到小屋檐下面设悬空站。",
+            "en": "Struggle up rotten rock to a horizontal crack, then nail and hook left along it on thin placements. A vertical crack at A1 ends below a small roof, where you hang the belay."
+          }
+        },
+        {
+          "g": "A5",
+          "t": {
+            "zh": "最难的一段：连着几道细缝，中间夹几步岩钩，到朝右的内角里再设一个悬空站。",
+            "en": "The crux. Seams and thin cracks, with hook moves between them, end in a corner that faces right, where you hang the next belay."
+          }
+        },
+        {
+          "g": "A3+",
+          "t": {
+            "zh": "沿内角接着爬一截 A1，再接断断续续的裂缝，靠薄岩钉和岩钩上去，到屋檐下朝左的内角，还是悬空站。",
+            "en": "More of the corner at A1, then broken cracks and features on thin pins and hooks. Belay hanging again, in a left-facing corner beneath a roof."
+          }
+        },
+        {
+          "g": "5.6 A3",
+          "t": {
+            "zh": "过屋檐，爬内角进一道 A3 的裂缝，往左上到一个岩角。从那里拉紧绳子往左荡，用几步岩钩，再爬一截 5.6，到大平台，从这里并进 Brer Rabbit。",
+            "en": "Above the roof, follow the corner into an A3 crack that slants up and left to a horn. Use it to tension left, make a few hook moves, then climb 5.6 to a large ledge, where you join Brer Rabbit."
+          }
+        },
+        {
+          "g": "5.8 A2",
+          "t": {
+            "zh": "沿 Brer Rabbit 的挂片梯上去，接一道 A2 的裂缝，经过一个旧站和一个洞，翻一步 5.8 的台，再挂几枚挂片到站。",
+            "en": "Take the Brer Rabbit bolt ladder to an A2 crack. Go past an old belay and a hole, make a 5.8 mantle and clip a few more bolts to the station."
+          }
+        },
+        {
+          "g": "5.8 A2",
+          "t": {
+            "zh": "沿朝右的内角上到平台，把扁带穿过一个石孔当保护。往右横到一枚固定岩钉，在屋檐底下别扭地挤过去，再沿挂片和裂缝到站。",
+            "en": "A right-facing corner reaches a ledge. Thread a hole there for protection, traverse right to a fixed pin and squirm along under a roof. Bolts and cracks above it lead to the belay."
+          }
+        },
+        {
+          "g": "5.8 A1",
+          "t": {
+            "zh": "在塔顶那块岩石的南面，挤一截 5.8 的窄烟囱，再用几步 A1 上顶。",
+            "en": "On the south side of the summit block, a 5.8 squeeze chimney and a little A1 finish the tower."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/105717394/intifada",
+        "https://www.mountainproject.com/route/105717811/brer-rabbit",
+        "https://www.mountainproject.com/area/105716874/cottontail-tower"
+      ],
+      "status": "unverified"
+    },
+    "105718732": {
+      "sum": {
+        "zh": "前四段沿烟囱和泥缝上到 Cottontail 和 Echo 之间的鞍部，再沿棱到塔顶，全程不敲钉。难在第 4 段和第 7 段的横切。有人全程自由攀过，5.12 到 5.12+。",
+        "en": "Four pitches of chimneys and mud cracks reach the saddle between Cottontail and Echo, then the route follows the arête to the summit, all without a hammer. The hard parts are pitch 4 and the traverse on pitch 7. It has been climbed free at about 5.12 to 5.12+."
+      },
+      "loc": {
+        "zh": "Cottontail 北面的左侧，在它和 Echo 之间那个鞍部的下方。先爬一截斜板，再进明显的烟囱。往右约 30 米是 Trick of the Tail 的起步。",
+        "en": "On the left side of Cottontail's north face, below the saddle between it and Echo. A bit of slab leads into the obvious chimney. Trick of the Tail starts about 30 m (100 ft) to the right."
+      },
+      "gear": {
+        "zh": "不用锤子，2004 年就有人不敲钉爬完，约 C3。机械塞 0.5 到 3 号各两到三个，4、5 号各一到两个，第 8 段的宽缝有人用 6 号。岩塞两套，要有很小的和偏心的。Tricam 有人说少不了，有人一个没带。铆钉挂耳 8 个，快挂 15 把，再带短绳套和散锁扣。长挂杆带上，第 4 段有两队用过。",
+        "en": "Leave the hammer at home; it was climbed without nailing by 2004, at about C3. Bring two or three each of cams #0.5 to #3 and one or two each of #4 and #5; some used a #6 in the wide crack on pitch 8. Two sets of nuts, including tiny ones and offsets. Some call Tricams essential, while one party brought none. Add 8 rivet hangers, 15 draws, tie-offs and loose carabiners. Take a stick clip; two parties used one on pitch 4."
+      },
+      "warn": {
+        "zh": "第 4 段通往挂片梯的那截几乎没有保护，2014 年有人在这里两次摔伤，觉得该标 R。当时第 3 站也不牢，要另拿长绳套住平台上的石头加固。老挂片会拔：第 5 段的挂片梯 2011 年掉过一枚，第 7 段 2016 年也掉过一枚。在第 7 段的横切受了伤，同伴很难过来。",
+        "en": "On pitch 4 there is almost no protection on the way to the bolt ladder. In 2014 a climber was hurt in two separate falls there and thought it deserved an R. Belay 3 was poor then too, and that party backed it up with a long loop around a rock on the ledge. Old bolts pull: one came out of the pitch 5 ladder in 2011, and another on pitch 7 in 2016. If you get hurt on the pitch 7 traverse, your partner will have a hard time reaching you."
+      },
+      "descent": {
+        "zh": "从塔顶走 Road Kill 那条线下来：往正西直着降六次，要两条绳，步骤看 Brer Rabbit 的下撤。第一站是走高空扁带用的粗挂片，多半在塔顶：2013 年有人说塔顶有一组三枚，紧挨着原来的站，山脊肩膀上也有一组三枚。先找到再降。\n别沿原路降，好几个人说很受罪：第 7 段是横切，绳子极难抽，人也很难荡回站上。非走不可的话，带两条 70 米绳，往上爬时把其中一条固定在第 5 站和第 7 站之间，降的时候把自己扣在上面。别用细绳代替，有人留了条很细的，没法沿着它升回站上，只好一路用器械爬回去。\n只爬到鞍部就要退：先从鞍部降到下面那个 2007 年换过链条的站，再降到地。这一降两条 60 米绳要靠拉长才够到，盯住绳尾，两条 70 米的才从容。",
+        "en": "From the summit go down the Road Kill line: six rappels on two ropes, straight down to the west. See the descent for Brer Rabbit. The first station is a set of thick bolts used for a highline. It is most likely on the summit: in 2013 a climber described a set of three there, right beside the older anchor, and another three on the shoulder of the ridge. Find it before you start.\nDo not rappel the route itself. Several parties had a miserable time: pitch 7 is a traverse, the ropes are extremely hard to pull, and it is hard to swing back to the anchor. If you must, bring two 70 m ropes and, on the way up, fix one of them between belays 5 and 7. Clip yourself to it as you rappel. Do not use thin cord instead; one party did, could not ascend it, and had to aid back to the anchor.\nTo retreat from the saddle, rappel to the station below it that got new chains in 2007, then to the ground. Two 60 m ropes only reach on that last drop with rope stretch, so watch the ends. Two 70 m ropes are comfortable."
+      },
+      "time": {
+        "zh": "快的一天爬完，有一队用了 10 小时，也有队伍分四天爬。鞍部的大平台能过夜。夏天来的一队分两个半天追着阴影爬。",
+        "en": "Fast parties do it in a day; one took 10 hours. Another spread it over four days. The big ledge on the saddle is good for a bivy. A summer party chased the shade over two half days."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "先是一截斜板，再沿明显的烟囱上到宽敞的平台。有人觉得不止 5.8+。",
+            "en": "A bit of slab, then the obvious chimney system to a roomy ledge. One climber thought it was harder than 5.8+."
+          }
+        },
+        {
+          "t": {
+            "zh": "踩几枚老挂片，挤进一道窄烟囱，当心卡住。",
+            "en": "A few old studs get you into a squeeze chimney. Try not to get wedged."
+          }
+        },
+        {
+          "t": {
+            "zh": "器械夹几步泥上的自由攀，又脏又碎，塞子不太稳。先沿左边的裂缝，再往右横到平台上的站，横过去那截很刺激。",
+            "en": "Aid with a few free moves on mud, dirty and crumbly, with gear that feels a little insecure. Follow the crack on the left, then traverse right to the belay ledge, which is exciting."
+          }
+        },
+        {
+          "t": {
+            "zh": "有人说这才是全线最难的。先沿左边的裂缝用器械，再去够挂片梯，中间保护很少。2018 年有人说多了 2 枚钻孔岩钉，可还是得放一枚鸟嘴钉、用长挂杆才接得上。也有人说自由攀反倒比用器械容易，约 5.9 PG13。末尾翻上鞍部的大平台。",
+            "en": "Some call this the real crux. Aid the crack on the left, then reach for the bolt ladder with little protection in between. In 2018 there were said to be 2 extra drilled pins, but that party still needed a beak and a stick clip to connect them. Another found free climbing easier than aiding, about 5.9 PG13. It ends on the big ledge at the saddle."
+          }
+        },
+        {
+          "t": {
+            "zh": "短短一段，从鞍部西头沿棱直上，踩挂片梯，翻鼓包那几步有点险。挂片梯头一枚 2011 年拔掉过。",
+            "en": "A short pitch straight up the arête from the west end of the saddle, on a bolt ladder, with a slightly risky mantle over a bulge. The first bolt of the ladder pulled out in 2011."
+          }
+        },
+        {
+          "g": "C2",
+          "t": {
+            "zh": "起步是一枚固定的鸟嘴钉，有点悬，往上是好爬的 C2，末尾有一截烟囱。有几片新挂耳被人砸扁了，2018 年时挂不进去。",
+            "en": "A fixed beak off the belay is a bit spooky, then steady C2 leads to a chimney at the top. Someone had hammered a couple of the newer hangers flat, and in 2018 nothing could be clipped to them."
+          }
+        },
+        {
+          "t": {
+            "zh": "离站先撑开两脚往上约 3 米，到往右去的岩台，别平着直接横。头一个保护是几枚破旧的挂片，在这之前掉下来，会一直摔到站的下方。横切尽头多了一枚挂片，2013 年就有人见到。挂片梯最后一枚 2016 年踩拔了，能自由攀过去，约 5.8 到 5.9。末尾有几步必须自由攀。",
+            "en": "From the belay, stem up about 3 m (10 ft) to ledges leading right instead of traversing straight off. Your first protection is some shabby old bolts, and a fall before that drops you below the anchor. A bolt had been added where the traverse ends by 2013. The last bolt on the ladder pulled in 2016, but you can free climb past at about 5.8 to 5.9. The final moves have to go free."
+          }
+        },
+        {
+          "t": {
+            "zh": "自由攀，主要是一道宽缝，有人放 6 号。和第 9 段连着爬，60 米绳够长，可绳子非常涩。",
+            "en": "A free pitch, mostly off-width. Some placed a #6 here. A 60 m rope is long enough to link it with pitch 9, but the drag is terrible."
+          }
+        },
+        {
+          "t": {
+            "zh": "一截容易的烟囱，把整座塔劈成两半。出了宽缝、进烟囱之前，从卡石底下钻过去，绳子会顺些。快到顶有两枚左右的好挂片和几枚铆钉。",
+            "en": "An easy chimney that splits the whole tower. After the off-width and before the chimney, go under the chockstone to help the rope run. Near the top are a couple of good bolts and some rivets."
+          }
+        },
+        {
+          "t": {
+            "zh": "绕到塔的南侧，沿一道宽缝往上，过一枚老的细挂片到塔顶，不难。左边还有一道裂缝，有人走错过，说很难受。",
+            "en": "Go around to the south side and climb a wide crack past a thin old bolt to the summit. It is not hard. Stay out of the crack farther left; one party took it by mistake and regretted it."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/105718732/west-side-story",
+        "https://www.mountainproject.com/route/107399568/trick-of-the-tail",
+        "https://www.mountainproject.com/route/105717811/brer-rabbit",
+        "https://www.mountainproject.com/area/105716874/cottontail-tower"
+      ],
+      "status": "unverified"
+    },
+    "106928644": {
+      "sum": {
+        "zh": "只有约 7.6 米高的小泥柱。先爬一堆又沙又松的石块和岩片，再翻上柱顶那层硬岩，从起步到顶都不轻松。",
+        "en": "A small mud tower only about 7.6 m (25 ft) high. Climb sandy, loose blocks and flakes, then mantle onto the caprock. It is sustained from the ground to the top."
+      },
+      "loc": {
+        "zh": "走小泥柱的北面，也就是靠上坡的那一面。",
+        "en": "On the north side of the little tower, the uphill side."
+      },
+      "gear": {
+        "zh": "小号到中号的机械塞和岩塞，偏心的特别有用，机械塞比岩塞更稳：表面要是崩掉一层，凸轮还能跟着张开。有人加一个 5 号，护在顶上那块平衡石底下。好塞位都有，要慢慢找，翻顶那步就有一个很牢的。",
+        "en": "Small to medium cams and nuts. Offsets help a lot, and cams are safer than nuts here, because if a layer of rock shears off the lobes can still open up. One climber added a #5 at the base of the balanced rock. Good placements exist but take some hunting, and there is a very solid one for the last move."
+      },
+      "warn": {
+        "zh": "标的是 PG13。头一个保护要是拔出来，人会摔到底下又陡又沙的坡上。那个塞子卡的是一块脱开的石头，爬的时候两手还得使劲往外拽它，有人担心迟早会整块下来，砸到人身上。",
+        "en": "Rated PG13. If your first piece rips, you land on the steep sandy slope below. That piece sits behind a detached block that you also have to haul on with both arms. One climber expects it to come off some day and land on whoever is climbing."
+      },
+      "descent": {
+        "zh": "柱顶只有一枚粗挂片，1997 年打的，带固定扁带和锁扣，2012 年还有人说很牢。先检查扁带和锁扣，再把绳子扣进去，倒着翻下柱顶，等绳子吃住体重，再放下来。",
+        "en": "The top has a single thick bolt, placed in 1997, with a fixed sling and carabiner. In 2012 a climber still called it solid. Inspect the sling and carabiner, clip the rope in, reverse the mantle until the rope takes your weight, then lower."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106928644/the-sundial"
+      ],
+      "status": "unverified"
+    },
+    "110143864": {
+      "sum": {
+        "zh": "标 A5-，说是整片 Fisher Towers 里最往外仰的一条。先直上打到一个嵌满石子的平台，再沿细缝往上，进烟囱，往右斜着到塔顶。",
+        "en": "A5-, and said to be the most overhanging line in the Fisher Towers. Nail straight up to a ledge of cobbles, continue on thin features into a chimney system, then angle right to the summit."
+      },
+      "loc": {
+        "zh": "Echo 南面，在 Deadmans Party 和 The Tapeworm 之间。上面要进的那道朝右内角，就在 The Tapeworm 那道大内角的左边。",
+        "en": "On the south face of Echo, between Deadmans Party and The Tapeworm. The right-facing corner you reach higher up is immediately left of the big Tapeworm corner."
+      },
+      "gear": {
+        "zh": "没有粗挂片，细孔里全是铆钉或老式细挂片，没有空孔。具体带什么没有写明，按很难的敲钉线备齐。",
+        "en": "There are no thick bolts. Every thin hole holds a rivet or an old buttonhead, and none are empty. Nobody says what to bring, so rack up for very hard nailing."
+      },
+      "warn": {
+        "zh": "一离地到石子平台那截是 A4，掉下来会落地。有人说这条的难度标得差很远，没说是偏高还是偏低。卡片上标 1 段，可它一直爬到塔顶，多半不止。",
+        "en": "The first stretch up to the cobble ledge is A4 with ground-fall danger. One climber says the grade is way off, without saying which way. The card shows 1 pitch, but the route goes to the summit, so there are most likely more."
+      },
+      "descent": {
+        "zh": "怎么下来没人说过，先核实。上到塔顶的话，可以先看 Phantom Sprint 的下撤，在塔的另一面，要两条绳。旁边的 The Tapeworm 是从塔背后一道深烟囱降下去的。",
+        "en": "Nobody says how to get down, so check first. If you reach the summit, read the descent for Phantom Sprint, which is on the other side of the tower and takes two ropes. The Tapeworm next door goes down a deep chimney on the back of the tower."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/110143864/bad-religons",
+        "https://www.mountainproject.com/route/105717313/the-tapeworm",
+        "https://www.mountainproject.com/route/105717916/phantom-sprint"
+      ],
+      "status": "unverified"
+    },
+    "105962319": {
+      "sum": {
+        "zh": "第 1、3 段是开阔岩面上的细缝，第 2 段又长又泥，很累人。第 4 段往右并进 Echo 的 North Chimney，最后和 Phantom Sprint 踩同一排挂片到顶脊。",
+        "en": "Pitches 1 and 3 are thin seams on open faces; pitch 2 is long, muddy and hard work. Pitch 4 moves right into Echo's North Chimney, and the finish is the same bolt ladder as Phantom Sprint, up to the summit ridge."
+      },
+      "loc": {
+        "zh": "Echo 北面，从 Phantom Sprint 往右约 12 米。",
+        "en": "On the north side of Echo, about 12 m (40 ft) right of Phantom Sprint."
+      },
+      "gear": {
+        "zh": "鸟嘴钉：Birdbeak 8 枚，Toucan 10 枚，大号 Pecker 3 枚，Rurp 1 枚，Spectre 2 枚。薄岩钉 2 枚，箭形岩钉 6 枚，Leeper 的 Z 形岩钉 4 枚，普通角钉 4 枚，再大的到约 5 厘米每种 2 枚。机械塞从约 1.3 厘米宽到 5 号，每种两到三个，岩塞几个。",
+        "en": "Beaks: 8 Birdbeaks, 10 Toucans, 3 large Peckers, 1 Rurp and 2 Spectres. Then 2 knifeblades, 6 Lost Arrows, 4 Leeper Zs, 4 standard angles and a pair of every larger angle up to about 5 cm (2 in). Take two or three cams in each size from about 1.3 cm (0.5 in) to #5, and some nuts."
+      },
+      "warn": {
+        "zh": "第 3 段往右约 3 米那道细缝不好打，约 9 米后才有一枚挂片，站在底下看不见。第 4 段的烟囱标 5.7 R，大半是自由攀，保护少。",
+        "en": "On pitch 3 the seam about 3 m (10 ft) to the right is poor, and the bolt about 9 m (30 ft) up it cannot be seen from below. The chimney on pitch 4 is 5.7 R, mostly free, with little protection."
+      },
+      "descent": {
+        "zh": "带两条绳，沿这条线降。爬 Phantom Sprint 的人也从这里下，好几个人说很顺。下面的长度是段长，绳降实际多长没有写明，先核实。\n① 从挂片梯顶上的站降约 9 米，到第 4 站的大平台。\n② 降约 27 米到第 3 站，平台宽敞。\n③ 降约 40 米到第 2 站，小台子只容得下一个人。\n④ 降约 52 米到第 1 站，两条 60 米绳够。这个站半悬空，脚下只有一道斜台。\n⑤ 降约 40 米到地。\n第 1 到第 3 站各有三枚挂片，都是 2007 年打的，2013 年有人说都很牢，也有人建议带几条新扁带去换。",
+        "en": "Bring two ropes and rappel the route. People who climb Phantom Sprint come down this way too, and several say it is simple. The lengths below are pitch lengths; the real drops are not stated, so check first.\n① From the anchor above the bolt ladder, about 9 m (30 ft) to the big ledge at belay 4.\n② About 27 m (90 ft) to belay 3, which has a good ledge.\n③ About 40 m (130 ft) to belay 2, a small perch with room for one.\n④ About 52 m (170 ft) to belay 1. Two 60 m ropes are long enough. This belay is semi-hanging, with only a sloping foot ledge.\n⑤ About 40 m (130 ft) to the ground.\nBelays 1 to 3 have three bolts each, all placed in 2007. In 2013 one climber called them all good, and another suggested bringing some new webbing."
+      },
+      "pitches": [
+        {
+          "g": "A3",
+          "ft": 130,
+          "t": {
+            "zh": "先爬约 15 米容易的斜板，到陡墙底下，再沿一道细缝打上去，到三枚挂片的站。",
+            "en": "Easy slabs for the first 15 m (50 ft), then the wall steepens. Nail a seam to a belay with three bolts."
+          }
+        },
+        {
+          "g": "A3",
+          "ft": 170,
+          "t": {
+            "zh": "往左进一道往右上斜的槽，接上那道又长又泥的裂缝，它在一道明显的朝左内角里。一直打到一个很小的台子，三枚挂片。",
+            "en": "Step left into a slot that slants up and right, then nail the long crack above it in the obvious muddy corner facing left. The belay is a tiny perch with three bolts."
+          }
+        },
+        {
+          "g": "A3+",
+          "ft": 130,
+          "t": {
+            "zh": "从站往右约 3 米进一道不好的细缝，打约 9 米，到一枚从下面看不见的挂片，再往右接一道好一些的裂缝，到一片又碎又脏的平台。想办法穿过去，进一道外张槽里的裂缝，缝没了就拉紧绳子往左荡，进一道深槽里的裂缝，沿它到大平台，三枚挂片。",
+            "en": "Go about 3 m (10 ft) right of the belay to a poor seam and nail it for about 9 m (30 ft) to a bolt you cannot see from below. Jog right to a better crack and work through a band of broken, dirty ledges to a crack in a flare. Where that stops, tension left to a crack inside a deep slot. It ends on the big ledge, with three bolts."
+          }
+        },
+        {
+          "g": "5.7 R A1",
+          "ft": 90,
+          "t": {
+            "zh": "往右并进 North Chimney，不是 Castleton 那条。使劲翻过一个鼓包，挂几枚挂片，再沿烟囱往上，大半是自由攀，到挂片梯底下的大平台。",
+            "en": "Move right into the North Chimney (not the route of that name on Castleton). Heave over a bulge, clip a few bolts and climb the chimney, mostly free, to the big ledge below the last bolt ladder."
+          }
+        },
+        {
+          "g": "A0",
+          "ft": 30,
+          "t": {
+            "zh": "踩挂片梯到顶，约 10 枚挂片，和 Phantom Sprint 最后一段是同一排。",
+            "en": "Step up the bolt ladder, about ten bolts, the same one that finishes Phantom Sprint."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/105962319/the-iron-chef",
+        "https://www.mountainproject.com/route/105717916/phantom-sprint"
+      ],
+      "status": "unverified"
+    },
+    "105717916": {
+      "sum": {
+        "zh": "从头到尾一道天然裂缝，不用锤子，除了最后的挂片梯，保护几乎全靠自己放。最难的是第 4 段：离站就是屋檐，再挤一截 5.9 的宽缝，末尾必须自由攀。有人全程自由攀过，5.12。",
+        "en": "One natural crack system all the way, hammerless, and apart from the bolt ladder at the end you place nearly all the gear yourself. The crux is pitch 4: roofs right off the belay, then a 5.9 off-width and chimney whose last moves must go free. It has been climbed entirely free at 5.12."
+      },
+      "loc": {
+        "zh": "Echo 北面，离 Cottontail 最远的那侧塔肩，一道明显的大裂缝。照去 Ancient Art 和 Kingfisher 的路走，爬过一小段 4 级，再找绕过侧沟后头的小路。往右约 12 米是 The Iron Chef。",
+        "en": "On the north side of Echo, an obvious big crack at the shoulder farthest from Cottontail. Head up as for Ancient Art and Kingfisher, get past a short fourth-class step, and look for a path that curves around the back of the side canyon. The Iron Chef is about 12 m (40 ft) to the right."
+      },
+      "gear": {
+        "zh": "锤子和岩钉都不用带，2003 年就有人不敲钉爬完，C2。机械塞 1 到 3 号各三个，4、5 号各两个，6 号一个，0.3 到 0.75 号各两到三个，多要偏心的或 Totem。这样也得边爬边回收大塞子。偏心岩塞一套，中号 Tricam 几个。长扁带多带，不然绳子很涩。中间的站是悬空的，带个吊座舒服很多。",
+        "en": "Leave the hammer and pitons behind; it was climbed without them by 2003, at C2. Bring three each of cams #1 to #3, two each of #4 and #5, one #6, and two or three each from #0.3 to #0.75, mostly offsets or Totems. Even so you will be back-cleaning the big cams. Add a set of offset nuts and a few medium Tricams. Take lots of long slings to fight rope drag, and a belay seat for the hanging belays."
+      },
+      "warn": {
+        "zh": "第 4 段离站就是最难的几步，下面能撞到的东西很多，别掉。进宽缝前先把器材挪到身子一侧，或者吊在下面，不然挤不动。2023 年 4 月，有条固定绳垂到第 4 段屋檐上方，拴在宽缝里的卡石上，牢不牢说不准。往右拐进宽缝的地方，正上方留着一个机械塞，别跟着它走错。塔顶最后一截的固定绳也磨破了芯，别靠它。",
+        "en": "The hardest moves come right off the belay on pitch 4, with plenty to hit below, so do not fall. Before the off-width, shift your gear to one side or hang it below you, or you will not fit. In April 2023 a fixed rope hung down to just above the pitch 4 roofs, tied off in the boulders at the back of the off-width, and nobody knows how good it is. A stray cam sits directly above the spot where you must turn right into the off-width; do not follow it off route. The fixed rope on the final summit pinnacle was worn to its core too, so do not rely on it."
+      },
+      "descent": {
+        "zh": "带两条 60 米绳，从 The Iron Chef 的站下，好几个人都这样走，说很顺，不用荡。\n① 从挂片梯顶上的站降到第 4 站的大平台。\n② 从平台往下接 The Iron Chef 的三个站，一路降到地。每一降多长，看那条线的下撤，最长的按段长约 52 米。2019 年有人说各站都好，不过扁带会旧，带几条新的去换。\n沿原路降也行，三降都用两条绳：先到第 3 站，再到第 1 站，再到地。第二降按段长约 61 米，有人量的只有约 50 米，绳尾打结。这一降要横着荡一截才进得了站，千万别降过头，最好上去时就在第 1 站和第 3 站之间留一条固定绳。绳子不到 60 米，最后要倒攀一截容易的烟囱。",
+        "en": "Bring two 60 m ropes and go down the Iron Chef stations. Several parties have, and say it is simple, with no swinging.\n① From the anchor above the bolt ladder, rappel to the big ledge at belay 4.\n② From the ledge drop onto the three Iron Chef stations and follow them to the ground. See that route's descent for the lengths; the longest is about 52 m (170 ft) going by the pitches. In 2019 someone found all the belays in good shape, but webbing ages, so bring some new.\nYou can also rappel this route in three double-rope drops: to belay 3, to belay 1, then to the ground. The second is about 61 m (200 ft) by the pitch lengths, though one party measured only about 50 m (164 ft), so knot the ends. You also have to swing sideways to reach that station; take great care not to drop past it. It is best to leave a rope fixed between belays 1 and 3 on the way up. With ropes shorter than 60 m you must downclimb some of the easy chimney at the bottom."
+      },
+      "time": {
+        "zh": "有人独自爬用了 7 个半小时。两个人一队，从停车场出发到回来，要 9 到 12 小时。",
+        "en": "One soloist took 7.5 hours. Parties of two have needed 9 to 12 hours car to car."
+      },
+      "sun": {
+        "zh": "全天晒不到太阳，又阴又冷，晚春或夏天来合适。",
+        "en": "No sun at all, and cold. Best in late spring or summer."
+      },
+      "pitches": [
+        {
+          "g": "5.4 C2",
+          "ft": 190,
+          "t": {
+            "zh": "先爬约 12 米容易的烟囱，5.4，有人说里面放不了保护，到塔身变陡的地方。往上是一道连续的裂缝，有几截又宽又别扭，很累，绳子也涩。第 1 站是个小台子，待着不舒服。也可以在烟囱顶上多设一站，拆成两段。",
+            "en": "Climb about 12 m (40 ft) of easy 5.4 chimney, said to take no gear, to where the tower steepens. The crack above never lets up; parts are wide and awkward, it is tiring, and the rope drags. The belay is a small, uncomfortable stance. You can split the pitch by belaying at the top of the chimney."
+          }
+        },
+        {
+          "g": "C2",
+          "ft": 100,
+          "t": {
+            "zh": "几步脏兮兮的 C2 进一道宽缝，接着是一道很干净的裂缝，先往右，再绕回左边，直上到悬空站。大多是 C1，塞子好放。",
+            "en": "A few grubby C2 moves get you into a wide crack, then comes a beautifully clean one that goes right, swings back left and runs up to a hanging belay. Mostly C1 with good gear."
+          }
+        },
+        {
+          "g": "C2",
+          "ft": 100,
+          "t": {
+            "zh": "直上一截好放塞子的 C1，该往右时就往右偏。再靠器械和拉紧绳子往右横，进一道宽缝，能过去时再往右荡到悬空站。横切那里有几样固定的东西能借力，2009 年是两枚岩塞。",
+            "en": "Straight up on good C1, drifting right as needed. Aid and tension moves take you right to a wide crack, and as soon as you can, tension right again to the hanging belay. A few fixed pieces help on the traverse; in 2009 they were two nuts."
+          }
+        },
+        {
+          "g": "5.9 C2",
+          "ft": 90,
+          "t": {
+            "zh": "离站就从几道屋檐里爬出去，这几步最难，不过很短。中间有一小截烂石头。再挤一截 5.9 的宽缝和烟囱，前面可以拉着保护上，快到大平台那一小段必须自由攀，费劲但很稳。",
+            "en": "Climb out through the roofs above the belay. These are the hardest moves, but the section is short. After a bit of rotten rock, squeeze up a 5.9 off-width and chimney. You can pull on gear for much of it, but the last bit to the big ledge must go free; it is strenuous but secure."
+          }
+        },
+        {
+          "g": "C0",
+          "ft": 45,
+          "t": {
+            "zh": "踩挂片梯上到顶脊，2006 年大多换成了粗挂片。真正的最高点还要再爬约 9 米，5.6，保护少，顶上没有站，得倒攀回来。用两条长扁带套岩角，末尾几步放得下 3 到 5 号机械塞。",
+            "en": "Step up the bolt ladder to the summit ridge. Most of its bolts were replaced with thick ones in 2006. The true high point is another 9 m (30 ft) of thinly protected 5.6 with no anchor on top, and you have to downclimb it. Two long slings on the horns help, and cams from #3 to #5 fit near the end."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/105717916/phantom-sprint",
+        "https://www.mountainproject.com/route/105962319/the-iron-chef",
+        "https://www.mountainproject.com/route/106998496/sidewinder"
+      ],
+      "status": "unverified"
+    },
+    "105717385": {
+      "sum": {
+        "zh": "Echo 南面又陡又长的一条，要敲大量岩钉。第 2、3 段的细缝和内角最难，A3+，往上有宽缝，也有 5.8 到 5.9 的烟囱，最后踩挂片梯上塔顶。",
+        "en": "A long, steep nail-up on the south side of Echo. The thin crack and corner of pitches 2 and 3 are the hardest at A3+. Higher up come wide cracks and 5.8 to 5.9 chimney climbing, and a bolt ladder finishes it."
+      },
+      "loc": {
+        "zh": "The Tapeworm 右边那道又陡又明显的内角。走步道到 Cottontail 和 The Titan 之间，再往坡上走到墙脚。",
+        "en": "The steep, obvious corner system to the right of The Tapeworm. Follow the trail to a point between Cottontail and The Titan, then walk uphill to the base."
+      },
+      "gear": {
+        "zh": "机械塞到 3 号三到四套，更大的两套，岩塞两到三套。薄岩钉 20 枚，箭形岩钉 10 到 15 枚，小角钉 8 枚，往上到约 5 厘米的角钉每种 4 到 5 枚。岩钩几个，第 7 段的宽缝还用得上最宽的岩钉（bong）。",
+        "en": "Three or four sets of cams to #3 and two sets of bigger ones, with two or three sets of nuts. Pitons: 20 knifeblades, 10 to 15 Lost Arrows, 8 baby angles, and 4 or 5 of each angle up to about 5 cm (2 in). Add some hooks. Bongs come in handy in the wide crack on pitch 7."
+      },
+      "warn": {
+        "zh": "标的是 R，具体哪一截没人说过。第 4 段要打过一层烂石头。这条和右边的 Sidewinder 有一两枚共用的固定点，其中一枚其实是敲进泥里的钉子。挂片和岩钉的情形是 1998 年的说法。卡片上标 1 段，实际是 9 段。",
+        "en": "Rated R, though nobody says where. Pitch 4 nails through a band of rotten rock. A couple of fixed pieces are shared with Sidewinder on the right, and one of them is really a nail driven into mud. What is said here about bolts and pins dates from 1998. The card shows 1 pitch, but there are 9."
+      },
+      "descent": {
+        "zh": "不沿原路降。从塔顶走背面 Phantom Sprint 那边下，要两条绳，步骤看那条线的下撤。落地在塔的北面，怎么绕回南面的起点没人说过。",
+        "en": "Do not rappel this route. Go down the opposite side of the tower by way of Phantom Sprint, on two ropes; see its descent. You land on the north side, and nobody describes how to get back around to the start on the south."
+      },
+      "time": {
+        "zh": "有人独自爬，用了三天。",
+        "en": "One climber soloed it in three days."
+      },
+      "p": 9,
+      "pitches": [
+        {
+          "g": "5.6 A1",
+          "t": {
+            "zh": "踩着挂片和钻孔岩钉上到一个平台。从前没这么多挂片，比现在难。",
+            "en": "Bolts and drilled pins to a ledge. It was harder before someone added bolts."
+          }
+        },
+        {
+          "g": "A3+",
+          "t": {
+            "zh": "沿一道陡的细缝翻过小屋檐，进到大内角。路上有几枚挂片，也有几个空的细孔。",
+            "en": "A steep, thin crack goes over a small roof into the big corner. You pass a few bolts and a few thin drilled holes."
+          }
+        },
+        {
+          "g": "A3+",
+          "t": {
+            "zh": "沿朝右的内角往上打，翻过几处鼓包，到悬空站。",
+            "en": "Nail the right-facing corner over some bulges to a hanging belay."
+          }
+        },
+        {
+          "g": "A3",
+          "t": {
+            "zh": "先打细缝，再小心穿过一层烂石头。踩一小排挂片，往左小摆荡一下，进内角里一道好裂缝，到悬空站。",
+            "en": "Thin pins, then careful work through a layer of rotten rock. A few bolts take you to a point where you swing a little left, into a good corner crack and up to another hanging belay."
+          }
+        },
+        {
+          "g": "A2+",
+          "t": {
+            "zh": "开头是 A1，越往上越难，最后一截宽缝，到一个小台子。",
+            "en": "Starts at A1 and keeps getting harder, ending in a wide crack at a small stance."
+          }
+        },
+        {
+          "g": "A3",
+          "t": {
+            "zh": "往右上爬一道满是泥的裂缝，过几枚挂片，到一个小平台。",
+            "en": "A muddy crack leads up and right past several bolts to a small ledge."
+          }
+        },
+        {
+          "g": "5.8 A2+",
+          "t": {
+            "zh": "先是宽缝，再是 5.8 的烟囱，里面有三枚挂片，到一个凹洞设站。",
+            "en": "A wide crack, then a 5.8 chimney with three bolts. Belay in an alcove."
+          }
+        },
+        {
+          "g": "5.9 A2+",
+          "t": {
+            "zh": "一道约 13 厘米宽、朝右的内角宽缝，5.9，夹几步器械，到挂片梯底下设站。",
+            "en": "A right-facing corner about 13 cm (5 in) wide, 5.9 off-width with a little aid, up to the foot of the bolt ladder."
+          }
+        },
+        {
+          "t": {
+            "zh": "踩挂片梯到塔顶，和 Phantom Sprint 最后一段是同一排。",
+            "en": "Step up the bolt ladder to the summit, the same one that finishes Phantom Sprint."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/105717385/run-amok",
+        "https://www.mountainproject.com/route/105717313/the-tapeworm",
+        "https://www.mountainproject.com/route/105717916/phantom-sprint",
+        "https://www.mountainproject.com/route/106998496/sidewinder"
+      ],
+      "status": "unverified"
+    },
+    "106998496": {
+      "sum": {
+        "zh": "Echo 南面右侧天际线上的大裂缝，宽缝多，也有要打鸟嘴钉的细缝。走势和北面的 Phantom Sprint 很像，最后也是踩那排挂片上塔顶。",
+        "en": "The big crack on the right skyline of Echo's south face. Much of it is wide, with some thin beak seams. It is the mirror of Phantom Sprint on the north side and finishes up the same bolt ladder."
+      },
+      "loc": {
+        "zh": "南面最右头，一座明显的小尖塔底下。从 Echo、Cottontail 和 The Oracle 之间那道黄色碎石坡走上去。",
+        "en": "At the extreme right end of the south face, beneath a small but obvious spire. Walk up the yellow talus between The Oracle on one side and Echo and Cottontail on the other."
+      },
+      "gear": {
+        "zh": "Pecker 1 号 10 枚，2 号 15 枚，3 号 20 枚，Spectre 3 枚。小号机械塞一套，0.5 到 5 号三套，6 号一个。",
+        "en": "Peckers: 10 of #1, 15 of #2 and 20 of #3, plus 3 Spectres. One set of small cams, three sets from #0.5 to #5, and a single #6."
+      },
+      "warn": {
+        "zh": "第 4 段有一两枚固定点和 Run Amok 共用，其中一枚其实是敲进泥里的钉子，别太信它。",
+        "en": "On pitch 4 a couple of fixed pieces are shared with Run Amok. One of them is really a nail driven into mud, so do not trust it much."
+      },
+      "descent": {
+        "zh": "开线的人 2010 年说沿原路绳降，可降几次、每一降多长、要几条绳都没有写明，站的现状也没人说过，先核实。上到塔顶，也可以走北面 Phantom Sprint 的下撤，要两条绳，不过那边落地在塔的另一侧。",
+        "en": "The first party said in 2010 to rappel the route. The number of drops, their lengths and the ropes needed are not stated, and nobody has reported on the stations, so check first. From the summit you can also use the Phantom Sprint descent on the north side, with two ropes, but it lands on the other side of the tower."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106998496/sidewinder",
+        "https://www.mountainproject.com/route/105717916/phantom-sprint"
+      ],
+      "status": "unverified"
+    },
+    "105717313": {
+      "sum": {
+        "zh": "Echo 东南面又陡又难的敲钉线。第 2 段是很陡的细缝，A3+，第 4 段从一片泥壁爬进烟囱，第 5 段要在烟囱里自由攀一截 5.9。",
+        "en": "Steep, serious nailing on the southeast side of Echo. Pitch 2 is a thin seam on a very steep wall at A3+, pitch 4 goes up a mud curtain into a chimney, and pitch 5 has a stretch of 5.9 chimney to climb free."
+      },
+      "loc": {
+        "zh": "Echo 东南面，在 Deadmans Party 和 Run Amok 之间。走步道到 Cottontail 和 The Titan 之间，再往坡上走到墙脚。",
+        "en": "On the southeast face of Echo, between Deadmans Party and Run Amok. Follow the trail to a point between Cottontail and The Titan, then walk uphill to the base."
+      },
+      "gear": {
+        "zh": "成套的敲钉装备：从鸟嘴钉到大角钉都要，机械塞从最小号到 4 号两套，微型岩塞、普通岩塞和岩钩。",
+        "en": "A complete nailing rack: pitons of every kind, beaks through big angles, two full sets of cams up to #4, micro nuts, regular nuts and hooks."
+      },
+      "warn": {
+        "zh": "标的是 R，具体哪一截没人说过。第 3 段越往上越难，也越吓人。下雨下雪时第 4 段的烟囱会往外淌泥水，有队伍的站就在旁边，看着它淌了两个来小时。挂片和岩钉的情形是 1994 年的说法。卡片上标 1 段，实际是 6 段。",
+        "en": "Rated R, though nobody says where. Pitch 3 gets harder and scarier as you go. In rain or snow, mud and water pour from the pitch 4 chimney; one party sat at the belay beside it for a couple of hours while it ran. What is said here about bolts dates from 1994. The card shows 1 pitch, but there are 6."
+      },
+      "descent": {
+        "zh": "① 从这条线最后的站往塔的另一面降，进一道又深又宽的烟囱。\n② 沿烟囱一直降到底，一共四到五降。\n1994 年走过的人说站很牢，降得又快又顺，往后怎样没人说过。每一降多长、要几条绳没有写明，按两条绳准备，先核实。落地在塔的另一侧，还要自己绕回起点。",
+        "en": "① From the last anchor, rappel the other side of the tower into a deep, wide chimney.\n② Keep going down the chimney to the ground, four or five rappels in all.\nThose who did it in 1994 found solid anchors and a quick, clean descent, but there has been no word since. The lengths and ropes needed are not stated, so plan on two ropes and check first. You land on the far side and have to find your own way back around to the start."
+      },
+      "time": {
+        "zh": "有队伍冬天爬，没留固定绳，在墙上吊帐里过了三夜。",
+        "en": "One party climbed it in winter without fixed ropes and spent three nights in portaledges."
+      },
+      "p": 6,
+      "pitches": [
+        {
+          "t": {
+            "zh": "踩挂片梯上到 Run Amok 正下方的平台，再沿平台往左横，到左端几道细缝底下。这排挂片是后来别人加的，从前要自由攀，还有几步难缠的器械。",
+            "en": "Bolt ladder to the ledge right below Run Amok, then left along it to the thin cracks at its end. The bolts were added later by someone else. It used to be free climbing with some tricky aid."
+          }
+        },
+        {
+          "g": "A3+",
+          "t": {
+            "zh": "在很陡的墙上打又细又难的缝，到有挂片的悬空站。",
+            "en": "Hard nailing on thin placements up a very steep wall. The hanging belay has bolts."
+          }
+        },
+        {
+          "g": "A3",
+          "t": {
+            "zh": "沿往右斜的内角往上打，开头还好，越往上越难越吓人，到有挂片的悬空站。",
+            "en": "Nail a corner that leans right. It starts out moderate and grows harder and scarier up to another hanging belay on bolts."
+          }
+        },
+        {
+          "g": "A3",
+          "t": {
+            "zh": "爬站上方那片陡泥壁，进烟囱，岩钉和岩钩换着用。第 4 站在烟囱外面右侧，有挂片。",
+            "en": "Up the steep mud curtain above and into the chimneys, with pins and hooks. The belay bolts are on the right, outside the chimney."
+          }
+        },
+        {
+          "g": "5.9 A3+",
+          "t": {
+            "zh": "先踩一排挂片，再在烟囱里自由攀一截 5.9。爬到头，再踩一长排挂片，到一个浅凹洞。洞上面用薄岩钉浅浅打几下，翻上一块往外伸的小岩板，再过一步难的，接一小排挂片，到悬空站。",
+            "en": "A bolt ladder, then 5.9 free climbing in the chimney. When that runs out, a second, long bolt ladder ends at a shallow alcove. Above it, very shallow knifeblades lead to a mantle onto a small jutting block. One more hard move gains a short bolt ladder and a hanging belay."
+          }
+        },
+        {
+          "t": {
+            "zh": "先打一道不算难的内角，再爬几步更难的器械，到塔顶。",
+            "en": "Nail a moderate corner, then harder aid to the summit."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/105717313/the-tapeworm"
+      ],
+      "status": "unverified"
+    },
+    "106378277": {
+      "sum": {
+        "zh": "起步的墙往里凹，上到一个平台后，有一步器械，踩着外张裂缝里的塞子上去。再套住两个岩角，最后是一步又斜又沙的 5.8 翻台，就到顶站。",
+        "en": "The start is undercut. From a ledge there is one aid move, standing on a cam in a flared crack. Sling two horns, then finish with a sloping, sandy 5.8 mantle to the anchor."
+      },
+      "loc": {
+        "zh": "从塔的南棱起步，再绕到东面。",
+        "en": "Begin at the south edge, then work around to the east side."
+      },
+      "gear": {
+        "zh": "机械塞一套，大号岩塞一个，肩长扁带几条，再带一条长辅绳或特长的扁带，套第一个岩角。踩器械那步用偏心机械塞更好，也有人放绿色 Alien，说很牢。起步够不着，可以踩着岩塞上的绳梯上去。",
+        "en": "One set of cams, one large nut, several shoulder-length slings, and a cordelette or extra-long sling for the first horn. Offset cams suit the aid move better, though one party found a green Alien very solid there. If you cannot reach the start, stand in an aider clipped to a nut."
+      },
+      "warn": {
+        "zh": "标 5.7 的起步断过好几个抓点，2010 年有人试了三次才上去，还因为抓点断掉摔过。踩器械那步，塞子要是拔了，会摔回平台，平台往外斜，堆满松石和沙。最后翻台掉下来，会往左下荡。",
+        "en": "The start was 5.7, but holds have broken. In 2010 a climber needed three tries and once fell when a hold snapped. If the cam pulls on the aid move you land on the ledge, which slopes and is covered in loose rock and sand. A fall from the last mantle swings you down and left."
+      },
+      "descent": {
+        "zh": "顶站多半和 Original Route 是同一个，两枚钻孔岩钉，2009 年 11 月翻新过。怎么下来没人说过，先核实。标的约 15.2 米，60 米绳对折 30 米，按这个算够长。",
+        "en": "The anchor is most likely the one on Original Route: two drilled pins, refreshed in November 2009. Nobody says how to get down, so check first. The climb is about 15.2 m (50 ft), so on paper a doubled 60 m rope at 30 m (98 ft) is long enough."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106378277/sand-in-my-pants",
+        "https://www.mountainproject.com/route/106378263/original-route"
+      ],
+      "status": "unverified"
+    },
+    "117047280": {
+      "sum": {
+        "zh": "The Oracle 背面的长线。沿细缝从左往右、越爬离塔尖越远，碰到上面那层硬岩后往左横约 91 米，绳降到鞍口，再接裂缝上顶。最难的多半是第 1 段。",
+        "en": "A long route on the back of The Oracle. Seams and cracks lead from left to right, away from the spire, up to the harder upper rock. There you traverse left for about 91 m (300 ft), rappel into the notch and take a crack to the summit. Pitch 1 is probably the crux."
+      },
+      "loc": {
+        "zh": "The Oracle 的背面，从 Gastrointestinal Chimney 往右约 61 米。",
+        "en": "On the back side of The Oracle, about 61 m (200 ft) right of the Gastrointestinal Chimney."
+      },
+      "gear": {
+        "zh": "该带什么只画在线路图上，没有写成文字，先核实。挂片梯上多是老式细挂片和短的粗挂片，各站都是带挂耳的粗挂片，2019 年开线时打的。",
+        "en": "The rack is shown only on a topo and never spelled out, so check first. The ladders are mostly thin buttonheads and short thick bolts. Every belay has thick bolts with hangers, new on the first ascent in 2019."
+      },
+      "descent": {
+        "zh": "照说要沿原路倒着走回去，没有细讲，先核实。从塔顶手脚并用退到下面的站，再回到鞍口。鞍口到上面那截横切，来的时候是绳降下去的，怎么再上去没人说过。\nFantasia 是从鞍口往东，沿 Gastrointestinal Chimney 降到地的，第一降比 60 米还长。没人说过从这条线上来也那样下，步骤看那条线的下撤，先核实。",
+        "en": "You are meant to reverse the route, with no details given, so check first. Scramble down to the anchor below the summit and return to the notch. You rappelled into that notch from the long traverse, and nobody says how to get back up to it.\nFantasia goes down from the notch to the east by the Gastrointestinal Chimney, and its first drop is longer than 60 m (197 ft). Nobody has said they came down that way after this route. See its descent, and check first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/117047280/empire-of-dirt",
+        "https://www.mountainproject.com/route/105917588/fantasia",
+        "https://www.mountainproject.com/route/106090916/beaking-in-tongues"
+      ],
+      "status": "unverified"
+    },
+    "110529411": {
+      "sum": {
+        "zh": "不上塔，爬的是大凹壁里那片大屋檐。第 2 段最难，A2，第 4 段从屋檐里翻出去，悬得最厉害。开线的人估计以后能全程自由攀。",
+        "en": "It does not climb a tower but takes on the huge roofs in the amphitheater. Pitch 2 is the crux at A2, and pitch 4, out through the roofs, is by far the most overhanging. The first party expects it to go free some day."
+      },
+      "loc": {
+        "zh": "The Oracle 东边那面墙，朝南的一侧，找那片最显眼的屋檐。从一排明显的挂片起步。",
+        "en": "On the wall east of The Oracle, the side that faces south. Look for the prominent system of roofs and start at an obvious bolt ladder."
+      },
+      "gear": {
+        "zh": "Pecker 1、2、3 号各 5 枚，偏心岩塞两套，偏心 Alien 一套，机械塞到 1 号各三个，2、3 号各两个。第 1 段要用岩钩。",
+        "en": "Peckers: 5 each of #1, #2 and #3. Also two sets of offset nuts, a set of offset Aliens, three each of cams up to #1, and two each of #2 and #3. You need a hook on pitch 1."
+      },
+      "warn": {
+        "zh": "第 3 段那道直裂缝别敲钉，敲了就留不久。第 4 段离站就是一片松岩片，也别敲。",
+        "en": "Do not hammer in the splitter on pitch 3; it would not last. Right off the belay on pitch 4 is a loose flake that must not be nailed either."
+      },
+      "descent": {
+        "zh": "沿这条线绳降，带两条 60 米绳。实际每一降多长没有写明，先核实。按段长算，从上往下约 30.5、27、34、34、43 米，除了第 4 段，都超过一条 60 米绳对折的长度。\n第 3、4 段最好在上去时留固定绳。各站都是两枚带挂耳的粗挂片，2014 年开线时打的，往后怎样没人说过。",
+        "en": "Rappel the route with two 60 m ropes. The real drops are not stated, so check first. Going by the pitches they are about 30.5, 27, 34, 34 and 43 m (100, 90, 110, 110 and 140 ft) from the top down. All but pitch 4 are longer than half a 60 m rope.\nIt is best to leave ropes fixed on pitches 3 and 4 on the way up. Every belay has two thick bolts with hangers, placed on the first ascent in 2014. Nobody has reported on them since."
+      },
+      "pitches": [
+        {
+          "ft": 140,
+          "t": {
+            "zh": "从明显的挂片梯起步，到站一共 23 枚挂片，中间夹几步好放的岩钩和 1 号鸟嘴钉。",
+            "en": "Follow the obvious bolt ladder, with some easy hook moves and a #1 beak now and then. There are 23 bolts before the belay."
+          }
+        },
+        {
+          "g": "A2",
+          "ft": 110,
+          "t": {
+            "zh": "沿站上方的裂缝往上，用机械塞，偶尔敲一枚鸟嘴钉，过 2 枚挂片，换到右边另一道裂缝。",
+            "en": "Take the crack above the belay on cams with a beak here and there, then pass 2 bolts to another crack on the right."
+          }
+        },
+        {
+          "g": "A1",
+          "ft": 110,
+          "t": {
+            "zh": "一道弯向左上的直裂缝，大多是 C1，要很多机械塞和岩塞。有一截岩片松，开线时用了两枚 1 号鸟嘴钉绕过去，除此之外别敲钉。",
+            "en": "A splitter that curves up and left, mostly C1, and it eats cams and nuts. The first party used two #1 beaks to get past a loose part of the flake. Hammer nothing else."
+          }
+        },
+        {
+          "g": "A2",
+          "ft": 90,
+          "t": {
+            "zh": "从站上方的松岩片轻轻上去，进内角，到屋檐里那道明显的裂缝。棱上有两枚挂片，出了第一道屋檐还有一枚，带你换到第二道屋檐。又别扭又吓人。",
+            "en": "Go gently up the loose flake over the belay into a corner, then out the obvious roof crack. Two bolts protect the arête, and one more past the roof gets you to the second roof. It is awkward and intimidating."
+          }
+        },
+        {
+          "g": "A1",
+          "ft": 100,
+          "t": {
+            "zh": "往右接一道往右上斜的直裂缝，几乎不用敲钉，只放过两枚 3 号鸟嘴钉。第 5 站离顶还有约 3 米。",
+            "en": "Right to a splitter that slants up and right. It needs almost no nailing; the first party placed just two #3 beaks. The belay is about 3 m (10 ft) short of the top."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/110529411/durins-bane"
+      ],
+      "status": "unverified"
+    },
+    "110529533": {
+      "sum": {
+        "zh": "第 1 段是横切，第 2、3 段翻几个容易的鼓包。第 4 段最难，要在烂石头上连着敲很长一截。往上还是打鸟嘴钉的细缝，最后从烟囱和一截宽缝出去到顶。",
+        "en": "Pitch 1 is a traverse, and pitches 2 and 3 go over easy bulges. Pitch 4 is the crux, a long stretch of nailing in bad rock. More beak seams follow, and a chimney with an off-width ending leads to the top."
+      },
+      "loc": {
+        "zh": "Hydraform Ridge 左边那根大石柱，叫 Cerberus Gendarme，从它的左侧上。",
+        "en": "Look left of Hydraform Ridge for a big pillar called the Cerberus Gendarme. The route goes up its left side."
+      },
+      "gear": {
+        "zh": "小号鸟嘴钉约 5 枚，中号、大号各约 10 枚。机械塞到 4 号两套，5 号一个。绳子最好用 70 米的，第 1 段用得上。",
+        "en": "About 5 small beaks and roughly 10 each of medium and large. Double cams to #4 and one #5. A 70 m rope is best, because of pitch 1."
+      },
+      "warn": {
+        "zh": "第 4 段的石头很烂，有人说像碎石子，是自己见过最差的。这段可能摔得很远，不过下面是空的。第 1 段要是绳子不到 70 米，后面的人得跟着一起动。",
+        "en": "The rock on pitch 4 is awful. One climber compared it to gravel and called it the worst they had ever seen. Falls there can be long, though clean. On pitch 1, with a rope shorter than 70 m, the second has to start moving before the leader is done."
+      },
+      "descent": {
+        "zh": "沿这条线绳降，每个站至少两枚挂片，2013 年开线时打的，往后怎样没人说过。每一降多长、要几条绳没有写明，按两条绳准备，先核实。第 1 段是横切，降到那里怎么横着回去也没人说过。",
+        "en": "Rappel the route. Every anchor has at least two bolts, placed on the first ascent in 2013; nobody has reported on them since. The lengths and ropes needed are not stated, so plan on two ropes and check first. Pitch 1 is a traverse, and nobody says how to get back across it on the way down."
+      },
+      "pitches": [
+        {
+          "t": {
+            "zh": "横切，到一个不错的平台。绳子不到 70 米，两个人得同时用器械爬一截。",
+            "en": "A traverse to a nice ledge. With less than a 70 m rope both climbers have to aid at once for part of it."
+          }
+        },
+        {
+          "g": "A1/2",
+          "t": {
+            "zh": "翻几个鼓包到站，器械和自由攀都容易，也许能全程自由攀。",
+            "en": "Over some bulges to the belay on easy aid and free moves. It might go all free."
+          }
+        },
+        {
+          "g": "A1/2",
+          "t": {
+            "zh": "还是翻鼓包，一样容易，到下一个站。",
+            "en": "More of the same bulges to the next belay."
+          }
+        },
+        {
+          "g": "A3",
+          "t": {
+            "zh": "最难的一段：在烂石头上连着敲很长一截。先是打 1 号鸟嘴钉的细缝，靠 3 枚挂片换到另一道裂缝。站是两枚挂片。",
+            "en": "The crux, a long run of nailing in poor rock. It begins in a #1 beak seam, then 3 bolts help you across to another crack system. Two-bolt belay."
+          }
+        },
+        {
+          "t": {
+            "zh": "接着往上打陡墙，进到塔顶那层硬岩，多是鸟嘴钉，偶尔有挂片。",
+            "en": "Keep nailing up the headwall and into the caprock, mostly beaks with a bolt now and then."
+          }
+        },
+        {
+          "t": {
+            "zh": "进硬岩里的烟囱，自由攀和不敲钉的器械换着来。",
+            "en": "Into the caprock chimney, free climbing and hammerless aid."
+          }
+        },
+        {
+          "t": {
+            "zh": "沿烟囱到顶，最后是一截刺激的宽缝。",
+            "en": "Up the chimney to the top, with an exciting off-width to finish."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/110529533/hell-hound"
+      ],
+      "status": "unverified"
+    },
+    "111574669": {
+      "sum": {
+        "zh": "卡片上的 4th 别信，这是标到 A6 的器械线，一共七段。前四段靠岩钩和又细又弱的铆钉连起来，几乎没有保护，最后两段走 Finger of Fate 上塔顶。",
+        "en": "Ignore the 4th on the card. This is a seven-pitch aid route rated up to A6. The first four pitches link hooks and thin, weak rivets with next to no protection, and the last two follow Finger of Fate to the summit."
+      },
+      "loc": {
+        "zh": "The Titan 东面，从 Gimp Warfare 往右约 15 米，沿一道不明显的岩柱往上，再往上变成一片薄鳍。",
+        "en": "On the east face of The Titan, about 15 m (50 ft) right of Gimp Warfare. It follows a faint buttress that turns into a fin higher up."
+      },
+      "gear": {
+        "zh": "头四段除了两个双挂片站，一枚挂片也没有，全是约 0.6 厘米粗的 Zamak 铆钉、岩钩和岩面上的突起。没有空孔，只在斜面点上和石子背后有给岩钩用的浅坑。具体带什么没有写明。",
+        "en": "Apart from two 2-bolt belays, the first four pitches have no bolts at all, just Zamak rivets about 0.6 cm (1/4 in) thick, hooks and natural features. There are no empty holes, only shallow divots for hooks on slopers or behind pebbles. Nobody says exactly what to bring."
+      },
+      "warn": {
+        "zh": "第 1 段先打约 21 米的好细缝，再往上约 30 米没有保护，掉下来约 49 米直接落地。第 2 段在最糟的情况下会摔约 85 米到地。第 3 段有两截各约 15 米没有保护。难度是开线的人自己标的，有人根本不认 A6。",
+        "en": "Pitch 1 has a good seam for about 21 m (70 ft), then roughly 30 m (100 ft) with no protection, and a fall of about 49 m (160 ft) would end on the ground. On pitch 2 the worst fall is about 85 m (280 ft), again to the ground. Pitch 3 has two stretches of about 15 m (50 ft) without protection. The grade is the first climber's own, and at least one other climber rejects A6 altogether."
+      },
+      "descent": {
+        "zh": "这条线怎么下来没人单独说过。上到塔顶后，按 Finger of Fate 的下撤走：先倒攀 4 级山脊回到它的第 8 站，有几步很空，掉下去会没命；再绳降五次，要两条 60 米绳。步骤看那条线，先核实。",
+        "en": "No separate descent is described. From the summit follow the descent for Finger of Fate: scramble back down the fourth-class ridge to its belay 8, where a fall from a few exposed moves could kill you, then make five rappels with two 60 m ropes. See that route for the steps, and check first."
+      },
+      "pitches": [
+        {
+          "g": "A6",
+          "ft": 180,
+          "t": {
+            "zh": "先是约 21 米的好细缝，接着约 30 米没有保护，到一道很小的朝右内角，第 1 站不错。",
+            "en": "About 21 m (70 ft) of good seam, then about 30 m (100 ft) with nothing, to a good belay in a tiny right-facing corner."
+          }
+        },
+        {
+          "g": "A5/A6",
+          "ft": 140,
+          "t": {
+            "zh": "领攀时觉得像 A5，回收时才觉得是 A6。站是两枚挂片。",
+            "en": "It felt like A5 while leading and more like A6 when the gear came out. Two-bolt belay."
+          }
+        },
+        {
+          "g": "A5",
+          "ft": 150,
+          "t": {
+            "zh": "沿薄鳍往上，两截各约 15 米没有保护。站是两枚挂片。",
+            "en": "Up the fin, with two unprotected stretches of about 15 m (50 ft) each. Two-bolt belay."
+          }
+        },
+        {
+          "g": "A5",
+          "ft": 100,
+          "t": {
+            "zh": "接着爬薄鳍，翻过一道屋檐，进一道好裂缝。",
+            "en": "More of the fin, then over a roof to a good crack."
+          }
+        },
+        {
+          "g": "A3",
+          "ft": 90,
+          "t": {
+            "zh": "沿一片会往外张的岩片往上打，拉紧绳子往右，再沿裂缝到 Finger of Fate 上能过夜的平台。",
+            "en": "Nail a flake that expands, tension right, and follow a crack to the bivy ledge on Finger of Fate."
+          }
+        },
+        {
+          "g": "5.8 A2",
+          "t": {
+            "zh": "从这里起走 Finger of Fate，多半就是它的第 7 段，不难。",
+            "en": "From here on it is Finger of Fate, most likely its pitch 7, and not hard."
+          }
+        },
+        {
+          "g": "5.8 A2",
+          "t": {
+            "zh": "接着沿 Finger of Fate 到塔顶，多半是它的第 8 段和最后那截山脊。",
+            "en": "Stay on Finger of Fate to the summit, most likely its pitch 8 and the final ridge."
+          }
+        }
+      ],
+      "src": [
+        "https://www.mountainproject.com/route/111574669/lone-wolf-vi-a6",
+        "https://www.mountainproject.com/route/106895602/gimp-warfare",
+        "https://www.mountainproject.com/route/105717568/finger-of-fate"
+      ],
+      "status": "unverified"
+    },
+    "106895602": {
+      "sum": {
+        "zh": "沿 The Titan 东面一根大石柱右侧的裂缝上去，约 274 米，几乎全靠鸟嘴钉，光 Pecker 就要带 45 枚。每一段怎么走没人说过。",
+        "en": "A crack up the right side of a big pillar on the east face of The Titan, about 274 m (900 ft) long and nearly all beaks: 45 Peckers go on the rack. Nobody describes the individual pitches."
+      },
+      "loc": {
+        "zh": "The Titan 东面，从 World's End 往右约 30 米，走突出的石柱右侧那道明显的裂缝。再往右约 15 米是 Lone Wolf。",
+        "en": "On the east face of The Titan, about 30 m (100 ft) right of World's End, at the obvious crack on the right-hand side of the prominent pillar. Lone Wolf is another 15 m (50 ft) to the right."
+      },
+      "gear": {
+        "zh": "Pecker 1、2、3 号各 15 枚，Spectre 2 枚。约 1.3 厘米和 1.6 厘米的角钉各 2 枚，Z 形岩钉一套。机械塞从小号到 3 号各两个，3.5 到 5 号各一个。",
+        "en": "Peckers: 15 each of #1, #2 and #3, plus 2 Spectres. Two each of 1.3 cm (1/2 in) and 1.6 cm (5/8 in) angles and a set of Z pitons. Double cams from the smallest up to #3, then one each from #3.5 to #5."
+      },
+      "descent": {
+        "zh": "沿这条线绳降，各站都有带挂耳的挂片，2010 年开线时打的，往后怎样没人说过。降几次、每一降多长没有写明，先核实。标的是八段、约 274 米，平均一段约 34 米，按这个算一条 60 米绳对折不够，要带两条绳。",
+        "en": "Rappel the route. Every belay has bolts with hangers from the first ascent in 2010, and nobody has reported on them since. The number and length of the drops are not stated, so check first. Eight pitches in about 274 m (900 ft) average about 34 m (112 ft) each, so on paper a doubled 60 m rope is too short. Bring two ropes."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106895602/gimp-warfare",
+        "https://www.mountainproject.com/route/111574669/lone-wolf-vi-a6",
+        "https://www.mountainproject.com/route/105717397/worlds-end"
+      ],
+      "status": "unverified"
+    }
+  }
+}

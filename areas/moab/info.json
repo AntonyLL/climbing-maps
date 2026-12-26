@@ -27,27 +27,42 @@
         },
         {
           "t": {
-            "zh": "<b>Kane Creek</b> 由 BLM 管理，白天进入免费。据 Mountain Project 介绍，去 Ice Cream Parlor 要开 5.8 公里（3.6 英里）土路，沿途全地形车多，扬尘大。过了 Ledges 营地就需要高底盘四驱车。",
-            "en": "<b>Kane Creek</b> is on BLM land with no day-use fee. Mountain Project describes 5.8 km (3.6 mi) of dusty dirt road with heavy ATV traffic on the way to Ice Cream Parlor. Beyond Ledges Campground, use a high-clearance 4WD."
+            "zh": "<b>Kane Creek</b> 由 BLM 管理，白天进入免费。据 Mountain Project 介绍，去 Ice Cream Parlor 要开 5.8 公里（3.6 英里）土路，沿途全地形车多，扬尘大，路上有急弯、土坎和大石头，底盘低的车不好走。Hunter Canyon 停车处过去要过一处溪沟，大半年是干的，有水时会漫过路面。过了 Ledges 营地就需要高底盘四驱车。",
+            "en": "<b>Kane Creek</b> is on BLM land with no day-use fee. Mountain Project describes 5.8 km (3.6 mi) of dusty dirt road with heavy ATV traffic on the way to Ice Cream Parlor, plus switchbacks, humps that are hard on low cars, and big rocks. Just past the Hunter Canyon parking it crosses a creek bed that is dry for most of the year. When the creek runs it goes right over the road. Beyond Ledges Campground, use a high-clearance 4WD."
           },
           "src": [
             "https://www.blm.gov/visit/kane-creek-recreation-area",
-            "https://www.mountainproject.com/area/105716967/ice-cream-parlor"
+            "https://www.mountainproject.com/area/105716967/ice-cream-parlor",
+            "https://www.mountainproject.com/area/105716793/kane-springs-canyon",
+            "https://www.mountainproject.com/area/111932581/hunter-canyon"
           ],
-          "checked": "2026-12-12",
+          "checked": "2026-12-26",
           "status": "verified"
         },
         {
           "t": {
-            "zh": "128 号公路沿线的 <b>Big Bend 抱石区</b>和 Fisher Towers 都由 BLM 管理。去 Fisher Towers，从 191 与 128 号公路交叉口沿 128 号公路往东开 35 公里（22 英里），再转入砂石路开 3.5 公里（2.2 英里）。附近 Sand Flats 的私家车 7 日票为 10 美元。",
-            "en": "The BLM manages <b>Big Bend Bouldering</b> and Fisher Towers along SR 128. To reach Fisher Towers, drive east on SR 128 for 35 km (22 mi) from US 191, then follow the gravel road for 3.5 km (2.2 mi). Nearby Sand Flats charges $10 per vehicle for 7 days."
+            "zh": "<b>Long Canyon</b> 只有土路。下过大雨路面特别滑，急弯上刹车像踩在冰上。这条路也封过：2015 年 11 月翻修，2023 年 2 月谷口立着封路牌。看到牌子就别往里开。每年 4 月 1 日到 6 月 15 日大角羊产羔，土地管理局请大家自愿别来攀岩。平时见到羊，别出声惊动，离它至少 100 米。",
+            "en": "<b>Long Canyon</b> has only a dirt road. After a good soaking it is extremely slick, and braking on the bends is like being on ice. It has also been closed at times: for rebuilding in November 2015, and in February 2023, when a closure sign stood at the bottom. If you see a sign, do not drive in. From April 1 to June 15, while bighorn sheep are lambing, the BLM asks climbers to stay away. That is voluntary. At any time of year, keep quiet around the sheep and stay at least 100 m (330 ft) away."
+          },
+          "src": [
+            "https://www.mountainproject.com/area/105716796/long-canyon",
+            "https://www.blm.gov/announcement/blm-asks-climbers-avoid-long-canyon-routes-protect-bighorn-sheep"
+          ],
+          "checked": "2026-12-26",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "128 号公路沿线的 <b>Big Bend 抱石区</b>和 Fisher Towers 都由 BLM 管理。去 Fisher Towers，从 191 与 128 号公路交叉口沿 128 号公路往东开 34 公里（21 英里），岔口在 21 号里程牌附近，再转入砂石路开 3.5 公里（2.2 英里）。附近 Sand Flats 的私家车 7 日票为 10 美元。",
+            "en": "The BLM manages <b>Big Bend Bouldering</b> and Fisher Towers along SR 128. To reach Fisher Towers, drive east on SR 128 for 34 km (21 mi) from US 191 to the turnoff near milepost 21, then follow the gravel road for 3.5 km (2.2 mi). Nearby Sand Flats charges $10 per vehicle for 7 days."
           },
           "src": [
             "https://www.blm.gov/visit/big-bend-recreation-site",
             "https://www.blm.gov/visit/fisher-towers-national-recreation-trail",
-            "https://www.blm.gov/visit/sand-flats-recreation-area"
+            "https://www.blm.gov/visit/sand-flats-recreation-area",
+            "https://www.mountainproject.com/area/105716787/fisher-towers"
           ],
-          "checked": "2026-12-12",
+          "checked": "2026-12-26",
           "status": "verified"
         },
         {
@@ -103,6 +118,20 @@
             "https://www.blm.gov/sites/default/files/docs/2025-03/FINAL_508%20Complaint_BLM%20Moab%20Visitor%20Guide%207.16.24.pdf"
           ],
           "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "<b>路边别随便扎营。</b>Long Canyon 和 313 号公路两旁约 800 米以内，全年只许在营地或划定的营位过夜。Long Canyon 有人巡查，Potash Road 沿线扎错地方可能被开罚单，Ice Cream Parlor 的停车处也不许过夜。拿不准先打电话问 BLM Moab 办公室，435-259-2100。",
+            "en": "<b>Do not just camp by the road.</b> Within half a mile of Long Canyon Road and SR 313, camping is limited to campgrounds and designated sites all year. Long Canyon is patrolled, you can be ticketed for camping in the wrong place along Potash Road, and the Ice Cream Parlor pullout is closed to camping. If in doubt, call the BLM Moab Field Office at 435-259-2100."
+          },
+          "src": [
+            "https://www.govinfo.gov/content/pkg/FR-2001-01-22/pdf/01-1595.pdf",
+            "https://www.mountainproject.com/area/105716796/long-canyon",
+            "https://www.mountainproject.com/area/105716778/potash-road",
+            "https://www.mountainproject.com/area/105716967/ice-cream-parlor"
+          ],
+          "checked": "2026-12-26",
           "status": "verified"
         },
         {
@@ -172,6 +201,33 @@
             "https://www.blm.gov/visit/fisher-towers-national-recreation-trail"
           ],
           "checked": "2026-12-12",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "<b>下大雨别进干沟，也别开土路。</b>2024 年夏天的大雨往 Day Canyon 里冲下来一大片沙，2013 年秋天的山洪冲坏了 Ida Gulch 沟里的路，2006 年 10 月 Long Canyon 的土路也差点冲没。雨后的土路又泥又滑，有的根本过不去。",
+            "en": "<b>In heavy rain stay out of dry washes and off dirt roads.</b> Storms in summer 2024 dumped a great spread of sand in Day Canyon, flash floods in fall 2013 tore up the road in Ida Gulch, and rain in October 2006 nearly wiped out the Long Canyon road. Afterward dirt roads are muddy and slick, and some cannot be driven at all."
+          },
+          "src": [
+            "https://www.mountainproject.com/area/201062697/field-day-boulders",
+            "https://www.mountainproject.com/route/105717373/jah-man",
+            "https://www.mountainproject.com/area/105716796/long-canyon",
+            "https://www.mountainproject.com/area/202593222/grand-county"
+          ],
+          "checked": "2026-12-26",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "<b>有雷雨别上塔。</b>2022 年 10 月 Castleton Tower 挨过雷，The Rectory 有一队首攀时被雷击中，2012 年有人快到 Ancient Art 塔顶时，肩膀和手臂上冒电火花。听见嗡嗡或噼啪的声音，马上下。",
+            "en": "<b>Stay off the towers when storms are around.</b> Lightning struck Castleton Tower in October 2022, a first-ascent party on The Rectory was hit, and in 2012 sparks jumped off the shoulders and arms of a climber near the top of Ancient Art. If you hear buzzing or crackling, start down at once."
+          },
+          "src": [
+            "https://www.mountainproject.com/route/105717307/north-chimney",
+            "https://www.mountainproject.com/route/115004650/book-of-thunder",
+            "https://www.mountainproject.com/route/105717310/stolen-chimney"
+          ],
+          "checked": "2026-12-26",
           "status": "verified"
         }
       ]
@@ -250,25 +306,50 @@
       "items": [
         {
           "t": {
-            "zh": "BLM 提醒，<b>砂岩潮湿时不要攀爬</b>。湿砂岩更容易受侵蚀，绳子会磨出深沟，保护点也会变弱，机械塞可能脱出。未查到按岩层分别规定雨后等待时间的官方标准。",
-            "en": "The BLM says <b>do not climb wet sandstone</b>. It erodes faster and ropes can cut deep grooves. Anchors weaken and cams can fail. No official drying times by rock layer were found."
+            "zh": "BLM 提醒，<b>砂岩潮湿时不要攀爬</b>。湿砂岩更容易受侵蚀，绳子会磨出深沟，保护点也会变弱，机械塞可能脱出。攀岩的人说，雨后至少等 24 小时，<b>地面还湿，石头里就还湿</b>，大雨过后可能好几天都不干。未查到按岩层分别规定雨后等待时间的官方标准。",
+            "en": "The BLM says <b>do not climb wet sandstone</b>. It erodes faster and ropes can cut deep grooves. Anchors weaken and cams can fail. Climbers advise waiting at least 24 hours after rain. <b>While the ground is damp, so is the inside of the rock</b>, and after a big storm that can last for days. No official drying times by rock layer were found."
           },
           "src": [
-            "https://www.blm.gov/programs/recreation/climbing"
+            "https://www.blm.gov/programs/recreation/climbing",
+            "https://www.mountainproject.com/area/105716862/big-bend-bouldering-area",
+            "https://www.mountainproject.com/area/202593222/grand-county"
           ],
-          "checked": "2026-12-12",
+          "checked": "2026-12-26",
           "status": "verified"
         },
         {
           "t": {
-            "zh": "Arches <b>禁止攀爬开口超过 3 英尺（约 0.9 米）的天然拱门</b>，Balanced Rock 全年禁爬。每组最多 5 人，建议免费登记。禁止使用白色镁粉和电钻，不得走扁带。新装挂片须事先获得许可。",
-            "en": "Arches prohibits climbing <b>natural arches with openings over 3 ft (about 0.9 m)</b>. Balanced Rock is closed year-round. Groups are limited to 5 people. Free registration is encouraged. No white chalk, power drills or slacklining. New bolts require a permit."
+            "zh": "<b>岩画和遗迹只看不碰</b>，文物别捡走。Wall Street 南端和 Williams Bottom 营地都有岩画，旁边的线拿不准就别爬。看到有人破坏，可拨打 1-800-637-9152 举报。",
+            "en": "<b>Look at rock art and ruins, but never touch them</b>, and leave artifacts where they are. There are petroglyphs at the south end of Wall Street and at Williams Bottom campground. If in doubt, leave the climbs beside them alone. Report vandalism at 1-800-637-9152."
+          },
+          "src": [
+            "https://www.blm.gov/programs/recreation/climbing",
+            "https://www.mountainproject.com/area/105716961/wall-street"
+          ],
+          "checked": "2026-12-25",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "<b>别踩结皮土。</b>没有步道的地方，只走沙沟或裸岩。这层土长老了发黑、鼓着小疙瘩，刚长的又平又褐，看着像普通泥地。踩一脚就坏：薄薄一层要 5 到 7 年才长回来，长老的要 50 年，上面的地衣和苔藓要几百年。",
+            "en": "<b>Keep off the soil crust.</b> Where there is no trail, walk only in sandy washes or on bare rock. Mature crust is black and bumpy, but young crust is flat and brown and passes for plain dirt. One step ruins it. A thin layer takes five to seven years to come back, mature crust about 50, and its lichens and mosses hundreds."
+          },
+          "src": [
+            "https://www.nps.gov/articles/seug-soil-crust.htm"
+          ],
+          "checked": "2026-12-26",
+          "status": "verified"
+        },
+        {
+          "t": {
+            "zh": "Arches <b>禁止攀爬开口超过 3 英尺（约 0.9 米）的天然拱门</b>，Balanced Rock 全年禁爬。每组最多 5 人，建议免费登记。禁止使用白色镁粉和电钻，不得走扁带。<b>不许用锤子打保护点</b>，器械攀也别敲钉，只有自救和更换保护站、下降站的旧固定点除外。新装挂片须事先获得许可。",
+            "en": "Arches prohibits climbing <b>natural arches with openings over 3 ft (about 0.9 m)</b>. Balanced Rock is closed year-round. Groups are limited to 5 people. Free registration is encouraged. No white chalk, power drills or slacklining. <b>Protection may not be placed with a hammer</b>, so no nailing on aid climbs. The only exceptions are self-rescue and replacing existing belay or rappel anchors. New bolts require a permit."
           },
           "src": [
             "https://www.nps.gov/arch/planyourvisit/rockclimbing.htm",
             "https://www.nps.gov/arch/learn/management/compendium.htm"
           ],
-          "checked": "2026-12-12",
+          "checked": "2026-12-26",
           "status": "verified"
         },
         {

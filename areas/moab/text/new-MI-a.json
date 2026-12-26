@@ -1,0 +1,709 @@
+{
+  "crags": {
+    "isolated-climbs": {
+      "way": {
+        "zh": "从 Amasa Back 先沿公路认 Abraxas Wall，去 Farm 要在对面无路上坡找朝右开的内角。去 The Kind 从 Kane Springs 下方的发卡弯顺冲沟往下游走，在右壁找内角。Bounce Test 远在柏油路那一段，隔河正对 Wall Street，找第三片薄岩脊。Pit and Bear 也在柏油路那一段，挨着 Moonflower Canyon 营地，就在路边。Plan D 在 Pritchett Canyon 里，进谷约 400 米。",
+        "en": "From Amasa Back, locate Abraxas Wall along the road. For Farm, head uphill off trail on the opposite side to a right-facing corner. For The Kind, follow the drainage downstream from the lower switchback at Kane Springs to the right wall. Bounce Test is back on the paved stretch opposite Wall Street across the river, on the third thin fin. Pit and Bear is also on the paved stretch, right beside the road near Moonflower Canyon campsite. Plan D is about 400 m (0.25 mi) up Pritchett Canyon."
+      }
+    },
+    "happy-turk-hoodoo": {
+      "warn": {
+        "zh": "停车位置未核实。图上步道起点偏离停车图钉约 128 米，岔路多。塔下那片土路 2010 年起不让开车，进去的路上有牌子，2012 年有人说还封着。停在公路边走过去，2017 年有人停的是 C 号营地牌子的对面。过 Ledges 营地后很快就需要高底盘四驱车。",
+        "en": "Parking location unverified. The mapped trail starts about 128 m (420 ft) from the parking pin among branching tracks. The dirt tracks to the tower were closed to vehicles in 2010, with a sign on the way in, and were still closed in 2012. Park by the main road and walk. In 2017 one climber parked across from the sign for campsite C. Beyond Ledges Campground the road soon requires high clearance and 4WD."
+      }
+    }
+  },
+  "routes": {
+    "110241460": {
+      "sum": {
+        "zh": "先过一截破碎的岩面，再沿斜板上的指缝往上。缝宽缝窄都有，中间有几个平台能歇，最后一步要翻上去。",
+        "en": "Broken rock at the bottom, then a finger crack up a slab. The crack keeps changing size, there are good ledges for a rest, and the last move is a mantle."
+      },
+      "loc": {
+        "zh": "在 Chalk is Cheap 左边。Chopper 又在那条左边约 15 米，这条应该夹在两条中间。",
+        "en": "Left of Chalk is Cheap. Chopper is about 15 m (50 ft) left of that route, so this one should sit between the two."
+      },
+      "gear": {
+        "zh": "机械塞 0.3 到 2 号，有人只用了 0.5 到 2 号。0.3 号留给最后翻上去那步，正好卡在屋檐里。顶站是两枚挂片。",
+        "en": "Cams #0.3–2, though one climber used only #0.5–2. Save a #0.3 for the last mantle, where it slots into the roof. Two-bolt anchor."
+      },
+      "descent": {
+        "zh": "从顶站怎么下来没人说过，先核实。",
+        "en": "Nobody describes the way down from the anchor, so check first."
+      },
+      "warn": {
+        "zh": "2018 年有人说顶站有一枚挂片在孔里能稍微上下动，后来修没修没人说过，用之前先检查。2022 年有人认定上面没有顶站，借左边那条线的一枚挂片退了下来，自己也说可能爬错了线。先认准再爬。",
+        "en": "In 2018 one anchor bolt moved up and down a little in its hole. Nobody has said it was fixed, so inspect it first. In 2022 a climber decided there was no anchor up there and bailed off a bolt on the route to the left, while admitting they may have been on the wrong climb. Make sure you have the right line."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/110241460/mocha-chocolate-yaya",
+        "https://www.mountainproject.com/route/105718465/chopper"
+      ],
+      "status": "unverified"
+    },
+    "109880967": {
+      "sum": {
+        "zh": "约 58 米一段爬完，塞子从很小的号一直用到 4 号，1 到 3 号用得最多。",
+        "en": "One pitch of about 58 m (190 ft) that takes everything from tiny cams to a #4, mostly #1 to #3."
+      },
+      "loc": {
+        "zh": "具体在哪没人说过。按次序应该在 Chalk is Cheap 和 Dawn of an Error 之间，认准了再爬。",
+        "en": "Nobody says exactly where it starts. By the order of the routes it should be between Chalk is Cheap and Dawn of an Error, so be sure before you commit."
+      },
+      "gear": {
+        "zh": "从蓝色 TCU 带到 4 号 Camalot。1、2、3 号多带几个，4 号也许用得上一个。",
+        "en": "Cams from a blue TCU to a #4 Camalot. Take extra #1, #2 and #3, and perhaps one #4."
+      },
+      "descent": {
+        "zh": "顶上有没有站、怎么下来都没人说过，先核实。标的约 58 米，一条 80 米绳对折也只有 40 米。两条 60 米绳只多出约 2 米，未必够，绳尾一定打结。",
+        "en": "Nobody says whether there is an anchor or how to get down, so check first. The route is listed at 58 m (190 ft), and even an 80 m rope doubled covers only 40 m. Two 60 m ropes leave about 2 m (7 ft) at best and may not be enough. Always knot the ends."
+      },
+      "warn": {
+        "zh": "标的是 R，哪一截没有保护没人说过。约 37 米高处有一大块岩片，比从地上看着松得多，过的时候千万小心。",
+        "en": "Rated R, but nobody says which part is unprotected. About 37 m (120 ft) up is a big flake, far looser than it appears from below, so be very careful around it."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/109880967/unknown-11"
+      ],
+      "status": "unverified"
+    },
+    "113658199": {
+      "sum": {
+        "zh": "先上一小段斜板，再沿内角爬到一块石台顶上就完了。石台上方那道约 0.75 号宽的裂缝可以当第 2 段，难得多。",
+        "en": "A short slab and corner lead to the top of a pedestal, and that is it. The #0.75-size crack above could make a second pitch, but it is much harder."
+      },
+      "loc": {
+        "zh": "夹在 Dawn of an Error 和 Spawn of a Terror 中间。等着爬 Dawn 的时候，可以先来爬这条。",
+        "en": "Dawn of an Error is on its left and Spawn of a Terror on its right. Handy to do while you wait your turn on Dawn."
+      },
+      "gear": {
+        "zh": "常规一套，可以再加一个 5 号。",
+        "en": "A single rack, plus a #5 if you like."
+      },
+      "descent": {
+        "zh": "顶站和 Spawn of a Terror 共用，怎么下来没人说过，先核实。2026 年 10 月有人说，挂耳上直接扣着单把锁扣，绳子穿过去会拧，该补几节链环。",
+        "en": "Shares its anchor with Spawn of a Terror. Nobody describes the way down, so check first. In October 2026 each hanger held a single carabiner, which twists the rope, and the anchor could use some links."
+      },
+      "warn": {
+        "zh": "定 5.8 的人自己也拿不准，说要是你最多只能领 5.8，就别全信这个难度。",
+        "en": "The person who graded it was not sure about 5.8 and says not to rely on it if that is your limit."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/113658199/teacher-conference",
+        "https://www.mountainproject.com/route/113641574/spawn-of-a-terror"
+      ],
+      "status": "unverified"
+    },
+    "113641574": {
+      "sum": {
+        "zh": "一离地就是指缝，往上放宽到 0.75 号。接着爬几步发脆的岩面，换到更右边的内角，等那道缝收窄了再往左回来。",
+        "en": "Finger jams right off the ground open up to #0.75 size. A few brittle face holds take you right to another corner, and when that crack pinches down you move back left."
+      },
+      "loc": {
+        "zh": "Dawn of an Error 右边那根石柱上的内角，Teacher Conference 夹在两条中间。",
+        "en": "The corner on the pillar just right of Dawn of an Error, with Teacher Conference in between."
+      },
+      "gear": {
+        "zh": "机械塞 0.4 到 2 号。",
+        "en": "Cams #0.4–2."
+      },
+      "descent": {
+        "zh": "顶站和 Teacher Conference 共用，怎么下来没人说过，先核实。2026 年 10 月有人说，挂耳上直接扣着单把锁扣，绳子穿过去会拧，该补几节链环。",
+        "en": "Shares its anchor with Teacher Conference. Nobody describes the way down, so check first. In October 2026 each hanger held a single carabiner, which twists the rope, and the anchor could use some links."
+      },
+      "warn": {
+        "zh": "松石多，有人说光这一点就会劝退大多数人。爬的人多了，也许会干净些。",
+        "en": "Enough loose rock to put most people off. It may clean up with more traffic."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/113641574/spawn-of-a-terror",
+        "https://www.mountainproject.com/route/113658199/teacher-conference"
+      ],
+      "status": "unverified"
+    },
+    "112861951": {
+      "sum": {
+        "zh": "从很好卡的手缝开始，放宽成一小截凹洞，摸到里面藏着的大把手，就能翻过宽缝回到手缝。上半截钻烟囱、撑开两脚，一路到顶。",
+        "en": "Good hand jams widen into a short pod, where hidden jugs pull you past the fat crack and back to hands. Chimney and stem up the rest."
+      },
+      "loc": {
+        "zh": "在 Seaworthy 左边约 6 米，一道朝左的大内角里，从一块矮石头顶上起步。墙脚有石牌，写着线名和难度。",
+        "en": "About 6 m (20 ft) left of Seaworthy, in a big left-facing corner. Start from the top of a low block. A stone at the base gives the name and grade."
+      },
+      "gear": {
+        "zh": "机械塞 0.3 到 4 号各两个，上半截靠小号保护。刚开始爬这个难度的人，有人建议再加一个 5 号。",
+        "en": "Doubles #0.3–4, with the small sizes for the upper part. One climber suggests adding a #5 if this grade is new to you."
+      },
+      "descent": {
+        "zh": "顶站是挂片，怎么下来没人说过，先核实。标的约 27.4 米，60 米绳对折只多出约 2.6 米，绳尾打结。",
+        "en": "Bolted anchor. Nobody describes the way down, so check first. At the listed 27.4 m (90 ft) a doubled 60 m rope has only about 2.6 m (9 ft) to spare, so knot the end."
+      },
+      "warn": {
+        "zh": "2017 年有人上去时松石和沙子很多，清掉了一些，后来怎样没人说过。",
+        "en": "In 2017 a party found lots of loose rock and sand and cleaned some of it off. Nobody has said how it is since."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/112861951/diesel-in-the-tank"
+      ],
+      "status": "unverified"
+    },
+    "112861864": {
+      "sum": {
+        "zh": "先钻进一个不难的烟囱凹洞，出来转到岩面，大半条都在反拉。裂缝越往上越窄，最后是很好卡的指缝。中间找地方撑开两脚，能缓一缓。",
+        "en": "An easy chimney pod gets you started, then you move onto the face and layback most of the route while the crack narrows to good finger jams. Look for stems to rest on."
+      },
+      "loc": {
+        "zh": "在 Electronic Battleship 左边。认准约 6 米高处那个大烟囱凹洞，看着吓人，其实不用怎么挤。墙脚石牌上写的是 Seanana。",
+        "en": "Left of Electronic Battleship. Look for a big chimney pod about 6 m (20 ft) up, which needs far less squirming than you would think. The plaque at the base says Seanana."
+      },
+      "gear": {
+        "zh": "机械塞 0.2 到 2 号各两个，指缝的号再多带几个，4、5、6 号各一个。出凹洞上岩面之前，先往高处放一个大号的。",
+        "en": "Doubles #0.2–2 with extra finger sizes, and one each #4, #5 and #6. Place something big up high before you leave the pod for the face."
+      },
+      "descent": {
+        "zh": "顶站在裂缝快没了的地方，怎么下来没人说过，先核实。标的约 27.4 米，60 米绳对折只多出约 2.6 米，绳尾打结。",
+        "en": "The anchor is where the crack fades out. Nobody describes the way down, so check first. At the listed 27.4 m (90 ft) a doubled 60 m rope has only about 2.6 m (9 ft) to spare, so knot the end."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/112861864/seaworthy"
+      ],
+      "status": "unverified"
+    },
+    "105717616": {
+      "sum": {
+        "zh": "开头是手缝，接着是约 6 米长、两边平行的宽拳缝，最耗人。过了这截缝变细，往左上靠拢另一条缝，撑开两脚到顶站。",
+        "en": "Hand jams give way to about 6 m (20 ft) of wide, parallel fist crack, the most tiring part. Then the crack thins and leans left toward a second one, and you stem to the anchor."
+      },
+      "loc": {
+        "zh": "在 Nina 左边约 9 米，地势稍高一点。",
+        "en": "About 9 m (30 ft) left of Nina and slightly uphill."
+      },
+      "gear": {
+        "zh": "2 号 1 到 2 个，3 号 2 个，指缝的小号 1 到 2 个。宽拳缝那截要旧款 3.5 号或 4 号，带 1 个到 4 个的都有，手小的多带。有人说旧款 4 号很合适，新款 4 号撑得有点开。",
+        "en": "One or two #2, two #3 and one or two finger sizes. The wide stretch takes old #3.5s or #4s. Climbers suggest anywhere from one to four, more if your hands are small. An old-style #4 fit well there, while a new #4 was a bit tipped out."
+      },
+      "descent": {
+        "zh": "从顶站怎么下来没人说过，先核实。站上是开口下降环，先看清那两枚挂片再用。",
+        "en": "Nobody describes the way down, so check first. The anchor is cold shuts. Look over both bolts before you use it."
+      },
+      "warn": {
+        "zh": "宽拳缝那截，手小的人塞不住，脚也容易滑出来。有人架着顶绳反拉过去，觉得省力得多。顶站的开口下降环看样子从 1996 年用到现在，2026 年 2 月有人说左边那枚挂片开始有点晃，右边那枚还算紧。",
+        "en": "Small hands get little out of the fist section and feet tend to slide out. One climber found it much easier to layback on a top rope. The cold shuts look to date from 1996. In February 2026 the left bolt was starting to wiggle, while the right was still fairly tight."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105717616/electronic-battleship"
+      ],
+      "status": "unverified"
+    },
+    "105717589": {
+      "sum": {
+        "zh": "裂缝从宽到窄。先塞拳头翻过一个微微外仰的鼓包，再爬一长截手缝，收成薄手缝后，最后约 3 米只容得下手指，可以卡也可以反拉，难点就在这里。",
+        "en": "The crack goes from wide to thin. Fist jams through a slightly overhanging bulge lead to a long run of hands, then thin hands, and finally the crux, about 3 m (10 ft) of finger jams or laybacking."
+      },
+      "loc": {
+        "zh": "在这条支沟最里头的右角，一道朝左的内角里，夹在 Electronic Battleship 和 Torpedo Bay 中间。出了沟底，贴着墙脚往北走就到。",
+        "en": "At the head of the side canyon, in the corner on the right. It starts in a left-facing corner between Electronic Battleship and Torpedo Bay. Once out of the draw, follow the foot of the cliff north."
+      },
+      "gear": {
+        "zh": "机械塞 0.75 到旧款 3.5 号，1、2 号多带几个，难点放 0.75 号。有人另带 3 个 4 号，把开头约 4.6 米的宽缝护得踏实些，还带了 0.3 和 0.5 号各一个。",
+        "en": "Cams #0.75 to old #3.5 with extra #1 and #2. A #0.75 protects the crux. One climber added three #4s to feel comfortable on the first 4.6 m (15 ft), plus one each #0.3 and #0.5."
+      },
+      "descent": {
+        "zh": "顶上有站，怎么下来没人说过，先核实。这条没标长度，有人说约 20 米。右上方那枚挂片是 The Supercavitator 的，那条从这个站接着往上。",
+        "en": "There is an anchor on top. Nobody describes the way down, so check first. No length is listed, but one climber puts it at about 20 m (65 ft). The bolt up and right belongs to The Supercavitator, which carries on from this anchor."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105717589/nina",
+        "https://www.mountainproject.com/route/112861813/the-supercavitator"
+      ],
+      "status": "unverified"
+    },
+    "106369852": {
+      "sum": {
+        "zh": "从一道朝左的小内角起步，一路卡缝、撑两边，裂缝的宽窄变来变去。最后出顶那几步有点难对付。",
+        "en": "Start in a small left-facing corner, then jam and stem a crack that never stays one size for long. The moves over the top are tricky."
+      },
+      "loc": {
+        "zh": "从 Nina、Torpedo Bay 那边再往右走，绕过转角。",
+        "en": "Around the corner to the right of Nina and Torpedo Bay."
+      },
+      "gear": {
+        "zh": "常规一套，最大到 3.5 号 Friend，0.75 号上下的多带几个。",
+        "en": "A standard rack up to a size 3.5 Friend, with several extra pieces around #0.75."
+      },
+      "descent": {
+        "zh": "顶上有没有站、怎么下来都没人说过，先核实。",
+        "en": "Nobody says whether there is an anchor or how to get down, so check first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106369852/shipwrecked"
+      ],
+      "status": "unverified"
+    },
+    "106149244": {
+      "sum": {
+        "zh": "黑色岩面上的一组岩片和裂缝，不过爬起来多半是岩面动作，保护很足。",
+        "en": "A system of flakes and cracks up black rock that climbs mostly like a face, with plenty of gear."
+      },
+      "loc": {
+        "zh": "不在 Shipyard 主区，还要往右约 180 米，认那片黑色岩面。",
+        "en": "Outside the main Shipyard, about 180 m (200 yd) farther right. Look for the black rock."
+      },
+      "gear": {
+        "zh": "带岩塞，机械塞从 00 号带到 4 号 Camalot。",
+        "en": "Nuts, plus cams from size 00 to a #4 Camalot."
+      },
+      "descent": {
+        "zh": "顶上有没有站、怎么下来都没人说过，先核实。标的约 37 米，70 米绳对折只有 35 米，不够。80 米绳也只多出约 3.4 米，绳尾一定打结。",
+        "en": "Nobody says whether there is an anchor or how to get down, so check first. At the listed 37 m (120 ft) a doubled 70 m rope covers only 35 m and falls short. An 80 m rope leaves about 3.4 m (11 ft). Always knot the ends."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/106149244/night-vision"
+      ],
+      "status": "unverified"
+    },
+    "105967350": {
+      "sum": {
+        "zh": "靠敲薄岩钉和几步岩钩往上的器械线，中间夹一小截自由攀，还要两次荡到旁边去。爬不到塔顶，第 3 段断在一大块空心岩板底下。",
+        "en": "Aid on knifeblades with a few hook moves, a short stretch of free climbing and two swings sideways. It never reaches the top: pitch 3 dead-ends under a huge hollow plate."
+      },
+      "loc": {
+        "zh": "在最左边那座 Tombstone 上，从一道朝右的浅内角起步。",
+        "en": "On the left-hand Tombstone. Start in a shallow right-facing corner."
+      },
+      "gear": {
+        "zh": "常规沙漠装备，要敲钉：用得最多的是薄岩钉，最大带到约 5 厘米宽，还要岩钩。全线只钻了 9 个孔，几个站一共才占 5 个。",
+        "en": "A standard desert rack for nailing: mostly knifeblades, pins up to about 5 cm (2 in) wide, and hooks. The whole route has only 9 drilled holes, 5 of them at the belays."
+      },
+      "descent": {
+        "zh": "怎么下来没人说过，先核实。上不了塔顶，只能从爬到的地方往回降，第 3 段尽头有没有站也没人说过。\n按段长算，第 2 站到第 1 站约 37 米，第 1 站到地约 43 米。70 米绳对折只有 35 米，两降都不够，要带两条绳。\n第 2 段一开头就往右荡，第 1 站多半不在第 2 站的正下方，绳尾一定打结。",
+        "en": "Nobody describes the descent, so check first. The route never tops out, so you can only rappel from wherever you stop, and nobody says whether there is an anchor at the end of pitch 3.\nBy the pitch lengths it is about 37 m (120 ft) from belay 2 to belay 1 and 43 m (140 ft) from there to the ground. A doubled 70 m rope covers only 35 m, too short for either, so bring two ropes.\nPitch 2 begins with a swing to the right, so belay 1 is probably not straight below belay 2. Always knot the ends."
+      },
+      "pitches": [
+        {
+          "ft": 140,
+          "t": {
+            "zh": "沿浅内角敲薄岩钉，上到一条烂岩带。那里要踩着一枚较大（约 5 厘米宽）又不太牢的岩钉站上去，才接得上自由攀那截。过了发空的大岩片，用一两步岩钩挪向墙中间，经过两枚钻孔岩钉，接左边那组裂缝往上，荡到悬空站。",
+            "en": "Nail knifeblades up the shallow corner to a rotten band. Stand up on a larger pin, about 5 cm (2 in) wide and not very solid, to reach the free climbing. Go past the big hollow flake, hook a move or two toward the middle of the wall, pass two drilled pins and follow the left crack system until you can swing to a hanging belay."
+          }
+        },
+        {
+          "ft": 120,
+          "t": {
+            "zh": "先荡到右边那组裂缝，用几步岩钩接上能敲薄岩钉的地方，再进右边的裂缝，爬到第二个悬空站。",
+            "en": "Swing over to the right-hand system and hook up to more knifeblade placements. Get into the right crack and follow it to a second hanging belay."
+          }
+        },
+        {
+          "t": {
+            "zh": "往左进一条带沙的裂缝，过两枚钻孔岩钉就到头了，上面被一块直径约 3.7 米的空心岩板挡住。要是过得去，再往上还有约 18 米能敲薄岩钉，石头看着不错。",
+            "en": "Work left into a sandy crack and past two drilled pins to the dead end, where a hollow plate about 3.7 m (12 ft) across blocks the way. If you could pass it, there look to be about 18 m (60 ft) of knifeblade placements in decent rock above."
+          }
+        }
+      ],
+      "warn": {
+        "zh": "第 1 段的烂岩带那里，要踩的那枚岩钉吃不太住，接着又要从一大块发空的岩片旁边过。站和岩钉现在怎样没人说过，能看到的只有一张 1995 年前后的手绘图。",
+        "en": "In the rotten band on pitch 1 the pin you stand on is poor, and right after it you pass a huge hollow flake. Nobody has reported on the belays or pins. All there is to go on is a hand-drawn topo from about 1995."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105967350/i-dream-of-jeannie"
+      ],
+      "status": "unverified"
+    },
+    "105718552": {
+      "sum": {
+        "zh": "沿一条很细的裂缝往上，不止一个人没用锤子就爬完了。最难那段又长又陡，从头到尾只吃小号。线到离塔顶约 9 米的地方就断了。",
+        "en": "Follow a very thin crack that more than one climber has done without a hammer. The hardest pitch is long, steep and takes only tiny gear. The route stops about 9 m (30 ft) short of the top."
+      },
+      "loc": {
+        "zh": "在第 1 座（最左边）Tombstone 的侧面，多半就是 Corner Route 左手边那面墙。",
+        "en": "On the side of the first, left-hand Tombstone, most likely the wall to the left of Corner Route."
+      },
+      "gear": {
+        "zh": "岩塞和 RP（微型铜岩塞）三套，TCU 三套，机械塞一套到 3 号。最难那段缝里钉痕很多，有人说 5 号 HB 偏心铜岩塞放得最多。第 1、2 段可以连着爬。",
+        "en": "Three sets of nuts and RPs (tiny brass nuts), three sets of TCUs and one set of cams to #3. The hardest pitch is heavily pin-scarred, and one party placed mostly #5 HB brass offsets there. Pitches 1 and 2 can be linked."
+      },
+      "descent": {
+        "zh": "到不了塔顶，也就没法从顶上走下来，只能绳降。没人从头说全，有人是这样下的：\n① 从最后一个站用一条绳降到第 3 站。\n② 从第 3 站再降一次，绳子刚刚够到第 1 站。用几条绳、多长没有写明。\n③ 从第 1 站到地多长没人说过，先核实。\n也有人从第 2 站绳降，中途可以停在那里。绳尾一定打结。",
+        "en": "The route ends below the top, so there is no walking off and you have to rappel. Nobody covers the whole descent. One party did this:\n① From the last belay, rappel on one rope to belay 3.\n② From belay 3, a second rappel that only just reaches belay 1. How many ropes and how long isn’t stated.\n③ Nobody says how far it is from belay 1 to the ground, so check first.\nPeople have also rappelled from belay 2, so you can stop there. Always knot the ends."
+      },
+      "warn": {
+        "zh": "标的是 C2，可有两拨爬过的人都说不止，其中一个说有 C3 到 C3+。最难那段可能掉得很远，好在墙又陡又干净。缝里的旧岩钉早就靠不住，2013 年去的人一枚都没见到。几个站 2000 年修过一遍，可扁带到 2008 年就该换了，换没换没人说过，用之前先检查。",
+        "en": "Listed as C2, but two parties who climbed it found it harder, one of them C3 to C3+. A fall on the hardest pitch could be long, though the wall is steep and clean. Do not count on old pins in the crack: they were long past trusting, and a party in 2013 saw none. The belays were fixed up in 2000, but by 2008 all the webbing on them needed replacing. Nobody has said whether it was done, so inspect it first."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105718552/deep-voodoo",
+        "https://www.mountainproject.com/route/105717799/corner-route"
+      ],
+      "status": "unverified"
+    },
+    "118159381": {
+      "sum": {
+        "zh": "从手缝起步，也可以往右撑开。钻进宽缝挪两步，接一截两边错开的薄手缝，最后是宽手缝加几步岩面，上到大平台。",
+        "en": "Hand jams to start, or stem out right. A couple of offwidth moves lead to offset thin hands, then wide hands and a bit of face climbing onto a big ledge."
+      },
+      "loc": {
+        "zh": "从主区往左再走几分钟，站在主区就能看见。底下的缝看着很宽，其实里头藏着一条手缝。",
+        "en": "A few minutes on foot to the left of the main area, and visible from it. The crack looks wide at the base but hides a hand crack inside."
+      },
+      "gear": {
+        "zh": "起步放 2 号 1 到 2 个，宽缝 6 号一个，中段 1 号三个、3 号 1 到 2 个，顶上 0.4 号一个。",
+        "en": "One or two #2 for the start, a #6 for the offwidth, three #1 and one or two #3 for the middle, and a #0.4 near the top."
+      },
+      "descent": {
+        "zh": "大平台上有站，怎么下来没人说过，先核实。",
+        "en": "There is an anchor on the big ledge. Nobody describes the way down, so check first."
+      },
+      "warn": {
+        "zh": "上面那截宽手缝贴着一块大石头的右边走，那块石头看着不太牢，领攀时尤其当心。2019 年刚开线时，平台上还有些松石。有张照片的右上角有个弓箭手的图案，多半是岩画，看到了别碰。",
+        "en": "The wide hands up high skirt the right edge of a block that does not look solid, so take care, above all on lead. When the route was opened in 2019 there was still loose rock on the ledge. One photo shows the figure of an archer at its upper right, most likely rock art. If you see it, do not touch it."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118159381/owl-slayer"
+      ],
+      "status": "unverified"
+    },
+    "108452905": {
+      "sum": {
+        "zh": "并排两条裂缝，先爬右边那条，快到右手边小石柱的顶上时换到左边那条。第一个站下面约 4.6 米变成宽缝，最难。再往上是一长截宽缝，到一个平台。",
+        "en": "Of the twin cracks, start up the right one and switch to the left just before the top of the small pillar on your right. The last 4.6 m (15 ft) or so below the first anchor turns to offwidth and is the crux. A long offwidth continues to a ledge."
+      },
+      "loc": {
+        "zh": "在朝西南的那面墙上，Krack Kokane 的右边，右手边挨着一根小石柱。",
+        "en": "On the southwest face, right of Krack Kokane, with a small pillar on its right."
+      },
+      "gear": {
+        "zh": "只到第一个站：0.3 到 4 号各一个，3 号多带一个，站前的宽缝最好有个 5 号。要接着爬到顶，5、6 号各带两个。",
+        "en": "To the first anchor: one each #0.3–4, an extra #3 and preferably a #5 for the offwidth below it. To go on to the top, carry two each #5 and #6."
+      },
+      "descent": {
+        "zh": "第一个站现在有挂片，离地多高没人说过。顶站在约 27.4 米高的平台上，60 米绳对折只多出约 2.6 米，绳尾打结。怎么下来没人说过，先核实。",
+        "en": "The first anchor now has bolts, but nobody gives its height. The top one is on a ledge at about 27.4 m (90 ft), where a doubled 60 m rope has only about 2.6 m (9 ft) to spare, so knot the end. Nobody describes the way down, so check first."
+      },
+      "warn": {
+        "zh": "站前那截宽缝好不好过，要看膝盖塞不塞得进去，有人塞不进，觉得难了一大截。还有人说那里的石头很割人。",
+        "en": "How hard the offwidth below the first anchor feels depends on whether your knee fits. One climber’s did not, and found it a lot harder. Another says the rock there is sharp."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/108452905/krack-pipe"
+      ],
+      "status": "unverified"
+    },
+    "204339568": {
+      "sum": {
+        "zh": "开头那截松碎但不难，往上石头就干净了。到小屋檐，缝放宽到 5 号，要动点脑筋。再往上大多是 7 号那么宽的缝，岩面上点多，不考技术，就是费力。",
+        "en": "Chossy but easy at first, then cleaner. The crack opens to #5 size through a small roof that takes some thought. After that it is mostly #7 size with lots of face holds, more hard work than technique."
+      },
+      "loc": {
+        "zh": "紧挨在 Abraxas Left 左边。起步是一道松碎的小内角，上面有个干净的小屋檐。",
+        "en": "Immediately left of Abraxas Left. It starts in a small, chossy corner with a clean little roof above."
+      },
+      "gear": {
+        "zh": "2 到 4 号各一个，用在起步。5 到 7 号各两个，每号只有一个也爬得了；想省就先省第二个 5 号和 6 号。缝越往上越宽。",
+        "en": "One each #2–4 for the start and doubles #5–7. One of each big size will do. If you leave anything behind, make it the second #5 and #6. The crack keeps getting wider as you go."
+      },
+      "descent": {
+        "zh": "平台上有两枚挂片的顶站，怎么下来没人说过，先核实。",
+        "en": "Two-bolt anchor on the ledge. Nobody describes the way down, so check first."
+      },
+      "warn": {
+        "zh": "起步的裂缝里卡着一块石头，有人觉得还能塞手、能放保护，但要一直留神它。",
+        "en": "A block sits in the crack near the start. One party judged it solid enough for jams and gear, but watch it the whole time."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/204339568/no-kane-no-gain"
+      ],
+      "status": "unverified"
+    },
+    "110531674": {
+      "sum": {
+        "zh": "一道宽缝内角。开头是宽手缝，很快变成拳缝，再往上还要宽，路上有几个岩面点能借一把力。",
+        "en": "A wide corner crack. Wide hands soon turn to fists and then something bigger, with the odd face hold to help."
+      },
+      "loc": {
+        "zh": "从 Abraxas Tower 第 1 段往左约 6 米，找一道朝右的宽内角。",
+        "en": "Look for a wide right-facing corner about 6 m (20 ft) left of pitch 1 of Abraxas Tower."
+      },
+      "gear": {
+        "zh": "机械塞从 3 号到旧款 4.5 号，快到顶那截现在的 5 号多半也行，有人说这两个大小差不多。也有人只带 4 号就爬完了，最上面略松。",
+        "en": "Cams from #3 to an old #4.5. A current #5 probably works near the finish, as one climber says the two are about the same size. Another used nothing but #4s, which were a bit loose at the top."
+      },
+      "descent": {
+        "zh": "从顶上的挂片下降站下来。",
+        "en": "Come down from the bolted rappel anchor on top."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/110531674/sugar-kane"
+      ],
+      "status": "unverified"
+    },
+    "118159425": {
+      "sum": {
+        "zh": "起步的裂缝很快放宽，要整个人钻进去往上蹭，有人说那顶多算宽缝，够不上烟囱。出来上到一个平台，再沿 6 枚挂片爬一片点很多的岩面。",
+        "en": "The starting crack soon widens until you have to squirm up inside it, though one climber calls that part offwidth, not chimney. Pull out onto a ledge, then follow 6 bolts up a face covered in features."
+      },
+      "loc": {
+        "zh": "从 Abraxas Tower 第 1 段平时的起步往右约 6 米，绕过转角，认一条背阴的裂缝。也可以当成上塔的第 1 段来爬。",
+        "en": "Around the corner, about 6 m (20 ft) right of the usual start of Abraxas Tower. Look for a shaded crack. It can also serve as pitch 1 of the tower."
+      },
+      "gear": {
+        "zh": "机械塞 0.4 到 0.75 号各一个，4、5 号各一个，快挂 6 把。6 号可带可不带，有 5 号就过得去。有人还放了一个 2 号。",
+        "en": "One each #0.4–0.75, one each #4 and #5, and 6 draws. A #6 is nice to have, but a #5 will do. One climber also placed a #2."
+      },
+      "descent": {
+        "zh": "顶站什么样、怎么下来都没人说过，先核实。",
+        "en": "Nobody describes the anchor or the way down, so check first."
+      },
+      "warn": {
+        "zh": "有人提醒别拿这条热身，也不确定挂片那截的岩面经不经得起越来越多人爬。",
+        "en": "One climber says not to warm up on this, and was unsure how well the bolted face will hold up with more traffic."
+      },
+      "sun": {
+        "zh": "比这面墙上别的线更朝东。",
+        "en": "Faces more to the east than the other routes here."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/118159425/mary-jane-kane"
+      ],
+      "status": "unverified"
+    },
+    "105896480": {
+      "sum": {
+        "zh": "先爬一小截宽缝，横到右边那条缓一点的裂缝，翻上平台后钻进烟囱，一路蹭到塔顶。大半的缝，放塞子嫌宽，钻进去又嫌窄。",
+        "en": "Climb a short offwidth, traverse right to a lower-angled crack, pull over a ledge and grovel up a chimney to the summit. Much of it is too wide for gear and too narrow to get inside."
+      },
+      "loc": {
+        "zh": "在塔的西面。塔和主壁相接的地方有一道宽缝内角，从那里起步。",
+        "en": "On the west face of the tower. Start in the offwidth corner where the tower meets the main wall."
+      },
+      "gear": {
+        "zh": "机械塞到 3 号各一个，快挂 5 把。2017 年有人数过，全线有 5 枚挂片：中间最难的窄缝 3 枚，再往上好走的那截 1 枚，最后的烟囱里 1 枚。",
+        "en": "Single cams to #3 and 5 draws. In 2017 a climber counted 5 bolts: 3 in the crux squeeze in the middle, 1 on the easy ground after it and 1 in the last chimney."
+      },
+      "descent": {
+        "zh": "塔顶有个牢靠的站，从那里绳降。有人说站离地 40 米，卡片上却标约 55 米，对不上。80 米绳对折正好 40 米，没有余量，最稳是带两条 60 米绳，绳尾一定打结。\n照片里绳降的人左手边就是这条线，落地应该离起步不远，先核实。",
+        "en": "Rappel from the good anchor on the summit. One climber put it 40 m (131 ft) above the ground, but the route is listed at 55 m (180 ft). A doubled 80 m rope covers exactly 40 m, with no margin, so two 60 m ropes are the safest choice. Always knot the ends.\nIn one photo the route is just to the left of the person rappelling, so you should land not far from the start. Check first."
+      },
+      "warn": {
+        "zh": "标的是 R。开头 3 到 4.6 米的宽缝有人说 5.9，有人说 5.10，放不了保护；接着往右横很容易，也没有保护，这一段掉下来就是落地。再往上有挂片，有人说保护还不错。裂缝里卡着一大块岩片，有人说早晚会掉下来砸死人，过的时候千万小心。有几处又松又沙。",
+        "en": "Rated R. The first 3–4.6 m (10–15 ft) of offwidth, called 5.9 by one climber and 5.10 by another, takes no gear, and neither does the easy traverse right, so a fall there means the ground. Bolts protect the rest, fairly well according to one climber. A large flake is lodged in the crack, and one climber expects it to come out and kill somebody some day, so be very careful passing it. Loose and sandy in places."
+      },
+      "sun": {
+        "zh": "冬天晒得到太阳。",
+        "en": "Gets sun in winter."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105896480/1950-da"
+      ],
+      "status": "unverified"
+    },
+    "107848461": {
+      "sum": {
+        "zh": "沿一道朝左的内角往上，岩面有一层深色岩漆，中间过一截宽缝，再到顶站。",
+        "en": "Climb a varnished left-facing corner, past one wide stretch, to the anchor."
+      },
+      "loc": {
+        "zh": "不在 Amasa Back，在开过去的半路上：从 191 号公路口的麦当劳沿 Kane Creek 路开约 5.3 公里，刚过左边的 Moonflower Canyon 营地。线离路面只有约 6 米，车可以停在 Moonflower Canyon。",
+        "en": "Not at Amasa Back but on the drive there: 5.3 km (3.3 mi) along Kane Creek Road from the McDonald’s at US 191, just beyond Moonflower Canyon campsite, which is on the left. The route is only about 6 m (20 ft) from the pavement. Moonflower Canyon is probably the best parking."
+      },
+      "gear": {
+        "zh": "机械塞 0.4 到 3 号各两个，4、5、6 号各一个。",
+        "en": "Doubles #0.4–3 and one each #4, #5 and #6."
+      },
+      "descent": {
+        "zh": "顶站 2012 年是两枚钻孔岩钉，后来换没换没人说过，先检查。怎么下来也没人说过。标的约 27.4 米，60 米绳对折只多出约 2.6 米，绳尾打结。",
+        "en": "In 2012 the anchor was two drilled pins. Nobody has said whether they were replaced, so inspect them first. Nobody describes the way down either. At the listed 27.4 m (90 ft) a doubled 60 m rope has only about 2.6 m (9 ft) to spare, so knot the end."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107848461/pit-and-bear"
+      ],
+      "status": "unverified"
+    },
+    "108011467": {
+      "sum": {
+        "zh": "先爬一步岩面够到一条很细的裂缝，穿过小屋檐，沿弯来弯去的指缝到能站稳的地方。往上是薄手缝、手缝，向右拐过第二个小屋檐后越来越宽，最后一截又陡又宽。",
+        "en": "One face move reaches a very thin crack that runs through a small roof. Zig-zag up finger jams to a stance, then thin hands and hands as the crack bends right past another small roof. It keeps widening to a steep finish."
+      },
+      "loc": {
+        "zh": "在 Pritchett Canyon 里，从那边的停车场进去，别从 Amasa Back 走。进谷约 400 米，快到左边第二条支沟、土路走在冲沟右边的地方，抬头看峡谷北侧。到墙脚几乎没有碎石坡。",
+        "en": "In Pritchett Canyon, so start from the Pritchett Canyon parking, not Amasa Back. About 400 m (0.25 mi) in, just short of the second side drainage on the left, where the road runs right of the wash, look at the north side of the canyon. There is hardly any talus below the wall."
+      },
+      "gear": {
+        "zh": "从指缝的号到旧款 3.5 号各两个。开头那截特别细，要一个紫色 Metolius。",
+        "en": "Doubles from finger sizes to old #3.5. The very thin start takes a purple Metolius."
+      },
+      "descent": {
+        "zh": "顶站在翻过外沿的地方，2013 年是挂片加链条，后来没人再提。从那里下来，先检查。",
+        "en": "The anchor is just over the lip. It was bolts and chains in 2013, and nobody has mentioned it since. Inspect it, then come down from there."
+      },
+      "warn": {
+        "zh": "石头是 Navajo 砂岩，质地不算好，爬的人多了也许会干净些。旅游旺季谷里很闹，冬天清静得多。",
+        "en": "The Navajo sandstone here is not the best and may clean up with more traffic. The canyon is busy and rowdy in tourist season and far quieter in winter."
+      },
+      "sun": {
+        "zh": "冬天能一直晒到傍晚前。",
+        "en": "In winter it stays in the sun until late afternoon."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/108011467/plan-d",
+        "https://www.mountainproject.com/area/120893013/pritchett-canyon"
+      ],
+      "status": "unverified"
+    },
+    "107150328": {
+      "sum": {
+        "zh": "坐着起步，抓左下方的大把手，直着往上，最后在顶沿翻上去。",
+        "en": "Sit start on the big jug low on the left, go straight up and mantle the lip."
+      },
+      "loc": {
+        "zh": "在离公路最近的那块石头（Road Side Boulder）上，绕到背着公路的一面。旁边的 Romeo 从同样的点起步，往右走。",
+        "en": "On the Road Side Boulder, the one closest to the road, on the face away from it. Romeo uses the same start and goes right."
+      },
+      "warn": {
+        "zh": "带 1 到 2 块垫子。",
+        "en": "Bring 1–2 pads."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/107150328/julie",
+        "https://www.mountainproject.com/route/107150341/romeo"
+      ]
+    },
+    "105873545": {
+      "sum": {
+        "zh": "约 12 米高的小塔。先爬一截很容易的裂缝到平台，往左走约 3 米换到细缝，用器械往上约 3 米，再往右横一步翻上塔顶。不用敲钉。",
+        "en": "A tower only about 12 m (40 ft) high. An easy crack leads to a ledge. Walk left about 3 m (10 ft) to a thin crack, aid about 3 m (10 ft) up it, then step right and pull over the top. No nailing needed."
+      },
+      "loc": {
+        "zh": "绕到背着公路的一面，上到塔旁边的鞍部，线就在那里，一眼看得见。",
+        "en": "Go around to the side hidden from the road and up to the saddle. The line is obvious from there."
+      },
+      "gear": {
+        "zh": "头一条裂缝放 0.75 和 1 号。细缝用 C3 一类的最小号机械塞，最底下有人放不进，换成大号 RP（微型铜岩塞）正好。快到顶再放 2 号或 3 号。另带几个小岩塞和几把快挂。",
+        "en": "A #0.75 and a #1 protect the first crack. The thin one takes micro cams such as C3s, though at its base one climber could not fit one and used large RPs (tiny brass nuts). Keep a #2 or #3 for near the top. Add small nuts and a few draws."
+      },
+      "descent": {
+        "zh": "从塔顶绳降到地，从哪一侧降没人说过。塔顶的站 2009 年是几枚岩钉加一块绑了扁带的石头，那时有人说结实，可 2008 年有人觉得靠不住，让大家带扁带上去。后来怎样没人说过，先检查，扁带自己带。\n塔上还有两枚没有挂耳的旧螺栓，有本指南书说是拍广告拉绳子留下的，别当成下降站。",
+        "en": "Rappel to the ground from the summit. Nobody says which side. In 2009 the anchor was a few pitons and a slung block. One climber called it solid, though another in 2008 found it dubious and said to bring webbing. Nobody has described it since, so inspect it and carry some webbing.\nThe tower also has 2 old bolts without hangers. A guidebook says they were left from rigging a commercial, so do not take them for the rappel anchor."
+      },
+      "warn": {
+        "zh": "塔顶很松，最后翻上去那步有点悬，那里的石头也又沙又散。沿途的岩钉别指望：2009 年还有 3 枚，2025 年 1 月有人说只剩 1 枚，还裂了，不过没有它们也爬得了。有人说全程自由攀约有 5.11+。",
+        "en": "The summit is very loose, and the last move is a bit bold on sugary rock. Do not count on the pins. There were 3 in 2009, but in January 2025 only one was left, and it was cracked. You can climb it without them. One climber thinks it goes free at about 5.11+."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105873545/all-along-the-putt-tower"
+      ],
+      "status": "unverified"
+    },
+    "105717496": {
+      "sum": {
+        "zh": "沿 6 枚挂片一路器械上去，有几枚隔得远，要踩高了伸长手臂去够，最后一枚最费劲。从那里翻上塔顶是几步 5.8，也可以放个塞子用器械过。",
+        "en": "Aid up a ladder of 6 bolts. Several are a long reach apart and the last is the worst, so step high and stretch. From there a few 5.8 moves gain the summit, or place a cam and aid past them."
+      },
+      "loc": {
+        "zh": "在塔背着公路的那一面。塔在 B 号营地附近，看到 C 号营地的牌子就开过头了。",
+        "en": "On the side of the tower facing away from the road. The tower is near campsite B, so if you see the sign for campsite C you have driven too far."
+      },
+      "gear": {
+        "zh": "快挂 6 把、绳梯，再带一根长挂杆预挂第 1 枚：它很高，挂耳是链环，不好套。塔脚有根约 6 米长的铁管能借用，2017 年还在，别全指望它。够最后一枚，有人建议用约 1.2 米的短挂杆或者岩钩。翻顶那步，有人放过小 C3、黑色或蓝色 Totem，也有人建议 0.75 号。",
+        "en": "6 draws, aiders and a long stick clip for the first bolt, which is high and has a chain link for a hanger, so it is hard to snag. A 6 m (20 ft) metal pipe left at the base was still there in 2017, but do not rely on it. For the reach to the last bolt climbers suggest a short stick of about 1.2 m (4 ft) or a hook. For the move onto the summit a small C3 or a black or blue Totem has worked, and another climber suggests a #0.75."
+      },
+      "descent": {
+        "zh": "从塔顶绳降到地，塔高约 12 米。塔顶有两处站，2026 年 7 月有人说都还好：\n一处在挂片梯上方，早年只有一枚粗挂片，2016 年有人说是两枚胶栓。从这边降，可以顺手收快挂。\n另一处是塔西侧的两枚挂片，跟挂片梯隔塔相对。",
+        "en": "Rappel to the ground. The tower is about 12 m (40 ft) high. There are two anchors on top, both said to be in good shape in July 2026:\nOne is above the bolt ladder. For years it was a single fat bolt, but in 2016 a climber described two glue-ins. Rappel this side to clean your draws.\nThe other is a pair of bolts on the west side, across the summit from the ladder."
+      },
+      "warn": {
+        "zh": "第 4 枚挂片旁的石头崩了一块，套管露出来了，2025 年 1 月还吊得住人，可看样子下一个出事的就是它。第 5 枚 2021 年掉过，2024 年有人说都补齐了。中段石头松，会往下掉。没有挂杆，徒手爬到第 1 枚远不止 5.8，底下得有垫子和人护着；塔下 2010 年起不让开车，也别指望站车顶。够最后一枚时失手，多半直接坠在自己的扁带上。",
+        "en": "The rock around bolt 4 has broken and exposed part of the sleeve. It held in January 2025 but looked like the next one to fail. Bolt 5 fell out in 2021, and by 2024 none were missing. The rock halfway up is loose and drops stones. Without a pole, free climbing to bolt 1 is far harder than 5.8 and wants a pad and a spotter. The tracks to the tower were closed to vehicles in 2010, so a truck roof is not an option either. Miss the reach to the last bolt and you will most likely fall straight onto your daisy chain."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/105717496/the-happy-turk",
+        "https://www.mountainproject.com/area/105716907/happy-turk-hoodoo"
+      ],
+      "status": "unverified"
+    },
+    "114082975": {
+      "sum": {
+        "zh": "沿石板和棱往上，手点很薄，脚点越爬越找不着，靠棱上还不错的侧拉撑着。",
+        "en": "Slab and arête on thin holds. The feet fade away as you go, but the arête gives decent sidepulls."
+      },
+      "loc": {
+        "zh": "第一块石头（从公路看得见的那块）的西北面，认那片石板和旁边的棱。",
+        "en": "On the northwest side of the first boulder, the one you can see from the road. Look for the slab and its arête."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/114082975/unknown-arete",
+        "https://www.mountainproject.com/area/114082853/ledge-c-boulders"
+      ]
+    },
+    "114082964": {
+      "sum": {
+        "zh": "一小段反拉，从公路上就看得见。",
+        "en": "A short layback you can spot from the road."
+      },
+      "loc": {
+        "zh": "第一块石头（从公路看得见的那块）的西面。",
+        "en": "On the west side of the first boulder, the one you can see from the road."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/114082964/unknown-layback",
+        "https://www.mountainproject.com/area/114082853/ledge-c-boulders"
+      ]
+    },
+    "114082956": {
+      "sum": {
+        "zh": "从很低的地方起步，身子贴紧石头抱住，再甩手去够大把手，难就难在这一下。",
+        "en": "Start low, hug the rock tight and throw for a jug. That one move is the whole problem."
+      },
+      "loc": {
+        "zh": "第一块石头（从公路看得见的那块）的西南角。",
+        "en": "The southwest corner of the first boulder, the one you can see from the road."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/114082956/unkown-1",
+        "https://www.mountainproject.com/area/114082853/ledge-c-boulders"
+      ]
+    },
+    "122082920": {
+      "sum": {
+        "zh": "蹲着起步，两手抓一对差不多的小边，往左上爬，和最左边那道棱在同一处翻顶。脚点好，到顶沿之前零星有几条还行的小边。",
+        "en": "Squat start on two matching crimps, then move up and left to top out at the same spot as the arête on the far left. The feet are good, and fair crimps turn up here and there until the lip."
+      },
+      "loc": {
+        "zh": "第一块石头（从公路看得见的那块）背着公路那一面的正中间。右边紧挨着一条 V0，多半就是 Red Sonya，起步别用它的点。",
+        "en": "In the middle of the side facing away from the road, on the first boulder, the one you can see from the road. The V0 immediately right is most likely Red Sonya. Its starting holds are off."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/122082920/unknown-face",
+        "https://www.mountainproject.com/route/114082922/red-sonya"
+      ]
+    },
+    "114082922": {
+      "sum": {
+        "zh": "站着起步，左手抓小边，右手抓一个很好的大侧拉，往上略偏左，够到石头最顶上那个很好的点。那个点上可能有鸟粪。",
+        "en": "Stand start with a crimp for the left hand and a big sidepull jug for the right. Go up and a little left to the great hold at the very top, and watch for bird droppings on it."
+      },
+      "loc": {
+        "zh": "第一块石头（从公路看得见的那块）的南面。左边紧挨着的多半是 Unknown Face。",
+        "en": "On the south face of the first boulder, the one you can see from the road. Unknown Face is most likely the line immediately left."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/114082922/red-sonya",
+        "https://www.mountainproject.com/route/122082920/unknown-face"
+      ]
+    },
+    "115426617": {
+      "sum": {
+        "zh": "坐着起步，从屋檐左侧抓最先够得到的点，往右横移，摸到月牙形的点，再使劲翻出屋檐。",
+        "en": "Sit start at the left side of the overhang on the first holds you can reach. Traverse right to the crescent-shaped hold, then pull hard through the roof."
+      },
+      "loc": {
+        "zh": "东面的最右头。应该是第二块石头，又长又矮，从第一块沿小路往东南走约 21 米。Cimmerian Dreams 也在那一面。",
+        "en": "At the far right end of the east face. This should be the second boulder, long and low, about 21 m (70 ft) southeast of the first along the trail. Cimmerian Dreams is on the same face."
+      },
+      "src": [
+        "https://www.mountainproject.com/route/115426617/stygian-serpent",
+        "https://www.mountainproject.com/route/114192707/cimmerian-dreams"
+      ]
+    }
+  }
+}

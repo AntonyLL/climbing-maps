@@ -27,8 +27,8 @@ h2{font-size:20px}
 h3,strong,.primary,#panelTitle{font-size:17px;font-weight:700}
 h3{margin:16px 0 8px}
 p{margin:8px 0;white-space:pre-line}
-small,h4,.badge,.alert,.num,.no,.warn,.legend{font-size:14px;font-weight:500}
-small,h4{display:block;color:var(--mute)}
+small,h4,#panelSubtitle,.badge,.alert,.num,.no,.warn,.legend{font-size:14px;font-weight:500}
+small,h4,#panelSubtitle{display:block;color:var(--mute)}
 .primary,button.on,.segments button.on,.sectabs button.on{background:var(--accent);color:white}
 .primary{min-height:50px}
 .badge,.alert{display:inline-block;padding:2px 8px;border-radius:999px}
@@ -109,6 +109,7 @@ small,h4{display:block;color:var(--mute)}
 .no,.num{display:inline-flex;justify-content:center;align-items:center;font-style:normal;font-weight:700;flex:none;
   min-width:28px;height:28px;padding:0 4px;border-radius:999px}
 .no{color:white;background:var(--accent)}
+.sectors .no{color:var(--ink);background:var(--soft)}
 .actions{display:grid;grid-template-columns:2fr minmax(104px,1fr)}
 .crag small,.way{margin-top:8px}
 .legend{padding:8px;background:var(--soft);border-radius:12px}

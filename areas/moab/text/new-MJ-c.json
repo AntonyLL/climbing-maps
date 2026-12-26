@@ -1,0 +1,49 @@
+{
+  "routes": {
+    "107522171": {
+      "sum": {
+        "zh": "三段器械攀，靠裂缝、岩钩和几枚岩钉往上，最难标到 A2，自由攀的地方只有 5.4。只爬到第 3 站，再往上到崖顶那截开线时没有爬完。",
+        "en": "Three pitches of aid on cracks, hooks and a few pins, up to A2, with free climbing no harder than 5.4. The route stops at belay 3. The last stretch to the rim was left unfinished."
+      },
+      "loc": {
+        "zh": "沿沟走约 20 分钟，在右手边朝南的那面墙上，隔着沟正对 Bootleg Tower。第 2 张照片里黄线是这条，第 6 张是手绘的线路图。",
+        "en": "About 20 minutes up the canyon on the right-hand, south-facing wall, straight across from Bootleg Tower. In the second photo the yellow line is this route, and the sixth is a hand-drawn topo."
+      },
+      "gear": {
+        "zh": "照手绘的线路图：机械塞从微型到 3 号各两个，3.5、4 号各一个，4.5 号可带可不带，没有的话第 1 站底下改用岩钩。岩塞一套，薄岩钉、箭形岩钉、小角钉各 3 枚，带上铆钉挂耳，岩钩要 Leeper 和 Talon。绳子一条 60 米。",
+        "en": "From the hand-drawn topo: double cams from micros to #3 and one each #3.5 and #4. A #4.5 is optional, and without it you hook just below belay 1. Also a set of nuts, three each of knifeblades, Lost Arrows and baby angles, rivet hangers, and Leeper and Talon hooks. One 60 m rope."
+      },
+      "pitches": [
+        {
+          "g": "C2",
+          "t": {
+            "zh": "先爬到一个有挂片的小平台，再沿裂缝往上，过几枚挂片和两步岩钩。站上两枚挂片。",
+            "en": "Climb to a small ledge with a bolt, then follow the crack past more bolts and a couple of hook moves. Two-bolt belay."
+          }
+        },
+        {
+          "g": "A2",
+          "t": {
+            "zh": "先是 C1 的裂缝。中段最难，用小角钉和薄岩钉，中间夹两步岩钩，标 A2。再接一截 C1，到一个松的平台，两枚挂片。",
+            "en": "C1 crack to the crux in the middle, a baby angle, two hook moves and a knifeblade at A2. More C1 leads to a loose ledge with a two-bolt belay."
+          }
+        },
+        {
+          "g": "A2",
+          "t": {
+            "zh": "一道很好的 C1 裂缝，接着往右斜上，用岩钩、箭形岩钉和薄岩钉，标 A2 或 C2+。过最后一枚挂片就是第 3 站，两枚挂片。",
+            "en": "A fine C1 crack, then up and right on hooks, a Lost Arrow and a knifeblade at A2 or C2+. Pass a last bolt to belay 3, which has two bolts."
+          }
+        }
+      ],
+      "warn": {
+        "zh": "2012 年开线时只爬到第 3 站，再往上到崖顶还有约 37 米没爬完，后来怎样没人说过，别指望爬到崖顶再走下来。第 2 站的平台是松的。站上的挂片是那时打的，现在怎样没人说过。",
+        "en": "The 2012 first ascent stopped at belay 3, with about 37 m (120 ft) to the rim still unclimbed, and there has been no news since. Do not count on topping out and walking off. The ledge at belay 2 is loose. The belay bolts date from then, and nobody has said what shape they are in."
+      },
+      "descent": {
+        "zh": "沿原路绳降三次。线路图上三个站都是两枚挂片，每一降都标着约 30.5 米，用的是一条 60 米绳：\n① 从第 3 站降到第 2 站。\n② 从第 2 站降到第 1 站。\n③ 从第 1 站降到地。\n60 米绳对折只有 30 米，一点余量都没有，带 70 米绳更稳，绳尾一定打结。",
+        "en": "Rappel the route in three drops. The topo shows two bolts at each belay and about 30.5 m (100 ft) for each rappel, on a single 60 m rope:\n① Belay 3 to belay 2.\n② Belay 2 to belay 1.\n③ Belay 1 to the ground.\nHalf of a 60 m rope is only 30 m, which leaves nothing to spare. A 70 m rope is safer. Always knot the ends."
+      }
+    }
+  }
+}
