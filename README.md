@@ -26,6 +26,8 @@ python3 tools/build_area.py redrock
 
 第一步生成单区的 `areas/redrock/data.js`。第二步把每个有 `data.js` 的区域和 `engine/` 打成 `site/<id>/index.html`，同目录还有 `sw.js`、`manifest.json` 和两个图标。系列首页从 `home/` 生成到 `site/index.html`。只改页面时从第二步开始。数据整理日期用配置中的 `built`，更新资料时手动调整。
 
+每次发布前，在仓库根目录联网运行一次 `python3 tools/check_photo_urls.py`，检查各区的全部照片地址。按提示撤下原网站已删除的照片后，重新生成对应区域并打包，没查成的地址请联网复查。
+
 检查覆盖所有已生成区域、首页和一个临时小区域，包含外壳完整性、缓存隔离、旧版恢复、分档筛选、控件、标记和三维镜头规则，也会拦下照搬 Mountain Project 正文的字段，以及 `data-src/` 里生成器不读的文件。浏览器测试在 375×667 和 390×844 下使用 Moab 成品和 MapLibre，从首页自动取景逐个选中 41 个停车点，底图瓦片由本地图片替代。持续集成会从全部 `area.json` 重建并核对生成物。交付时带上对应的 `data.js` 和 `site/` 文件。
 
 抓取器回归测试使用现有抓取工具的 Python 依赖 `requests`、`beautifulsoup4` 和 `lxml`，用本地样本检查失败后是否保留原文件。运行 `/usr/bin/node tests/fixture.mjs --dense` 可生成含 40 个停车点的临时演示区。

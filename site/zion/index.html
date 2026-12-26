@@ -934,8 +934,16 @@ function photoUrls() {
   }
   return photoList = [...out];
 }
+const goneKey = D.cachePrefix+'-gone';
+let gonePhotos = new Set();
+try {
+  const urls = JSON.parse(preference(goneKey));
+  if (Array.isArray(urls) && urls.every(url => typeof url === 'string' && canonical(url) === url))
+    gonePhotos = new Set(urls);
+} catch {}
+const offlinePhotos = () => photoUrls().filter(url => !gonePhotos.has(url));
 function offlineSize() {
-  const kb = [...tileManifest().values()].reduce((a,b) => a+b,0) + photoUrls().length * 35;
+  const kb = [...tileManifest().values()].reduce((a,b) => a+b,0) + offlinePhotos().length * 35;
   return t('estimate', Math.round(kb / 10000) * 10);
 }
 const TILE_CACHE = D.cachePrefix + '-data-v1';
@@ -2218,7 +2226,7 @@ function paintOffline() {
   }
 }
 function progress(have) {
-  const groups = { tiles:tileUrls(), photos:photoUrls() };
+  const groups = { tiles:tileUrls(), photos:offlinePhotos() };
   const counts = {}, todo = [];
   for (const [key,list] of Object.entries(groups)) {
     const missing = list.filter(url => !have.has(url));
@@ -2271,14 +2279,21 @@ async function download() {
         let r;
         try { r = await fetch(url, { mode:'cors', credentials:'omit', signal }); }
         catch { continue; }
-        if (!r.ok || signal.aborted) continue;
-        try {
-          await cache.put(url,r);
-        } catch (e) {
-          if (e?.name === 'QuotaExceededError') controller.abort();
-          continue;
+        if (signal.aborted) continue;
+        if (key === 'photos' && (r.status === 404 || r.status === 410)) {
+          gonePhotos.add(url);
+          save(goneKey,JSON.stringify([...gonePhotos]));
+          offline.counts.photos[1]--;
+        } else {
+          if (!r.ok) continue;
+          try {
+            await cache.put(url,r);
+          } catch (e) {
+            if (e?.name === 'QuotaExceededError') controller.abort();
+            continue;
+          }
+          offline.counts[key][0]++;
         }
-        offline.counts[key][0]++;
         offline.missing--;
         paintOffline();
       }

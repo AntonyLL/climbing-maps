@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 // storage and the map renderer are simulated.
 export function mount(app,data,css,language='zh',extra={}) {
   const frames=[], scrolled=[];
-  const D = structuredClone(data), nodes = new Map(), events = {}, calls = [], routeDetails = new Map(), storage = new Map();
+  const D = structuredClone(data), nodes = new Map(), events = {}, calls = [], routeDetails = new Map(), storage = extra.prefs || new Map();
   const noop = ()=>{}, rects = {'.maplibregl-ctrl-compass':{bottom:106,right:52},
     '.maplibregl-ctrl-scale':{left:8,bottom:94},'.maplibregl-ctrl-attrib-button':{right:52},'#handle':{top:262,left:150,right:230,bottom:306},'#card':{top:262},'#top':{left:8,bottom:54},'#tools':{left:299.43,bottom:240}};
   const clusterWidth = Number(css.match(/\.mk\.zone\.cluster\{width:(\d+)px/)[1]);
@@ -667,185 +667,198 @@ function checkSectorDirectory(app,data,css) {
   assert.equal(real.$('#panel').hidden,true);
 }
 
-export async function checkOfflineStorage(app,data,css) {
-  function smallData() {
-    const D = structuredClone(data);
-    D.crags = [structuredClone(D.crags[0])];
-    D.crags[0].sectors = [structuredClone(D.crags[0].sectors[0])];
-    D.crags[0].sectors[0].routes = [structuredClone(D.crags[0].sectors[0].routes[0])];
-    D.crags[0].sectors[0].ph = [];
-    D.crags[0].sectors[0].routes[0].ph = [];
-    D.crags[0].ph = Array.from({length:17},(_,i)=>({u:`https://example.org/off-p${i+1}.jpg`}));
-    D.offline = {
-      boxes:{big:[38.5,-109.6,38.51,-109.59]},
-      plan:[['sat','big',10,10],['topo','big',10,10],['dem','big',10,10]],
-      counts:{sat:1,topo:1,dem:1,photos:17},
+function offlineSmallData(data) {
+  const D = structuredClone(data);
+  D.crags = [structuredClone(D.crags[0])];
+  D.crags[0].sectors = [structuredClone(D.crags[0].sectors[0])];
+  D.crags[0].sectors[0].routes = [structuredClone(D.crags[0].sectors[0].routes[0])];
+  D.crags[0].sectors[0].ph = [];
+  D.crags[0].sectors[0].routes[0].ph = [];
+  D.crags[0].ph = Array.from({length:17},(_,i)=>({u:`https://example.org/off-p${i+1}.jpg`}));
+  D.offline = {
+    boxes:{big:[38.5,-109.6,38.51,-109.59]},
+    plan:[['sat','big',10,10],['topo','big',10,10],['dem','big',10,10]],
+    counts:{sat:1,topo:1,dem:1,photos:17},
+  };
+  return D;
+}
+
+function createOfflineHarness(app,data,css,lang,failConfig,shared = {}) {
+  const D = offlineSmallData(data);
+  const stored = shared.stored || new Map();
+  const prefs = shared.prefs || new Map();
+  let putCalls = 0, quotaTriggered = false, active = failConfig, ui = null;
+  const fetched = [], fetchesAfterQuota = [], abortedFetches = [];
+  const checkErrors = [], watchdogErrors = [], activeWatchdogs = new Set();
+  let pendingChecks = 0, receivedChecks = 0, completedChecks = 0;
+  const WAIT_TIMEOUT_MS = 10000;
+  const waitChecks = async (what = '离线状态检查完成') => {
+    const deadline = Date.now() + WAIT_TIMEOUT_MS;
+    while (true) {
+      assert.deepEqual(checkErrors, [], `离线检查消息异常：${checkErrors.join('; ')}`);
+      const btn = ui.$('#offGo');
+      const text = btn.textContent;
+      const checking = !text || text === '正在检查…' || text === 'Checking…';
+      if (pendingChecks === 0 && completedChecks >= receivedChecks && Boolean(ui.offlineState()) && !checking) return;
+      if (Date.now() >= deadline) {
+        throw new Error(`等待超时（${WAIT_TIMEOUT_MS}ms）：${what}（pendingChecks=${pendingChecks}, received=${receivedChecks}, completed=${completedChecks}, offline=${Boolean(ui.offlineState())}, offGo=${JSON.stringify(text)}, disabled=${btn.disabled}）`);
+      }
+      await new Promise(r => setTimeout(r, 5));
+    }
+  };
+
+  function TrackedMessageChannel() {
+    const ch = new MessageChannel();
+    let finished = false, handler = null;
+    const done = () => {
+      if (finished) return;
+      finished = true;
+      // Finish runs port1.close() then resolve(ready); two microtasks run strictly after checkOffline() paints.
+      queueMicrotask(() => queueMicrotask(() => {
+        completedChecks++;
+        pendingChecks = Math.max(0, pendingChecks - 1);
+      }));
     };
-    return D;
+    const port1 = {
+      set onmessage(fn) {
+        handler = fn;
+        ch.port1.onmessage = fn ? (ev => {
+          try { return fn(ev); }
+          finally { done(); }
+        }) : null;
+      },
+      get onmessage() { return handler; },
+      close() {
+        ch.port1.close();
+        ch.port2.close();
+        done();
+      },
+    };
+    return { port1, port2: ch.port2 };
   }
 
-  function createHarness(lang,failConfig) {
-    const D = smallData();
-    const stored = new Map();
-    let putCalls = 0, quotaTriggered = false, active = failConfig, ui = null;
-    const fetched = [], fetchesAfterQuota = [], abortedFetches = [];
-    const checkErrors = [], watchdogErrors = [], activeWatchdogs = new Set();
-    let pendingChecks = 0, receivedChecks = 0, completedChecks = 0;
-    const WAIT_TIMEOUT_MS = 10000;
-    const waitChecks = async (what = '离线状态检查完成') => {
-      const deadline = Date.now() + WAIT_TIMEOUT_MS;
-      while (true) {
-        assert.deepEqual(checkErrors, [], `离线检查消息异常：${checkErrors.join('; ')}`);
-        const btn = ui.$('#offGo');
-        const text = btn.textContent;
-        const checking = !text || text === '正在检查…' || text === 'Checking…';
-        if (pendingChecks === 0 && completedChecks >= receivedChecks && Boolean(ui.offlineState()) && !checking) return;
-        if (Date.now() >= deadline) {
-          throw new Error(`等待超时（${WAIT_TIMEOUT_MS}ms）：${what}（pendingChecks=${pendingChecks}, received=${receivedChecks}, completed=${completedChecks}, offline=${Boolean(ui.offlineState())}, offGo=${JSON.stringify(text)}, disabled=${btn.disabled}）`);
-        }
-        await new Promise(r => setTimeout(r, 5));
-      }
-    };
-
-    function TrackedMessageChannel() {
-      const ch = new MessageChannel();
-      let finished = false, handler = null;
-      const done = () => {
-        if (finished) return;
-        finished = true;
-        // Finish runs port1.close() then resolve(ready); two microtasks run strictly after checkOffline() paints.
-        queueMicrotask(() => queueMicrotask(() => {
-          completedChecks++;
-          pendingChecks = Math.max(0, pendingChecks - 1);
-        }));
-      };
-      const port1 = {
-        set onmessage(fn) {
-          handler = fn;
-          ch.port1.onmessage = fn ? (ev => {
-            try { return fn(ev); }
-            finally { done(); }
-          }) : null;
-        },
-        get onmessage() { return handler; },
-        close() {
-          ch.port1.close();
-          ch.port2.close();
-          done();
-        },
-      };
-      return { port1, port2: ch.port2 };
+  let fetchSeq = 0, releasedPuts = 0;
+  const queued = [];
+  const statusFor = url => {
+    const s = active?.status;
+    return (typeof s === 'function' ? s(url) : s instanceof Map ? s.get(url) : s?.[url]) ?? 200;
+  };
+  function pumpQueue() {
+    // For quota tests, release fetches one-by-one after prior put (or non-2xx) completes so concurrent workers stay in flight until abort.
+    if (!active || active.mode !== 'quota') return;
+    if (quotaTriggered) return;
+    if (releasedPuts >= active.failAt) return;
+    while (queued.length) {
+      const next = queued.shift();
+      if (next.aborted) continue;
+      if (next.ok) releasedPuts++;
+      next.deliver();
+      return;
     }
-
-    let fetchSeq = 0;
-    const queued = [];
-    function pumpQueue() {
-      // For quota tests, release fetches 1..N one-by-one after prior put completes so concurrent workers stay in flight until abort.
-      if (!active || active.mode !== 'quota') return;
-      if (quotaTriggered) return;
-      if (queued.length && queued[0].seq < active.failAt) {
-        const next = queued.shift();
-        if (!next.aborted) next.deliver();
-      }
-    }
-    const fetch = (url,opts = {}) => {
-      const {signal} = opts;
-      assert.ok(signal,'离线下载的 fetch 必须传入 AbortSignal');
-      if (quotaTriggered) fetchesAfterQuota.push(url);
-      fetched.push(url);
-      const seq = fetchSeq++;
-      if (signal.aborted) return Promise.reject(new DOMException('Aborted','AbortError'));
-      if (watchdogErrors.length) return Promise.reject(new Error(watchdogErrors[0]));
-      return new Promise((resolve,reject)=>{
-        let settled = false, watchdog = null;
-        const cleanup = () => {
-          if (watchdog) { clearTimeout(watchdog); activeWatchdogs.delete(watchdog); watchdog = null; }
-          signal.removeEventListener('abort',onAbort);
-        };
-        const deliver = () => {
+  }
+  const fetch = (url,opts = {}) => {
+    const {signal} = opts;
+    assert.ok(signal,'离线下载的 fetch 必须传入 AbortSignal');
+    if (quotaTriggered) fetchesAfterQuota.push(url);
+    fetched.push(url);
+    const seq = fetchSeq++;
+    const status = statusFor(url);
+    const ok = status >= 200 && status < 300;
+    if (signal.aborted) return Promise.reject(new DOMException('Aborted','AbortError'));
+    if (watchdogErrors.length) return Promise.reject(new Error(watchdogErrors[0]));
+    return new Promise((resolve,reject)=>{
+      let settled = false, watchdog = null;
+      const cleanup = () => {
+        if (watchdog) { clearTimeout(watchdog); activeWatchdogs.delete(watchdog); watchdog = null; }
+        signal.removeEventListener('abort',onAbort);
+      };
+      const deliver = () => {
+        if (settled) return;
+        settled = true; cleanup();
+        resolve({ok,status,url});
+        if (!ok && active && active.mode === 'quota') queueMicrotask(() => queueMicrotask(pumpQueue));
+      };
+      const onAbort = () => {
+        if (settled) return;
+        settled = true; cleanup();
+        abortedFetches.push(url);
+        reject(new DOMException('Aborted','AbortError'));
+      };
+      const armWatchdog = reason => {
+        watchdog = setTimeout(() => {
           if (settled) return;
           settled = true; cleanup();
-          resolve({ok:true,url});
-        };
-        const onAbort = () => {
-          if (settled) return;
-          settled = true; cleanup();
-          abortedFetches.push(url);
-          reject(new DOMException('Aborted','AbortError'));
-        };
-        const armWatchdog = reason => {
-          watchdog = setTimeout(() => {
-            if (settled) return;
-            settled = true; cleanup();
-            const msg = `离线下载请求超时（${WAIT_TIMEOUT_MS}ms），${reason}：seq=${seq} ${url}`;
-            watchdogErrors.push(msg);
-            reject(new Error(msg));
-          }, WAIT_TIMEOUT_MS);
-          activeWatchdogs.add(watchdog);
-        };
-        signal.addEventListener('abort',onAbort,{once:true});
-        if (active && active.mode === 'quota') {
-          if (seq === 0) { queueMicrotask(deliver); return; }
-          if (seq < active.failAt) {
-            armWatchdog('等待前一项写入后放行或中止');
-            queued.push({seq,deliver,get aborted(){return settled;}});
-            return;
-          }
-          // Stay parked until aborted by AbortSignal; watchdog only prevents hanging forever and fails the test.
-          armWatchdog('等待写满后被中止');
+          const msg = `离线下载请求超时（${WAIT_TIMEOUT_MS}ms），${reason}：seq=${seq} ${url}`;
+          watchdogErrors.push(msg);
+          reject(new Error(msg));
+        }, WAIT_TIMEOUT_MS);
+        activeWatchdogs.add(watchdog);
+      };
+      signal.addEventListener('abort',onAbort,{once:true});
+      if (active && active.mode === 'quota') {
+        if (seq === 0) {
+          if (ok) releasedPuts++;
+          queueMicrotask(deliver);
           return;
         }
-        queueMicrotask(deliver);
+        armWatchdog('等待前一项写入后放行或中止');
+        queued.push({seq,ok,deliver,get aborted(){return settled;}});
+        return;
+      }
+      queueMicrotask(deliver);
+    });
+  };
+  const cache = {
+    async keys(){ return [...stored.keys()].map(url=>({url})); },
+    async put(url,res){
+      putCalls++;
+      if (active && putCalls === active.failAt) {
+        if (active.mode === 'quota') quotaTriggered = true;
+        throw active.error();
+      }
+      stored.set(url,res);
+      queueMicrotask(pumpQueue);
+    },
+  };
+  const caches = {
+    async open(name){
+      assert.equal(name,D.cachePrefix+'-data-v1');
+      if (!ui?.isDownloading()) pendingChecks++;
+      return cache;
+    },
+  };
+  const controller = {
+    postMessage(msg,[port]){
+      receivedChecks++;
+      if (msg.type !== D.cachePrefix+'-check-shell') checkErrors.push(`意外消息类型 ${msg.type}`);
+      assert.equal(msg.type,D.cachePrefix+'-check-shell');
+      queueMicrotask(()=>{
+        port.postMessage({type:D.cachePrefix+'-shell-status',ready:true});
       });
-    };
-    const cache = {
-      async keys(){ return [...stored.keys()].map(url=>({url})); },
-      async put(url,res){
-        putCalls++;
-        if (active && putCalls === active.failAt) {
-          if (active.mode === 'quota') quotaTriggered = true;
-          throw active.error();
-        }
-        stored.set(url,res);
-        queueMicrotask(pumpQueue);
-      },
-    };
-    const caches = {
-      async open(name){
-        assert.equal(name,D.cachePrefix+'-data-v1');
-        if (!ui?.isDownloading()) pendingChecks++;
-        return cache;
-      },
-    };
-    const controller = {
-      postMessage(msg,[port]){
-        receivedChecks++;
-        if (msg.type !== D.cachePrefix+'-check-shell') checkErrors.push(`意外消息类型 ${msg.type}`);
-        assert.equal(msg.type,D.cachePrefix+'-check-shell');
-        queueMicrotask(()=>{
-          port.postMessage({type:D.cachePrefix+'-shell-status',ready:true});
-        });
-      },
-    };
-    const serviceWorker = {
-      controller,
-      register:()=>Promise.resolve({}),
-      addEventListener(){},
-    };
-    ui = mount(app,D,css,lang,{caches,serviceWorker,fetch,MessageChannel:TrackedMessageChannel,storage:{persist:async()=>true}});
-    const allUrls = [...ui.tileUrls(),...ui.photoUrls()];
-    assert.equal(ui.tileUrls().length,3);
-    assert.equal(ui.photoUrls().length,17);
-    assert.equal(allUrls.length,20);
-    return {
-      ui,stored,fetched,fetchesAfterQuota,abortedFetches,allUrls,waitChecks,watchdogErrors,activeWatchdogs,
-      clearFault(){
-        for (const id of activeWatchdogs) clearTimeout(id);
-        activeWatchdogs.clear();
-        active = null; putCalls = 0; quotaTriggered = false; fetchSeq = 0; queued.length = 0; watchdogErrors.length = 0;
-      },
-    };
-  }
+    },
+  };
+  const serviceWorker = {
+    controller,
+    register:()=>Promise.resolve({}),
+    addEventListener(){},
+  };
+  ui = mount(app,D,css,lang,{caches,serviceWorker,fetch,MessageChannel:TrackedMessageChannel,storage:{persist:async()=>true},prefs});
+  const allUrls = [...ui.tileUrls(),...ui.photoUrls()];
+  assert.equal(ui.tileUrls().length,3);
+  assert.equal(ui.photoUrls().length,17);
+  assert.equal(allUrls.length,20);
+  return {
+    ui,D,stored,prefs,fetched,fetchesAfterQuota,abortedFetches,allUrls,waitChecks,watchdogErrors,activeWatchdogs,
+    clearFault(next = null){
+      for (const id of activeWatchdogs) clearTimeout(id);
+      activeWatchdogs.clear();
+      active = next; putCalls = 0; quotaTriggered = false; fetchSeq = 0; releasedPuts = 0; queued.length = 0; watchdogErrors.length = 0;
+    },
+  };
+}
+
+export async function checkOfflineStorage(app,data,css) {
+  const createHarness = (lang,failConfig,shared) => createOfflineHarness(app,data,css,lang,failConfig,shared);
 
   // 1. QuotaExceededError: plural (missing=16) and singular (missing=1) in zh & en, plus retry only downloading missing items.
   for (const lang of ['zh','en']) {
@@ -946,5 +959,239 @@ export async function checkOfflineStorage(app,data,css) {
     assert.equal(stored.size,allUrls.length);
     assert.equal($('#offGo').disabled,true);
     assert.equal($('#offState').textContent,'');
+  }
+
+  await checkOfflineGonePhotos(app,data,css);
+}
+
+export async function checkOfflineGonePhotos(app,data,css) {
+  const createHarness = (lang,failConfig,shared) => createOfflineHarness(app,data,css,lang,failConfig,shared);
+
+  for (const lang of ['zh','en']) {
+    const savedText = lang === 'zh' ? '已离线' : 'Available offline';
+    const notSavedText = lang === 'zh' ? '离线地图未下载' : 'Maps not downloaded';
+    const retryText = lang === 'zh' ? '重试' : 'Retry';
+    const expectedUnavailable = lang === 'zh'
+      ? '离线地图还没准备好，请联网后重试。'
+      : 'Offline maps are not ready. Connect and try again.';
+
+    // 1a. One 404 photo and one 410 photo: skipped from totals & cache, remembered in -gone, marked available offline.
+    {
+      const gone404 = 'https://example.org/off-p1.jpg';
+      const gone410 = 'https://example.org/off-p2.jpg';
+      const status = {[gone404]:404,[gone410]:410};
+      const h = createHarness(lang,{status});
+      const {ui,D,stored,prefs,waitChecks,watchdogErrors,activeWatchdogs} = h;
+      const {$} = ui;
+      const goneKey = D.cachePrefix + '-gone';
+      ui.action('info');
+      await waitChecks(`404/410 场景打开离线页后的状态检查（${lang}）`);
+      assert.equal($('#tilesCount').textContent,'0 / 3');
+      assert.equal($('#photosCount').textContent,'0 / 17');
+      assert.equal($('#offGo').disabled,false);
+      await $('#offGo').onclick();
+      assert.deepEqual(watchdogErrors,[],watchdogErrors.join('\n'));
+      assert.equal(activeWatchdogs.size,0,'404/410 场景下载结束后不应残留兜底计时器');
+
+      assert.equal($('#tilesCount').textContent,'3 / 3','404/410 场景底图应为 3 / 3');
+      assert.equal($('#photosCount').textContent,'15 / 15','404/410 场景照片应扣除 2 张显示 15 / 15');
+      assert.equal($('#offGo').textContent,savedText,'404/410 场景下载后按钮应为已离线');
+      assert.equal($('#offGo').disabled,true,'404/410 场景下载后按钮应禁用');
+      assert.equal($('#toast').textContent,savedText,'404/410 场景下载后弹窗应为已离线');
+      assert.equal($('#status').textContent,savedText,'404/410 场景状态应为已离线');
+      assert.equal($('#openInfo').classList.contains('missing'),false,'404/410 场景顶栏不应再标缺失');
+      assert.equal($('#offState').textContent,'','404/410 场景不应出现还没准备好的提示');
+      assert.doesNotMatch($('#offState').textContent,/还没准备好|not ready/i);
+      assert.doesNotMatch($('#toast').textContent,/还没准备好|not ready/i);
+      assert.equal(stored.has(gone404),false,'404 照片不得写入缓存');
+      assert.equal(stored.has(gone410),false,'410 照片不得写入缓存');
+      assert.equal(stored.size,18,'缓存应只含 3 张底图和 15 张正常照片');
+      assert.deepEqual(JSON.parse(prefs.get(goneKey)).sort(),[gone404,gone410].sort(),'404 和 410 照片都应写入 -gone');
+
+      // 1b. Reopen with the same localStorage and cache: immediately 15 / 15 and available offline without redownloading.
+      const h2 = createHarness(lang,{status},{prefs,stored});
+      const {$:$2} = h2.ui;
+      h2.ui.action('info');
+      await h2.waitChecks(`重新打开页面进入须知页后的状态检查（${lang}）`);
+      assert.equal($2('#tilesCount').textContent,'3 / 3','重开后底图应仍为 3 / 3');
+      assert.equal($2('#photosCount').textContent,'15 / 15','重开后照片应仍为 15 / 15');
+      assert.equal($2('#offGo').textContent,savedText,'重开后应直接显示已离线，不需要再点');
+      assert.equal($2('#offGo').disabled,true,'重开后按钮应保持禁用');
+      assert.equal($2('#offState').textContent,'','重开后不应有缺项或错误提示');
+      assert.equal($2('#status').textContent,savedText,'重开后状态应仍为已离线');
+      assert.equal($2('#openInfo').classList.contains('missing'),false,'重开后顶栏不应标缺失');
+      assert.equal(h2.ui.offlineState().ready,true,'重开后离线状态应直接就绪');
+      assert.equal(h2.ui.offlineState().missing,0,'重开后缺项数应为 0');
+      assert.deepEqual(h2.ui.offlineState().todo,[],'重开后待下载清单应为空');
+      assert.deepEqual(h2.fetched,[],'重开后不应再次下载已删照片或任何资源');
+      assert.equal(stored.has(gone404),false,'重开后 404 照片仍不在缓存里');
+      assert.equal(stored.has(gone410),false,'重开后 410 照片仍不在缓存里');
+      assert.equal(stored.size,18,'重开后缓存条数不变');
+    }
+
+    // 1c. Photo returning 500: NOT treated as gone, 1 missing (16 / 17), unavailable wording, not in -gone; retry downloads only that photo.
+    {
+      const err500 = 'https://example.org/off-p3.jpg';
+      const h = createHarness(lang,{status:{[err500]:500}});
+      const {ui,D,stored,prefs,fetched,waitChecks,watchdogErrors,activeWatchdogs} = h;
+      const {$} = ui;
+      const goneKey = D.cachePrefix + '-gone';
+      ui.action('info');
+      await waitChecks(`照片 500 场景打开离线页后的状态检查（${lang}）`);
+      await $('#offGo').onclick();
+      assert.deepEqual(watchdogErrors,[],watchdogErrors.join('\n'));
+      assert.equal(activeWatchdogs.size,0,'照片 500 场景下载结束后不应残留兜底计时器');
+
+      assert.equal(ui.offlineState().ready,false,'500 照片不应算已离线');
+      assert.equal(ui.offlineState().missing,1,'500 照片应仍缺 1 项');
+      assert.equal($('#tilesCount').textContent,'3 / 3');
+      assert.equal($('#photosCount').textContent,'16 / 17','500 照片不应从照片总数扣除');
+      assert.equal($('#offState').textContent,expectedUnavailable,'500 照片应提示离线地图还没准备好');
+      assert.equal($('#toast').textContent,expectedUnavailable,'500 照片弹窗应提示离线地图还没准备好');
+      assert.equal($('#offGo').textContent,retryText);
+      assert.equal($('#offGo').disabled,false);
+      assert.equal(prefs.get(goneKey),undefined,'500 照片不得写入 localStorage 的 -gone');
+      assert.equal(stored.has(err500),false,'500 照片不得写入缓存');
+      assert.equal(stored.size,19);
+
+      // Recovery: retry fetches only the single 500 photo and becomes available offline.
+      h.clearFault();
+      fetched.length = 0;
+      await $('#offGo').onclick();
+      assert.deepEqual(watchdogErrors,[],watchdogErrors.join('\n'));
+      assert.equal(activeWatchdogs.size,0,'照片 500 重试结束后不应残留兜底计时器');
+      assert.deepEqual(fetched,[err500],'改为正常后点重试应只下载这 1 张照片');
+      assert.equal(stored.has(err500),true);
+      assert.equal(stored.size,20);
+      assert.equal($('#tilesCount').textContent,'3 / 3');
+      assert.equal($('#photosCount').textContent,'17 / 17');
+      assert.equal($('#offGo').textContent,savedText);
+      assert.equal($('#offGo').disabled,true);
+      assert.equal($('#offState').textContent,'');
+      assert.equal($('#toast').textContent,savedText);
+      assert.equal($('#status').textContent,savedText);
+      assert.equal(prefs.get(goneKey),undefined,'恢复后 -gone 仍为空');
+    }
+
+    // 1d. Map tile returning 404: still missing, NOT marked available offline, NOT added to -gone.
+    {
+      const probe = createHarness(lang,null);
+      const tile404 = probe.ui.tileUrls()[0];
+      const h = createHarness(lang,{status:{[tile404]:404}});
+      const {ui,D,stored,prefs,waitChecks,watchdogErrors,activeWatchdogs} = h;
+      const {$} = ui;
+      const goneKey = D.cachePrefix + '-gone';
+      ui.action('info');
+      await waitChecks(`底图 404 场景打开离线页后的状态检查（${lang}）`);
+      await $('#offGo').onclick();
+      assert.deepEqual(watchdogErrors,[],watchdogErrors.join('\n'));
+      assert.equal(activeWatchdogs.size,0,'底图 404 场景下载结束后不应残留兜底计时器');
+
+      assert.equal(ui.offlineState().ready,false,'底图 404 不能标记为已离线');
+      assert.equal(ui.offlineState().missing,1,'底图 404 应仍算缺 1 项');
+      assert.equal($('#tilesCount').textContent,'2 / 3','底图 404 应显示 2 / 3');
+      assert.equal($('#photosCount').textContent,'17 / 17');
+      assert.equal(stored.has(tile404),false,'404 底图不得写入缓存');
+      assert.equal(stored.size,19);
+      assert.equal($('#offGo').textContent,retryText);
+      assert.notEqual($('#offGo').textContent,savedText,'底图 404 按钮不得显示已离线');
+      assert.notEqual($('#toast').textContent,savedText,'底图 404 弹窗不得显示已离线');
+      assert.equal($('#offGo').disabled,false);
+      assert.equal($('#offState').textContent,expectedUnavailable);
+      assert.equal($('#toast').textContent,expectedUnavailable);
+      assert.equal($('#status').textContent,notSavedText);
+      assert.equal(prefs.get(goneKey),undefined,'底图 404 不得写入 -gone');
+    }
+
+    // 1e. Corrupt -gone in localStorage (invalid JSON, non-array, array with non-string): page opens normally, treated as empty, photo total stays 17.
+    {
+      const corruptSamples = [
+        ['not-json', 'not-json{'],
+        ['non-array-object', '{"urls":["https://example.org/off-p1.jpg"]}'],
+        ['non-array-number', '123'],
+        ['non-array-string', '"https://example.org/off-p1.jpg"'],
+        ['non-array-null', 'null'],
+        ['array-with-number', JSON.stringify(['https://example.org/off-p1.jpg', 42])],
+        ['array-with-null', JSON.stringify([null])],
+        ['array-with-object', JSON.stringify(['https://example.org/off-p1.jpg', {u:'https://example.org/off-p2.jpg'}])],
+      ];
+      for (const [label, raw] of corruptSamples) {
+        const goneKey = data.cachePrefix + '-gone';
+        const prefs = new Map([[goneKey, raw]]);
+        const h = createHarness(lang,null,{prefs});
+        const {ui,waitChecks} = h;
+        const {$} = ui;
+        ui.action('info');
+        await waitChecks(`坏 -gone（${label}）打开离线页后的状态检查（${lang}）`);
+        assert.equal($('#info').hidden,false,`坏 -gone（${label}）应照常打开须知页`);
+        assert.equal($('#tilesCount').textContent,'0 / 3',`坏 -gone（${label}）底图计数应正常`);
+        assert.equal($('#photosCount').textContent,'0 / 17',`坏 -gone（${label}）应忽略坏内容，照片总数仍为 17`);
+        assert.deepEqual(ui.offlineState().counts.photos,[0,17],`坏 -gone（${label}）照片进度应为 [0, 17]`);
+        assert.equal(ui.offlineState().missing,20,`坏 -gone（${label}）缺项数应仍为 20`);
+        assert.equal($('#offGo').disabled,false);
+      }
+    }
+
+    // 1f. 404 photo and QuotaExceededError in the same download: stops with storageFull and excludes the 404 photo from missing count.
+    {
+      const gone404 = 'https://example.org/off-p1.jpg';
+      // Exact processing order in download() with todo = [3 tiles, 17 photos] (total 20) and failAt = 5:
+      // 1. seq 0..2 (3 tiles) return 200 -> cache.put #1..#3 succeed (stored = 3, tiles = 3/3).
+      // 2. seq 3 (off-p1.jpg) returns 404 -> NOT passed to cache.put; added to gonePhotos & -gone, photo total 17 -> 16.
+      // 3. seq 4 (off-p2.jpg) returns 200 -> cache.put #4 succeeds (stored = 4, photos = 1/16).
+      // 4. seq 5 (off-p3.jpg) returns 200 -> cache.put #5 throws QuotaExceededError -> controller.abort() cancels all in-flight requests.
+      // 5. checkOffline(true) recomputes via progress(): tiles = 3/3 (0 missing), photos = 1/16 (15 missing).
+      // Therefore expectedStored = 4, expectedPhotoTotal = 16, expectedMissing = 20 - 4 (stored) - 1 (404 gone) = 15.
+      const expectedStored = 4, expectedPhotoTotal = 16, expectedMissing = 15;
+      const h = createHarness(lang,{
+        mode:'quota',
+        failAt:5,
+        status:{[gone404]:404},
+        error:()=>new DOMException('Quota exceeded','QuotaExceededError'),
+      });
+      const {ui,D,stored,prefs,fetched,fetchesAfterQuota,abortedFetches,allUrls,waitChecks,watchdogErrors,activeWatchdogs} = h;
+      const {$} = ui;
+      const goneKey = D.cachePrefix + '-gone';
+      ui.action('info');
+      await waitChecks(`404+存储写满场景打开离线页后的状态检查（${lang}）`);
+      await $('#offGo').onclick();
+      assert.deepEqual(watchdogErrors,[],watchdogErrors.join('\n'));
+      assert.equal(activeWatchdogs.size,0,'404+存储写满场景下载结束后不应残留兜底计时器');
+
+      const expectedMsg = lang === 'zh'
+        ? `手机存储空间不够，还缺 ${expectedMissing} 项。清出空间后再点重试。`
+        : `Not enough storage on this phone. ${expectedMissing} items still missing. Free up space, then tap Retry.`;
+      assert.equal(fetchesAfterQuota.length,0,`写满后不能再发新请求（${lang}）`);
+      assert.ok(fetched.length < allUrls.length,`写满后应提前停下，不再请求剩余项（${fetched.length}/${allUrls.length}）`);
+      assert.ok(abortedFetches.length > 0,'写满后进行中的请求应被中止');
+      assert.equal(stored.size,expectedStored,'已存入缓存的 3 张底图 + 1 张照片应保留');
+      assert.equal(stored.has(gone404),false,'404 照片不得写入缓存');
+      assert.deepEqual(JSON.parse(prefs.get(goneKey)),[gone404],'写满前遇到的 404 照片应已写入 -gone');
+      assert.equal($('#tilesCount').textContent,'3 / 3');
+      assert.equal($('#photosCount').textContent,`1 / ${expectedPhotoTotal}`,'照片总数应扣除 404 那张变为 1 / 16');
+      assert.equal(ui.offlineState().missing,expectedMissing,'缺少数应为 20 - 4(已存) - 1(404已删) = 15');
+      assert.equal($('#offState').textContent,expectedMsg,'状态栏应提示存储不够且缺少数不含 404');
+      assert.equal($('#toast').textContent,expectedMsg,'弹窗应提示存储不够且缺少数不含 404');
+      assert.equal($('#offGo').textContent,retryText);
+      assert.equal($('#offGo').disabled,false);
+
+      // Retry after freeing space: downloads only the remaining 15 normal photos (never re-fetching the 404 photo).
+      const remaining = allUrls.filter(u => u !== gone404 && !stored.has(u));
+      assert.equal(remaining.length,expectedMissing);
+      h.clearFault({status:{[gone404]:404}});
+      fetched.length = 0;
+      await $('#offGo').onclick();
+      assert.deepEqual(watchdogErrors,[],watchdogErrors.join('\n'));
+      assert.equal(activeWatchdogs.size,0,'404+存储写满重试结束后不应残留兜底计时器');
+      assert.deepEqual([...fetched].sort(),[...remaining].sort(),'清出空间重试只应下载剩下的 15 张照片，不再请求 404 照片');
+      assert.equal(stored.size,19);
+      assert.equal(stored.has(gone404),false);
+      assert.equal($('#tilesCount').textContent,'3 / 3');
+      assert.equal($('#photosCount').textContent,'16 / 16');
+      assert.equal($('#offGo').textContent,savedText);
+      assert.equal($('#offGo').disabled,true);
+      assert.equal($('#offState').textContent,'');
+      assert.equal($('#toast').textContent,savedText);
+    }
   }
 }
